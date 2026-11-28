@@ -255,8 +255,6 @@ http://uksoutha.streaming.broadcast.radio:15870/allfm
 http://uksoutha.streaming.broadcast.radio:15870/allfm
 #EXTINF:-1 station-id="awb_72f2d08a1a0c97bb2880" stream-id="aws_21473c6e9e6ddb507ee3" codec="mp3" bitrate="192",All Out 80s
 https://a10.asurahosting.com:7960/radio.mp3
-#EXTINF:-1 station-id="awb_3e8699b654f8b5f26831" stream-id="aws_499eee8ed82af6d9516e" codec="mp3" bitrate="192",allsoundsradio
-https://servidor31-5.brlogic.com:7036/live
 #EXTINF:-1 station-id="awb_ebfe18d0d1887c91cbe8" stream-id="aws_787236388c2ff6363b55" codec="aac" bitrate="128",Allstar Youth Radio
 http://stream3.themediasite.co.uk:8270/stream
 #EXTINF:-1 station-id="awb_d45c6d692f61ed67ec6e" stream-id="aws_c9d3862b03b70e83c7ae" codec="mp3" bitrate="320",Alpha Wave Radio
@@ -1325,7 +1323,7 @@ http://us4.internet-radio.com:8073/stream
 https://stream3.themediasite.co.uk:8440/stream?t=1785940649582
 #EXTINF:-1 station-id="awb_281f97f2eeabd4aa5091" stream-id="aws_df9a143b8e882164d866" codec="mp3" bitrate="192",Evolvian Radio
 https://radio.evolvianradio.co.uk/listen/evolvianradio/radio.mp3
-#EXTINF:-1 station-id="awb_016101d2e1771c7e2f01" stream-id="aws_21800ccf412be2e96e68" codec="aac" bitrate="0",EWTN Great Britain & Ireland
+#EXTINF:-1 station-id="awb_016101d2e1771c7e2f01" stream-id="aws_21800ccf412be2e96e68" codec="aac+" bitrate="0",EWTN Great Britain & Ireland
 https://ewtn-ice.streamguys1.com/sky-aac
 #EXTINF:-1 station-id="awb_edffe7af9246de812668" stream-id="aws_3131103771d086283bb5" codec="mp3" bitrate="128",Exclusively AC/DC
 https://streaming.exclusive.radio/er/acdc/icecast.audio
@@ -2051,6 +2049,8 @@ http://23.81.33.82:24914/stream
 https://stream-mixtape-geo.ntslive.net/mixtape31
 #EXTINF:-1 station-id="awb_17decb2cba9bc5847453" stream-id="aws_47ee5a41a5cfcb2a042d" codec="mp3" bitrate="256",Labyrinth | NTS
 https://stream-mixtape-geo.ntslive.net/mixtape31
+#EXTINF:-1 station-id="awb_80ccb33277de36e78631" stream-id="aws_333c9f08549722cc48f0" codec="mp3" bitrate="192",Lake District Radio
+https://a5.asurahosting.com:8370/radio.mp3
 #EXTINF:-1 station-id="awb_425cff908b7ce696bea6" stream-id="aws_36e8ad84e2015f4465e0" codec="mp3" bitrate="16",Lam Rim Radio
 http://199.180.72.2:9097/lamrim
 #EXTINF:-1 station-id="awb_7ca0a99974d1ff5ebe7c" stream-id="aws_809936696c2861184fd5" codec="mp3" bitrate="128",Laser 558
@@ -2879,6 +2879,8 @@ https://streaming.broadcast.radio/hrhillingdonaac?1699805800701=
 https://uksoutha.streaming.broadcast.radio/hrhillingdonmp3
 #EXTINF:-1 station-id="awb_4fa2db76d9f17413dcb9" stream-id="aws_5ca8356527a228a93792" codec="mp3" bitrate="128",Radio Horton
 https://radiohorton.radioca.st/;
+#EXTINF:-1 station-id="awb_4b49907e77d9fc7fa157" stream-id="aws_5e2d714b8aece9fc2e01" codec="mp3" bitrate="128",Radio Hospitals Blackburn
+http://5.9.13.39:8238/stream
 #EXTINF:-1 station-id="awb_f7523eb8b0da4e5cc2b5" stream-id="aws_214e2af605c562545093" codec="aac" bitrate="64",Radio Imaan One
 https://streaming.radio.co/sdc1941ff2/low
 #EXTINF:-1 station-id="awb_7ae95ab8b8842f6d4a16" stream-id="aws_d1f548f000dfc507cfb6" codec="mp3" bitrate="192",Radio In The Mix
