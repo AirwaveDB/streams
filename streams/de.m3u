@@ -2347,6 +2347,8 @@ http://streams.bigfm.de/bigfm-rlp-128-aac?usid=0-0-H-A-D-01
 https://stream.bigfm.de/rlp/mp3-128/radio-browser
 #EXTINF:-1 station-id="awb_9123da2e2efb284fa37d" stream-id="aws_7fb78e1c21d4ead16a08" codec="mp3" bitrate="0",bigFM Rihanna
 https://stream.bigfm.de/rihanna/mp3-128/radiobrowser
+#EXTINF:-1 station-id="awb_7b99d1fccacebc933ca0" stream-id="aws_b5ba2c49a4e058e16957" codec="mp3" bitrate="0",bigFM Saarland
+https://stream.bigfm.de/saarland/mp3-128/private
 #EXTINF:-1 station-id="awb_7b99d1fccacebc933ca0" stream-id="aws_9a0659b5ef2468692d19" codec="aac" bitrate="0",BigFM Saarland
 https://streams.bigfm.de/bigfm-saarland-128-mp3
 #EXTINF:-1 station-id="awb_5dc839388ade0ee9ef66" stream-id="aws_48aa687d1246542c1174" codec="aac" bitrate="0",bigFM SES
@@ -6079,6 +6081,8 @@ https://radio-hls.mdr.de/hls/live/2112902/mdr-284300-3-hls/index.m3u8
 http://mdr-991101-0.sslcast.mdr.de/mdr/991101/0/mp3/high/stream.mp3
 #EXTINF:-1 station-id="awb_89dc06b2f7daadc29337" stream-id="aws_70b0213efa1980407277" codec="aac" bitrate="102",MDR TWEENS
 https://radio-hls.mdr.de/hls/live/2112913/mdr-991101-0-hls/index.m3u8
+#EXTINF:-1 station-id="awb_c535f49aac889b2707f1" stream-id="aws_24e16f76af092520f8fb" codec="mp3" bitrate="160",Mediatop Radio
+https://live.medienanstalt-mv.de/live160
 #EXTINF:-1 station-id="awb_1140e1ec7475aaeb025e" stream-id="aws_b9e64a28cf8a4495aab9" codec="mp3" bitrate="128",Medienanstalt Sachsen-Anhalt Ausbildungskanal
 https://server26678.streamplus.de/;?type=http&nocache=20
 #EXTINF:-1 station-id="awb_417028f074c1eeafe845" stream-id="aws_30aecdd7ea49055d3911" codec="mp3" bitrate="128",Meditation 1000
@@ -6759,6 +6763,8 @@ http://mp3.harmonyfm.de/hrmchannels/hqstars02.mp3?aw_0_req.gdpr=true
 http://philsrockstation.stream.laut.fm/philsrockstation
 #EXTINF:-1 station-id="awb_85f469d090146ce0caa1" stream-id="aws_4ec5786f535c8e9b010b" codec="mp3" bitrate="128",Phoenix Club
 http://phoenix-club.stream.laut.fm/phoenix-club?t302=2026-11-27_04-04-42&uuid=cb1b5148-f0ec-c789-3241-20200479e029
+#EXTINF:-1 station-id="awb_e5a673e9466ee9e58ab4" stream-id="aws_788b7ae1190bbcb3db39" codec="mp3" bitrate="128",Phönix Power Radio
+http://84.247.177.67:8000/stream/1/listen.mp3
 #EXTINF:-1 station-id="awb_f7ba40a08a91a2802074" stream-id="aws_2ac931e688c3ddd014ec" codec="mp3" bitrate="192",PIANO COVERHITS by Epic Piano
 https://stream.epic-piano.com/piano-coverhits?ref=radiobrowser
 #EXTINF:-1 station-id="awb_06b95b97bd650928759d" stream-id="aws_070efe81e8051d888a8c" codec="mp3" bitrate="128",Piano Dreams
@@ -6856,7 +6862,7 @@ https://stream.laut.fm/progressive-trance-mix
 #EXTINF:-1 station-id="awb_b3b8d6c28e8e2db6106e" stream-id="aws_1a6a408c6f5898fd2981" codec="mp3" bitrate="128",ProgressiveMusic
 http://stream.laut.fm/progressivemusic
 #EXTINF:-1 station-id="awb_4f830d51d8573597b92b" stream-id="aws_05e76cb08ef71a43bc85" codec="mp3" bitrate="128",Progschuppen
-https://progschuppen.stream.laut.fm/progschuppen?t302=2026-11-24_02-46-47&uuid=cac42d78-e121-fe1e-4a5f-544a4c704875
+https://progschuppen.stream.laut.fm/progschuppen?uuid=6613a050-78c4-eb47-b4ce-2c072e38fffd&t302=2026-11-29_02-47-15
 #EXTINF:-1 station-id="awb_a56ec1ca61667b763a49" stream-id="aws_718eb0736e4ef6f1e8f3" codec="mp3" bitrate="0",PSR Love-Songs
 https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o094o8o%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1795771275
 #EXTINF:-1 station-id="awb_cd86ecac4b820cf52580" stream-id="aws_a0ad5682719ddc1a6c7e" codec="mp3" bitrate="128",psy
@@ -7808,7 +7814,7 @@ http://www.radiofaaz.com/proxy.php/stream
 #EXTINF:-1 station-id="awb_43c462858e73ee75f597" stream-id="aws_dcc80365db28c40e9f08" codec="aac" bitrate="0",Radio Fantasy Augsburg
 https://frontend.streamonkey.net/fantasy-934
 #EXTINF:-1 station-id="awb_1aad25932b5e6f63057a" stream-id="aws_da0e07b77b53693c6c16" codec="mp3" bitrate="128",Radio Fantasy Classix
-https://edge18.streamonkey.net/fantasy-classix/stream/mp3?aggregator=smk-m3u-mp3
+https://edge63.streamonkey.net/fantasy-classix/stream/mp3?aggregator=smk-m3u-mp3
 #EXTINF:-1 station-id="awb_5a0a18bdcf50a58b6f83" stream-id="aws_47ffb6c32e4d93a68e65" codec="ogg" bitrate="0",Radio Feierwerk 92,4 MHz
 http://live.feierwerk.de:8000/live.ogg
 #EXTINF:-1 station-id="awb_acaa766db7c44ffe081f" stream-id="aws_fe6cec315e5d5bb41fe6" codec="aac+" bitrate="48",Radio FFN
@@ -8005,6 +8011,8 @@ http://mp3.radiohochstift.c.nmdn.net/radiohochstift/livestream.mp3
 http://stream.radiohochstift.de/444z9bg
 #EXTINF:-1 station-id="awb_f9a80da2ee1a3447daf6" stream-id="aws_51cf0d55248e97487469" codec="mp3" bitrate="192",Radio Holiday
 https://stream.radiogroup.de/radio-holiday/mp3-192/
+#EXTINF:-1 station-id="awb_8d859166d2519f22c9b2" stream-id="aws_e988bdea3eeea72857d5" codec="mp3" bitrate="192",Radio Homburg
+https://stream.radiogroup.de/cityradio-homburg/mp3-192/
 #EXTINF:-1 station-id="awb_9c97fc4d5582f9be2974" stream-id="aws_4170c65107bc14b536a3" codec="mp3" bitrate="192",Radio Home of Rock
 https://server24094.streamplus.de/stream.mp3
 #EXTINF:-1 station-id="awb_b0665eeba6084cd71cd2" stream-id="aws_fdf9995059718344be78" codec="mp3" bitrate="128",Radio Horeb
@@ -9819,6 +9827,8 @@ https://rudelfunk.stream.laut.fm/rudelfunk
 https://ruffneck-smille.stream.laut.fm/ruffneck-smille
 #EXTINF:-1 station-id="awb_8a07d9d52366fc139829" stream-id="aws_c8badb87551f62a28a03" codec="mp3" bitrate="320",Rügen Radio
 http://ruegenradio.stream.laut.fm/ruegenradio?uuid=9873fb43-4e55-956c-586e-519b836df287&t302=2026-11-27_09-53-38
+#EXTINF:-1 station-id="awb_bddcc426ee681a32ddf6" stream-id="aws_36a212d08ed1d1420a81" codec="mp3" bitrate="128",Ruhrpott Treff
+http://m21.instainternet.com:8165/
 #EXTINF:-1 station-id="awb_d90312af1465bf72f541" stream-id="aws_dd6308128c42c799f0b0" codec="ogg" bitrate="256",RuinNation Arts Radio
 http://radio.monsterpants-amalgamated.com:8000/ruinnation.ogg
 #EXTINF:-1 station-id="awb_457cc605dae0da187e4b" stream-id="aws_26ea3e65de37fe6917f8" codec="mp3" bitrate="320",Rundfunk-Kombinat Sachsen (320kbps)
