@@ -247,6 +247,8 @@ http://51.255.8.139:8064/stream
 https://ssl-1.radiohost.pl:9548/index
 #EXTINF:-1 station-id="awb_d1470c0706859ca1d672" stream-id="aws_1863351c3dac07890a5c" codec="mp3" bitrate="128",Gra Wrocław
 http://rmfstream2.interia.pl:8000/radio_gra_wroc
+#EXTINF:-1 station-id="awb_2d794ded44ea34c8124d" stream-id="aws_576ed2ec1edd68691438" codec="unknown" bitrate="0",GrouaRadio
+https://grouaistream.com/radio.m3u8
 #EXTINF:-1 station-id="awb_6d5eb36767ec7ce13308" stream-id="aws_ae219b44fac46ab639b6" codec="mp3" bitrate="128",Happy Station
 https://s3.slotex.pl/shoutcast/7496/stream
 #EXTINF:-1 station-id="awb_c6ce72bb5ef234a53657" stream-id="aws_8c29263795168d847da6" codec="mp3" bitrate="192",HardbanRecords Radio
@@ -371,6 +373,14 @@ https://s1.slotex.pl:7592/;type=mp3
 http://radio.modules.pl:8500/;
 #EXTINF:-1 station-id="awb_52c70154921fb4246e53" stream-id="aws_ff5958cd7e0ccc0b6e04" codec="mp3" bitrate="128",modules.pl
 http://radio.modules.pl:8500/;stream/1
+#EXTINF:-1 station-id="awb_0acf04657df0f34ae2bc" stream-id="aws_7aba8846be5c658e0f53" codec="aac" bitrate="128",moje Radio 24
+http://stream.mojeradio24.pl:8000/stream
+#EXTINF:-1 station-id="awb_0b671b0b551607249998" stream-id="aws_2887ceb7ff88151bf5e8" codec="aac" bitrate="128",moje Radio 24 ROCK
+https://stream.mojeradio24.pl/rock
+#EXTINF:-1 station-id="awb_085e775c9d9232530bad" stream-id="aws_88478c9c3f811ef2595f" codec="aac" bitrate="128",moje Radio 24 Święta
+https://stream.mojeradio24.pl/xmas
+#EXTINF:-1 station-id="awb_458e9eb4e8f7f4f8be9c" stream-id="aws_fa06f5809fc60bc4146c" codec="aac" bitrate="128",moje Radio 24 Zabawa
+https://stream.mojeradio24.pl/zabawa
 #EXTINF:-1 station-id="awb_0c773fb884593320cb60" stream-id="aws_8d49d673860dd5324cfc" codec="mp3" bitrate="192",MojePolskieRadio - Czworka
 http://stream3.polskieradio.pl:8906/
 #EXTINF:-1 station-id="awb_7d0a35686d4821f86cac" stream-id="aws_65b6020450d76833e99c" codec="mp3" bitrate="192",MojePolskieRadio - Jedynka
@@ -491,6 +501,8 @@ http://stream3.polskieradio.pl:8952/;.mp3
 https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8
 #EXTINF:-1 station-id="awb_3ba2a1a7ef09206627ed" stream-id="aws_5e976721c65017ccaa3d" codec="mp3" bitrate="128",POP Radio 92,8 FM
 https://sluchaj.link:5443/popradio
+#EXTINF:-1 station-id="awb_09b558837c61a8297826" stream-id="aws_d55e338186cca75ef2d7" codec="unknown" bitrate="0",PR DWOJKA HLS
+https://stream12.polskieradio.pl/pr2/pr2.sdp/chunklist_w869575357.m3u8
 #EXTINF:-1 station-id="awb_625b43f11dcc6367c391" stream-id="aws_9e8e9b6ecd5c2bbe38a1" codec="mp3" bitrate="192",PR KIEROWCÓW
 http://stream3.polskieradio.pl:8918/;
 #EXTINF:-1 station-id="awb_625b43f11dcc6367c391" stream-id="aws_9c8f64f3e01d44d7e284" codec="aac" bitrate="194",PR KIEROWCÓW
