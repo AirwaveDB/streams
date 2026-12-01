@@ -40,6 +40,63 @@
     "lastCheckedAt": "2026-11-26T21:38:37Z"
   },
   {
+    "id": "aws_2c8325e9b7f855fb5889",
+    "stationId": "awb_88ef8cc581123cbd0cbb",
+    "name": "Astra FM",
+    "country": "CY",
+    "url": "http://radio.dialogos.com.cy:8000/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6796f66a-731e-44ae-b695-52650e42ff95"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:22Z"
+  },
+  {
+    "id": "aws_c69b051b9a9445073c8c",
+    "stationId": "awb_ce3aa1e1c7e443f448bd",
+    "name": "Astra FM",
+    "country": "CY",
+    "url": "https://securestreams2.autopo.st:1106/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "209b07be-4df8-406b-83ba-aab6d300f2b5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:21Z"
+  },
+  {
+    "id": "aws_fdd691c9add2d8e15303",
+    "stationId": "awb_640cb01d845b55f3963c",
+    "name": "AW Radio Larnaca",
+    "country": "CY",
+    "url": "https://cyprus.radioantennaweb.com/Larnaca",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a676be88-dc7f-4250-8e4f-9f951673ea47"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:19Z"
+  },
+  {
     "id": "aws_fed095ac67c2ae0b292a",
     "stationId": "awb_7b121b3530b50acb8f55",
     "name": "Barking Cats",
@@ -57,6 +114,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T00:37:35Z"
+  },
+  {
+    "id": "aws_5d9b14b9c4cb2b819214",
+    "stationId": "awb_2285c4849cd4f7addc52",
+    "name": "Bayrak Radyosu",
+    "country": "CY",
+    "url": "http://sc.brtk.net:8002/*.mp3",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "29dc6d8b-7084-42ba-b6f3-e84a789fd61d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:21Z"
+  },
+  {
+    "id": "aws_916f0202708721cb62db",
+    "stationId": "awb_c99e4f09197b78b0a15f",
+    "name": "BFBS Cyprus",
+    "country": "CY",
+    "url": "https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.aac",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c8129e5e-b525-4fd8-b387-db23d138baaf"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:21Z"
   },
   {
     "id": "aws_4a968f05121148899f02",
@@ -78,6 +173,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T06:29:20Z"
+  },
+  {
+    "id": "aws_7e61c7dd1c42841a8b7c",
+    "stationId": "awb_ae9712a0f9d89aeb9483",
+    "name": "Butterfly Radio Cyprus",
+    "country": "CY",
+    "url": "https://stream.zeno.fm/5a5phs9qkkhvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9e7137f7-f6e4-42ad-8973-97be894b5ff0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:21Z"
+  },
+  {
+    "id": "aws_c1667d1d226c20f77f18",
+    "stationId": "awb_cf1349ac006cceb7fecd",
+    "name": "Butterfy Radio Greek",
+    "country": "CY",
+    "url": "https://stream.zeno.fm/qq324f8k3uhvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0c7e55ed-4b05-4273-82b3-be67e08c0ada"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:21Z"
   },
   {
     "id": "aws_a57def484650d562240b",
@@ -173,6 +306,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T09:14:52Z"
+  },
+  {
+    "id": "aws_2cd092036f5863f3acfb",
+    "stationId": "awb_05b47b6012585d55c507",
+    "name": "CyprusFunkStation",
+    "country": "CY",
+    "url": "http://philae.shoutca.st:8201/stream",
+    "codec": "aac",
+    "bitrate": 64,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0217587d-5907-4904-9e7c-481116de4ea2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:23Z"
   },
   {
     "id": "aws_b4b612c96255077db62b",
@@ -272,6 +424,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T09:37:31Z"
+  },
+  {
+    "id": "aws_81030fdc2d15ddea32d0",
+    "stationId": "awb_dbec505df3dd091860e8",
+    "name": "Guaba Radio",
+    "country": "CY",
+    "url": "https://eco.onestreaming.com/proxy/guaba/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "97324128-10fc-4dda-bf6b-508db2e15d96"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:23Z"
+  },
+  {
+    "id": "aws_4dbcd5a10a1e68a8bbca",
+    "stationId": "awb_c2020372da66d631789f",
+    "name": "Habibi FM",
+    "country": "CY",
+    "url": "https://stream.zeno.fm/3mpx1mjmusctv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "53ecfee4-3845-4671-880e-dfc920ee43d6"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:22Z"
   },
   {
     "id": "aws_86c4e38275ea15b3732c",
@@ -388,6 +578,25 @@
     "lastCheckedAt": "2026-11-28T20:14:16Z"
   },
   {
+    "id": "aws_27a493cc0ef292e4d165",
+    "stationId": "awb_32c1ffcfde8275c348b2",
+    "name": "Kanali 7",
+    "country": "CY",
+    "url": "http://live.kanali7.com:4012/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "796261f2-4a78-4da4-bc4d-7a3114346515"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:21Z"
+  },
+  {
     "id": "aws_221413d7d999f3ad817e",
     "stationId": "awb_9766d9374de1cda5dbbe",
     "name": "Kanali6 (106.00 | 98.6 | 107.00 | 106.9) Lemesos Cyprus Alternative Stream",
@@ -464,6 +673,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T00:21:58Z"
+  },
+  {
+    "id": "aws_014cfe683b8789a128c9",
+    "stationId": "awb_e50922ff9d5d6c4cf2f7",
+    "name": "Kıbrıs Sim Radyo",
+    "country": "CY",
+    "url": "http://88.255.211.12:8000/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bb9c11bc-d15f-43f7-b3d1-63709db119f4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:20Z"
   },
   {
     "id": "aws_114f05a080abe6abbf88",
@@ -643,6 +871,44 @@
     "lastCheckedAt": "2026-11-27T10:39:32Z"
   },
   {
+    "id": "aws_0d86e00a1086eba0cdeb",
+    "stationId": "awb_c4544ea53c83ee7986e0",
+    "name": "NRG Türkçe Rap",
+    "country": "CY",
+    "url": "https://live.nrgplay.com/stream/turkcerap",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9cba86e7-e0f7-4d05-bf66-76ccc02dfa1d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:19Z"
+  },
+  {
+    "id": "aws_687c02184760330b419a",
+    "stationId": "awb_705c2e39f0e68d346684",
+    "name": "Old Town Radio",
+    "country": "CY",
+    "url": "https://stream.radiojar.com/3emwf2xgam8uv",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7d7e2375-ed6b-42d7-961b-874aacaf6c2c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:23Z"
+  },
+  {
     "id": "aws_265607c86fae7de25043",
     "stationId": "awb_a03d75e871575494afb4",
     "name": "PIK Sat TV",
@@ -740,6 +1006,44 @@
     "lastCheckedAt": "2026-11-26T22:02:37Z"
   },
   {
+    "id": "aws_002baac5c42587e686cf",
+    "stationId": "awb_ebf95dad58dc36eb036e",
+    "name": "Radio RockLineWorld",
+    "country": "CY",
+    "url": "https://listen.radioking.com/radio/80332/stream/118495",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f8aceaee-6657-4c11-bf55-ef4ecd8ff419"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:22Z"
+  },
+  {
+    "id": "aws_5b7719afc94d8a6eff17",
+    "stationId": "awb_8505231348c6d98e0f28",
+    "name": "Radio Sfera",
+    "country": "CY",
+    "url": "https://netradio.live24.gr/sfera4132",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fe9b2608-0f47-4923-bcb3-47850b0278a3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:23Z"
+  },
+  {
     "id": "aws_95578c2a2bda7f74409b",
     "stationId": "awb_69d5f8622957693c83d2",
     "name": "Radio Sfera 102.2",
@@ -799,6 +1103,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T00:30:33Z"
+  },
+  {
+    "id": "aws_b7c26d7de9c65b69890d",
+    "stationId": "awb_748ae3320255395daa75",
+    "name": "Radio Δίεση 101.1 FM",
+    "country": "CY",
+    "url": "https://r1.cloudskep.com/radio/diesi/icecast.audio",
+    "codec": "mp3",
+    "bitrate": 56,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "56a7a07f-34a1-4e7a-bf2a-46adff393ea4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:23Z"
+  },
+  {
+    "id": "aws_9babec8c7190a80efcb2",
+    "stationId": "awb_802210117d68cff77036",
+    "name": "RadioSama",
+    "country": "CY",
+    "url": "https://radio.radiosama.org/sama_64",
+    "codec": "mp3",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c02e32cc-d603-43e3-ab80-10abce502af5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:24Z"
   },
   {
     "id": "aws_5c314556c3e459aaaafd",
@@ -896,6 +1238,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T00:29:30Z"
+  },
+  {
+    "id": "aws_12f7a951bc6a99fa8623",
+    "stationId": "awb_e637ac888a8eb4102b55",
+    "name": "Studio64 Ραδιόφωνο",
+    "country": "CY",
+    "url": "https://c16.radioboss.fm:8459/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2515ef26-10e2-45b9-aa40-896069c6621f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:19Z"
   },
   {
     "id": "aws_26baa425a83d7b1ead07",
@@ -1012,6 +1373,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T03:27:02Z"
+  },
+  {
+    "id": "aws_9ef29a756c9744944539",
+    "stationId": "awb_6507cc592e9c6aeac93d",
+    "name": "Ydü FM",
+    "country": "CY",
+    "url": "https://live.enerjiplay.com/stream/campusydu",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7f6ecc01-bf52-4122-9831-47f3bd993e32"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:22Z"
   },
   {
     "id": "aws_1e5c6809bac28b7d51b6",
@@ -1153,6 +1533,25 @@
     "lastCheckedAt": "2026-11-27T09:25:29Z"
   },
   {
+    "id": "aws_aa8fc2db7c041785bde7",
+    "stationId": "awb_02d4a4b73f8bddedcda7",
+    "name": "ΠΡΩΤΟ LIVE",
+    "country": "CY",
+    "url": "https://r1.cloudskep.com/cybcr/cybc1/icecast.audio",
+    "codec": "mp3",
+    "bitrate": 56,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8df8bbc1-cb2d-403d-ae46-a42413f47974"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:21Z"
+  },
+  {
     "id": "aws_6d8e6394843eda670308",
     "stationId": "awb_fa66e71478d3a8ad458f",
     "name": "Ράδιο Άγιος Δημήτριος Ακροπόλεως - Κύπρος 93.3",
@@ -1170,6 +1569,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T23:54:32Z"
+  },
+  {
+    "id": "aws_89f285d8aeaf25ec5294",
+    "stationId": "awb_8417a3afb4d51bbdbd13",
+    "name": "Ράδιο Ναυάγιο",
+    "country": "CY",
+    "url": "https://cast.loiz.org/radio/8000/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e7adaae3-2916-4f67-8da2-8b870db180d4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:56:20Z"
   },
   {
     "id": "aws_f6e9db0c4d1fb424814f",

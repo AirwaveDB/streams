@@ -667,7 +667,7 @@
       "2e95e2c6-e820-4094-a03e-6b29bf29cbad"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:07Z"
+    "lastCheckedAt": "2026-11-30T17:39:49Z"
   },
   {
     "id": "aws_ba736345144d5828e171",
@@ -1070,7 +1070,7 @@
       "e7380313-5a9e-4a7f-9782-2fa9dd4f1670"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:58Z"
+    "lastCheckedAt": "2026-12-01T20:46:22Z"
   },
   {
     "id": "aws_e998ec0d1e7233857a10",
@@ -1089,7 +1089,7 @@
       "116f2eb2-4944-4ec6-af7e-7c389c05e62a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:58Z"
+    "lastCheckedAt": "2026-12-01T20:46:23Z"
   },
   {
     "id": "aws_33aee705b2811b8c7f9a",
@@ -1108,7 +1108,7 @@
       "c0dc861c-ceb3-4152-b110-fddaf36156a4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:58Z"
+    "lastCheckedAt": "2026-12-01T20:46:23Z"
   },
   {
     "id": "aws_f42c974d703f6d9d3528",
@@ -1127,7 +1127,7 @@
       "57763e6d-041b-4660-b4a1-e8466cf350cb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:58Z"
+    "lastCheckedAt": "2026-12-01T20:46:23Z"
   },
   {
     "id": "aws_098b447dd5824e18a425",
@@ -1146,7 +1146,7 @@
       "ccd582b9-f34b-46fe-ab79-d7fb64d9d21c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:58Z"
+    "lastCheckedAt": "2026-12-01T20:46:22Z"
   },
   {
     "id": "aws_f15e8cb5a2391325dc6b",
@@ -1165,45 +1165,7 @@
       "dea19492-c305-4943-ba0c-ed51542911da"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:58Z"
-  },
-  {
-    "id": "aws_50718710e7bd928ed27b",
-    "stationId": "awb_48efa931d2f36bac627e",
-    "name": "93 Radio — Notícias (Português)",
-    "country": "CA",
-    "url": "https://93problems.com/api/radio/news-pt/stream.aac",
-    "codec": "aac",
-    "bitrate": 128,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "8fef3943-9592-4eae-b6c2-4ba108196cf0"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:58Z"
-  },
-  {
-    "id": "aws_9f7fd4ba9f29c07fe2a0",
-    "stationId": "awb_a12d399dade7173deac1",
-    "name": "93 Radio — ニュース (日本語)",
-    "country": "CA",
-    "url": "https://93problems.com/api/radio/news-ja/stream.aac",
-    "codec": "aac",
-    "bitrate": 128,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "d111eee1-bc28-4821-a6ec-724e0f6732dc"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:45:59Z"
+    "lastCheckedAt": "2026-12-01T20:46:23Z"
   },
   {
     "id": "aws_5024270168e3a023974d",
@@ -4282,7 +4244,7 @@
       "fa76f5a4-0937-4158-a2bd-18ae303af1cb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T18:55:21Z"
+    "lastCheckedAt": "2026-12-01T19:05:29Z"
   },
   {
     "id": "aws_d486f496539f02517349",
@@ -17501,6 +17463,25 @@
     "lastCheckedAt": "2026-11-27T05:15:23Z"
   },
   {
+    "id": "aws_c205bce2dd1b7b34be8c",
+    "stationId": "awb_c3b2f86a16aee7c475d5",
+    "name": "Cool Coffee - Downtempo.Radio",
+    "country": "CA",
+    "url": "http://streaming.coolmusicradio.com:8030/stream-ACC-coffee",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c41f0330-ca0c-48f9-90b7-8c5670f7e995"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T13:52:17Z"
+  },
+  {
     "id": "aws_d70220cf259c3adfb24d",
     "stationId": "awb_f65237dd9f702216eff3",
     "name": "COOLfahrenheit - Easy Listening",
@@ -18937,7 +18918,7 @@
       "d6d4815b-d8d8-4060-95a4-a9065d34030f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:07:48Z"
+    "lastCheckedAt": "2026-11-30T17:08:03Z"
   },
   {
     "id": "aws_d1780eeff2fbd45a8ba3",
@@ -19704,6 +19685,63 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T09:16:57Z"
+  },
+  {
+    "id": "aws_e9d3dc29f50f189e7132",
+    "stationId": "awb_41ce35cc6dbaac13ebb2",
+    "name": "Jammin Vibez: Caribbean Christmas Mix",
+    "country": "CA",
+    "url": "https://radio.jamminvibezonline.ca/hls/christmas/live.m3u8",
+    "codec": "aac+",
+    "bitrate": 52,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8b5ccebc-873d-4952-a315-d9f1e065d433"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T13:53:30Z"
+  },
+  {
+    "id": "aws_811b4c3c08d22cfa0691",
+    "stationId": "awb_dac597a4c05f8e03274a",
+    "name": "Jammin Vibez: Classic Oldies Mix",
+    "country": "CA",
+    "url": "https://radio.jamminvibezonline.ca/hls/oldies/live.m3u8",
+    "codec": "aac+",
+    "bitrate": 52,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9d36ddb2-83e1-4fae-ace8-23aa3db236dc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T13:42:32Z"
+  },
+  {
+    "id": "aws_50e553d0478dfb7f6c38",
+    "stationId": "awb_61d6c47cbda2da83b4b0",
+    "name": "Jammin Vibez: Reggae Classics Mix",
+    "country": "CA",
+    "url": "https://radio.jamminvibezonline.ca/hls/reggae/live.m3u8",
+    "codec": "aac+",
+    "bitrate": 52,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6470516d-4f6f-461f-aef7-2af9c399a32e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T13:12:11Z"
   },
   {
     "id": "aws_bab257571cf07554b65e",
@@ -21280,6 +21318,25 @@
     "lastCheckedAt": "2026-11-27T07:32:51Z"
   },
   {
+    "id": "aws_0096831b96d8ffd4e909",
+    "stationId": "awb_251068921aebcf15d299",
+    "name": "MFYS - Downtempo.Radio",
+    "country": "CA",
+    "url": "http://streaming.coolmusicradio.com:8060/radio",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e43e4021-4bf8-4e3a-9b47-deb53a62c0b7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T13:55:03Z"
+  },
+  {
     "id": "aws_c159f81605dc71381275",
     "stationId": "awb_8408df8a83bdd91f81b6",
     "name": "Midnight in the Desert (Art Bell) - DOPEBEAT",
@@ -22292,7 +22349,7 @@
       "687464de-5c72-4a64-bf0e-7d99afa01284"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T02:59:52Z"
+    "lastCheckedAt": "2026-12-01T03:00:19Z"
   },
   {
     "id": "aws_5e6808d84730360d8de7",
@@ -23130,7 +23187,7 @@
       "032c8e76-437f-4b50-9973-6c1f5662762e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T21:17:50Z"
+    "lastCheckedAt": "2026-11-30T21:18:13Z"
   },
   {
     "id": "aws_843a2fbcabcae50e8339",
@@ -23302,6 +23359,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T02:43:02Z"
+  },
+  {
+    "id": "aws_a7d9dd212e880a80d74b",
+    "stationId": "awb_d839c64b5fd6588b0814",
+    "name": "Radio Evergreens",
+    "country": "CA",
+    "url": "https://quincy.torontocast.com:4000/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "16a5100b-b5ce-42ef-a920-8aa9a38e7b7a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T20:40:32Z"
   },
   {
     "id": "aws_ffcdad1d01997e79050f",
@@ -23665,6 +23741,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T08:49:38Z"
+  },
+  {
+    "id": "aws_cc96efc6df4209e470a3",
+    "stationId": "awb_f4b90040831fd3f21f6a",
+    "name": "Radio Shalom",
+    "country": "CA",
+    "url": "https://radio9.pro-fhi.net:19036/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2e7dc269-49cc-49be-a914-a6ffcd206b3b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T19:38:03Z"
   },
   {
     "id": "aws_8bf4dfbea347e9aa7b1d",
@@ -24067,7 +24162,7 @@
       "c57fd059-ff80-4f79-82c4-aad96cb6a584"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T17:15:01Z"
+    "lastCheckedAt": "2026-12-01T17:16:58Z"
   },
   {
     "id": "aws_59c4e5539dd8ecad2275",
@@ -24782,7 +24877,7 @@
       "110bf3d6-0d7e-4c53-81c0-cd650f58bc28"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T07:44:33Z"
+    "lastCheckedAt": "2026-12-01T07:45:16Z"
   },
   {
     "id": "aws_930dedd2bfd9630e9eb3",
@@ -25015,23 +25110,23 @@
     "lastCheckedAt": "2026-11-27T07:37:57Z"
   },
   {
-    "id": "aws_45b720c1652b337b629d",
-    "stationId": "awb_5a3a55e028f035110849",
-    "name": "Smooth Jazz - Downtempo.Radio",
+    "id": "aws_3dab7b69f6cdf5570bb4",
+    "stationId": "awb_f0906f12dd0eb42451ea",
+    "name": "Smooth Jazz & Groove - Downtempo.Radio",
     "country": "CA",
-    "url": "http://streaming.coolmusicradio.com:8040/stream-MP3-Smooth",
+    "url": "http://streaming.coolmusicradio.com:8070/radio.mp3",
     "codec": "mp3",
-    "bitrate": 0,
+    "bitrate": 128,
     "protocol": "http",
     "hls": false,
     "sources": [
       "radio-browser"
     ],
     "sourceIds": [
-      "34dd56f3-4781-43ae-bcfc-f406c896da85"
+      "51141ce3-b2c7-41be-9638-e7b3e1cc848f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-30T13:43:14Z"
+    "lastCheckedAt": "2026-12-01T13:56:49Z"
   },
   {
     "id": "aws_cc7ab710035a3de6ac77",
@@ -25882,6 +25977,25 @@
     "lastCheckedAt": "2026-11-27T01:31:54Z"
   },
   {
+    "id": "aws_aa381a369fb4af17dfef",
+    "stationId": "awb_c33ab124f4b87752956c",
+    "name": "The Lynx Country Classics",
+    "country": "CA",
+    "url": "https://country-lynxradio.radioca.st/stream",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f5be18f7-abab-45b4-929d-ffb8c8529e81"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:57:28Z"
+  },
+  {
     "id": "aws_35803fe81335496bc95c",
     "stationId": "awb_c3d9c2d00c84ffabf0b2",
     "name": "THE LYNX DISCO CLASSICS",
@@ -26188,6 +26302,25 @@
     "lastCheckedAt": "2026-11-27T02:05:03Z"
   },
   {
+    "id": "aws_8ff4dca0e0bdb6658f4a",
+    "stationId": "awb_1587fc086bfe26198e66",
+    "name": "Tijdloos Radiostation",
+    "country": "CA",
+    "url": "https://cast3.torontocast.com:1145/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "55bf1724-9461-4446-9c4f-9d7c7e8de345"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T20:30:28Z"
+  },
+  {
     "id": "aws_31a7d432584645bd814c",
     "stationId": "awb_dce4a7aca125901eea14",
     "name": "Time Capsule Audio Network",
@@ -26358,7 +26491,7 @@
       "c0a70bad-7824-4e05-9cb3-5a72bf919026"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T14:49:25Z"
+    "lastCheckedAt": "2026-11-30T14:49:59Z"
   },
   {
     "id": "aws_8d4588c0bb61eec0eb9b",

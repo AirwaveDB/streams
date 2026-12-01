@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 station-id="awb_32d30f91d99bf84dc3fb" stream-id="aws_7869613c74643be75c47" codec="mp3" bitrate="0",Alise Plus
+http://fm2inet.aliseplus.lv:8000/
 #EXTINF:-1 station-id="awb_01f396173d670578e01a" stream-id="aws_65b2446a1dabcc5966c6" codec="mp3" bitrate="0",AlisePlus
 http://fm2inet.aliseplus.lv:8080/
 #EXTINF:-1 station-id="awb_43e099b8782751a50909" stream-id="aws_7b3eb64c0c6ada41622d" codec="mp3" bitrate="128",Cave Lounge
@@ -69,8 +71,6 @@ http://stream.europeanhitradio.com:8000/Stream_24.aac
 http://stream.europeanhitradio.com:8000/Stream_23.aac
 #EXTINF:-1 station-id="awb_4b12c5a393c84826c2d5" stream-id="aws_cfd9426971e46cabe0be" codec="aac+" bitrate="96",European Hit Radio - Eurochart
 http://stream.europeanhitradio.com:8000/Stream_31.aac
-#EXTINF:-1 station-id="awb_e3908f1e6c92d528135f" stream-id="aws_21c19edd3bbafe7b1fdf" codec="aac" bitrate="0",European Hit Radio - Fitness
-https://stream.ehrhiti.lv:8000/Stream_14.aac
 #EXTINF:-1 station-id="awb_92b96caef52c550dfabd" stream-id="aws_f80a0277c292d77beebf" codec="aac+" bitrate="96",European Hit Radio - KOOL hits
 https://25583.live.streamtheworld.com/EHR_KOOLAAC.aac
 #EXTINF:-1 station-id="awb_a47055c0b5981213c36a" stream-id="aws_b1b39c79b92ddab283ff" codec="aac+" bitrate="96",European Hit Radio - Latviešu Hiti
@@ -97,10 +97,16 @@ https://stream.ehrhiti.lv:8000/Stream_33.aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_SUPERHITS_HIPHOP_RNBAAC.aac
 #EXTINF:-1 station-id="awb_fb5eedabe657e78495e8" stream-id="aws_14a9004f926702d15c0a" codec="mp3" bitrate="128",Flash Sound radio (LV)
 https://myradio24.org/65462
+#EXTINF:-1 station-id="awb_d423348c16bc510dddd4" stream-id="aws_eb4aafe259a7b25288e6" codec="mp3" bitrate="128",FRED FILM RADIO
+https://s10.webradio-hosting.com/proxy/fredradiolv/stream/
 #EXTINF:-1 station-id="awb_12047bd8f549dc7839a7" stream-id="aws_bcde8f19ef7a522342fe" codec="aac" bitrate="128",gradio.lv ONE
 https://stream.gradio.lv/gradio-one.mp4a
 #EXTINF:-1 station-id="awb_3679bfc9a2d531a1fade" stream-id="aws_cc091d07be6c13feca5b" codec="unknown" bitrate="128",Hip Hop Strāva
 https://muste.latvijasradio.lv/pieci/smil:k1.smil/playlist.m3u8
+#EXTINF:-1 station-id="awb_9e2809bd779f2227f9e6" stream-id="aws_0d02093f62955c4bc3f4" codec="mp3" bitrate="128",HMR Deluxe
+https://stream.zeno.fm/rw1qqkuoxidvv
+#EXTINF:-1 station-id="awb_0682ce0ea6e51475445b" stream-id="aws_1b3f1fd6eec8046ab79c" codec="mp3" bitrate="128",HMR In Motion
+https://stream.zeno.fm/gaqllg8gkftuv
 #EXTINF:-1 station-id="awb_dbe62469ea4c90bccf4f" stream-id="aws_849816b9a6bd16cb6bdf" codec="mp3" bitrate="0",IvoFm
 https://radio.ivofm.lv/listen/ivofm/radio.mp3
 #EXTINF:-1 station-id="awb_2f944796ce9579de75da" stream-id="aws_8674f0455c1ef29a4d85" codec="mp3" bitrate="192",KurmisLV
@@ -117,8 +123,12 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_LIDO_GARSU
 https://28933.live.streamtheworld.com/LATVIESU_HITI_DEJU_HITIAAC.aac
 #EXTINF:-1 station-id="awb_021b71949b698263da8e" stream-id="aws_3c7c1f644b7017fee463" codec="aac+" bitrate="96",Latviešu hiti Prāta Vētra
 https://playerservices.streamtheworld.com/api/livestream-redirect/LATVIESU_HITI_ZELTA_HITIAAC.aac
+#EXTINF:-1 station-id="awb_ea1c8af5ee9b5b84afbf" stream-id="aws_4c35cd8517fcf392f95b" codec="aac+" bitrate="128",Latvijas Kristigais Radio
+https://radio.lkr.lv/
 #EXTINF:-1 station-id="awb_df94f17bd0df5de1eb6c" stream-id="aws_7a8da593a651f16f73f8" codec="aac+" bitrate="128",Latvijas Kristīgais Radio
 https://radio.lkr.lv/;?type=http&nocache=40
+#EXTINF:-1 station-id="awb_32f4fcf4068acb84f174" stream-id="aws_bc1011b4be6ec23ae8f2" codec="aac" bitrate="160",Latvijas Radio - LR2
+https://5a44e5b800a41.streamlock.net/shoutcast/mp4:lr2a.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_2c48340a676f3cec9a8a" stream-id="aws_06087fe04971f445cf98" codec="aac" bitrate="128",Latvijas Radio - LR6 Naba
 https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_04775124b64a2d0cc09d" stream-id="aws_ff4e706320d35e5fb494" codec="mp3" bitrate="128",Latvijas Radio 1
@@ -165,6 +175,8 @@ https://listen.radioking.com/radio/768542/stream/835766
 https://play.radioking.io/nordic-chillout-indie/835766
 #EXTINF:-1 station-id="awb_6026b89e0d4736cf3e4c" stream-id="aws_92daa98b3c45963b73b4" codec="aac+" bitrate="64",Nordic Chillout Radio
 https://play.radioking.io/nordic-chillout-radio/736489
+#EXTINF:-1 station-id="awb_d512de6e8c464818a4f7" stream-id="aws_3cedfd3d23beede3aa48" codec="mp3" bitrate="128",OMH - Our Music History Since 1980
+https://stream.rcast.net/63684
 #EXTINF:-1 station-id="awb_3cd5c90ace015cd62b0e" stream-id="aws_21c1df884f329944bf4f" codec="mp3" bitrate="128",OMH (Our Music History)
 http://omh.sytes.net:8000/;
 #EXTINF:-1 station-id="awb_eb6aa8a3d749f023c813" stream-id="aws_a48fb178c848c896b010" codec="unknown" bitrate="128",Pieci - Latvieši

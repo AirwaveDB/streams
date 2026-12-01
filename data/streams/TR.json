@@ -267,7 +267,7 @@
       "58e3e4bd-7496-47d1-bb9e-a210dc01ba31"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:41Z"
+    "lastCheckedAt": "2026-11-30T17:40:23Z"
   },
   {
     "id": "aws_8a62f260bd17973f8951",
@@ -308,6 +308,25 @@
     "lastCheckedAt": "2026-11-27T10:01:55Z"
   },
   {
+    "id": "aws_7513bcc74166ad470187",
+    "stationId": "awb_4549ca7c92890f2bf181",
+    "name": "A Spor Radyo",
+    "country": "TR",
+    "url": "https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "61727998-312b-4e17-a3c5-e5bde1888dc8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:26Z"
+  },
+  {
     "id": "aws_3c42bd5879b8067cd5ff",
     "stationId": "awb_470d2d60c2b7f9915f28",
     "name": "Abuzer FM",
@@ -325,6 +344,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T05:52:44Z"
+  },
+  {
+    "id": "aws_5ac4b777fba0d7eb667f",
+    "stationId": "awb_340db29d47a5b10537e8",
+    "name": "Acik Radyo",
+    "country": "TR",
+    "url": "https://stream.34bit.net/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3ea6988d-51dc-4f68-9a40-eabcd69f8402"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:43Z"
   },
   {
     "id": "aws_0cc6d2d3aac9dd0aed29",
@@ -362,7 +400,26 @@
       "1742eb18-db42-44b6-8abd-ee84e5c45417"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:42Z"
+    "lastCheckedAt": "2026-11-30T17:40:22Z"
+  },
+  {
+    "id": "aws_0b282c0a966d18037f2e",
+    "stationId": "awb_4c11f52d8e72f2435b00",
+    "name": "ADA FM",
+    "country": "TR",
+    "url": "https://yayin.webfirmam.com/adafm.mp3",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d7fe54f9-7c53-4e4f-8bfd-7d3929f70e70"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:43Z"
   },
   {
     "id": "aws_4af129cc2dc1e7ee9db1",
@@ -381,7 +438,7 @@
       "290eaa34-a405-4844-9351-607053e6012c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:10Z"
+    "lastCheckedAt": "2026-11-30T17:39:50Z"
   },
   {
     "id": "aws_7d062c2313d1156e88c3",
@@ -552,7 +609,7 @@
       "df45d115-f1ee-4467-b6c8-b8b9115e909b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T11:11:03Z"
+    "lastCheckedAt": "2026-12-01T11:11:56Z"
   },
   {
     "id": "aws_9ae5d839569add36a2d6",
@@ -747,6 +804,101 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T21:47:15Z"
+  },
+  {
+    "id": "aws_46285d50715e15332ec0",
+    "stationId": "awb_1cf83791d0a03cabec37",
+    "name": "Arabesk Türkiye",
+    "country": "TR",
+    "url": "http://arabeskturkiye.xyz:9312/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8e73f488-d41d-49d7-be87-6522422bfbee"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:41Z"
+  },
+  {
+    "id": "aws_ce1a8911c78531956d62",
+    "stationId": "awb_ce15dccae663d4b874b2",
+    "name": "Arabesk Vadisi",
+    "country": "TR",
+    "url": "https://arabeskv.80.yayin.com.tr/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ccecba58-68c7-4536-b0ba-d21a0c9af97a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:43Z"
+  },
+  {
+    "id": "aws_9a2ed50265a9bfca693c",
+    "stationId": "awb_0a2fd3e05ed869602d98",
+    "name": "Arabeskin Merkezi FM",
+    "country": "TR",
+    "url": "https://canli.arabeskinmerkezi.com/9180/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4fae3ac5-2b55-402d-ab91-31d85c7d96c2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:42Z"
+  },
+  {
+    "id": "aws_37678d67f241f279d4b1",
+    "stationId": "awb_8db9aef37c523a4c3c83",
+    "name": "Arabeskland",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8",
+    "codec": "aac+",
+    "bitrate": 127,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "060ae686-59ac-4eef-9854-22281e7f3c74"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:41Z"
+  },
+  {
+    "id": "aws_5211751c649931ba07d7",
+    "stationId": "awb_b235c8bff46dd04fef3e",
+    "name": "Arazaman",
+    "country": "TR",
+    "url": "https://arazaman.stream.laut.fm/arazaman",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ddd1ecc8-660b-4d51-935a-4531cf255daa"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:40Z"
   },
   {
     "id": "aws_f7b0d4c802ac634f6000",
@@ -1289,6 +1441,25 @@
     "lastCheckedAt": "2026-11-27T02:37:04Z"
   },
   {
+    "id": "aws_d191a158c4ff0f8cef42",
+    "stationId": "awb_ae6244b2bbbab824b1a1",
+    "name": "Biber FM",
+    "country": "TR",
+    "url": "https://radyo1.radyo-dinle.tc/8142/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "af9dec41-4a20-4713-80f9-0ec9dcc93f76"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:44Z"
+  },
+  {
     "id": "aws_9787776e041ed96348cd",
     "stationId": "awb_b1bda84a85502559604e",
     "name": "BİGA FM",
@@ -1325,6 +1496,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T22:09:52Z"
+  },
+  {
+    "id": "aws_ff8e2db4ab0dd20fa39d",
+    "stationId": "awb_aca7fc9b3234a807449d",
+    "name": "Birlik FM Radyo",
+    "country": "TR",
+    "url": "http://yayin2.canliyayin.org:7082/stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3875bc88-b943-4314-8159-33a032c35ee7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:44Z"
   },
   {
     "id": "aws_224af386a157a3caff1f",
@@ -1557,6 +1747,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T01:35:58Z"
+  },
+  {
+    "id": "aws_de757145a2e92290d049",
+    "stationId": "awb_017a1c2d59c58bc5c9c3",
+    "name": "Bogazliyan FM",
+    "country": "TR",
+    "url": "https://radyo.radyoimza.com/8008/stream",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c4036e23-9ea1-4211-8168-919ae0cb1a20"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:43Z"
   },
   {
     "id": "aws_4da09d33b754b380b45d",
@@ -1863,6 +2072,25 @@
     "lastCheckedAt": "2026-11-27T00:40:48Z"
   },
   {
+    "id": "aws_9d4beaa658b80b0acbee",
+    "stationId": "awb_79eda46f264effbb31ca",
+    "name": "Damar Türk FM",
+    "country": "TR",
+    "url": "https://live.radyositesihazir.com:10997/stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0409886e-e429-43b0-b7a1-a969cec9323e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:42Z"
+  },
+  {
     "id": "aws_b1f20b2372d58d545040",
     "stationId": "awb_0c195706856cb9f26e84",
     "name": "Damarın Merkezi Fm",
@@ -1981,6 +2209,25 @@
     "lastCheckedAt": "2026-11-27T00:32:24Z"
   },
   {
+    "id": "aws_e3ae6162cc0ea34be9b2",
+    "stationId": "awb_87cb961a89b91bd8109b",
+    "name": "Davet Radyo",
+    "country": "TR",
+    "url": "https://stream.zeno.fm/xzuwreqpfg0uv",
+    "codec": "aac",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "37db3bef-50d9-4cf0-ac2b-5fa972f16a2d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:42Z"
+  },
+  {
     "id": "aws_afaceb7bae496b1def1c",
     "stationId": "awb_e9ccc07e56bfbaf0fc1a",
     "name": "DEDEMİN RADYOSU",
@@ -2000,6 +2247,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T07:28:01Z"
+  },
+  {
+    "id": "aws_aeaefca1154954dbc0c4",
+    "stationId": "awb_9da456c335a38a0aef72",
+    "name": "Demokrat FM",
+    "country": "TR",
+    "url": "https://sonic.dcnet.com.tr/8078/stream",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "893225af-5738-4634-97af-2ae239f50fea"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:41Z"
   },
   {
     "id": "aws_c3316bc761bec19b0cc2",
@@ -2194,23 +2460,23 @@
     "lastCheckedAt": "2026-11-27T01:21:45Z"
   },
   {
-    "id": "aws_6ac4e0378f11b7eb1d47",
+    "id": "aws_c8a5769c9c6aa642afdd",
     "stationId": "awb_18ef70fa187d5f788e31",
     "name": "dinamo.fm legacy",
     "country": "TR",
-    "url": "http://channels.dinamo.fm/legacy-mp3",
+    "url": "https://channels.dinamo.fm/legacy-mp3",
     "codec": "mp3",
     "bitrate": 320,
-    "protocol": "http",
+    "protocol": "https",
     "hls": false,
     "sources": [
       "radio-browser"
     ],
     "sourceIds": [
-      "d2d550a5-167e-47e9-afd1-8c6fe9a01c20"
+      "c91b0725-803c-49be-a277-5a70e49d0535"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:00:15Z"
+    "lastCheckedAt": "2026-12-01T15:15:42Z"
   },
   {
     "id": "aws_e76fcec8203794706254",
@@ -2498,6 +2764,25 @@
     "lastCheckedAt": "2026-11-27T09:45:11Z"
   },
   {
+    "id": "aws_8b5e8acbab3fe52a66dd",
+    "stationId": "awb_db33cc4ff5559aae56fe",
+    "name": "Dream Türk Radyo",
+    "country": "TR",
+    "url": "https://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/playlist.m3u8",
+    "codec": "aac,h.264",
+    "bitrate": 331,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "edf13488-0280-4462-8cc1-fa527ec580f9"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:43Z"
+  },
+  {
     "id": "aws_d9eeca5ca349eca8e589",
     "stationId": "awb_f2dda45809cc9262cc9e",
     "name": "DT NOSTALJİ",
@@ -2572,6 +2857,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T22:53:38Z"
+  },
+  {
+    "id": "aws_c4a7c2248622805b4560",
+    "stationId": "awb_76194ca52cb89eef7e31",
+    "name": "DWG Radio",
+    "country": "TR",
+    "url": "https://server23644.streamplus.de/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "040835a5-09d0-4291-812e-655bebc8845e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:42Z"
   },
   {
     "id": "aws_41ae2fde7634bfc9b73a",
@@ -2688,6 +2992,25 @@
     "lastCheckedAt": "2026-11-27T10:11:22Z"
   },
   {
+    "id": "aws_6a5d9f7128aa5fe11ab6",
+    "stationId": "awb_f72837a163d5a183937f",
+    "name": "Eker Radyo",
+    "country": "TR",
+    "url": "https://anadolu.liderhost.com.tr/8066/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "99cfafe8-9b66-4bf8-9803-c5611020fd08"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:42Z"
+  },
+  {
     "id": "aws_8a3f37050c51e01019cd",
     "stationId": "awb_02e9eb55a92be01eb886",
     "name": "Elazığ Mavi Radyo",
@@ -2726,6 +3049,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T00:22:02Z"
+  },
+  {
+    "id": "aws_2379ec2bde66f2cca64d",
+    "stationId": "awb_f64306b8d105d3e8b0e4",
+    "name": "En Radyo",
+    "country": "TR",
+    "url": "http://yayin2.canliyayin.org:7222/",
+    "codec": "mp3",
+    "bitrate": 64,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b7bbecc8-6040-4d79-b799-84a18571ef8a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:43Z"
   },
   {
     "id": "aws_5c64bc043a1158c094ea",
@@ -2966,6 +3308,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T01:54:15Z"
+  },
+  {
+    "id": "aws_6bf0c238082aac10da65",
+    "stationId": "awb_6395a4f146e04248d321",
+    "name": "Evrensel FM",
+    "country": "TR",
+    "url": "https://evrenselfm.ozelip.com.tr/9996/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1be543d8-31b7-46e8-9394-d2e44cb271e3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:58Z"
   },
   {
     "id": "aws_b52e2f9174b21e54ca2b",
@@ -3487,6 +3848,25 @@
     "lastCheckedAt": "2026-11-27T02:11:54Z"
   },
   {
+    "id": "aws_672c9ba2f42fc6d2e19e",
+    "stationId": "awb_f10c0e867f3b03d5915d",
+    "name": "GencKralFM",
+    "country": "TR",
+    "url": "https://anadolu.liderhost.com.tr/8090/stream:8090/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "44bb0eb8-e569-4b38-9c45-653999d2e67f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
+  },
+  {
     "id": "aws_cca638495680f187e67c",
     "stationId": "awb_2df6b51dc792e5c70de3",
     "name": "GENÇLİK RADYOSU",
@@ -3643,6 +4023,25 @@
     "lastCheckedAt": "2026-11-27T06:16:11Z"
   },
   {
+    "id": "aws_d50914755dfdb3131d5b",
+    "stationId": "awb_6d68005842156465b1f8",
+    "name": "Gözde FM",
+    "country": "TR",
+    "url": "https://gozdefm.80.yayin.com.tr/stream",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dc473fc0-b881-4dad-b1bc-4d0a4d958ad1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
+  },
+  {
     "id": "aws_68217bb5d74bf5c1d60f",
     "stationId": "awb_830a9d021f6b1988a23c",
     "name": "Gözyaşı FM",
@@ -3660,6 +4059,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T00:56:28Z"
+  },
+  {
+    "id": "aws_75f03bbf1cbcd4367e44",
+    "stationId": "awb_c6a277e384f724180662",
+    "name": "Greatest Hits of All Time",
+    "country": "TR",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SC030_SO1AAC.aac",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "33a635a5-b38e-4fc4-b815-e4ee41762e5d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
   },
   {
     "id": "aws_d64621d5963fde60010c",
@@ -3698,6 +4116,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T03:29:12Z"
+  },
+  {
+    "id": "aws_60977c06066eae7d37f8",
+    "stationId": "awb_49a3c993d45db1e740b6",
+    "name": "Gun FM",
+    "country": "TR",
+    "url": "https://ssl120.radyotelekom.com.tr/8130/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fab4c766-d510-4fd2-baa6-c6f2a35003be"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
   },
   {
     "id": "aws_a11620bba61428051fa4",
@@ -3870,7 +4307,64 @@
       "51ed1268-f5f2-48cf-8b8c-529f2a872384"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T17:05:44Z"
+    "lastCheckedAt": "2026-12-01T17:06:06Z"
+  },
+  {
+    "id": "aws_2ac8a229f41c40989acd",
+    "stationId": "awb_5f978a3dfe286038176a",
+    "name": "Hamsi FM",
+    "country": "TR",
+    "url": "https://anadolu.liderhost.com.tr/8028/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c98af088-15a7-42f2-b038-d293e34caf71"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
+  },
+  {
+    "id": "aws_5db1e26ff9034eadbce9",
+    "stationId": "awb_6294d1f2ac54ecb3fae9",
+    "name": "Hatay Asya Radyo",
+    "country": "TR",
+    "url": "https://sslyayin.netyayin.net/asya/stream",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "edadc87b-a7bb-4f69-971f-1ba669e3760b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
+  },
+  {
+    "id": "aws_97cec75d95da34325746",
+    "stationId": "awb_68fcf74be07776c7e117",
+    "name": "Hatay Radyo Akdeniz",
+    "country": "TR",
+    "url": "http://yayin.netyayin.net:7077/stream.nsv",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "062e5ba3-97ec-43fe-a263-0b7f08e84d67"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
   },
   {
     "id": "aws_7e5d463d194ad53bc2f6",
@@ -3928,6 +4422,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T05:15:28Z"
+  },
+  {
+    "id": "aws_bbcf95439fcbce54a3e8",
+    "stationId": "awb_8a5f77f11971ba701b70",
+    "name": "HAYATMiX",
+    "country": "TR",
+    "url": "http://hayatmix.net/yayin.mp3/",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8b532497-0ab7-4b15-b80f-d4511e1fdf5c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
   },
   {
     "id": "aws_79cea252c9deed1fa48a",
@@ -4354,6 +4867,25 @@
     "lastCheckedAt": "2026-08-24"
   },
   {
+    "id": "aws_6688e49213ba4ea9b257",
+    "stationId": "awb_8b0530766966a41fedf6",
+    "name": "İmaj Pop 100.5",
+    "country": "TR",
+    "url": "https://stream.netradyom.com/listen/imajpop/radio.mp3",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "06e9034c-5998-40b3-8e83-c0bd7f5b4ee3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
+  },
+  {
     "id": "aws_204b491546d909346af0",
     "stationId": "awb_8f2e42f361492fbbf1b5",
     "name": "İmbat FM",
@@ -4411,6 +4943,25 @@
     "lastCheckedAt": "2026-08-24"
   },
   {
+    "id": "aws_1a4b2c4cdb183e096687",
+    "stationId": "awb_b89e23b99749e924371f",
+    "name": "Isra FM",
+    "country": "TR",
+    "url": "http://yayin1.canliyayin.org:8210/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "76d23c0e-07d1-439c-8bb7-8786c1cf9f44"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:58Z"
+  },
+  {
     "id": "aws_1b5090a73247648870a5",
     "stationId": "awb_74fa9698f6e2e75e6d34",
     "name": "İstanbul FM",
@@ -4447,6 +4998,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T07:41:30Z"
+  },
+  {
+    "id": "aws_2330804d4a164267a154",
+    "stationId": "awb_6e2cd01cfb7b24a5241d",
+    "name": "Jazzland",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "078af7fa-3d26-4aab-b6b4-f8e3a80438a9"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
   },
   {
     "id": "aws_15075dcaf25fd9ed62cb",
@@ -4704,6 +5274,25 @@
     "lastCheckedAt": "2026-11-27T07:48:55Z"
   },
   {
+    "id": "aws_f20c219fb87683926ccd",
+    "stationId": "awb_d878fa49a5debf167b9e",
+    "name": "Karadeniz Akustik",
+    "country": "TR",
+    "url": "https://karadenizakustik.radyotvonline.net/?type=http&nocache=3230",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "eee0df63-98e6-41e8-a43a-6e2b18c8478f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:15:57Z"
+  },
+  {
     "id": "aws_f31790ad8f8c5b427f51",
     "stationId": "awb_4d08c0d2958fb80337be",
     "name": "Karadeniz FM",
@@ -4818,6 +5407,25 @@
     "lastCheckedAt": "2026-11-27T03:21:19Z"
   },
   {
+    "id": "aws_0fab74bcdb37c945f41d",
+    "stationId": "awb_7453868ca47123580204",
+    "name": "Kent fm Kirsehir",
+    "country": "TR",
+    "url": "https://radyo1.radyo-dinle.tc/8122/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "342c1e2d-b7f0-41c0-b422-e65a6cf6d548"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:16:10Z"
+  },
+  {
     "id": "aws_a5d63921db7527c6d1c4",
     "stationId": "awb_4bcd74d02d44ffc64594",
     "name": "KENT RADYO",
@@ -4854,6 +5462,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T05:29:03Z"
+  },
+  {
+    "id": "aws_d2ec4006451a6ad5c87a",
+    "stationId": "awb_057ebac6695d32677b24",
+    "name": "Kilis Sultan Radyo",
+    "country": "TR",
+    "url": "https://kilissul.80.yayin.com.tr//stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7ee5aa42-69f6-4b1b-bd83-0baf875474cb"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:16:10Z"
   },
   {
     "id": "aws_77660e602ac5c9919aea",
@@ -5858,6 +6485,25 @@
     "lastCheckedAt": "2026-11-27T08:46:02Z"
   },
   {
+    "id": "aws_ca9d3788eb3cbb6d24bf",
+    "stationId": "awb_26d0a7a466875c910958",
+    "name": "MealFM",
+    "country": "TR",
+    "url": "https://eu4.fastcast4u.com/proxy/ilahifm/stream",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "08e4b6e0-1654-4428-b5c6-0871e676280e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:00:57Z"
+  },
+  {
     "id": "aws_ff456804cb55670f4721",
     "stationId": "awb_56e638cde805948ce959",
     "name": "Med Radyo",
@@ -6149,6 +6795,25 @@
     "lastCheckedAt": "2026-11-29T19:45:40Z"
   },
   {
+    "id": "aws_24f3b404e4a14a4f42f8",
+    "stationId": "awb_b4c9b0f822af9498624e",
+    "name": "Mihr Radio Ankara",
+    "country": "TR",
+    "url": "https://radio.mihr.com/radio/8020/radyoankara",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2359d47d-6f7e-4d95-8490-e4ed617d8b43"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:16:10Z"
+  },
+  {
     "id": "aws_5ffc3014c5a5e2a1c26d",
     "stationId": "awb_289c9fe954db636d79f9",
     "name": "Mio Radio",
@@ -6267,6 +6932,25 @@
     "lastCheckedAt": "2026-11-27T03:07:22Z"
   },
   {
+    "id": "aws_669cb64c005d4d636e06",
+    "stationId": "awb_84a739e0f5af440e198f",
+    "name": "Nostalji Keyif Radyo",
+    "country": "TR",
+    "url": "https://yayin5.radyohizmeti.com:10795/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "07e9d5c0-2d66-47d4-a7a6-eeac01d5b4d4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:16:10Z"
+  },
+  {
     "id": "aws_c3344156e0b977ca71b7",
     "stationId": "awb_4bac250187c189e98b4b",
     "name": "NTV Radyo",
@@ -6324,6 +7008,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T01:02:08Z"
+  },
+  {
+    "id": "aws_9b57fbc895d049041187",
+    "stationId": "awb_12b3982547807b88348e",
+    "name": "Nur FM",
+    "country": "TR",
+    "url": "https://yayin5.radyohizmeti.com/8106/stream",
+    "codec": "mp3",
+    "bitrate": 160,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ec5e24e5-b058-4099-95f6-47b18ddc9728"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:16:10Z"
   },
   {
     "id": "aws_6469fc0082bd2b523fc7",
@@ -6477,7 +7180,7 @@
       "9a66018c-6875-4d19-aeac-7fa1a719580e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T11:16:49Z"
+    "lastCheckedAt": "2026-12-01T11:17:21Z"
   },
   {
     "id": "aws_006dc415ef03f6627c27",
@@ -6693,6 +7396,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T00:27:33Z"
+  },
+  {
+    "id": "aws_9a5fd613f3f388b3a3c7",
+    "stationId": "awb_6a876e6f18793cc33fb3",
+    "name": "PashPash",
+    "country": "TR",
+    "url": "https://hits.pashpashradio.com:7000/stream.nsv",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e3362e40-4383-45a9-a020-cf052fcdd1a0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:05Z"
   },
   {
     "id": "aws_f124992a3a4bca401e2a",
@@ -7349,6 +8071,25 @@
     "lastCheckedAt": "2026-11-26T22:56:10Z"
   },
   {
+    "id": "aws_eccd0f8085681624e1d9",
+    "stationId": "awb_e49770903438e4b6acce",
+    "name": "Radio Clubbin",
+    "country": "TR",
+    "url": "https://radioclu.80.yayin.com.tr/stream.nsv",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7a0ba76a-6ad3-4c61-abe5-c30e858cbb8a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:05Z"
+  },
+  {
     "id": "aws_840a93630deb337403a4",
     "stationId": "awb_e1d26d40c4eebfebda1d",
     "name": "Radio Corax",
@@ -7385,6 +8126,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T22:45:04Z"
+  },
+  {
+    "id": "aws_082b4860288f340f6ca0",
+    "stationId": "awb_66ad3677096a2d408a45",
+    "name": "Radio Fury Fusion",
+    "country": "TR",
+    "url": "https://radyo.turcloud.com.tr/listen/radio_fury_fusion/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "50d8df2b-e072-4691-a78a-82e81887e2b4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:19Z"
   },
   {
     "id": "aws_fea648e5429e9c75a5c0",
@@ -7583,6 +8343,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T05:36:20Z"
+  },
+  {
+    "id": "aws_27a67491ecd7899e0d62",
+    "stationId": "awb_d63dfd4b6b9df67a248d",
+    "name": "radio-ruby",
+    "country": "TR",
+    "url": "https://technoplayerserver.net/8078/stream",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9fee89a0-451e-4205-97c6-9f84112008a6"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:18Z"
   },
   {
     "id": "aws_8b06d024374547e2bfa1",
@@ -7815,6 +8594,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T22:56:08Z"
+  },
+  {
+    "id": "aws_c6dfd8eedf5e3054f980",
+    "stationId": "awb_8ebccc22c78e40b2cbc0",
+    "name": "Radyo 2000",
+    "country": "TR",
+    "url": "http://stream.taksimbilisim.com:8004/",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4f034c01-55a1-485e-8151-59d05f2645f1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:18Z"
   },
   {
     "id": "aws_3b97975963625a017429",
@@ -8260,6 +9058,25 @@
     "lastCheckedAt": "2026-11-27T09:14:51Z"
   },
   {
+    "id": "aws_4857eda9880ae3dd60fb",
+    "stationId": "awb_a3a0cf706fcccb336515",
+    "name": "Radyo 70",
+    "country": "TR",
+    "url": "https://radyo70.80.yayin.com.tr/",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3a4fe0c0-31af-4b91-85e8-b3a3734c27c1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:18Z"
+  },
+  {
     "id": "aws_94f2410b1943a21f3c73",
     "stationId": "awb_f9444c091748c3426e14",
     "name": "RADYO 71",
@@ -8532,6 +9349,25 @@
     "lastCheckedAt": "2026-11-27T06:49:07Z"
   },
   {
+    "id": "aws_18f9f40754c612da31cf",
+    "stationId": "awb_7920a34a486210583f41",
+    "name": "Radyo Art",
+    "country": "TR",
+    "url": "https://anadolu.liderhost.com.tr/9338/stream",
+    "codec": "mp3",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "aef2265a-c57b-4e9a-acf4-c9bc813a3a3b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:19Z"
+  },
+  {
     "id": "aws_954d7cf432fc270e03d7",
     "stationId": "awb_259a9e7e70d12fdeb757",
     "name": "RADYO ATILIM",
@@ -8568,6 +9404,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T10:29:30Z"
+  },
+  {
+    "id": "aws_baf8271f39102d67332b",
+    "stationId": "awb_ce1a7bcb589bf26c27ff",
+    "name": "Radyo Avrasya Türk",
+    "country": "TR",
+    "url": "https://sslyayin.netyayin.net:10909/stream?icy=http",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7f4668a0-9e65-4592-a748-7bf5361809a7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:19Z"
   },
   {
     "id": "aws_ae8326e25e415a203696",
@@ -8760,6 +9615,25 @@
     "lastCheckedAt": "2026-11-27T01:23:32Z"
   },
   {
+    "id": "aws_73f4b90b69a088f2fdf8",
+    "stationId": "awb_2d553fd9981bceb59360",
+    "name": "Radyo Bora",
+    "country": "TR",
+    "url": "https://live.radyo.in/9116/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "280aa67f-fd44-4caa-8962-2256cf4d4dce"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:19Z"
+  },
+  {
     "id": "aws_19511b56e39b4d1f8ef8",
     "stationId": "awb_9183678d8d2edc616082",
     "name": "Radyo Bozcaada",
@@ -8798,6 +9672,44 @@
     "lastCheckedAt": "2026-11-26T22:38:04Z"
   },
   {
+    "id": "aws_a8051df85948688a0ac7",
+    "stationId": "awb_22e159552bc529fa67f6",
+    "name": "Radyo C",
+    "country": "TR",
+    "url": "https://yayin.radyoc.com:8090/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0bc31c17-168f-4710-ad26-c68cee0a3ac2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:19Z"
+  },
+  {
+    "id": "aws_e11dadf873cdf250ea19",
+    "stationId": "awb_7dc9e19a2c7d9d6e3b8a",
+    "name": "Radyo Çağdaş",
+    "country": "TR",
+    "url": "https://icecast.netmedya.net/radyocagdas",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "36afc9d0-39e0-495b-9f7f-736ab7a56b0a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
     "id": "aws_85f9ce9d28b707ede4d1",
     "stationId": "awb_e6aa9a5041391c29a534",
     "name": "Radyo Can",
@@ -8815,6 +9727,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T23:49:57Z"
+  },
+  {
+    "id": "aws_686baba3c98e9a2a556a",
+    "stationId": "awb_b02105af151725e51fa4",
+    "name": "Radyo Cem 95.5 Mhz.",
+    "country": "TR",
+    "url": "https://erzincan.80.yayin.com.tr/stream/1/?icy=http",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2f12f8ad-976a-4bf6-8c92-10d54d99d867"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:33Z"
   },
   {
     "id": "aws_bec195a4a1d04afeb83f",
@@ -8948,6 +9879,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T08:38:45Z"
+  },
+  {
+    "id": "aws_a98d629649fb6cf51703",
+    "stationId": "awb_c0828b76ac9e649eeef0",
+    "name": "Radyo Denge",
+    "country": "TR",
+    "url": "http://yayin1.canliyayin.org:8278/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "27defbe3-558d-47fb-a496-8c7104563e85"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:33Z"
   },
   {
     "id": "aws_f24121db3da8f3c1a6ba",
@@ -9359,6 +10309,25 @@
     "lastCheckedAt": "2026-11-26T23:17:11Z"
   },
   {
+    "id": "aws_136c93f01245d2b7fc37",
+    "stationId": "awb_53ff4e9bd3efcc7c12bb",
+    "name": "Radyo Extra",
+    "country": "TR",
+    "url": "https://radyoext.80.yayin.com.tr/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "11c7d86e-aff8-4654-af2a-e86179296583"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:33Z"
+  },
+  {
     "id": "aws_365b07859c5a88b0b057",
     "stationId": "awb_9723bff9839bee75ba3f",
     "name": "Radyo Fenomen",
@@ -9494,6 +10463,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T01:53:26Z"
+  },
+  {
+    "id": "aws_f4f5460918453f472ca7",
+    "stationId": "awb_86e426cd9377f0ea19b3",
+    "name": "Radyo Fresh",
+    "country": "TR",
+    "url": "https://canli.radyofresh.com/stream",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8de6bc5e-7ef5-4aad-86b6-8d7f501691ae"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:33Z"
   },
   {
     "id": "aws_febf09432f92a6954546",
@@ -9708,7 +10696,7 @@
       "50b2ee23-6ab8-455e-a839-47aa3601c0ad"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T18:50:11Z"
+    "lastCheckedAt": "2026-12-01T18:50:33Z"
   },
   {
     "id": "aws_d385545cb548a3ca6d26",
@@ -9768,6 +10756,25 @@
     "lastCheckedAt": "2026-11-27T03:50:51Z"
   },
   {
+    "id": "aws_ac65b338902d374d83c2",
+    "stationId": "awb_3d1474af830eec84d78c",
+    "name": "Radyo Hevi",
+    "country": "TR",
+    "url": "https://anadolu.liderhost.com.tr:10939/?1648035949562",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f486372e-8aec-4809-b22a-8c786ff0afa2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:34Z"
+  },
+  {
     "id": "aws_daed0417cd4b23168ecf",
     "stationId": "awb_ae43797bd912698c5023",
     "name": "Radyo Hidayet Çağı",
@@ -9787,6 +10794,139 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T22:52:47Z"
+  },
+  {
+    "id": "aws_5b539f07fe3d4795bfb5",
+    "stationId": "awb_2efb2183a86154319cce",
+    "name": "Radyo Home - Ankara Havaları",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/ankarahavalari/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9fdca076-dc75-4368-acc9-b6bf85c4daa0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:33Z"
+  },
+  {
+    "id": "aws_3c268aeff8bc3b2e5fa4",
+    "stationId": "awb_540dba8670d7ea4aa030",
+    "name": "Radyo Home - EFSANE4'LÜ",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/efsane4lu/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b5018f28-ff56-4684-bc20-ab3279dc83ea"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:33Z"
+  },
+  {
+    "id": "aws_f6cd0f08f458c1340d13",
+    "stationId": "awb_862a5b5efd7d2cb52076",
+    "name": "Radyo Home - Ege Havaları",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/egehavalari/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f7d129f7-ca8d-4668-9c97-349216fb55d4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:33Z"
+  },
+  {
+    "id": "aws_be96ce6e065e5efd3162",
+    "stationId": "awb_832c0d19fb815e6655aa",
+    "name": "Radyo Home - Maziden Bir Demet",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/mazidenbirdemet/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d3ebf05a-bddd-4a37-8853-b8cfd78e8ef1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:34Z"
+  },
+  {
+    "id": "aws_c461f6cd7ae4fdaeb9b9",
+    "stationId": "awb_b6a9ab16f96436447275",
+    "name": "Radyo Home - Pop Home",
+    "country": "TR",
+    "url": "https://ssl4.radyotvonline.com/radyohome/pophome.stream_aac/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "317560a4-6aee-47b6-b76c-99db1fa2bf49"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
+  },
+  {
+    "id": "aws_b903b20978d1bd20ac20",
+    "stationId": "awb_04dfe5efe0798f4fcce9",
+    "name": "Radyo Home - Türkülerle Türkiye",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/turkulerleturkiye/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "28a28151-4283-4267-9465-8f1b55b0f329"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
+  },
+  {
+    "id": "aws_7d26544a924cb4e8f39e",
+    "stationId": "awb_3c53e81a32f474b9483b",
+    "name": "Radyo Home - World Hits",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/worldhits/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ac827720-24dd-47d9-8838-cbfabb6ab517"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
   },
   {
     "id": "aws_1f9fc30fde01feccb680",
@@ -9862,7 +11002,26 @@
       "9f94134b-dd09-4817-8359-fe385d12d807"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T17:34:49Z"
+    "lastCheckedAt": "2026-12-01T17:35:13Z"
+  },
+  {
+    "id": "aws_48401db51b01e3811143",
+    "stationId": "awb_6f2688462f88d9f5698f",
+    "name": "Radyo Kafses",
+    "country": "TR",
+    "url": "https://radyo1.radyo-dinle.tc/8072/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "50b89471-b905-4cca-8e2f-df3eaa748013"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
   },
   {
     "id": "aws_3fdf9c59fda9947d737a",
@@ -10037,7 +11196,7 @@
       "6b9a0c5f-d2ac-417f-bb5f-796d2aa24915"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T18:43:12Z"
+    "lastCheckedAt": "2026-12-01T18:43:33Z"
   },
   {
     "id": "aws_671728c88aefeaac3b23",
@@ -10097,6 +11256,25 @@
     "lastCheckedAt": "2026-11-27T07:27:59Z"
   },
   {
+    "id": "aws_a0afd986c79943d3fb05",
+    "stationId": "awb_2f454e599e58cf77f269",
+    "name": "Radyo Majör",
+    "country": "TR",
+    "url": "https://stream2.rtvtakip.com/8054/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fe39dadd-bfe0-4f63-b1d7-e8ef3fb473cf"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
+  },
+  {
     "id": "aws_2e742936d6a17253673c",
     "stationId": "awb_a6bb6d0398671e8e7f59",
     "name": "Radyo Maksat",
@@ -10132,7 +11310,7 @@
       "35e942f9-1388-4366-b729-1275908dfc8f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T11:01:54Z"
+    "lastCheckedAt": "2026-12-01T11:02:21Z"
   },
   {
     "id": "aws_aa528c52b2c192fd8142",
@@ -10210,7 +11388,7 @@
       "8c6a027a-87b1-499d-89fa-12d7c974b970"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T18:54:25Z"
+    "lastCheckedAt": "2026-12-01T19:05:30Z"
   },
   {
     "id": "aws_6e3c1614a4781501f49d",
@@ -10270,6 +11448,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T09:43:02Z"
+  },
+  {
+    "id": "aws_6b5477602dd77afa69ed",
+    "stationId": "awb_584900aed8c0b1ed4648",
+    "name": "Radyo Mevlana",
+    "country": "TR",
+    "url": "http://radyo.radyomevlana.com:9786/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8ae4f941-7b1e-44d3-acf9-560f4dab0c11"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
   },
   {
     "id": "aws_676cddbc298664c3dbd7",
@@ -10605,6 +11802,44 @@
     "lastCheckedAt": "2026-11-27T01:31:06Z"
   },
   {
+    "id": "aws_95103c613eddb45ce8f8",
+    "stationId": "awb_06d18257ef813f3c5e73",
+    "name": "Radyo Pal FM",
+    "country": "TR",
+    "url": "http://shoutcast.radyogrup.com:1030/stream",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e9de3f84-121e-452a-bef1-c993703030e5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:48Z"
+  },
+  {
+    "id": "aws_b1b5bdbe27700dada89b",
+    "stationId": "awb_e07f9edcbcbff229c9e5",
+    "name": "Radyo Paşa - Dinle Paşam!",
+    "country": "TR",
+    "url": "https://live.radyositesihazir.com/8054/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cf18dcb5-9da1-40ab-959c-6626c83c6547"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:48Z"
+  },
+  {
     "id": "aws_538aaeb79ba428da49f5",
     "stationId": "awb_d1cfad53ebc8a5eadf83",
     "name": "RADYO PAUSE",
@@ -10624,6 +11859,25 @@
     "lastCheckedAt": "2026-11-27T10:37:11Z"
   },
   {
+    "id": "aws_37b162f58de78419266c",
+    "stationId": "awb_22716f8b3cd76ca373ab",
+    "name": "Radyo Pop Mix",
+    "country": "TR",
+    "url": "https://anadolu.liderhost.com.tr:6010/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f34bc31c-07c0-4786-ace5-b18fdcab95b0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
+  },
+  {
     "id": "aws_d3335444bf087e4dd614",
     "stationId": "awb_03e6ed5fee1708b77d84",
     "name": "Radyo Ritim",
@@ -10640,7 +11894,26 @@
       "726631ad-ab95-42ec-8561-3f2e48a7baff"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T05:39:57Z"
+    "lastCheckedAt": "2026-12-01T05:40:20Z"
+  },
+  {
+    "id": "aws_2fb86a71003621d49005",
+    "stationId": "awb_e99d8d56d7087b61415f",
+    "name": "Radyo Romantik Türk",
+    "country": "TR",
+    "url": "http://radyo.yayin.com.tr:6042/",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c031cac7-30bf-4267-9d9b-84bfe62850fa"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:18:47Z"
   },
   {
     "id": "aws_16bfddd385d9878b6ee7",
@@ -10839,6 +12112,25 @@
     "lastCheckedAt": "2026-11-27T10:37:14Z"
   },
   {
+    "id": "aws_902ec4e2a32d316a9d6e",
+    "stationId": "awb_c220a08e3044227d3ee7",
+    "name": "Radyo Soma FM",
+    "country": "TR",
+    "url": "https://radyo1.radyo-dinle.tc/8010/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5709fef0-9bad-47b2-9610-dd0a01901863"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
     "id": "aws_59fdf913b1bc8be52a03",
     "stationId": "awb_6a20b6165531b82ddb5b",
     "name": "Radyo Spor",
@@ -10898,6 +12190,25 @@
     "lastCheckedAt": "2026-11-26T22:12:00Z"
   },
   {
+    "id": "aws_f92a3feffe93ef24aa51",
+    "stationId": "awb_86075f061c4c088b4193",
+    "name": "Radyo SU",
+    "country": "TR",
+    "url": "https://radyo1.radyo-dinle.tc/8022/stream",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "099ed037-4eac-4f2c-97fa-59d5aa246c0c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
     "id": "aws_db72ba1c4659b55657a5",
     "stationId": "awb_ce69a68f68c79591cc53",
     "name": "Radyo Taksi",
@@ -10936,6 +12247,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T06:44:43Z"
+  },
+  {
+    "id": "aws_2d3ef67cc74bdf9e184e",
+    "stationId": "awb_a505bb4862e7f78fae9f",
+    "name": "Radyo Tatlıses",
+    "country": "TR",
+    "url": "https://sslyayin.radyoyayini.com:7009/default",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "21ec08e1-24f0-4590-a3c3-a2ff04186263"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
+    "id": "aws_eebb4962bbb94947cee7",
+    "stationId": "awb_9913dde31ddb2b9c522d",
+    "name": "Radyo Tezene",
+    "country": "TR",
+    "url": "https://radio.ithouse24.de/listen/radyo-tezene/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f3acf376-da1e-4b23-8293-0ae500170720"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
   },
   {
     "id": "aws_4799d83ec0c07074c62a",
@@ -11387,6 +12736,44 @@
     "lastCheckedAt": "2026-11-27T08:56:25Z"
   },
   {
+    "id": "aws_1d39af456827b9335499",
+    "stationId": "awb_b94497b3fdd10804f998",
+    "name": "Radyo1959",
+    "country": "TR",
+    "url": "https://radyo1.radyo-dinle.tc/8108/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "76e8a19b-9862-491b-959f-beaf34d2fab3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
+    "id": "aws_1d67b6d0d6cf759ee84a",
+    "stationId": "awb_51cff7441b0b92e4f8ce",
+    "name": "Radyo44",
+    "country": "TR",
+    "url": "https://radyo44.80.yayin.com.tr/steram/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f7d38117-5b58-4e7b-ac88-c02117202d4b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
     "id": "aws_c00f647c2b86b0f1b7fb",
     "stationId": "awb_f4ffbbdc6d5ff59048d2",
     "name": "RadyoAura",
@@ -11581,6 +12968,25 @@
     "lastCheckedAt": "2026-11-27T05:58:57Z"
   },
   {
+    "id": "aws_5462d20448e1bf5cf0fa",
+    "stationId": "awb_0ba2218c695b9b283f5f",
+    "name": "Retro Türk",
+    "country": "TR",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK128AAC.aac",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e0598826-0a99-4405-bd84-d1ecdf4e92f7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
     "id": "aws_aac26ff58fe5cfb2e30b",
     "stationId": "awb_4d1306a7429c315d8275",
     "name": "Ribat FM",
@@ -11655,6 +13061,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T10:18:06Z"
+  },
+  {
+    "id": "aws_e9e2410da28f4c391a89",
+    "stationId": "awb_5db41888abd25993ebd5",
+    "name": "Rockland",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/rockland/playlist.m3u8",
+    "codec": "unknown",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1cf5db10-4693-4143-b295-38e92ec12476"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:01Z"
   },
   {
     "id": "aws_4f7d2b6e923ceb3f3bd7",
@@ -11853,6 +13278,44 @@
     "lastCheckedAt": "2026-11-27T10:22:30Z"
   },
   {
+    "id": "aws_e2945f0dc300538437bf",
+    "stationId": "awb_c7a6e3baf9a81e962a17",
+    "name": "Saklikent FM",
+    "country": "TR",
+    "url": "https://saklikentfm.ozelip.com/8082/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b217708e-11df-4e93-a3ad-057b75e69228"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:02Z"
+  },
+  {
+    "id": "aws_8aa87f0db8bb13ae61a6",
+    "stationId": "awb_bd7f7ed4e928f445eb7f",
+    "name": "Sari Tramvay",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/saritramvay/playlist.m3u8",
+    "codec": "aac+",
+    "bitrate": 127,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "32ddd05b-f34a-4f0a-955f-e253dbbe18bb"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:01Z"
+  },
+  {
     "id": "aws_5dc1cf1aa9043d72a516",
     "stationId": "awb_d4f02b4a74c9eccb107a",
     "name": "SEÇ FM",
@@ -11870,6 +13333,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T09:56:59Z"
+  },
+  {
+    "id": "aws_ec4adb2aa7576d476f1c",
+    "stationId": "awb_ef95ab8fc0fd63de1751",
+    "name": "Semerkand Radyo",
+    "country": "TR",
+    "url": "https://mtisvwurbfcyslive.mediatriple.net/mtisvwurbfcyslive/broadcast_58e23cb112296.smil/Playlist.m3u8",
+    "codec": "unknown",
+    "bitrate": 400,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1a57772d-d0a2-4ac0-bd78-f9d1d9743f91"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:15Z"
   },
   {
     "id": "aws_584c0d54147ee42a2c09",
@@ -11908,6 +13390,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T01:15:49Z"
+  },
+  {
+    "id": "aws_09f1d691d43095e9f477",
+    "stationId": "awb_5a15c02afd4dde7be283",
+    "name": "Seyr FM",
+    "country": "TR",
+    "url": "https://sslyayin.netyayin.net:10907/stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "65c32d51-83ef-48ef-ac2d-a4a03432dbe7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:15Z"
   },
   {
     "id": "aws_b28b5f84804c9e3a281a",
@@ -12004,7 +13505,7 @@
       "d0a2d6f7-f588-4e9b-b40f-1f562316e1b2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T10:58:26Z"
+    "lastCheckedAt": "2026-12-01T10:58:54Z"
   },
   {
     "id": "aws_0701edebf10ee7af0a22",
@@ -12024,6 +13525,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T07:01:46Z"
+  },
+  {
+    "id": "aws_543605bf11e25904dd48",
+    "stationId": "awb_25122f1ae2abcf558872",
+    "name": "Siyah Fm",
+    "country": "TR",
+    "url": "https://radyo3.okeylisans.com/siyahfm/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a3a0267d-067c-465b-b125-398946dde2d0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:15Z"
   },
   {
     "id": "aws_75d8d2087e33f756022b",
@@ -12083,6 +13603,25 @@
     "lastCheckedAt": "2026-11-27T02:20:49Z"
   },
   {
+    "id": "aws_b48b1cbf066014e88649",
+    "stationId": "awb_fae2502a97577f8f97ff",
+    "name": "Slow FM",
+    "country": "TR",
+    "url": "https://radyoserver61.okeylisans.com:8598/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "17dd2420-376f-48ed-9aba-bfd452e208d9"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:15Z"
+  },
+  {
     "id": "aws_268f4c0fa4aa1d8237a5",
     "stationId": "awb_993f894c6ff035c46c9e",
     "name": "Slow Turk",
@@ -12100,6 +13639,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-24"
+  },
+  {
+    "id": "aws_12c6451c11b79c88639c",
+    "stationId": "awb_b28f501ee7c8b21319a9",
+    "name": "SlowTürk",
+    "country": "TR",
+    "url": "https://stream.radyotvonline.net/hls/play/slowturk.m3u8",
+    "codec": "aac",
+    "bitrate": 160,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e9b3d3dd-1fe9-49e5-943c-407f39ad585c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T21:51:30Z"
   },
   {
     "id": "aws_ba3974270c3e199e135c",
@@ -12195,6 +13753,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-30T08:07:27Z"
+  },
+  {
+    "id": "aws_27b9dcd7dcf5d0f84f4a",
+    "stationId": "awb_7655878b221f59458123",
+    "name": "Sun Radyo",
+    "country": "TR",
+    "url": "https://tr2.socialsmart.tv/tepemedya/sunradyo/icecast.audio",
+    "codec": "aac+",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "eb58c42e-f8e4-4df3-ac57-556c74313eb6"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:15Z"
   },
   {
     "id": "aws_b27c7448440e30d565d5",
@@ -12998,7 +14575,7 @@
     "stationId": "awb_19fe8e30046585bde0bc",
     "name": "Tüm Zamanların En İyileri",
     "country": "TR",
-    "url": "https://22183.live.streamtheworld.com/GHOAT_TR128AAC.aac",
+    "url": "https://25553.live.streamtheworld.com/GHOAT_TR128AAC.aac",
     "codec": "aac+",
     "bitrate": 128,
     "protocol": "https",
@@ -13010,7 +14587,7 @@
       "811d9ec1-4b69-4759-8af6-682f5161eada"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T14:48:50Z"
+    "lastCheckedAt": "2026-11-30T14:49:19Z"
   },
   {
     "id": "aws_5ae91b566553303dfee3",
@@ -13053,6 +14630,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T03:58:45Z"
+  },
+  {
+    "id": "aws_614b20eb0a8e372580d3",
+    "stationId": "awb_d671dc344a471820e3b5",
+    "name": "Turkland",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/turkland/playlist.m3u8",
+    "codec": "aac+",
+    "bitrate": 127,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ec5d6d70-e475-4860-8e1e-f1858ab373da"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:15Z"
   },
   {
     "id": "aws_b8b608caced6e2ddb296",
@@ -13248,6 +14844,25 @@
     "lastCheckedAt": "2026-11-27T09:41:57Z"
   },
   {
+    "id": "aws_af0e75ca4874eb0ce560",
+    "stationId": "awb_7e2089654b1fe4ee918f",
+    "name": "Tutak FM",
+    "country": "TR",
+    "url": "https://radyo1.radyo-dinle.tc/8078/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "12eb51d9-3012-408e-a2fb-acaff1862464"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:19:15Z"
+  },
+  {
     "id": "aws_eec9e155a30503084dd7",
     "stationId": "awb_e6e24532f99f99575443",
     "name": "TV100 Haber",
@@ -13264,7 +14879,7 @@
       "6d6e4682-b68a-4632-8b09-7e4485104b8f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T15:50:54Z"
+    "lastCheckedAt": "2026-11-30T15:51:19Z"
   },
   {
     "id": "aws_278d65059f5a6424ca5e",
@@ -13400,6 +15015,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T09:30:16Z"
+  },
+  {
+    "id": "aws_e8df5dc59f25a34f632f",
+    "stationId": "awb_8d79aaf88714ec5fe106",
+    "name": "Virgin",
+    "country": "TR",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC.aac",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6d3876e2-51e5-476e-a329-3b532d08e443"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:21:13Z"
   },
   {
     "id": "aws_fcfec91e0419748a442e",
@@ -13691,6 +15325,44 @@
     "lastCheckedAt": "2026-11-27T07:00:32Z"
   },
   {
+    "id": "aws_0b753ce07bfdb09d6186",
+    "stationId": "awb_7d08a37bb49cf6574900",
+    "name": "Yol Arkadaşım",
+    "country": "TR",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/YOL_ARKADASIM128AAC_SC",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "114817b9-4121-4661-b0ca-34b8b01d2722"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:21:28Z"
+  },
+  {
+    "id": "aws_ddad186dfe6a047c0c66",
+    "stationId": "awb_30b0748afc6d6ebb1246",
+    "name": "Yörük FM",
+    "country": "TR",
+    "url": "https://tr2.socialsmart.tv/tepemedya/yorukfm/icecast.audio",
+    "codec": "aac+",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f9bd8f16-eca3-4ba7-a535-9d9a44e31a57"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:21:28Z"
+  },
+  {
     "id": "aws_36dae08c8fb7e4037b9c",
     "stationId": "awb_7e69c5224c4866ec143f",
     "name": "YOZGAT FM",
@@ -13708,5 +15380,24 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T05:46:56Z"
+  },
+  {
+    "id": "aws_b6368360a75f617cc26c",
+    "stationId": "awb_e53bf70125658c1c20e1",
+    "name": "Zenland",
+    "country": "TR",
+    "url": "https://moondigitaledge.radyotvonline.net/zenland/playlist.m3u8",
+    "codec": "unknown",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4a62bb92-d18c-49d4-845e-5f16315a92a4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T15:21:28Z"
   }
 ]

@@ -11,6 +11,8 @@ http://mp3.rtvslo.si/ars
 https://stream.laidbackvib.es:8888/320
 #EXTINF:-1 station-id="awb_3d199d882420baffbfd0" stream-id="aws_492c8392654faa11f37e" codec="mp3" bitrate="0",Best FM Ljubljana
 https://live.radio.si/BestFM
+#EXTINF:-1 station-id="awb_5a7a94e2e29f0c7ff079" stream-id="aws_766267ef0790cd5ea05d" codec="mp3" bitrate="192",Bumradio.live
+https://cast4.my-control-panel.com/proxy/ekogeado/stream
 #EXTINF:-1 station-id="awb_e15645fd18762e6ca9a5" stream-id="aws_e0af4e4e54b1449f8232" codec="mp3" bitrate="128",Capital Radio SL
 http://live.capitalradio.sl/
 #EXTINF:-1 station-id="awb_46b39776bd6b6766d859" stream-id="aws_2c473af2956771a10dc4" codec="aac+" bitrate="128",ENTER.RADIO
@@ -77,8 +79,12 @@ http://live.radioantena.si/Antena
 https://live.radio.si/Antena
 #EXTINF:-1 station-id="awb_467315e5b72af29eb92e" stream-id="aws_5c832e6dfac9820c2411" codec="aac" bitrate="192",Radio ARS
 https://mp3.rtvslo.si/ars
+#EXTINF:-1 station-id="awb_83777ff370411918a6e4" stream-id="aws_cba957e4fc6074dce104" codec="mp3" bitrate="0",Radio Brežice Eu
+https://stream.radiojar.com/a62vxp5uvueuv
 #EXTINF:-1 station-id="awb_ba1f59fbf5c32ed67b33" stream-id="aws_e0f0f814e4cd3cf59f05" codec="aac" bitrate="192",Radio Capodistria
 http://mp3.rtvslo.si/capo
+#EXTINF:-1 station-id="awb_dba7addf9af12dbc30ec" stream-id="aws_e7ecff83e098e9485e71" codec="mp3" bitrate="192",Radio Capris
+https://stream.exit.si/live
 #EXTINF:-1 station-id="awb_2bef7b0bf12914a47791" stream-id="aws_1a09f96014c2a7c82043" codec="mp3" bitrate="128",Radio Capris 80
 http://stream02.exit.si:8000/80?
 #EXTINF:-1 station-id="awb_711f84f2678fb2f0c452" stream-id="aws_dabe53b839bdf7bdad2e" codec="mp3" bitrate="128",Radio Capris 90 DANCE
@@ -123,10 +129,16 @@ http://145.14.14.93:8016/stream/1/
 https://stream.nextmedia.si/proxy/enter_1?mp=/enter
 #EXTINF:-1 station-id="awb_ab0ce0dadb816429d1b7" stream-id="aws_24a917d84bf3eec31a97" codec="mp3" bitrate="128",Radio Expres
 http://stream2.radioekspres.si:8016/stream?type=http&nocache=138
+#EXTINF:-1 station-id="awb_4ed48e13307917259bb0" stream-id="aws_cd2a7aa8babc08305011" codec="mp3" bitrate="0",Radio Fantasy
+https://live.radio.si/Fantasy
 #EXTINF:-1 station-id="awb_83dccaa98f9ce338a1ad" stream-id="aws_ee773f16201ac060aef0" codec="aac" bitrate="134",Radio Frajer
 https://stream2.nextmedia.si/hls/frj/live.m3u8
 #EXTINF:-1 station-id="awb_2c06c9d0c5e1c3baf906" stream-id="aws_0033aec271165d1b0fc7" codec="mp3" bitrate="128",Radio Gorenc
 http://stream.radiogorenc.si:8000/radiogorenc.mp3
+#EXTINF:-1 station-id="awb_b223dc53a3e221f9b98b" stream-id="aws_fd49651711da7637e7fc" codec="mp3" bitrate="128",Radio Jugoslavija
+https://s5.radio.co/s5f6124412/listen
+#EXTINF:-1 station-id="awb_904c6019370d018399fc" stream-id="aws_39e3eefab85a4cbc129b" codec="mp3" bitrate="128",Radio Klopotec
+https://listen.radioking.com/radio/284119/stream/330022
 #EXTINF:-1 station-id="awb_f1ca6f5f5f27eaf15663" stream-id="aws_eb816d96ce8520016f0a" codec="aac" bitrate="192",Radio Koper
 http://mp3.rtvslo.si/rakp
 #EXTINF:-1 station-id="awb_7b8460ae7ca841867730" stream-id="aws_5df186569ef4cc3fe8cf" codec="mp3" bitrate="128",Radio KRka
@@ -139,10 +151,14 @@ http://live2.infonetmedia.si:8000/Maxi
 https://live.radio.si/Maxi?t=1722577989752
 #EXTINF:-1 station-id="awb_263ab2b53195c4b160b9" stream-id="aws_48a183757b419fc29dbd" codec="mp3" bitrate="192",Radio METEOR .si
 https://stream.radiometeor.si/listen/meteor/live.mp3
+#EXTINF:-1 station-id="awb_105e1d6c2a06d14542f4" stream-id="aws_b101f778871096432ef1" codec="mp3" bitrate="128",Radio MIR Slovenija
+https://listen.radioking.com/radio/84823/stream/123070
 #EXTINF:-1 station-id="awb_204c538cbc41793d79ab" stream-id="aws_aaf9b70711918940262a" codec="mp3" bitrate="128",Radio Mister Deejay
 http://stream.mister-deejay.com:9008/;
 #EXTINF:-1 station-id="awb_87317de8ace14c00be84" stream-id="aws_27b2c4fde985455f560e" codec="aac" bitrate="192",Radio MMR
 https://mp3.rtvslo.si/mmr
+#EXTINF:-1 station-id="awb_685661d5d2abec2be1d8" stream-id="aws_ab2545fcbca3060f7d33" codec="mp3" bitrate="128",Radio Murski Val
+https://stream.murskival.si/
 #EXTINF:-1 station-id="awb_4bd902c0865aed804794" stream-id="aws_7bc8e7f40dcbbdc12252" codec="ogg" bitrate="0",RADIO NET FM
 http://reflector.radionet.si:8000/stream.ogg
 #EXTINF:-1 station-id="awb_78d1bbb950babebbf85a" stream-id="aws_edea5e82792c3f7b24b0" codec="mp3" bitrate="0",Radio Nula
@@ -169,6 +185,8 @@ http://86.61.68.81:8000/;stream.nsv&type=mp3
 http://mp3.rtvslo.si/ra1
 #EXTINF:-1 station-id="awb_2c897392ea85eadfe170" stream-id="aws_ef227d2a80c3c1ddab5d" codec="mp3" bitrate="128",Radio Ptuj
 https://live.radio.si/Ptuj
+#EXTINF:-1 station-id="awb_311706dd4ac3ca99cfbb" stream-id="aws_09ea3f41df47e20ac5ab" codec="mp3" bitrate="128",Radio Put Srece
+https://solid55.streamupsolutions.com/proxy/jtnpkssu/stream
 #EXTINF:-1 station-id="awb_285f3b5b8e3d830aaaf9" stream-id="aws_9b263e9ba6eaca7b116f" codec="mp3" bitrate="0",Radio robin
 https://live.radio.si/Robin
 #EXTINF:-1 station-id="awb_f8ea1bf182523dee24d2" stream-id="aws_4ddacaa287264856a26a" codec="mp3" bitrate="128",Radio Rogla
@@ -177,6 +195,8 @@ http://193.105.67.24:8010/;?type=http&nocache=3804
 http://stream.zeno.fm/q7300aptbwzuv
 #EXTINF:-1 station-id="awb_3b7d11d53697b822a215" stream-id="aws_4bc3cc038ae2eefad6f8" codec="mp3" bitrate="128",Radio Salomon
 http://84.52.138.44/Salomon
+#EXTINF:-1 station-id="awb_835dc829f93f9c5d5ee6" stream-id="aws_fd1283e3e80fcb7c20a0" codec="aac" bitrate="192",Radio Si
+https://mp3.rtvslo.si/rsi
 #EXTINF:-1 station-id="awb_5bc6526bd3b17a89b1fc" stream-id="aws_a6ba6820585a9526842d" codec="aac" bitrate="192",Radio Si - Radio Slovenija International
 http://mp3.rtvslo.si/rsi
 #EXTINF:-1 station-id="awb_ba5a06da501c18247df0" stream-id="aws_c3c0dacde21306ac000d" codec="aac" bitrate="192",Radio Sloven'c
@@ -211,6 +231,8 @@ http://live.radiotriglav.si/Triglav
 http://195.95.158.131:9060/
 #EXTINF:-1 station-id="awb_f0366cda479b8ab38b54" stream-id="aws_a0b08cfd38854fcf4b40" codec="mp3" bitrate="0",Radio Veseljak-Pumpa
 http://live.radio.si/VeseljakPumpa
+#EXTINF:-1 station-id="awb_01bfc90cad81a174e4a3" stream-id="aws_ac1895a26e66d8466946" codec="mp3" bitrate="320",Radio Zeleni
+https://jurepeterka.radioca.st/
 #EXTINF:-1 station-id="awb_4dfe01c290df71c68f13" stream-id="aws_dcc75ae9a090ef1d3b0f" codec="mp3" bitrate="128",Radio Zica
 http://live.1chi.si/zica
 #EXTINF:-1 station-id="awb_449509f921f5fd871dae" stream-id="aws_c443c4f4f5fb0f088618" codec="mp3" bitrate="320",Radio1

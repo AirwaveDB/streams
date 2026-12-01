@@ -29,6 +29,8 @@ https://streaming.broadcast.radio/fugefm
 https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1 station-id="awb_27355ab3e49eebe7e243" stream-id="aws_84462a935ed3d4b10b60" codec="aac" bitrate="262",Groove FM
 https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist.m3u8
+#EXTINF:-1 station-id="awb_921628e2e464940e7a0e" stream-id="aws_f0af5d46ec43e810d502" codec="aac+" bitrate="128",Hamsi FM
+http://radyo.hamsi.fm:8050/stream.nsv
 #EXTINF:-1 station-id="awb_fada87fc69bb497071e0" stream-id="aws_de28c9d850b27db8f5d2" codec="mp3" bitrate="320",HaulFM
 https://stream.haul.fm/haulmpfm.mp3
 #EXTINF:-1 station-id="awb_2ea0738bd74ab9692a57" stream-id="aws_9b85af30aa7d9bc1fca8" codec="unknown" bitrate="0",HitMix
@@ -73,8 +75,12 @@ http://kohina.duckdns.org:8000/stream.ogg
 http://ice-sov.musicradio.com/LBCLondon
 #EXTINF:-1 station-id="awb_2765afceaa1d3e4275dc" stream-id="aws_c842adff5e55b69630e4" codec="unknown" bitrate="0",Loop
 https://aud-stream-loop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 station-id="awb_9fc324433e1ed2627ce7" stream-id="aws_2ca498e68bba80430d14" codec="mp3" bitrate="320",MOI Web Radio
+https://everestcast.streams.ovh/MOIWebRadio
 #EXTINF:-1 station-id="awb_8ae06239506478f5f6c5" stream-id="aws_bb8e745c5ffd02a672cd" codec="mp3" bitrate="256",Mökkiradio
 https://stream.mokkiradio.fi:18008/mokkiradio
+#EXTINF:-1 station-id="awb_b8f8ae2304eda0a1af65" stream-id="aws_1607500579d51c312031" codec="unknown" bitrate="0",Navahang TV
+https://hls.navahang.live/hls/stream.m3u8
 #EXTINF:-1 station-id="awb_31ea32224b526aed4ae9" stream-id="aws_fcb03250dc9094495c1e" codec="aac" bitrate="0",Nightwish
 https://stream.pcradio.ru/Nightwish-hi
 #EXTINF:-1 station-id="awb_6e0952f91ef5392c1c23" stream-id="aws_cffcb7640351198de725" codec="mp3" bitrate="0",NinjaBox 24/7
@@ -141,6 +147,8 @@ http://wr2.downtime.fi/kaakko.aac
 https://wr2.downtime.fi/kaakko.mp3
 #EXTINF:-1 station-id="awb_3444469449e885229ba7" stream-id="aws_bd6edd1fbe64ec382db9" codec="aac" bitrate="137",Radio Kaleva
 https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8
+#EXTINF:-1 station-id="awb_e9c952608364e8e40e09" stream-id="aws_904f7d469df32e11be7c" codec="mp3" bitrate="128",Radio Kempele
+https://listen.radioking.com/radio/283663/stream/329548
 #EXTINF:-1 station-id="awb_5e722753521ab440a23f" stream-id="aws_baaf513525c5df5b046b" codec="mp3" bitrate="320",Radio Keskisuomalainen
 https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
 #EXTINF:-1 station-id="awb_d379adb7bc45bf1f0fa1" stream-id="aws_de43e5a880287f868656" codec="mp3" bitrate="128",Radio Mega
@@ -181,6 +189,8 @@ https://st.downtime.fi/sun.mp3
 https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1 station-id="awb_ed8ddc8a57b160fcc7a1" stream-id="aws_117d315a2e2afd9ae538" codec="aac" bitrate="262",Radio Suomipop
 https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist.m3u8?rp_source=1
+#EXTINF:-1 station-id="awb_471d49c7f4e38da8713d" stream-id="aws_7d97308f41cd221b3b9d" codec="mp3" bitrate="128",Radio SuomiRock
+https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true
 #EXTINF:-1 station-id="awb_e97c55e95e4ad3cb4859" stream-id="aws_6cd9bcbc04dea833ea20" codec="mp3" bitrate="320",Radio Tempo
 https://cast.radiotempo.fi/radiotempo
 #EXTINF:-1 station-id="awb_89c8ca54543dc930a1da" stream-id="aws_ceb1e4996285bd34a6d6" codec="mp3" bitrate="320",Radio Tuottaja1
@@ -195,6 +205,8 @@ https://stream.zeno.fm/qgeotx9vzpluv
 https://wr2.downtime.fi/kaakko.aac
 #EXTINF:-1 station-id="awb_5f2a0aae7e46e85ab3a2" stream-id="aws_50e86ac5c0bbe41f6410" codec="mp3" bitrate="0",Radioverkko
 http://kuuntele.radioverkko.fi:8000/live
+#EXTINF:-1 station-id="awb_e325ccfc424fad56bee3" stream-id="aws_31fb150e8fefc5f58585" codec="mp3" bitrate="192",ReggaeNord
+https://a10.asurahosting.com:7700/radio.mp3
 #EXTINF:-1 station-id="awb_86ef79ae24c01cd088c0" stream-id="aws_e7d2c04ac9165ac36a48" codec="mp3" bitrate="128",REPLAY NEWS - Suomi
 https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
 #EXTINF:-1 station-id="awb_407174fc9563d9de8cd8" stream-id="aws_8563a183851b3c368efb" codec="mp3" bitrate="192",Roll FM
@@ -211,6 +223,8 @@ https://iradio.fi/klasu.flac
 https://iradio.fi/klasupro.flac
 #EXTINF:-1 station-id="awb_99b02e4cac482f0a37b3" stream-id="aws_c9dd848d648697013047" codec="aac" bitrate="137",Rouhea Joulu
 https://aud-stream-jouluradio06.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 station-id="awb_178fed57202906013ae9" stream-id="aws_9da0641c7d6001d44b44" codec="mp3" bitrate="192",RQL
+https://a8.asurahosting.com:8140/radio.mp3
 #EXTINF:-1 station-id="awb_5ece0750ff8638a55b34" stream-id="aws_053c2239ec4bafea1145" codec="mp3" bitrate="320",Savon Aallot
 https://cast.savonaallot.fi/savonaallot
 #EXTINF:-1 station-id="awb_aedbee93cbabf8d060f0" stream-id="aws_0571138b655db91ac9b3" codec="mp3" bitrate="192",Sea fm
@@ -233,6 +247,8 @@ https://streaming.radioplay.fi/fi_tekoalyradio_128.mp3
 https://streaming.ticktock.radio/tt/1950/icecast.audio
 #EXTINF:-1 station-id="awb_55a0b6f9915b1fc14ba5" stream-id="aws_06c0a0d09f5e8feefefd" codec="aac" bitrate="64",TOP51
 https://stream-redirect.bauermedia.fi/top51/top51_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 station-id="awb_237b550ae3c045011e0b" stream-id="aws_e52e93cf59854e1fac4a" codec="mp3" bitrate="128",Utajärven seurakunnan Kirkkoradio
+https://listen.radioking.com/radio/486611/stream/543311
 #EXTINF:-1 station-id="awb_722625a9ecc5310ccd6d" stream-id="aws_b991fcece7bd3f97fa66" codec="aac" bitrate="320",Vömba FM
 https://c4.radioboss.fm:18123/live
 #EXTINF:-1 station-id="awb_1a4d6a9d95deaf66a3e0" stream-id="aws_ccf8ddca9f864b553dd4" codec="aac+" bitrate="0",Yle Klassinen

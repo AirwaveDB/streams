@@ -1103,7 +1103,7 @@
       "4bf3be0e-a138-46a3-ab52-72b8816a7038"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T19:53:30Z"
+    "lastCheckedAt": "2026-12-01T19:58:35Z"
   },
   {
     "id": "aws_8faa101ed9eb7e28276d",
@@ -1470,7 +1470,7 @@
       "db752700-5e6e-45b2-8022-4641c151fff2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T04:00:28Z"
+    "lastCheckedAt": "2026-12-01T04:01:07Z"
   },
   {
     "id": "aws_1c3d1d59c101d4731e7f",
@@ -1914,6 +1914,25 @@
     "lastCheckedAt": "2026-11-27T10:09:34Z"
   },
   {
+    "id": "aws_602caf713e0ed7501876",
+    "stationId": "awb_9a3043f517af37deedd0",
+    "name": "Band FM 96.1 São Paulo (AAC)",
+    "country": "BR",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bc1814ab-e5e2-4b6f-a10a-711d84ad1b8c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T21:51:30Z"
+  },
+  {
     "id": "aws_5b57c0e0f3ce77f35522",
     "stationId": "awb_d695e4d1ce40b4d15784",
     "name": "Band FM Triângulo 99.9 Mhz ZYC832 (Uberlândia - MG)",
@@ -1987,7 +2006,7 @@
       "9f5846e5-0db1-4657-b04f-5cfddc110fe3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T21:20:26Z"
+    "lastCheckedAt": "2026-12-01T21:22:02Z"
   },
   {
     "id": "aws_f855d0d9fa70dce7db27",
@@ -2416,6 +2435,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T08:50:35Z"
+  },
+  {
+    "id": "aws_f8110d08ca3313a904fc",
+    "stationId": "awb_07ebc22f1c0523a75c3a",
+    "name": "Brasil 2000",
+    "country": "BR",
+    "url": "https://app.micast.com.br/radio/brasil-2000-fm",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "64499858-0607-4322-baba-31bc57d43c2d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T00:39:13Z"
   },
   {
     "id": "aws_03ed4bbfb0c7ba5c8fa6",
@@ -3470,7 +3508,7 @@
       "969f5147-ac6c-41b8-bc3e-dd547e5b1c1a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T18:28:08Z"
+    "lastCheckedAt": "2026-12-01T18:28:37Z"
   },
   {
     "id": "aws_ef212a9b8ef084f78013",
@@ -5477,7 +5515,7 @@
       "135abdcb-8dc1-4cbe-90c4-2f3625f701a4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:24:45Z"
+    "lastCheckedAt": "2026-11-30T17:25:17Z"
   },
   {
     "id": "aws_3635ae04ca8874cc6367",
@@ -7568,7 +7606,7 @@
       "c5c704c1-23d1-4c4d-8017-e96246d37d2f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:13Z"
+    "lastCheckedAt": "2026-11-30T17:39:49Z"
   },
   {
     "id": "aws_3c302e7a58269207dda7",
@@ -7877,25 +7915,6 @@
     "lastCheckedAt": "2026-11-28T17:10:17Z"
   },
   {
-    "id": "aws_209a5d814fec589dd01e",
-    "stationId": "awb_d4f8bbad3742395ab766",
-    "name": "LuckyFM",
-    "country": "BR",
-    "url": "https://luckyfm.duckdns.org:5000/stream",
-    "codec": "mp3",
-    "bitrate": 128,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "a26f1d2f-7e33-45ac-bfe5-24dbdf89d065"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T23:37:21Z"
-  },
-  {
     "id": "aws_26ea28ee63ef1437e6b1",
     "stationId": "awb_d65b59e62bc9c6e2cbba",
     "name": "Luis Henrique",
@@ -7989,6 +8008,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T04:55:57Z"
+  },
+  {
+    "id": "aws_a50f25f8b051cc730b7e",
+    "stationId": "awb_666826151948d6dd5d37",
+    "name": "MAIS EXTRA HD",
+    "country": "BR",
+    "url": "https://ec5.yesstreaming.net:1740/stream",
+    "codec": "ogg",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c8fb890f-59b5-494a-9af3-a68cb11851b5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T23:00:57Z"
   },
   {
     "id": "aws_703f69a934c3eebc13ed",
@@ -10393,6 +10431,25 @@
     "lastCheckedAt": "2026-11-27T10:25:44Z"
   },
   {
+    "id": "aws_4a880a5412ad944957f5",
+    "stationId": "awb_1bd444cbba375aadfc0f",
+    "name": "NRG Rádio Energia",
+    "country": "BR",
+    "url": "https://ec5.yesstreaming.net:1370/hls/stream_7_aac.m3u8",
+    "codec": "aac",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fc6adc0b-04c6-4520-a4ca-e6c603cd2f5d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:56:23Z"
+  },
+  {
     "id": "aws_5f17f3d596766ba924e6",
     "stationId": "awb_bc395bb6b6d77d5b6299",
     "name": "Nuevo Tiempo",
@@ -10657,6 +10714,139 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T23:32:39Z"
+  },
+  {
+    "id": "aws_527420cd88cafb91dae8",
+    "stationId": "awb_1030f262e592044683bd",
+    "name": "P12 Hitmix",
+    "country": "BR",
+    "url": "https://ec5.yesstreaming.net:2130/;?type=http&nocache=1788151963",
+    "codec": "aac+",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3970d64c-f68f-40ab-954e-157fd2f3fae1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:55:01Z"
+  },
+  {
+    "id": "aws_cd4227336f05775ca191",
+    "stationId": "awb_90cd2213eaf44be44383",
+    "name": "P5 Hits",
+    "country": "BR",
+    "url": "https://ec5.yesstreaming.net:1155/stream",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b397caa7-810a-4b5b-bafc-0509dd79575d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:55:02Z"
+  },
+  {
+    "id": "aws_6c87e8a623d207c9072e",
+    "stationId": "awb_479febd1f4d55ac8a97e",
+    "name": "P6 PopAsia",
+    "country": "BR",
+    "url": "https://ec5.yesstreaming.net:1360/stream",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "275cc44b-4c23-4e6d-88a0-a3111dcab109"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:52:32Z"
+  },
+  {
+    "id": "aws_e432b81eb22669ee8a1f",
+    "stationId": "awb_ea0e7a6a662d227a5820",
+    "name": "P7 Nosta",
+    "country": "BR",
+    "url": "https://mais-tuner-replay-production.up.railway.app/live/p7",
+    "codec": "aac",
+    "bitrate": 135,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e43c6db8-a1e7-4ae6-a3cb-7a67f54d5af7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:54:08Z"
+  },
+  {
+    "id": "aws_d55a6cf5ce3509320936",
+    "stationId": "awb_44f4d548784ff49f0e7a",
+    "name": "P8 The Anthemz",
+    "country": "BR",
+    "url": "https://mais-tuner-replay-production.up.railway.app/live/p8anthemz",
+    "codec": "aac",
+    "bitrate": 135,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7caa8012-4b97-4c34-a4a5-b0e81780546c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:47:13Z"
+  },
+  {
+    "id": "aws_534b5edd6e9b487012e2",
+    "stationId": "awb_210a6d531e0d25de6582",
+    "name": "P8 The Anthemz Goiânia",
+    "country": "BR",
+    "url": "https://stream-176.surfernetwork.com/u95ve61rmm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1OTV2ZTYxcm1tMHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJJZ1JTSENpZVM5S29vNUhXcURUdGVnIiwiaWF0IjoxNzk2MDc5MTE3LCJleHAiOjE3OTYwNzkxNzd9.eZinY_aaGk_k_IVaEIk4b3zEVu7eNYDOp4F0-zpiOdY",
+    "codec": "aac",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4cc3a060-9993-4e65-a879-920d51935688"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:52:00Z"
+  },
+  {
+    "id": "aws_a6c3b59df821444cf458",
+    "stationId": "awb_39b51f64b82633399db8",
+    "name": "P8 The Anthemz Rio Branco",
+    "country": "BR",
+    "url": "https://mais-tuner-replay-production.up.railway.app/live/p8riobranco",
+    "codec": "aac",
+    "bitrate": 135,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9e23e6b8-588b-4392-a45d-9d1fed4f0be7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T16:00:28Z"
   },
   {
     "id": "aws_1a2c88764ffdc0f4f733",
@@ -11058,6 +11248,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T06:58:15Z"
+  },
+  {
+    "id": "aws_b8b228216b2314338c9e",
+    "stationId": "awb_0e709cc604525f2aa477",
+    "name": "PNS Novo Som",
+    "country": "BR",
+    "url": "https://ec5.yesstreaming.net:1370/hls/stream_8_aac.m3u8",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7b118193-915f-4d15-bd4c-ec658ee3ec35"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:56:11Z"
   },
   {
     "id": "aws_8bc8e0d089834e7c333a",
@@ -11533,6 +11742,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T06:54:51Z"
+  },
+  {
+    "id": "aws_d176ff882df49665c294",
+    "stationId": "awb_a9c3e57ab42ac5689700",
+    "name": "Radio 021",
+    "country": "BR",
+    "url": "https://sv14.hdradios.net:8868/stream",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "84054769-d5b3-4ec7-a51f-5f89bf359c28"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T12:19:50Z"
   },
   {
     "id": "aws_27388167877c6af87310",
@@ -14568,7 +14796,7 @@
       "ea3c45d3-6a11-4e57-86d9-7fe01f07303e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T01:35:59Z"
+    "lastCheckedAt": "2026-12-01T01:36:21Z"
   },
   {
     "id": "aws_dac322b0fd7d0f3ccb5a",
@@ -15350,6 +15578,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-26T21:56:44Z"
+  },
+  {
+    "id": "aws_945c7010d434d0d40e2a",
+    "stationId": "awb_c0eb50dcab5b493ef461",
+    "name": "Rádio Click 106.5 FM",
+    "country": "BR",
+    "url": "https://8535.brasilstream.com.br/stream",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "393e669a-4074-47e5-a9d7-48c74344165f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T23:15:12Z"
   },
   {
     "id": "aws_ad185096d09230851d2b",
@@ -17096,7 +17343,7 @@
     "name": "radio eu aqui com jesus",
     "country": "BR",
     "url": "http://166.stm-ip.net:7212/stearm",
-    "codec": "aac+",
+    "codec": "mp3",
     "bitrate": 128,
     "protocol": "http",
     "hls": false,
@@ -17107,7 +17354,7 @@
       "4eca04fa-8ee1-48d7-bf76-4da8aadf4e21"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T23:45:38Z"
+    "lastCheckedAt": "2026-11-30T23:46:00Z"
   },
   {
     "id": "aws_52b2a83e17e630cc6e35",
@@ -17297,7 +17544,7 @@
       "3bd6f962-8068-49f4-ab1c-ee4e0bbf9e8c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T20:46:25Z"
+    "lastCheckedAt": "2026-11-30T20:46:46Z"
   },
   {
     "id": "aws_02ffbe12334cdb7bf1ae",
@@ -20273,6 +20520,44 @@
     "lastCheckedAt": "2026-11-27T09:02:38Z"
   },
   {
+    "id": "aws_40eb3f6f9c26e9d554b2",
+    "stationId": "awb_26c543b3de8722ec5fe9",
+    "name": "Rádio Magia 107.3 FM",
+    "country": "BR",
+    "url": "https://play.wisestream.io/magiafm",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1b29dcce-1472-4925-9c67-3ddb56916ed7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T23:15:48Z"
+  },
+  {
+    "id": "aws_f76a845c2ac6040c0d5f",
+    "stationId": "awb_3cb02f770ee111a51499",
+    "name": "Rádio Mais Cuiabá",
+    "country": "BR",
+    "url": "https://hts01.brascast.com:12102/live",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "df128ba3-2a1f-4edc-accb-097deb81ab40"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:55:37Z"
+  },
+  {
     "id": "aws_718427ec928e79062ffd",
     "stationId": "awb_d71712ca953335f24eb8",
     "name": "Radio Mais FM Santa Rosa - Santo Cristo",
@@ -20309,6 +20594,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-29T21:07:14Z"
+  },
+  {
+    "id": "aws_b809f3a3fb29209ac76e",
+    "stationId": "awb_236c0088e55a37b0d92d",
+    "name": "Rádio Mais Poconé",
+    "country": "BR",
+    "url": "https://stream03.dghost.com.br:8410/stream?_ic2=1783808616614",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3fa68716-1969-42ce-9035-cfcc94cd0b8d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T22:56:11Z"
   },
   {
     "id": "aws_7f4f3ccb27f79784e232",
@@ -22471,7 +22775,7 @@
       "b60604d8-8cfd-429a-8fc6-f4db55a48ad9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T19:47:26Z"
+    "lastCheckedAt": "2026-11-30T19:49:43Z"
   },
   {
     "id": "aws_13a398c1c7e3193f0119",
@@ -23933,7 +24237,7 @@
     "name": "RÁDIO S.H.O",
     "country": "BR",
     "url": "https://sv11.hdradios.net:8092/steam",
-    "codec": "mp3",
+    "codec": "aac+",
     "bitrate": 128,
     "protocol": "https",
     "hls": false,
@@ -23944,7 +24248,7 @@
       "6f57ce47-4767-462d-8b48-34517cdecdba"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T01:22:25Z"
+    "lastCheckedAt": "2026-12-01T01:22:56Z"
   },
   {
     "id": "aws_8b48007419a65721bffc",
@@ -24864,7 +25168,7 @@
       "25383496-071b-487e-a5d3-12a1678a0db3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T19:55:44Z"
+    "lastCheckedAt": "2026-11-30T19:56:02Z"
   },
   {
     "id": "aws_4002eaed9b5364fe244f",
@@ -26667,6 +26971,25 @@
     "lastCheckedAt": "2026-11-27T03:17:36Z"
   },
   {
+    "id": "aws_b84b8a99734a8343aa5a",
+    "stationId": "awb_d35ab987bd90ee8367a7",
+    "name": "Radio Vida Plena",
+    "country": "BR",
+    "url": "https://cp-1.owh.radio.br/listen/owh_s35177/radio-mp3",
+    "codec": "aac",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e8923216-2170-4c87-bec9-18c472530901"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-11-30T16:24:39Z"
+  },
+  {
     "id": "aws_77983cb4f06822a6f8bb",
     "stationId": "awb_13526dba636939f0e478",
     "name": "Rádio Videira - FM 102.9",
@@ -27502,7 +27825,7 @@
       "ceda4928-608c-4db7-99c7-f4658d4b24cb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T20:10:33Z"
+    "lastCheckedAt": "2026-12-01T20:11:03Z"
   },
   {
     "id": "aws_b2ece97963b4826f1502",
@@ -28076,7 +28399,7 @@
       "4b72d2d8-53f5-4c88-a14d-8183f2ac75cd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T04:13:09Z"
+    "lastCheckedAt": "2026-12-01T04:13:29Z"
   },
   {
     "id": "aws_a3fa09bae639dc0ed3e2",
@@ -28095,7 +28418,7 @@
       "12de1659-aeaf-4f47-b0cb-f388e0438e02"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T21:57:47Z"
+    "lastCheckedAt": "2026-11-30T21:58:18Z"
   },
   {
     "id": "aws_86a9c5ea39a6b14f9416",
@@ -28289,7 +28612,7 @@
       "3b6242c7-dc73-4a46-ac59-c32d77f24bad"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T18:05:36Z"
+    "lastCheckedAt": "2026-11-30T18:07:00Z"
   },
   {
     "id": "aws_ef0b72150a51ade577bb",
@@ -28346,7 +28669,7 @@
       "04cc02f0-9ecf-4be9-b295-f3e87c519749"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T12:44:45Z"
+    "lastCheckedAt": "2026-12-01T12:45:53Z"
   },
   {
     "id": "aws_d8a4a9a0a303b3e65b4f",
@@ -29349,25 +29672,6 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T06:53:44Z"
-  },
-  {
-    "id": "aws_075dd0a1aafe5ad9d0a1",
-    "stationId": "awb_1ba6b6d7c96677c2a134",
-    "name": "TimeWave Radio",
-    "country": "BR",
-    "url": "https://timewave.vidflowhub.com/stream.mp3",
-    "codec": "mp3",
-    "bitrate": 192,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "5600820d-b58f-4ae3-a847-fed33b81aa0e"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T17:35:01Z"
   },
   {
     "id": "aws_cd640a43dec731d15263",

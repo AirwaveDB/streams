@@ -1,5 +1,24 @@
 [
   {
+    "id": "aws_7869613c74643be75c47",
+    "stationId": "awb_32d30f91d99bf84dc3fb",
+    "name": "Alise Plus",
+    "country": "LV",
+    "url": "http://fm2inet.aliseplus.lv:8000/",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c3507db7-8f77-47e9-b0a5-d9f847ce7c9d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:36:52Z"
+  },
+  {
     "id": "aws_65b2446a1dabcc5966c6",
     "stationId": "awb_01f396173d670578e01a",
     "name": "AlisePlus",
@@ -673,25 +692,6 @@
     "lastCheckedAt": "2026-11-27T02:08:42Z"
   },
   {
-    "id": "aws_21c19edd3bbafe7b1fdf",
-    "stationId": "awb_e3908f1e6c92d528135f",
-    "name": "European Hit Radio - Fitness",
-    "country": "LV",
-    "url": "https://stream.ehrhiti.lv:8000/Stream_14.aac",
-    "codec": "aac",
-    "bitrate": 0,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "89832063-5184-4490-8487-2f0c03bfdc6e"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T18:05:34Z"
-  },
-  {
     "id": "aws_f80a0277c292d77beebf",
     "stationId": "awb_92b96caef52c550dfabd",
     "name": "European Hit Radio - KOOL hits",
@@ -879,7 +879,7 @@
       "e86607e4-2af3-4b29-ab06-138808cc849c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:10Z"
+    "lastCheckedAt": "2026-11-30T17:39:51Z"
   },
   {
     "id": "aws_5ba1df960847e76817de",
@@ -898,7 +898,7 @@
       "12d858ab-95f3-4d56-9fa4-5e638677ff75"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:11Z"
+    "lastCheckedAt": "2026-11-30T17:39:53Z"
   },
   {
     "id": "aws_c2a69ffc1d096259a59f",
@@ -939,6 +939,25 @@
     "lastCheckedAt": "2026-11-30T01:00:41Z"
   },
   {
+    "id": "aws_eb4aafe259a7b25288e6",
+    "stationId": "awb_d423348c16bc510dddd4",
+    "name": "FRED FILM RADIO",
+    "country": "LV",
+    "url": "https://s10.webradio-hosting.com/proxy/fredradiolv/stream/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "47c64fe0-c57d-412b-af1a-3a7cac527ce1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:36:54Z"
+  },
+  {
     "id": "aws_bcde8f19ef7a522342fe",
     "stationId": "awb_12047bd8f549dc7839a7",
     "name": "gradio.lv ONE",
@@ -977,6 +996,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-30T04:48:19Z"
+  },
+  {
+    "id": "aws_0d02093f62955c4bc3f4",
+    "stationId": "awb_9e2809bd779f2227f9e6",
+    "name": "HMR Deluxe",
+    "country": "LV",
+    "url": "https://stream.zeno.fm/rw1qqkuoxidvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dfabed04-c7dc-4f3d-b5a4-8c389eaed5bc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:36:53Z"
+  },
+  {
+    "id": "aws_1b3f1fd6eec8046ab79c",
+    "stationId": "awb_0682ce0ea6e51475445b",
+    "name": "HMR In Motion",
+    "country": "LV",
+    "url": "https://stream.zeno.fm/gaqllg8gkftuv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "be755865-be22-4aef-a0d9-54ded236e7a9"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:37:49Z"
   },
   {
     "id": "aws_849816b9a6bd16cb6bdf",
@@ -1133,6 +1190,25 @@
     "lastCheckedAt": "2026-11-30T11:09:55Z"
   },
   {
+    "id": "aws_4c35cd8517fcf392f95b",
+    "stationId": "awb_ea1c8af5ee9b5b84afbf",
+    "name": "Latvijas Kristigais Radio",
+    "country": "LV",
+    "url": "https://radio.lkr.lv/",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e3a67f3e-6ff2-4307-b7e6-26dd9221f8f1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:37:49Z"
+  },
+  {
     "id": "aws_7a8da593a651f16f73f8",
     "stationId": "awb_df94f17bd0df5de1eb6c",
     "name": "Latvijas Kristīgais Radio",
@@ -1152,6 +1228,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-27T02:01:07Z"
+  },
+  {
+    "id": "aws_bc1011b4be6ec23ae8f2",
+    "stationId": "awb_32f4fcf4068acb84f174",
+    "name": "Latvijas Radio - LR2",
+    "country": "LV",
+    "url": "https://5a44e5b800a41.streamlock.net/shoutcast/mp4:lr2a.stream/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 160,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5f5cd6f9-b14a-4a4a-ba95-7c8e15ae1fe8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:37:49Z"
   },
   {
     "id": "aws_06087fe04971f445cf98",
@@ -1601,6 +1696,25 @@
     "lastCheckedAt": "2026-11-27T06:54:57Z"
   },
   {
+    "id": "aws_3cedfd3d23beede3aa48",
+    "stationId": "awb_d512de6e8c464818a4f7",
+    "name": "OMH - Our Music History Since 1980",
+    "country": "LV",
+    "url": "https://stream.rcast.net/63684",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ab62d484-0748-478b-9c45-457cc02fbf24"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:37:49Z"
+  },
+  {
     "id": "aws_21c1df884f329944bf4f",
     "stationId": "awb_3cd5c90ace015cd62b0e",
     "name": "OMH (Our Music History)",
@@ -1655,7 +1769,7 @@
       "2ab7879d-ad5c-41ba-bf86-628f960cd1a0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T14:48:49Z"
+    "lastCheckedAt": "2026-11-30T14:49:18Z"
   },
   {
     "id": "aws_fd57035362110d49567c",
@@ -2610,7 +2724,7 @@
       "20df90df-af39-4e66-9c32-72fe9df06249"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:40Z"
+    "lastCheckedAt": "2026-11-30T17:40:24Z"
   },
   {
     "id": "aws_92c69dba7de6eb52393f",
@@ -2766,7 +2880,7 @@
       "7e245645-0af4-4928-9ff2-bb56f9622796"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T14:49:23Z"
+    "lastCheckedAt": "2026-11-30T14:50:00Z"
   },
   {
     "id": "aws_36ce2ddc9fc94d06cbeb",
@@ -3063,7 +3177,7 @@
       "07175f59-54a2-4d2e-ac46-14b992463c21"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T14:48:52Z"
+    "lastCheckedAt": "2026-11-30T14:49:19Z"
   },
   {
     "id": "aws_6653841f6612c757f352",

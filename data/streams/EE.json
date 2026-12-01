@@ -76,7 +76,7 @@
       "3b089bf1-8411-40a2-8516-cf6d6d576991"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:11Z"
+    "lastCheckedAt": "2026-11-30T17:39:53Z"
   },
   {
     "id": "aws_9fe4ca240e0c378e9b11",
@@ -95,7 +95,7 @@
       "46859921-bec2-4326-a085-bb1d4728c9b3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T14:49:24Z"
+    "lastCheckedAt": "2026-11-30T14:49:57Z"
   },
   {
     "id": "aws_292ea83c619649731aea",
@@ -114,7 +114,7 @@
       "64fac07f-7b58-4212-b441-df480b7136c8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:26:37Z"
+    "lastCheckedAt": "2026-11-30T17:27:01Z"
   },
   {
     "id": "aws_7d2804e61760f2e1c3c8",
@@ -972,7 +972,7 @@
       "d296125e-d64a-491c-9873-003c8191786b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T18:45:03Z"
+    "lastCheckedAt": "2026-11-30T18:45:22Z"
   },
   {
     "id": "aws_9957bce72f61e2e82379",
@@ -1463,6 +1463,25 @@
     "lastCheckedAt": "2026-11-27T09:31:06Z"
   },
   {
+    "id": "aws_4527c992687f39e776f8",
+    "stationId": "awb_fa166997838dae92f2fa",
+    "name": "Raadio 4 - ER4",
+    "country": "EE",
+    "url": "https://icecast.err.ee/raadio4madal.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8996b9dc-bc84-4fd9-8bd6-12e0af4d25e5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:36:54Z"
+  },
+  {
     "id": "aws_b9aca6a9ff7f37238958",
     "stationId": "awb_0c5ad24a3ac02a96ae4d",
     "name": "Raadio 7",
@@ -1910,6 +1929,25 @@
     "lastCheckedAt": "2026-11-27T07:38:08Z"
   },
   {
+    "id": "aws_d9830256632215b96258",
+    "stationId": "awb_ec4b6f91716c4d34607a",
+    "name": "Radio Pangea",
+    "country": "EE",
+    "url": "https://eu4.fastcast4u.com/proxy/r123312/stream",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ca99e935-84e5-4c9f-9d98-f6b85987104d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T12:08:06Z"
+  },
+  {
     "id": "aws_34acb2076b6fc4aa44fe",
     "stationId": "awb_29d7bce4fa4dd25fa79b",
     "name": "Rahvaraadio",
@@ -1985,7 +2023,7 @@
       "1ca62b19-44b3-405f-b455-b1de5854e098"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T18:05:34Z"
+    "lastCheckedAt": "2026-11-30T18:07:04Z"
   },
   {
     "id": "aws_f6cf39aa4f2f8027b5c4",
@@ -2119,6 +2157,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-23"
+  },
+  {
+    "id": "aws_7f72751eeb3efc7fc463",
+    "stationId": "awb_2b37ac47486c6a2ab926",
+    "name": "Ring FM",
+    "country": "EE",
+    "url": "https://sc2.treraadio.ee/ringfm",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3b85b6f7-ea2e-49a5-bf2c-3c8134fb9e51"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:36:52Z"
   },
   {
     "id": "aws_2494ce5d2cba2ecc4d36",
@@ -2281,6 +2338,25 @@
     "lastCheckedAt": "2026-11-27T01:15:50Z"
   },
   {
+    "id": "aws_f6ad9aabd80c698daae8",
+    "stationId": "awb_a1369e406e23f0ca9a4c",
+    "name": "Sooviraadio",
+    "country": "EE",
+    "url": "https://play.sooviraadio.net/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5714900d-8b99-476d-b100-dc6103206a38"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-01T14:36:53Z"
+  },
+  {
     "id": "aws_260abc652e4d6dbb4d32",
     "stationId": "awb_3e7c1ebd916c9544a66b",
     "name": "Space FM",
@@ -2417,7 +2493,7 @@
       "4500023c-8d14-4a1e-8913-a405c58ab6ed"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:14Z"
+    "lastCheckedAt": "2026-11-30T17:39:49Z"
   },
   {
     "id": "aws_6d35d3c9810b06f42ebf",
@@ -2535,7 +2611,7 @@
       "c9fbea70-22ed-4f24-952f-fe1d7f713f51"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T14:49:22Z"
+    "lastCheckedAt": "2026-11-30T14:49:58Z"
   },
   {
     "id": "aws_623a91988d0cee9b61c7",
@@ -2728,6 +2804,6 @@
       "2fa88d22-f282-4f4b-8c9c-70c6937fa502"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-25T17:39:12Z"
+    "lastCheckedAt": "2026-11-30T17:39:48Z"
   }
 ]
