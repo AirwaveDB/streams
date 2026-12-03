@@ -37,7 +37,7 @@
       "QA:al-araby"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:37:22Z"
+    "lastCheckedAt": "2026-12-02T07:47:39Z"
   },
   {
     "id": "aws_f451bf34d500810e84c3",
@@ -56,7 +56,7 @@
       "e4046469-8cef-4ffd-a95d-528e57e4641b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:01:35Z"
+    "lastCheckedAt": "2026-12-02T00:08:58Z"
   },
   {
     "id": "aws_6f2338038bdb6fb2b536",
@@ -75,7 +75,7 @@
       "a6bc8a3b-67bf-4042-9af8-f7bad29f0734"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:17:38Z"
+    "lastCheckedAt": "2026-12-02T04:41:01Z"
   },
   {
     "id": "aws_45b1b1dc52883f61b046",
@@ -94,7 +94,7 @@
       "a93d497f-74d9-43b9-bb61-fe376ebe240e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:39:32Z"
+    "lastCheckedAt": "2026-12-02T11:12:49Z"
   },
   {
     "id": "aws_6585250fecc3eeec187c",
@@ -113,7 +113,7 @@
       "f518d918-8700-460f-89f4-de27b6cc8dce"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:26:42Z"
+    "lastCheckedAt": "2026-12-01T23:43:31Z"
   },
   {
     "id": "aws_3f99b61b43fbfef360fc",
@@ -132,7 +132,7 @@
       "ada3cd11-4035-41b2-899a-45eee0cf8756"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:04:23Z"
+    "lastCheckedAt": "2026-12-02T04:25:24Z"
   },
   {
     "id": "aws_ed0f6124566ca92b5695",
@@ -151,7 +151,7 @@
       "6ec50764-7237-405a-8864-4b9b22b8100b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:38:55Z"
+    "lastCheckedAt": "2026-12-02T07:49:55Z"
   },
   {
     "id": "aws_c3a4d83bc3065c58e728",
@@ -170,7 +170,26 @@
       "5d9e440c-d634-4473-b56c-8f505ed33302"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:56:21Z"
+    "lastCheckedAt": "2026-12-02T04:11:21Z"
+  },
+  {
+    "id": "aws_2e0da6ff21d4d721e187",
+    "stationId": "awb_1f15ac86f1b1f177c7d2",
+    "name": "Fame FM Qatar",
+    "country": "QA",
+    "url": "https://samcloud.spacial.com/api/listen?sid=122198&m=sc&rid=257535",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d4441a91-76bf-4f6b-8695-83d470262dc2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T05:11:20Z"
   },
   {
     "id": "aws_d3caf1b070a0cdc2bd95",
@@ -189,7 +208,7 @@
       "70a43176-1c16-4fef-bc52-9c43d1857bf8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:49:34Z"
+    "lastCheckedAt": "2026-12-02T09:49:37Z"
   },
   {
     "id": "aws_295c92b78d57a3d255dd",
@@ -208,7 +227,7 @@
       "87837d17-7314-459a-adb4-3a0b9bf76bbf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:42:38Z"
+    "lastCheckedAt": "2026-12-02T01:34:16Z"
   },
   {
     "id": "aws_5d2831edb058a292e866",
@@ -227,7 +246,7 @@
       "d16884d0-0340-43af-a687-94f3f75bf6ca"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:43:22Z"
+    "lastCheckedAt": "2026-12-02T04:36:32Z"
   },
   {
     "id": "aws_7c35847182c30b5b8cfb",
@@ -235,20 +254,18 @@
     "name": "Radio Olive 106.3",
     "country": "QA",
     "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063AAC.aac",
-    "codec": "aac+",
+    "codec": "aac",
     "bitrate": 64,
     "protocol": "https",
     "hls": false,
     "sources": [
-      "radio-browser",
       "verified-radio-streams"
     ],
     "sourceIds": [
-      "51ab4907-8ff7-4149-885e-b332beeccb57",
       "QA:radio-olive-106-3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:26:07Z"
+    "lastCheckedAt": "2026-08-23"
   },
   {
     "id": "aws_809949804252818caf6b",
@@ -261,15 +278,13 @@
     "protocol": "https",
     "hls": false,
     "sources": [
-      "radio-browser",
       "verified-radio-streams"
     ],
     "sourceIds": [
-      "QA:radio-olive-106-3-jiyo-bindass",
-      "d4e75ddd-3acc-43b7-b49f-db1a5c83cf40"
+      "QA:radio-olive-106-3-jiyo-bindass"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:12:26Z"
+    "lastCheckedAt": "2026-08-23"
   },
   {
     "id": "aws_9e951b7746a12569d5d9",
@@ -288,14 +303,14 @@
       "7e3e786a-fd83-48cb-b10f-dec8ffed31a5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:17:47Z"
+    "lastCheckedAt": "2026-12-02T03:38:42Z"
   },
   {
-    "id": "aws_5d29e2b81eefb9a95ef3",
-    "stationId": "awb_ac9639095c8bc5e8684a",
-    "name": "SUNO 91.7",
+    "id": "aws_98bd4a904f7fc311fe16",
+    "stationId": "awb_e52e78573ca6225a5481",
+    "name": "Radio Uthamiyae FM",
     "country": "QA",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917.mp3",
+    "url": "https://ssl.aloncast.com:1595/",
     "codec": "mp3",
     "bitrate": 128,
     "protocol": "https",
@@ -304,10 +319,29 @@
       "radio-browser"
     ],
     "sourceIds": [
-      "d3dfe556-7450-4556-a784-859214e0b0e0"
+      "7d796fbc-95c2-4a46-a69c-4f2371a4a589"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:23:12Z"
+    "lastCheckedAt": "2026-12-02T05:14:31Z"
+  },
+  {
+    "id": "aws_e0c78678c271447a1d2b",
+    "stationId": "awb_0315f2b84300229c68f9",
+    "name": "rede brazil live Doha",
+    "country": "QA",
+    "url": "https://sonicpanel.oficialserver.com:7164/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a653a073-83fe-4f31-94df-c10894240992"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T05:14:31Z"
   },
   {
     "id": "aws_5cd9701e38bc9d240c3b",
@@ -345,7 +379,7 @@
       "edc133eb-0736-4056-a955-2f02fdc8c0e2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:45:35Z"
+    "lastCheckedAt": "2026-12-01T23:48:33Z"
   },
   {
     "id": "aws_5bc14d949b5b2c2f44d5",
@@ -383,6 +417,6 @@
       "244cf1a8-52d8-4e26-bf23-821a21129bbf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:27:32Z"
+    "lastCheckedAt": "2026-12-02T01:28:47Z"
   }
 ]

@@ -1,11 +1,9 @@
 #EXTM3U
 #EXTINF:-1 station-id="awb_358c035cee4ad4488780" stream-id="aws_0a00d4ea8eded0f5232b" codec="mp3" bitrate="0",1 Rock Bulgaria
 http://31.13.223.148:8000/1_rock.mp3
-#EXTINF:-1 station-id="awb_e55e88e8f36481bd824a" stream-id="aws_f94200b2bb09dd6edd89" codec="aac" bitrate="160",ALMA MATER
-http://a1.vizitec.com:8000/almamater
 #EXTINF:-1 station-id="awb_7b4323faef0c92758a57" stream-id="aws_5df5154231853712ea81" codec="mp3" bitrate="320",Antenna Web Sofia
 https://tinyurl.com/Antenna-Web-Sofia
-#EXTINF:-1 station-id="awb_e5e7400b031a536f140c" stream-id="aws_36cac50a29202a2eac52" codec="mp3" bitrate="32",ARHEA ORG
+#EXTINF:-1 station-id="awb_e5e7400b031a536f140c" stream-id="aws_36cac50a29202a2eac52" codec="aac" bitrate="56",ARHEA ORG
 http://stream.zeno.fm/na6nbx6qqwzuv
 #EXTINF:-1 station-id="awb_cc868a1e61227f5dabed" stream-id="aws_529b8ecef33087221bd1" codec="unknown" bitrate="0",Art Berry Music
 https://stream.artberry.eu/public/stream8434/index.m3u8
@@ -49,7 +47,7 @@ https://stream.zeno.fm/f9hky6qs6s8uv
 http://stream.metacast.eu/bgradio128
 #EXTINF:-1 station-id="awb_2db2776867c3a828814e" stream-id="aws_f744dcea9172494e8947" codec="mp3" bitrate="128",BG Radio
 http://stream.radioreklama.bg/bgradio128
-#EXTINF:-1 station-id="awb_28aaa9e00860c163ec49" stream-id="aws_90de9bb65fca4a64326d" codec="aac" bitrate="41",BNR - Hristo Botev
+#EXTINF:-1 station-id="awb_28aaa9e00860c163ec49" stream-id="aws_90de9bb65fca4a64326d" codec="aac" bitrate="140",BNR - Hristo Botev
 https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_77406ad6bac48e01dcc7" stream-id="aws_c7e353618c10df852d8b" codec="aac" bitrate="48",BNR Horizont
 https://play.global.audio/testb.aac?dist=RADIOPLAY
@@ -193,8 +191,6 @@ http://193.108.24.21:8000/fresh
 https://radio.palamarka.com/listen/fusion7/radio.mp3
 #EXTINF:-1 station-id="awb_22aa3ef06c0335bd4711" stream-id="aws_df625f46ab2f13886a78" codec="mp3" bitrate="320",Glarus Retro FM
 https://radio.comnet.bg:12301/radio-glarus-retro.mp3
-#EXTINF:-1 station-id="awb_a6785664241152cf6180" stream-id="aws_735d915429c5c4b95078" codec="mp3" bitrate="192",Gold Radio
-http://78.83.177.106:8020/;
 #EXTINF:-1 station-id="awb_3e4f284e1398cd59f7f6" stream-id="aws_ff04d9e74236e6c240da" codec="mp3" bitrate="192",Hit FM Bulgaria
 https://play.hitfmbg.com/hitfm-high
 #EXTINF:-1 station-id="awb_86330a4e0ee1f9e50eb0" stream-id="aws_d64f2896accc6da1c943" codec="mp3" bitrate="128",Hot Dance
@@ -217,8 +213,6 @@ https://cdn.bweb.bg/radio/jazz-fm.mp3
 https://web.static.btv.bg/radio/jazzfm-radio-proxy/index.php
 #EXTINF:-1 station-id="awb_27ebf081b259f6251d11" stream-id="aws_71ec3e4759d5a7f2f8f8" codec="mp3" bitrate="0",Jazz FM - Sofia
 https://cdn.bweb.bg/radio/jazz-fm.mp3
-#EXTINF:-1 station-id="awb_02394dede929329aac3e" stream-id="aws_cb2ab517846c6ea0205b" codec="mp3" bitrate="192",KATRA FM
-http://www.katrafm.com:8000/live
 #EXTINF:-1 station-id="awb_02394dede929329aac3e" stream-id="aws_41a88e7a76e1eb1384e3" codec="mp3" bitrate="192",KATRA FM
 https://live.katrafm.com/
 #EXTINF:-1 station-id="awb_c5259758813d34e8cbbd" stream-id="aws_587a1f90b5ad20dc4a96" codec="mp3" bitrate="128",KISS LOUNGE RADIO
@@ -371,8 +365,6 @@ https://listen.radioking.com/radio/490082/stream/546899
 http://g5.turbohost.eu:8002/stream128
 #EXTINF:-1 station-id="awb_931f7e45a59c9a4021bc" stream-id="aws_7314d8350f2112a454eb" codec="mp3" bitrate="320",Radio Dance With Me (MP3 320)
 http://g5.turbohost.eu:8002/stream320
-#EXTINF:-1 station-id="awb_74e2ae61612afa207fcc" stream-id="aws_a4934db8144402424d2c" codec="mp3" bitrate="128",Radio Deep Disco
-http://79.98.108.170:8000/autodj
 #EXTINF:-1 station-id="awb_3116f0a86355d2eca195" stream-id="aws_ce317a58da20cd32fb4e" codec="mp3" bitrate="128",Radio Dobrudja
 http://5.104.174.128:8000/radiodobrudja
 #EXTINF:-1 station-id="awb_b2c521d9aff9a9654da9" stream-id="aws_d9767a4100950d64bbb3" codec="mp3" bitrate="128",Radio Dolce Vita
@@ -469,12 +461,16 @@ https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac
 https://25453.live.streamtheworld.com/RADIO_NOVAAAC_L.aac
 #EXTINF:-1 station-id="awb_9fc0f8abb2f5ae0b3ba7" stream-id="aws_db6dc8b6ed3ed6838801" codec="ogg" bitrate="0",Radio Nova Bulgaria
 https://play.global.audio/nova.opus
+#EXTINF:-1 station-id="awb_31392e094b48baafe1cd" stream-id="aws_6dc8239172948f922b8f" codec="aac" bitrate="140",Radio NRG
+https://home.radionrg.com/hls/live/live.m3u8
 #EXTINF:-1 station-id="awb_302f9c23f8dc2fd91e12" stream-id="aws_2c50a4d9758db8fd6398" codec="mp3" bitrate="320",Radio Orgazam Folk
 https://ams-pioneer02.dedicateware.com:1185/stream
 #EXTINF:-1 station-id="awb_942dfd876c8517d39c0f" stream-id="aws_5b81a301eb1f35a805bb" codec="mp3" bitrate="128",Radio ORV
 http://radio.orvmedia.com:8005/stream
 #EXTINF:-1 station-id="awb_dab92988fff697ba55c0" stream-id="aws_a09e7840c5e4f1a1df3e" codec="aac+" bitrate="128",Radio OxFM
 https://mpc.my-control-panel.eu:8002/stream
+#EXTINF:-1 station-id="awb_7e9ddb2864d756eac222" stream-id="aws_74cdb46da53602e6fdd1" codec="aac+" bitrate="128",Radio OxFM
+https://mpc.my-control-panel.eu:8002/stream;
 #EXTINF:-1 station-id="awb_12eb793fd12fb8ed490e" stream-id="aws_e8e1db89d99e92195148" codec="mp3" bitrate="128",Radio Party Mix
 https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3
 #EXTINF:-1 station-id="awb_fd91ccef0daef323dc66" stream-id="aws_394654b0bce52f0a9ae5" codec="aac" bitrate="224",Radio Pianica
@@ -587,8 +583,6 @@ https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8
 https://nova-radio.neterra.tv/voiceofbg
 #EXTINF:-1 station-id="awb_633ca09f7f941278a21c" stream-id="aws_1f45fa2a82110d20f0d3" codec="mp3" bitrate="192",Turbo Lounge
 http://79.98.108.170:8115/autodj
-#EXTINF:-1 station-id="awb_7ca4ad3e1fadc9d0e5bf" stream-id="aws_fa17c863ee9a5e927da2" codec="mp3" bitrate="320",Tvoeto Radio
-https://stream.sweetradio.online:8001/tvr
 #EXTINF:-1 station-id="awb_a6748b129fd7d94f736a" stream-id="aws_a185aef10e4ce059b22d" codec="mp3" bitrate="112",Ultra Blagoevgrad
 http://88.80.96.25:3060/
 #EXTINF:-1 station-id="awb_99594c932a5ae08e07c4" stream-id="aws_875a8e67d234e726f55b" codec="mp3" bitrate="128",Ultra Pernik
@@ -643,17 +637,17 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_L_
 http://stream.radioreklama.bg/bgradio.opus
 #EXTINF:-1 station-id="awb_1422e3413b2c6f27fcc7" stream-id="aws_ad16f6c9211b84452f47" codec="aac" bitrate="41",Бинар - БГ Поп
 https://lb-hls.cdn.bg/2003/fls/BINAR-BgPop.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_f994c15a611277445a1a" stream-id="aws_c0c8cd969e872197968e" codec="aac+" bitrate="36",БНР – Радио Благоевград
+#EXTINF:-1 station-id="awb_f994c15a611277445a1a" stream-id="aws_c0c8cd969e872197968e" codec="aac+" bitrate="128",БНР – Радио Благоевград
 http://stream.bnr.bg:8035/radio-blagoevgrad.aac
-#EXTINF:-1 station-id="awb_0e458b49ef9b8e3cb439" stream-id="aws_315bd8467be331ebea29" codec="aac" bitrate="41",БНР – Радио Благоевград
+#EXTINF:-1 station-id="awb_0e458b49ef9b8e3cb439" stream-id="aws_315bd8467be331ebea29" codec="aac" bitrate="140",БНР – Радио Благоевград
 https://lb-hls.cdn.bg/2032/fls/Blagoevgrad.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_53bc795a3c96e907f185" stream-id="aws_c4978e038c12a7ab7194" codec="aac+" bitrate="36",БНР – Радио Бургас
+#EXTINF:-1 station-id="awb_53bc795a3c96e907f185" stream-id="aws_c4978e038c12a7ab7194" codec="aac+" bitrate="64",БНР – Радио Бургас
 http://stream.bnr.bg:8037/radio-burgas.aac
-#EXTINF:-1 station-id="awb_2257814131e6958c0672" stream-id="aws_867090b91e300acea5ac" codec="aac+" bitrate="36",БНР – Радио Видин
+#EXTINF:-1 station-id="awb_2257814131e6958c0672" stream-id="aws_867090b91e300acea5ac" codec="aac+" bitrate="128",БНР – Радио Видин
 http://stream.bnr.bg:8036/radio-vidin.aac
-#EXTINF:-1 station-id="awb_d6f2b483dedf3b56154b" stream-id="aws_989e492c8b6b5b904b91" codec="aac" bitrate="41",БНР – Радио Видин
+#EXTINF:-1 station-id="awb_d6f2b483dedf3b56154b" stream-id="aws_989e492c8b6b5b904b91" codec="aac" bitrate="140",БНР – Радио Видин
 https://lb-hls.cdn.bg/2032/fls/Vidin.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_3a189057bc06b6111317" stream-id="aws_06cfecb3300a008cce18" codec="aac+" bitrate="36",БНР – Радио Кърджали
+#EXTINF:-1 station-id="awb_3a189057bc06b6111317" stream-id="aws_06cfecb3300a008cce18" codec="aac+" bitrate="64",БНР – Радио Кърджали
 http://stream.bnr.bg:8038/radio-kardzhali.aac
 #EXTINF:-1 station-id="awb_cb169c20cefb2de8feb2" stream-id="aws_10b8070f4a2f794d1f78" codec="unknown" bitrate="0",БНР Радио Русе 98.6 FM
 https://e106-ts.cdn.bg/regstations/fls/Shumen.stream/chunklist.m3u8
@@ -731,15 +725,15 @@ https://focusradio.dataserv.cc/1
 https://radio.comnet.bg:12301/radio-folk.mp3
 #EXTINF:-1 station-id="awb_db99921f4bdebc6ff5ea" stream-id="aws_3553dca55ec6151130bc" codec="mp3" bitrate="128",Радио Хоро
 http://g5.turbohost.eu:8020/stream256
-#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_21294edd7d8fc640b672" codec="aac" bitrate="41",��� � ����� �����
+#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_21294edd7d8fc640b672" codec="aac" bitrate="70",��� � ����� �����
 https://lb-hls.cdn.bg/2032/fls/Shumen.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_1c477b34fa1e5979f2de" codec="aac" bitrate="41",��� � ����� �����
+#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_1c477b34fa1e5979f2de" codec="aac" bitrate="140",��� � ����� �����
 https://lb-hls.cdn.bg/2032/fls/Sofia.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_d265f68ada343550bcee" codec="aac" bitrate="41",��� � ����� ������
+#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_d265f68ada343550bcee" codec="aac" bitrate="70",��� � ����� ������
 https://lb-hls.cdn.bg/2032/fls/Burgas.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_3a1b81ffee843b5ea0a1" codec="aac" bitrate="41",��� � ����� �������
+#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_3a1b81ffee843b5ea0a1" codec="aac" bitrate="140",��� � ����� �������
 https://lb-hls.cdn.bg/2032/fls/Plovdiv.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_55b43d00f155cf46f26f" codec="aac" bitrate="41",��� � ����� ��������
+#EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_55b43d00f155cf46f26f" codec="aac" bitrate="70",��� � ����� ��������
 https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_a3b683dc333cc541f4ee" codec="aac" bitrate="96",��� ��������
 https://play.global.audio/testbhi.aac

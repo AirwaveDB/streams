@@ -19,6 +19,25 @@
     "lastCheckedAt": "2026-08-23"
   },
   {
+    "id": "aws_9d23bae7d99c8036ff07",
+    "stationId": "awb_fc1b7f1f5395ef6fb3e0",
+    "name": "Hits FM",
+    "country": "MU",
+    "url": "https://stream.zenolive.com/8e5h28q71bwtv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8e93ea85-4b87-4210-9616-d3dc508693a5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T08:38:07Z"
+  },
+  {
     "id": "aws_4107b471b46ea0c56a21",
     "stationId": "awb_ef75d7d963bf23a82ed4",
     "name": "MBC Kool FM",
@@ -35,7 +54,7 @@
       "adb22f44-ff89-43ae-8406-6632c85298d0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:42:58Z"
+    "lastCheckedAt": "2026-12-02T04:34:10Z"
   },
   {
     "id": "aws_141c19057d1807d2cadc",
@@ -54,7 +73,7 @@
       "e3cea313-4aa9-4ac5-a053-50d7e82326f4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:07:50Z"
+    "lastCheckedAt": "2026-12-02T04:36:37Z"
   },
   {
     "id": "aws_1375eee713938c1514f9",
@@ -73,7 +92,64 @@
       "cfe17287-cabe-4484-b05a-a935e4444d1c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:22:00Z"
+    "lastCheckedAt": "2026-12-02T01:49:55Z"
+  },
+  {
+    "id": "aws_10c6d1ff6e5ac87350d1",
+    "stationId": "awb_ed84b155f5b8d135071a",
+    "name": "MBC RM1",
+    "country": "MU",
+    "url": "https://radio.mbcplay.tv/koolfm.m3u8",
+    "codec": "unknown",
+    "bitrate": 1280,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "02a3f84d-aefc-4c75-aff2-29d901f78135"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T08:37:59Z"
+  },
+  {
+    "id": "aws_4f0f14f5f41d38545c37",
+    "stationId": "awb_cbc8afc16e5c6269c78d",
+    "name": "MBC RM2",
+    "country": "MU",
+    "url": "https://radio.mbcplay.tv/bestfm.m3u8",
+    "codec": "unknown",
+    "bitrate": 1280,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1eaa7758-b1d7-4cbd-81d1-9348974a41cc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T08:38:06Z"
+  },
+  {
+    "id": "aws_dcd1e9550160f86ee1fe",
+    "stationId": "awb_a2ae0f9acc9e399514f9",
+    "name": "NRJ Maurice",
+    "country": "MU",
+    "url": "https://streaming.nrjaudio.fm/oudbea2h9r57",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4d4f141e-250c-4d7a-8f21-c2c6352fc7a5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T08:40:54Z"
   },
   {
     "id": "aws_9055e68d06595b6b1381",
@@ -92,26 +168,7 @@
       "d7c6d471-0e42-4f73-8c2b-4c4203227d0e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:51:19Z"
-  },
-  {
-    "id": "aws_40ff316ba34beddcd648",
-    "stationId": "awb_407947f52dc5d33445fb",
-    "name": "OUi Radio Rodrigues",
-    "country": "MU",
-    "url": "https://mu1stream.mushost.com:8554/",
-    "codec": "mp3",
-    "bitrate": 128,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "385b3d31-8952-464f-a1f1-a86b68d3c35e"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:48:21Z"
+    "lastCheckedAt": "2026-12-02T02:09:06Z"
   },
   {
     "id": "aws_504738726c2fb38524e4",
@@ -132,7 +189,26 @@
       "MU:radio-7-mauritius"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:42:14Z"
+    "lastCheckedAt": "2026-12-02T10:10:53Z"
+  },
+  {
+    "id": "aws_6e970e972d5cefa34ecc",
+    "stationId": "awb_3c258686cddbb8294432",
+    "name": "Radio Moris",
+    "country": "MU",
+    "url": "https://azc.radiomoris.com:8010/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "043d2ca5-a883-45bb-93ef-4cdc21e7ea89"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T08:46:57Z"
   },
   {
     "id": "aws_8d358b69c5f2fd0b9405",
@@ -153,7 +229,7 @@
       "MU:radio-one"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:35:08Z"
+    "lastCheckedAt": "2026-12-02T01:37:51Z"
   },
   {
     "id": "aws_ca6980dae1106de42394",
@@ -174,7 +250,7 @@
       "MU:radio-plus-indiz"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:48:58Z"
+    "lastCheckedAt": "2026-12-02T10:24:06Z"
   },
   {
     "id": "aws_0ad47e8a02c7b7b67cbb",
@@ -195,7 +271,7 @@
       "MU:radio-plus-mauritius"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:19:46Z"
+    "lastCheckedAt": "2026-12-02T05:32:58Z"
   },
   {
     "id": "aws_198656c07794518c6bf6",
@@ -216,7 +292,7 @@
       "beb06313-7d5c-4627-8360-f14b68e0e83d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:18:14Z"
+    "lastCheckedAt": "2026-12-01T22:34:58Z"
   },
   {
     "id": "aws_377e7a03ff6eac434c22",
@@ -256,6 +332,25 @@
       "MU:tamizen"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:23:01Z"
+    "lastCheckedAt": "2026-12-02T03:36:07Z"
+  },
+  {
+    "id": "aws_dac3631a2dc79501ad6f",
+    "stationId": "awb_ae8b456df44fd2734f06",
+    "name": "Zero Alpha Radio",
+    "country": "MU",
+    "url": "https://26343.live.streamtheworld.com/SAM10AAC079_SC",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "88db9fd5-6f86-4811-86cc-00dd1be1dd62"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T08:56:58Z"
   }
 ]

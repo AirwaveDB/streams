@@ -43,6 +43,12 @@ https://rozhlas.stream/jazz_high.aac
 http://amp.cesnet.cz:8000/cro-jazz.flac
 #EXTINF:-1 station-id="awb_eb26851b16c977a3fad8" stream-id="aws_e1405263e6537d1f7891" codec="mp3" bitrate="128",Český rozhlas Karlovy Vary
 https://rozhlas.stream/karlovy_vary.mp3
+#EXTINF:-1 station-id="awb_e45fc55d4d41ca9d030a" stream-id="aws_4d88fa11d81ba4532cde" codec="mp3" bitrate="128",Český rozhlas Liberec
+https://rozhlas.stream/liberec.mp3
+#EXTINF:-1 station-id="awb_1d930c790c7688bb8439" stream-id="aws_71a36271b137a3a62307" codec="mp3" bitrate="128",Český rozhlas Plzeň
+https://rozhlas.stream/plzen.mp3
+#EXTINF:-1 station-id="awb_e570d240e2c253b7c8b6" stream-id="aws_45dd01a95fe2b85b8e44" codec="mp3" bitrate="128",Český rozhlas Pohoda
+https://rozhlas.stream/pohoda.mp3
 #EXTINF:-1 station-id="awb_5839ba9ba8067fd24405" stream-id="aws_d3a4d146c7e1163ca3b3" codec="mp3" bitrate="128",Český rozhlas Střední Čechy
 https://rozhlas.stream/region.mp3
 #EXTINF:-1 station-id="awb_896bd2f36d8906fe49e6" stream-id="aws_6fc34021e6ac63007444" codec="mp3" bitrate="128",Chat Rádio
@@ -173,6 +179,8 @@ https://ice.abradio.cz/fajnfresh128.mp3
 https://ice.abradio.cz/fajn128.mp3
 #EXTINF:-1 station-id="awb_0f3767804a0136e15090" stream-id="aws_15175c0c26933d1fb0b9" codec="mp3" bitrate="0",Fajn rock music
 http://icecast2.play.cz/fajnrock192.mp3
+#EXTINF:-1 station-id="awb_ca07fd82105a87c2e27f" stream-id="aws_b9c550ba2fe953e3f359" codec="mp3" bitrate="128",Fajn Vibe
+https://ice3.radia.cz/fajn_vibe_128.mp3
 #EXTINF:-1 station-id="awb_3a758cb96b106df9c2bc" stream-id="aws_d96c96da8bc44da6bc7e" codec="mp3" bitrate="192",Fed's Trap Radio
 https://backend.fedstrapradio.com:8000/radio.mp3
 #EXTINF:-1 station-id="awb_02a7ca1b7e2a8269384b" stream-id="aws_b8af17e41acb5e165142" codec="mp3" bitrate="256",Flash radio
@@ -228,7 +236,7 @@ https://ice.abradio.cz/cernahora64.mp3
 #EXTINF:-1 station-id="awb_6ce582784bce5f05912d" stream-id="aws_68399b1c00935f3447dc" codec="mp3" bitrate="128",Hitrádio Černá Hora 128
 https://ice.abradio.cz/cernahora128.mp3
 #EXTINF:-1 station-id="awb_c97c110f711a74b34ae6" stream-id="aws_8b569f99a13c26b7c113" codec="aac+" bitrate="128",Hitrádio City 93.7 FM
-http://25443.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
+http://25503.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
 #EXTINF:-1 station-id="awb_9c649a8726ba4c18bd6e" stream-id="aws_f04d5be201481cdf8dbc" codec="mp3" bitrate="128",Hitrádio City Brno
 http://ice.abradio.cz/magicbrno128.mp3
 #EXTINF:-1 station-id="awb_1691b64504cd1754c4fa" stream-id="aws_71e209579d23dc0c0346" codec="mp3" bitrate="128",hitradio City zona Lasky
@@ -261,12 +269,18 @@ https://ice.abradio.cz/hitpoprock128.mp3
 http://ice5.abradio.cz/hitvysocina128.mp3
 #EXTINF:-1 station-id="awb_78cf977cdc08c7fd74a9" stream-id="aws_e409e57c0c8d116638ea" codec="mp3" bitrate="128",Hitradio Zlín
 https://ice.radia.cz/radiozlin128.mp3
+#EXTINF:-1 station-id="awb_536a358e157338bf584f" stream-id="aws_df3c919378ab14c7a378" codec="mp3" bitrate="128",HOT Impuls
+https://stream.sepia.sk:8000/hot128.mp3
+#EXTINF:-1 station-id="awb_1b9b1fc18f057170f887" stream-id="aws_80a9eb3621947f6735bc" codec="mp3" bitrate="128",iFolklor rádio
+https://radio.ifolklor.cz/listen/ifolklor_radio/radio.mp3
 #EXTINF:-1 station-id="awb_667c9f9cca68402a45ff" stream-id="aws_d7f3ffa4f15462948615" codec="mp3" bitrate="128",Impuls Ráááádio
 https://stream.sepia.sk:8000/impuls128.mp3
 #EXTINF:-1 station-id="awb_3e5771117e17950e1b44" stream-id="aws_45b792c02380f0839e1e" codec="unknown" bitrate="0",JČ1 - Televize jižní Čechy
 https://stream.jc1.cz/hls/jc1.m3u8
 #EXTINF:-1 station-id="awb_e8930728c274af9ffaf4" stream-id="aws_cf4023d224bac2a0cefb" codec="mp3" bitrate="0",Josef Bochníček
 https://www.aspiraradio.cz/radio/8000/radio.mp3
+#EXTINF:-1 station-id="awb_fd1018650166d69f001e" stream-id="aws_f3ae249b9a7519d93c98" codec="mp3" bitrate="128",KEMP Impuls
+https://stream.sepia.sk:8000/kemp128.mp3
 #EXTINF:-1 station-id="awb_2c565b3b944f31bad18a" stream-id="aws_5ca90819ccbcb0742bc2" codec="aac" bitrate="0",Kiss 98 FM
 http://icecast2.play.cz:8000/kiss128aac
 #EXTINF:-1 station-id="awb_59f4992a12e7c39673bc" stream-id="aws_eed3a8e08e149828c100" codec="mp3" bitrate="0",Kiss Delta
@@ -279,20 +293,26 @@ http://icecast1.play.cz:8000/kisspublikum128aac
 https://icecast1.play.cz/kissdelta128.mp3
 #EXTINF:-1 station-id="awb_1e22ea8d3f099bc78152" stream-id="aws_75d9cf47171edbcb6d1e" codec="aac+" bitrate="64",LA RADIO PLUS ANNECY
 https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac?i=96970
+#EXTINF:-1 station-id="awb_8cfd0c90c1e05dee699a" stream-id="aws_390dc9fbe0c41938f308" codec="mp3" bitrate="128",LOVE Impuls
+https://stream.sepia.sk:8000/love128.mp3
 #EXTINF:-1 station-id="awb_89b0c4e5cf88cc0d90a0" stream-id="aws_bb60d593248278d929d9" codec="mp3" bitrate="192",Luc Radio
 https://cast1.torontocast.com:3800/stream
+#EXTINF:-1 station-id="awb_d22186417cc2a10f0d89" stream-id="aws_6eb71db6b1751b5294e6" codec="mp3" bitrate="192",MAX Rádio
+https://live.topradio.cz:8443/max128
 #EXTINF:-1 station-id="awb_64ab3d31b5a2fbd2a795" stream-id="aws_291a28505e172c409937" codec="aac" bitrate="64",Metal Heart
 http://fr.radio-streamhosting.com:8000/metalheartradio64aac
 #EXTINF:-1 station-id="awb_59e0bd1f51cb0799ad3a" stream-id="aws_5da0b5b1406649fb395b" codec="mp3" bitrate="128",Metal Heart Radio
 https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 #EXTINF:-1 station-id="awb_a312d76fdf63d0156326" stream-id="aws_88b4b4ff4d57fc2be0ea" codec="mp3" bitrate="128",Metalománie
 http://ice.abradio.cz/metalomanie128.mp3
-#EXTINF:-1 station-id="awb_54b3cd8691c0d6de1cec" stream-id="aws_21d890fd7944581e5888" codec="aac,h.264" bitrate="3311",Mňau TV
+#EXTINF:-1 station-id="awb_54b3cd8691c0d6de1cec" stream-id="aws_21d890fd7944581e5888" codec="aac,h.264" bitrate="3444",Mňau TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
 #EXTINF:-1 station-id="awb_b1654c4d37966c6080ee" stream-id="aws_48615e03651cf5c19089" codec="unknown" bitrate="0",MOBILE ONE
 https://mobile-one-audio-staging.up.railway.app/live/mobile-one/index.m3u8
 #EXTINF:-1 station-id="awb_b015a03e07989e7b0e19" stream-id="aws_c1f19d9884af533e3702" codec="unknown" bitrate="0",MUSIC BOX CLASSIC
 https://dash2.antik.sk/live/mb_classic/index.m3u8
+#EXTINF:-1 station-id="awb_6f41f2f123c4b556da7f" stream-id="aws_b245a2562cc149f4c536" codec="mp3" bitrate="160",Music Dreamer
+https://icecast9.play.cz/music-dreamer.mp3
 #EXTINF:-1 station-id="awb_bf8b9843d7e50b90f876" stream-id="aws_25d9acf728761d02aa7c" codec="mp3" bitrate="192",Netro Life Radio 100,8 FM
 https://icecast9.play.cz/netro-life-radio.mp3
 #EXTINF:-1 station-id="awb_8847ec2b9f4cba513f45" stream-id="aws_ecfed57243d54214a737" codec="mp3" bitrate="128",no name
@@ -421,6 +441,8 @@ http://ice.abradio.cz:8000/helax128.mp3?type=.mp3/;stream.mp3
 http://mp3stream4.abradio.cz:8000/humor128.mp3
 #EXTINF:-1 station-id="awb_ba44bb65af787cc4c23c" stream-id="aws_135baeaab2f5ba14a04c" codec="aac+" bitrate="128",Rádio humor 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR.aac
+#EXTINF:-1 station-id="awb_0195cf4703036c7faeac" stream-id="aws_23cd10f5d6856bb479d6" codec="mp3" bitrate="0",Rádio IN
+https://ice5.abradio.cz/inradio128.mp3
 #EXTINF:-1 station-id="awb_69385b74c8046afa48d4" stream-id="aws_93b052be692e1aa53adf" codec="mp3" bitrate="128",Rádio Jih
 http://icecast6.play.cz/jih128.mp3
 #EXTINF:-1 station-id="awb_a27949a2818432b58ee8" stream-id="aws_c79afdb95ceffb56b251" codec="mp3" bitrate="32",Rádio Jih
@@ -453,6 +475,10 @@ https://radio.ihypnosis.org.uk/stream
 http://icecast3.play.cz/radiomb.mp3
 #EXTINF:-1 station-id="awb_ee136f843b16d1941d1d" stream-id="aws_1961d3dfc23758085373" codec="mp3" bitrate="128",Radio MB
 https://ice3.abradio.cz/radiomb128.mp3
+#EXTINF:-1 station-id="awb_15538b989829e8d0e535" stream-id="aws_e0d8120aa87586c3d907" codec="mp3" bitrate="128",Radio Metropole
+https://icecast9.play.cz/metropole128.mp3
+#EXTINF:-1 station-id="awb_d6f74605f0ac07e7a031" stream-id="aws_c59103b80946eed9fb00" codec="mp3" bitrate="192",Rádio Most
+https://live.topradio.cz:8443/radiomost128
 #EXTINF:-1 station-id="awb_e58d2c7c8f1adbcd28e8" stream-id="aws_8cb72955f2d054ebea76" codec="mp3" bitrate="192",Rádio Nekonečný Šum
 https://evcast.mediacp.eu:1925/stream
 #EXTINF:-1 station-id="awb_f9bf164dabfa6898549e" stream-id="aws_2456376a265a423debfb" codec="mp3" bitrate="0",Rádio Nostalgie
@@ -501,6 +527,8 @@ http://icecast3.play.cz/relax64.mp3
 https://icecast7.play.cz/relax128.mp3
 #EXTINF:-1 station-id="awb_f853c94d9ba8bc448474" stream-id="aws_f1916f821ee5684970c0" codec="mp3" bitrate="128",Radio ROCK
 http://ice.abradio.cz/rockradio128.mp3
+#EXTINF:-1 station-id="awb_8fc4e5d5c1276f58ef10" stream-id="aws_9ae4cbf61da0de29653f" codec="mp3" bitrate="128",Rádio Rokec
+https://live.topradio.cz:8443/rokec128
 #EXTINF:-1 station-id="awb_d26b297336831500e81c" stream-id="aws_0328b5d41e8255f8261d" codec="aac" bitrate="128",Rádio Samson
 http://icecast2.play.cz/samsonfm128aac
 #EXTINF:-1 station-id="awb_d26b297336831500e81c" stream-id="aws_228cf1bc9f5642723bc6" codec="mp3" bitrate="192",Rádio Samson
@@ -521,6 +549,8 @@ https://stream.radiojar.com/hcrb063nn3quv
 http://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04
 #EXTINF:-1 station-id="awb_01f034542e71bd30a648" stream-id="aws_4ddd101d3ec0fba6214f" codec="mp3" bitrate="128",Rádio Tloskov
 https://ice3.abradio.cz/tloskov128.mp3
+#EXTINF:-1 station-id="awb_7a5f13dbed2300651df0" stream-id="aws_46b0a94c03cb6be9132c" codec="mp3" bitrate="128",Rádio Vratislavice
+https://ice4.abradio.cz/vratislavice128.mp3
 #EXTINF:-1 station-id="awb_49d7a8f3fa80bf719691" stream-id="aws_fc4f33f32f7b29037572" codec="mp3" bitrate="128",Radio Wave
 http://rozhlas.stream/wave_mp3_256.mp3
 #EXTINF:-1 station-id="awb_c2a157cfe4a18782c29a" stream-id="aws_5811244a3a367fdeb5b3" codec="aac" bitrate="0",Rádio Xaver
@@ -530,7 +560,7 @@ https://stream.radiojar.com/2h1bhm7zhxquv
 #EXTINF:-1 station-id="awb_43ece0fddd4c6290d82e" stream-id="aws_3c358c56079dcedb9a12" codec="mp3" bitrate="256",RADIO.IPIP.CZ: Cherry80
 https://icecast.beatzone.cz/radio/8630/cherry.mp3
 #EXTINF:-1 station-id="awb_b8dd2a78ae17cf1b79b7" stream-id="aws_6d757ebe652b083b5de3" codec="mp3" bitrate="0",RADIO1
-http://icecast2.play.cz/radio1-192.mp3
+http://icecast2.play.cz/radio1-64.mp3
 #EXTINF:-1 station-id="awb_c9c72ef9d381ba2663e4" stream-id="aws_0a0d4f191736f05c4ad9" codec="aac+" bitrate="32",Radio7
 http://icecast8.play.cz/radio7-32aac
 #EXTINF:-1 station-id="awb_fc479e56f40d8792f885" stream-id="aws_1d124e8b37de6cc4eda1" codec="mp3" bitrate="0",RadioB
@@ -543,7 +573,7 @@ http://icecast1.play.cz/proglas32aac
 http://icecast7.play.cz/relax128.mp3
 #EXTINF:-1 station-id="awb_87e491cf23334cdf22b6" stream-id="aws_dd460546e120d54deae9" codec="mp3" bitrate="0",Relaxace - Jedoucí Vlak
 https://ice6.abradio.cz/relax-train128.mp3
-#EXTINF:-1 station-id="awb_95f046b4fe21baac121d" stream-id="aws_1282e03a85725ed73fae" codec="aac" bitrate="3196",Retro Music Television
+#EXTINF:-1 station-id="awb_95f046b4fe21baac121d" stream-id="aws_1282e03a85725ed73fae" codec="aac" bitrate="3192",Retro Music Television
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 station-id="awb_5392fb75ab4e12c82757" stream-id="aws_2424fd0d64939f518c51" codec="unknown" bitrate="0",Retro Music TV
 http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8
@@ -571,6 +601,8 @@ http://ice.abradio.cz/sumava128.mp3
 http://ice.abradio.cz/rockzabava128.mp3
 #EXTINF:-1 station-id="awb_205bbafe847b008d72a2" stream-id="aws_dfade68269a5726bb291" codec="mp3" bitrate="128",RockZone
 https://icecast5.play.cz/rockzone.mp3
+#EXTINF:-1 station-id="awb_ed4549099b9554288c08" stream-id="aws_aede2955c68368789535" codec="mp3" bitrate="0",Roma Rádio
+https://ice5.radia.cz/romaradio128.mp3
 #EXTINF:-1 station-id="awb_9aef755806b7a409770d" stream-id="aws_a3545b5e3448172c6080" codec="aac" bitrate="128",Samson
 http://icecast2.play.cz:8000/samsonfm128aac
 #EXTINF:-1 station-id="awb_71346e5d9710eb7997e6" stream-id="aws_2b0239f26731b4a9ce62" codec="mp3" bitrate="128",SeeJay Radio
@@ -591,6 +623,8 @@ http://icecast9.play.cz/slowdown.mp3
 https://stream.slymacks.com/
 #EXTINF:-1 station-id="awb_4ff82d614170d2fa32ae" stream-id="aws_da155f874f827e513eaf" codec="mp3" bitrate="0",Spin
 https://icecast4.play.cz/spin128.mp3
+#EXTINF:-1 station-id="awb_195724afdb3b728665a5" stream-id="aws_80c47791d799a9d6c94c" codec="mp3" bitrate="128",Stanice Hvězda
+https://live.hvezda.info/
 #EXTINF:-1 station-id="awb_b1d22cf6b9521102c273" stream-id="aws_385886867e15339faeb8" codec="mp3" bitrate="0",StreamCP Demo FM
 https://streamcp.eu/assets/demo.mp3
 #EXTINF:-1 station-id="awb_a0279bf705b95bd1552c" stream-id="aws_1bcb0f1c4980e5386b0b" codec="mp3" bitrate="128",Sunrise Radio (Czechia)

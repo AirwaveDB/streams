@@ -73,7 +73,7 @@
       "9ce72bf9-ceb0-4196-8ba9-9d1ec42154fc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:12:54Z"
+    "lastCheckedAt": "2026-12-01T23:26:54Z"
   },
   {
     "id": "aws_90b6b36ea0e09ba71dfc",
@@ -111,7 +111,7 @@
       "9f6cac8e-b612-426e-85ec-378d9a2ed322"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T00:38:59Z"
+    "lastCheckedAt": "2026-12-03T00:39:30Z"
   },
   {
     "id": "aws_28a6586ad68c92baa024",
@@ -132,7 +132,7 @@
       "d66c7784-4846-4bb6-a4d7-5de9304f4ca9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:59:48Z"
+    "lastCheckedAt": "2026-12-02T08:59:01Z"
   },
   {
     "id": "aws_643195eaa5700e315d73",
@@ -172,7 +172,7 @@
       "b744d69a-928e-4c04-a630-1076a2e586af"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T21:37:35Z"
+    "lastCheckedAt": "2026-12-01T21:38:14Z"
   },
   {
     "id": "aws_cc593b800544d13c86c5",
@@ -191,7 +191,7 @@
       "742cecbd-db1f-4515-9f28-0ee41b09a77b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:26:57Z"
+    "lastCheckedAt": "2026-12-02T04:41:56Z"
   },
   {
     "id": "aws_ad806d1397c8211e787b",
@@ -212,7 +212,7 @@
       "a7febd85-ca0f-400d-b209-bba3d59a67eb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:53:29Z"
+    "lastCheckedAt": "2026-12-01T23:22:34Z"
   },
   {
     "id": "aws_699354d4a96d1c41b9c7",
@@ -231,7 +231,7 @@
       "b13ea46f-9a4e-4a42-a16f-0c5e3da82657"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:03:51Z"
+    "lastCheckedAt": "2026-12-02T02:05:50Z"
   },
   {
     "id": "aws_2fb2c79cc5588918a2dd",
@@ -252,7 +252,7 @@
       "bf1e3292-ec5e-499d-9d75-d00269f003d6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:01:35Z"
+    "lastCheckedAt": "2026-12-02T05:17:21Z"
   },
   {
     "id": "aws_40c4a1dffe1947ac2a9c",
@@ -290,7 +290,7 @@
       "145b97b6-8ff6-4af0-9278-09e6e5314db4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:32:43Z"
+    "lastCheckedAt": "2026-12-02T12:21:23Z"
   },
   {
     "id": "aws_fe7d5ebdd6ccf764af34",
@@ -311,7 +311,7 @@
       "CZ:cesky-rozhlas-brno"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:11:20Z"
+    "lastCheckedAt": "2026-12-02T07:47:44Z"
   },
   {
     "id": "aws_68f814f2c3bbc76e31cc",
@@ -349,7 +349,7 @@
       "f30802ce-2b2c-4a5c-8f18-7537b2234617"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:51:32Z"
+    "lastCheckedAt": "2026-12-02T02:09:06Z"
   },
   {
     "id": "aws_f2ebaacc9a3d11d87925",
@@ -370,7 +370,7 @@
       "CZ:cesky-rozhlas-hradec-kralove"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:39:40Z"
+    "lastCheckedAt": "2026-12-02T14:17:38Z"
   },
   {
     "id": "aws_38621a26476d554a64e7",
@@ -391,7 +391,7 @@
       "CZ:cesky-rozhlas-jazz"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:14:59Z"
+    "lastCheckedAt": "2026-12-01T22:32:48Z"
   },
   {
     "id": "aws_5d73b5ffaad4d0dc26f7",
@@ -410,7 +410,7 @@
       "9a25d1e8-04bf-4987-bffc-d455447af673"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:43:26Z"
+    "lastCheckedAt": "2026-12-02T03:49:15Z"
   },
   {
     "id": "aws_e1405263e6537d1f7891",
@@ -430,6 +430,63 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-28T17:11:01Z"
+  },
+  {
+    "id": "aws_4d88fa11d81ba4532cde",
+    "stationId": "awb_e45fc55d4d41ca9d030a",
+    "name": "Český rozhlas Liberec",
+    "country": "CZ",
+    "url": "https://rozhlas.stream/liberec.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "55195bcd-41cf-47ff-b2a1-4eef2515bb46"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:41Z"
+  },
+  {
+    "id": "aws_71a36271b137a3a62307",
+    "stationId": "awb_1d930c790c7688bb8439",
+    "name": "Český rozhlas Plzeň",
+    "country": "CZ",
+    "url": "https://rozhlas.stream/plzen.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b75923ef-291e-4c1c-aaf9-aa652a1ff7ff"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:43Z"
+  },
+  {
+    "id": "aws_45dd01a95fe2b85b8e44",
+    "stationId": "awb_e570d240e2c253b7c8b6",
+    "name": "Český rozhlas Pohoda",
+    "country": "CZ",
+    "url": "https://rozhlas.stream/pohoda.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d84dda70-f54b-4ba8-b31f-96077e02a355"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:38Z"
   },
   {
     "id": "aws_d3a4d146c7e1163ca3b3",
@@ -469,7 +526,7 @@
       "CZ:chat-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T16:15:45Z"
+    "lastCheckedAt": "2026-12-02T16:19:22Z"
   },
   {
     "id": "aws_949c4a0d24fdb9296f6c",
@@ -488,7 +545,7 @@
       "684c64d4-9c62-40cf-b330-5637be5f838f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:10:00Z"
+    "lastCheckedAt": "2026-12-02T07:01:37Z"
   },
   {
     "id": "aws_da9d07e11629eb52896f",
@@ -507,7 +564,7 @@
       "e34d0358-26f3-11e8-91bf-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:51:37Z"
+    "lastCheckedAt": "2026-12-02T02:16:50Z"
   },
   {
     "id": "aws_28e013fbdcaef5e7da79",
@@ -528,7 +585,7 @@
       "CZ:classic-prague"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:44:36Z"
+    "lastCheckedAt": "2026-12-02T02:19:56Z"
   },
   {
     "id": "aws_1137337ef9c54dfd1682",
@@ -547,7 +604,7 @@
       "9647ec96-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:14:35Z"
+    "lastCheckedAt": "2026-12-02T05:27:36Z"
   },
   {
     "id": "aws_9330056b2d4f7941dffb",
@@ -585,7 +642,7 @@
       "17e20c76-e993-45fb-88f4-6efdef17cc28"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:21:50Z"
+    "lastCheckedAt": "2026-12-02T06:02:24Z"
   },
   {
     "id": "aws_2ad8ecb50bdb907c608d",
@@ -606,7 +663,7 @@
       "c34f97eb-de1b-4164-9344-b9f0a4f9ac91"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:17:45Z"
+    "lastCheckedAt": "2026-12-02T03:48:28Z"
   },
   {
     "id": "aws_7e25112d1f7b6b9c0872",
@@ -627,7 +684,7 @@
       "b2e362d0-b8e0-11e9-acb2-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:11:17Z"
+    "lastCheckedAt": "2026-12-02T08:42:31Z"
   },
   {
     "id": "aws_02aa2f30de1d6cec6093",
@@ -646,7 +703,7 @@
       "720e5547-8a01-4f5c-a404-e53dcc8a9c3c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:53:35Z"
+    "lastCheckedAt": "2026-12-01T22:58:56Z"
   },
   {
     "id": "aws_7e2d23798dce9c845b55",
@@ -665,7 +722,7 @@
       "a3566686-dace-4de3-9e62-67f1e56ec886"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:22:01Z"
+    "lastCheckedAt": "2026-12-02T00:57:30Z"
   },
   {
     "id": "aws_057c9b0e5c21fb9049c3",
@@ -684,7 +741,7 @@
       "960ece9a-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:22:26Z"
+    "lastCheckedAt": "2026-12-02T02:52:24Z"
   },
   {
     "id": "aws_f77179908259516dc12a",
@@ -703,7 +760,7 @@
       "626c8105-6388-4a20-aaa6-c6fe02c44a32"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:43:45Z"
+    "lastCheckedAt": "2026-12-01T23:47:29Z"
   },
   {
     "id": "aws_f4f43577c8091adacdc9",
@@ -722,7 +779,7 @@
       "ab08ad62-1c48-41f9-ab09-3a87edb1486f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:13:14Z"
+    "lastCheckedAt": "2026-12-02T05:20:34Z"
   },
   {
     "id": "aws_aff1a1da9f135138f057",
@@ -743,7 +800,7 @@
       "CZ:crazyradio-cz"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:58:57Z"
+    "lastCheckedAt": "2026-12-02T06:14:24Z"
   },
   {
     "id": "aws_859b53b76e984578f672",
@@ -764,7 +821,7 @@
       "CZ:cro-d-dur"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:36:20Z"
+    "lastCheckedAt": "2026-12-02T06:01:29Z"
   },
   {
     "id": "aws_d45754f57f6c485b3940",
@@ -783,7 +840,7 @@
       "309a02c6-8c06-474d-94db-8b2845f7c909"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:33:22Z"
+    "lastCheckedAt": "2026-12-02T08:56:32Z"
   },
   {
     "id": "aws_85271b7845e72357c301",
@@ -802,7 +859,7 @@
       "960c2ef6-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:57:14Z"
+    "lastCheckedAt": "2026-12-02T01:07:34Z"
   },
   {
     "id": "aws_e919d99bd545bdbecbff",
@@ -821,7 +878,7 @@
       "8fc59db6-d356-429a-98a0-4e284fa8d50e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:37:48Z"
+    "lastCheckedAt": "2026-12-02T05:10:52Z"
   },
   {
     "id": "aws_de56ed444aabb8c36159",
@@ -840,7 +897,7 @@
       "226a2b5b-2145-4291-814e-9b4854ec1a9b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:37:37Z"
+    "lastCheckedAt": "2026-12-02T12:03:44Z"
   },
   {
     "id": "aws_8898bc0221beed369935",
@@ -861,7 +918,7 @@
       "d062112c-fffb-4eea-95d6-0f02ea8673af"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:19:29Z"
+    "lastCheckedAt": "2026-12-02T13:07:25Z"
   },
   {
     "id": "aws_bb8270dd4978e41cff79",
@@ -882,7 +939,7 @@
       "de4f53b1-3a55-447d-b3e8-29b9f09833a4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:24:16Z"
+    "lastCheckedAt": "2026-12-02T03:32:39Z"
   },
   {
     "id": "aws_e552b853d0d1a7b84b8d",
@@ -901,7 +958,7 @@
       "db636ad1-2070-4079-b5cd-938bad5f6e4a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:31:28Z"
+    "lastCheckedAt": "2026-12-02T01:22:45Z"
   },
   {
     "id": "aws_0f692a179a278d552813",
@@ -922,7 +979,7 @@
       "CZ:cro-ostrava"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:36:23Z"
+    "lastCheckedAt": "2026-12-02T04:12:16Z"
   },
   {
     "id": "aws_e5614b8d0810531e745f",
@@ -941,7 +998,7 @@
       "961f6420-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:20:12Z"
+    "lastCheckedAt": "2026-12-02T04:55:49Z"
   },
   {
     "id": "aws_3fd7e48d573130c70bef",
@@ -960,7 +1017,7 @@
       "917790a4-3209-4d61-84b7-b2356ae78b61"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:06:55Z"
+    "lastCheckedAt": "2026-12-02T10:20:55Z"
   },
   {
     "id": "aws_9524584752c7793364f0",
@@ -981,7 +1038,7 @@
       "CZ:cro-plus"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:03:40Z"
+    "lastCheckedAt": "2026-12-02T09:13:23Z"
   },
   {
     "id": "aws_b0e214ff8837d2eb5231",
@@ -1000,7 +1057,7 @@
       "961f0c9d-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:03:52Z"
+    "lastCheckedAt": "2026-12-02T07:06:04Z"
   },
   {
     "id": "aws_645097f5bd52be2d6c43",
@@ -1019,7 +1076,7 @@
       "5a0b9ad6-d9ff-44dc-8b4c-08988b07a5be"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:29:56Z"
+    "lastCheckedAt": "2026-12-02T04:32:04Z"
   },
   {
     "id": "aws_47cdd231227a036480c9",
@@ -1038,7 +1095,7 @@
       "bdb4026e-62a0-44f8-a5d2-0164aa4938f5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:58:07Z"
+    "lastCheckedAt": "2026-12-02T04:59:09Z"
   },
   {
     "id": "aws_a244b4c4aa9376a4a3c4",
@@ -1057,7 +1114,7 @@
       "960c2e1f-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:06:39Z"
+    "lastCheckedAt": "2026-12-02T04:26:23Z"
   },
   {
     "id": "aws_0b7e2b14680ef780da3e",
@@ -1078,7 +1135,7 @@
       "ffc0040e-5e9c-4e08-8c57-94db090c9e7a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T21:32:56Z"
+    "lastCheckedAt": "2026-12-01T21:33:33Z"
   },
   {
     "id": "aws_73c4b0000ccaf529527b",
@@ -1118,7 +1175,7 @@
       "CZ:cro-radiozurnal-sport-adhoc-stream-1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:58:13Z"
+    "lastCheckedAt": "2026-12-02T08:42:37Z"
   },
   {
     "id": "aws_dec8d3591481e113faed",
@@ -1137,7 +1194,7 @@
       "d20f94a0-4f9c-4a71-8957-bd1216e8e9c6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:13:38Z"
+    "lastCheckedAt": "2026-12-02T13:41:16Z"
   },
   {
     "id": "aws_bdd092c424c91cf94dfd",
@@ -1156,7 +1213,7 @@
       "b74ae42b-9648-4caa-9a95-bd175294d0af"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:34:05Z"
+    "lastCheckedAt": "2026-12-02T02:21:44Z"
   },
   {
     "id": "aws_b75300d6e4fa17d2542f",
@@ -1196,7 +1253,7 @@
       "f002d018-670f-4c11-8d9c-81828afee68e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:03:50Z"
+    "lastCheckedAt": "2026-12-02T02:36:17Z"
   },
   {
     "id": "aws_a4851cd24854e4b80839",
@@ -1215,7 +1272,7 @@
       "960bf772-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:56:19Z"
+    "lastCheckedAt": "2026-12-02T03:29:21Z"
   },
   {
     "id": "aws_506b9d0e91ec6f3ccfd6",
@@ -1236,7 +1293,7 @@
       "CZ:cro-vltava-flac"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:57:08Z"
+    "lastCheckedAt": "2026-12-02T05:10:50Z"
   },
   {
     "id": "aws_f3256eda154cbab8c6a1",
@@ -1257,7 +1314,7 @@
       "b371f892-5d45-413c-bd65-d6143c1245b5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:29:57Z"
+    "lastCheckedAt": "2026-12-02T03:31:50Z"
   },
   {
     "id": "aws_c69ec501e06205f90c82",
@@ -1278,7 +1335,7 @@
       "CZ:cro-wave-2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:09:32Z"
+    "lastCheckedAt": "2026-12-02T14:43:14Z"
   },
   {
     "id": "aws_884212d90d92b57a8772",
@@ -1299,7 +1356,7 @@
       "CZ:cro-wave"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:06:23Z"
+    "lastCheckedAt": "2026-12-02T03:10:15Z"
   },
   {
     "id": "aws_e52fd532e8fd6572e510",
@@ -1318,7 +1375,7 @@
       "d16b9c34-86c0-4a5f-bce2-d981d1aeb56b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:33:30Z"
+    "lastCheckedAt": "2026-12-02T14:29:27Z"
   },
   {
     "id": "aws_62772caa549413c81820",
@@ -1337,7 +1394,7 @@
       "dc8919ca-4a37-4a25-881a-8c2b15294979"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:44:37Z"
+    "lastCheckedAt": "2026-12-02T02:29:05Z"
   },
   {
     "id": "aws_293cabc196f3c0ec3fab",
@@ -1358,7 +1415,7 @@
       "c6c9277a-68ae-4230-9d06-aeab4847d649"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:06:34Z"
+    "lastCheckedAt": "2026-12-02T07:18:12Z"
   },
   {
     "id": "aws_43ecb2495d7c65488a1f",
@@ -1377,7 +1434,7 @@
       "cd563cdc-5c77-11e9-a622-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:26:54Z"
+    "lastCheckedAt": "2026-12-02T08:59:01Z"
   },
   {
     "id": "aws_45175f0b2a09338f488a",
@@ -1396,7 +1453,7 @@
       "b5792bd1-5c77-11e9-a622-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:07:43Z"
+    "lastCheckedAt": "2026-12-02T01:11:28Z"
   },
   {
     "id": "aws_9a04ad64251c4bf485a5",
@@ -1417,7 +1474,7 @@
       "CZ:dance-radio-cz"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:01:42Z"
+    "lastCheckedAt": "2026-12-01T22:02:57Z"
   },
   {
     "id": "aws_b641edf65cf632b110f8",
@@ -1457,7 +1514,7 @@
       "CZ:deecibel-one-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:49:11Z"
+    "lastCheckedAt": "2026-12-02T16:27:09Z"
   },
   {
     "id": "aws_f20a5d146d140ba66318",
@@ -1478,7 +1535,7 @@
       "CZ:deecibel-rock-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:18:51Z"
+    "lastCheckedAt": "2026-12-02T05:49:20Z"
   },
   {
     "id": "aws_8bf8dd3f45207860f016",
@@ -1516,7 +1573,7 @@
       "f84d4751-53b7-4a05-b838-5923740429aa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:08:39Z"
+    "lastCheckedAt": "2026-12-02T03:50:08Z"
   },
   {
     "id": "aws_9020afa08eeab0e54881",
@@ -1537,7 +1594,7 @@
       "CZ:evropa-2-aac"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:46:13Z"
+    "lastCheckedAt": "2026-12-02T04:49:17Z"
   },
   {
     "id": "aws_966969c651439f57d214",
@@ -1556,7 +1613,7 @@
       "7cf86499-d207-4522-bb8a-0b5a25f8bb73"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:52:18Z"
+    "lastCheckedAt": "2026-12-02T01:43:06Z"
   },
   {
     "id": "aws_0b02417075fc81886b74",
@@ -1577,7 +1634,7 @@
       "CZ:evropa-2-mp3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:02:44Z"
+    "lastCheckedAt": "2026-12-01T22:20:54Z"
   },
   {
     "id": "aws_81efca49ecf21438839e",
@@ -1617,7 +1674,7 @@
       "CZ:evropa2-youradio-flashbacky"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:38:08Z"
+    "lastCheckedAt": "2026-12-02T00:11:40Z"
   },
   {
     "id": "aws_44689c85798e331d254e",
@@ -1636,7 +1693,7 @@
       "960ed031-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:12:27Z"
+    "lastCheckedAt": "2026-12-02T15:46:34Z"
   },
   {
     "id": "aws_649c1acc879137d7ebbb",
@@ -1655,7 +1712,7 @@
       "c6756b5f-3bd7-422d-87c7-4e4ae8fe829f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:51:16Z"
+    "lastCheckedAt": "2026-12-01T23:46:35Z"
   },
   {
     "id": "aws_660dce7a955186e91546",
@@ -1674,7 +1731,7 @@
       "568ef843-32e6-4911-849e-1151e47f4269"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:39:46Z"
+    "lastCheckedAt": "2026-12-02T10:11:37Z"
   },
   {
     "id": "aws_94e5c62d7cbd392273a0",
@@ -1693,7 +1750,7 @@
       "8c5750b4-6870-11ea-9d09-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:19:11Z"
+    "lastCheckedAt": "2026-12-02T08:42:26Z"
   },
   {
     "id": "aws_15175c0c26933d1fb0b9",
@@ -1712,7 +1769,26 @@
       "ed401348-aa84-49d2-ba56-a506fc232cb7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:49:59Z"
+    "lastCheckedAt": "2026-12-02T00:17:16Z"
+  },
+  {
+    "id": "aws_b9c550ba2fe953e3f359",
+    "stationId": "awb_ca07fd82105a87c2e27f",
+    "name": "Fajn Vibe",
+    "country": "CZ",
+    "url": "https://ice3.radia.cz/fajn_vibe_128.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d26a024a-fc15-4c4c-8aeb-dc2bb69d9b3b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:50:01Z"
   },
   {
     "id": "aws_d96c96da8bc44da6bc7e",
@@ -1733,7 +1809,7 @@
       "CZ:fed-s-trap-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:40:37Z"
+    "lastCheckedAt": "2026-12-02T09:51:15Z"
   },
   {
     "id": "aws_b8af17e41acb5e165142",
@@ -1752,7 +1828,7 @@
       "06c53709-7964-4650-8809-1266932e3fb6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:17:59Z"
+    "lastCheckedAt": "2026-12-02T02:42:30Z"
   },
   {
     "id": "aws_48ad578e3ad79a778237",
@@ -1809,7 +1885,7 @@
       "33d5e36b-7301-494c-b022-d7f3a304f72b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:38:56Z"
+    "lastCheckedAt": "2026-12-02T08:54:00Z"
   },
   {
     "id": "aws_b51ec7dc1888d9531df9",
@@ -1828,7 +1904,7 @@
       "7b65aafa-6b87-4164-866a-01234cc6e27d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:47:28Z"
+    "lastCheckedAt": "2026-12-02T03:53:01Z"
   },
   {
     "id": "aws_8ea33f757c57021fdeab",
@@ -1847,7 +1923,7 @@
       "613525ac-8afa-4e94-beec-ae5cf6c7034e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:02:59Z"
+    "lastCheckedAt": "2026-12-02T02:08:15Z"
   },
   {
     "id": "aws_6b9ef0e0c6efd68db1d0",
@@ -1866,7 +1942,7 @@
       "d59ad82a-3044-4951-8c6c-a0d72b26001c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:57:52Z"
+    "lastCheckedAt": "2026-12-02T04:07:54Z"
   },
   {
     "id": "aws_427d7fd808662ca39db1",
@@ -1887,7 +1963,7 @@
       "CZ:frekvence-1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:57:56Z"
+    "lastCheckedAt": "2026-12-02T02:09:01Z"
   },
   {
     "id": "aws_ea2dc4a4bc93f95e0819",
@@ -1906,7 +1982,7 @@
       "5dfff7e0-a712-4fc4-bac2-ba9c2769309f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:31:46Z"
+    "lastCheckedAt": "2026-12-02T11:20:29Z"
   },
   {
     "id": "aws_7a5512f16f7f50efaa92",
@@ -1925,7 +2001,7 @@
       "033a307e-4396-4b97-b2c5-a7f24cf604fc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:45:21Z"
+    "lastCheckedAt": "2026-12-02T08:02:56Z"
   },
   {
     "id": "aws_f0011eb3667be908c0c3",
@@ -1944,7 +2020,7 @@
       "6d8af92e-3174-472d-8476-6521cb520054"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:49:13Z"
+    "lastCheckedAt": "2026-12-02T10:55:09Z"
   },
   {
     "id": "aws_01db197d66245747d90b",
@@ -1965,7 +2041,7 @@
       "c1555df0-3fe9-49cb-b2f4-9e3c7c46d4c2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:43:38Z"
+    "lastCheckedAt": "2026-12-02T02:36:18Z"
   },
   {
     "id": "aws_657b07647f1a56475a74",
@@ -1986,7 +2062,7 @@
       "CZ:funkstar-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:33:42Z"
+    "lastCheckedAt": "2026-12-01T23:20:15Z"
   },
   {
     "id": "aws_f9a9fd2261b331b208ac",
@@ -2007,7 +2083,7 @@
       "CZ:genwave-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:30:24Z"
+    "lastCheckedAt": "2026-12-02T12:16:35Z"
   },
   {
     "id": "aws_bd9f7683044c9b69d73a",
@@ -2026,7 +2102,7 @@
       "b581783f-fe7c-4f4d-9aff-f22e04aead8a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:00:18Z"
+    "lastCheckedAt": "2026-12-02T03:08:39Z"
   },
   {
     "id": "aws_17b72b966e9f216d00bb",
@@ -2045,7 +2121,7 @@
       "9ea7fc99-28c9-4819-b615-e29acb4a1ab8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:58:57Z"
+    "lastCheckedAt": "2026-12-02T09:09:41Z"
   },
   {
     "id": "aws_4be2b98b9be7f0744ded",
@@ -2083,7 +2159,7 @@
       "6f27451f-84bf-454f-971d-9c8c28c59c37"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:19:25Z"
+    "lastCheckedAt": "2026-12-02T02:09:05Z"
   },
   {
     "id": "aws_1ad38542515a1233a6ff",
@@ -2102,7 +2178,7 @@
       "5399e913-e898-4e39-b518-ffb7850307c4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:54:38Z"
+    "lastCheckedAt": "2026-12-02T00:08:54Z"
   },
   {
     "id": "aws_3d7ab959b0beedeb397b",
@@ -2121,7 +2197,7 @@
       "961d4eb8-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:07:36Z"
+    "lastCheckedAt": "2026-12-02T13:38:57Z"
   },
   {
     "id": "aws_d9ff89dbb69766c01cd1",
@@ -2140,7 +2216,7 @@
       "961d7067-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:41:44Z"
+    "lastCheckedAt": "2026-12-02T01:28:50Z"
   },
   {
     "id": "aws_fe90dd5e24b146d7c2e9",
@@ -2178,7 +2254,7 @@
       "e45ddf1d-963b-4e32-94d9-a3f1ed9cbc00"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:04:42Z"
+    "lastCheckedAt": "2026-12-02T09:30:42Z"
   },
   {
     "id": "aws_ab654b017cce17432347",
@@ -2197,7 +2273,7 @@
       "a005443c-083b-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:34:10Z"
+    "lastCheckedAt": "2026-12-02T01:32:06Z"
   },
   {
     "id": "aws_fa0fa87c5a5a83ea9552",
@@ -2216,7 +2292,7 @@
       "6f54eb2a-7fc1-4837-b25b-ded903ec4dbe"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:02:37Z"
+    "lastCheckedAt": "2026-12-01T22:33:35Z"
   },
   {
     "id": "aws_68399b1c00935f3447dc",
@@ -2235,14 +2311,14 @@
       "ea3b7622-08e8-445e-8728-15043d4fdf6a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:10:06Z"
+    "lastCheckedAt": "2026-12-02T01:26:58Z"
   },
   {
     "id": "aws_8b569f99a13c26b7c113",
     "stationId": "awb_c97c110f711a74b34ae6",
     "name": "Hitrádio City 93.7 FM",
     "country": "CZ",
-    "url": "http://25443.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC",
+    "url": "http://25503.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC",
     "codec": "aac+",
     "bitrate": 128,
     "protocol": "http",
@@ -2254,7 +2330,7 @@
       "10dc2cfb-5938-4336-bfa8-51231ad5e5b1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:37:46Z"
+    "lastCheckedAt": "2026-12-02T05:43:50Z"
   },
   {
     "id": "aws_f04d5be201481cdf8dbc",
@@ -2273,7 +2349,7 @@
       "96398566-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:44:07Z"
+    "lastCheckedAt": "2026-12-02T04:54:39Z"
   },
   {
     "id": "aws_71e209579d23dc0c0346",
@@ -2292,7 +2368,7 @@
       "431e7237-86b0-11e8-aa66-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:56:17Z"
+    "lastCheckedAt": "2026-12-02T04:16:30Z"
   },
   {
     "id": "aws_3776d1ca504aff33b178",
@@ -2313,7 +2389,7 @@
       "CZ:hitradio-contact"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:32:40Z"
+    "lastCheckedAt": "2026-12-02T14:46:09Z"
   },
   {
     "id": "aws_2774ebe666c008719b04",
@@ -2332,7 +2408,7 @@
       "960c2ab1-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:09:02Z"
+    "lastCheckedAt": "2026-12-02T14:23:15Z"
   },
   {
     "id": "aws_2df883002dea3c1be84e",
@@ -2353,7 +2429,7 @@
       "a86c3cb7-e0ae-4f12-afa7-264696e79d55"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:18:11Z"
+    "lastCheckedAt": "2026-12-02T10:21:01Z"
   },
   {
     "id": "aws_51499a483ea46c186605",
@@ -2372,7 +2448,7 @@
       "ca6353a3-fb85-4277-8490-7afabc388cf2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:56:57Z"
+    "lastCheckedAt": "2026-12-02T04:11:22Z"
   },
   {
     "id": "aws_30450e10de94bf2e6609",
@@ -2393,7 +2469,7 @@
       "CZ:hitradio-faktor"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:32:40Z"
+    "lastCheckedAt": "2026-12-02T03:01:21Z"
   },
   {
     "id": "aws_9b06979310bba4be7a98",
@@ -2431,7 +2507,7 @@
       "c39ee6bf-d126-11e8-a54a-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:05:40Z"
+    "lastCheckedAt": "2026-12-01T22:11:26Z"
   },
   {
     "id": "aws_0fa5db9e6e157f4a0e5d",
@@ -2490,7 +2566,7 @@
       "CZ:hitradio-osmdesatka"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:02:35Z"
+    "lastCheckedAt": "2026-12-02T09:45:11Z"
   },
   {
     "id": "aws_f55a71360a71112db068",
@@ -2509,7 +2585,7 @@
       "961cf04b-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:39:32Z"
+    "lastCheckedAt": "2026-12-02T10:12:30Z"
   },
   {
     "id": "aws_c34a1193263671dedc04",
@@ -2528,7 +2604,7 @@
       "4740ae67-9381-4846-8fba-8aaf5707d889"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:41:45Z"
+    "lastCheckedAt": "2026-12-02T05:49:25Z"
   },
   {
     "id": "aws_3c48d0656f5ac16c27f4",
@@ -2547,7 +2623,7 @@
       "961dc5c0-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:56:29Z"
+    "lastCheckedAt": "2026-12-02T00:58:32Z"
   },
   {
     "id": "aws_e409e57c0c8d116638ea",
@@ -2568,7 +2644,45 @@
       "CZ:hitradio-zlin"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:00:17Z"
+    "lastCheckedAt": "2026-12-02T01:34:12Z"
+  },
+  {
+    "id": "aws_df3c919378ab14c7a378",
+    "stationId": "awb_536a358e157338bf584f",
+    "name": "HOT Impuls",
+    "country": "CZ",
+    "url": "https://stream.sepia.sk:8000/hot128.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "74753dec-d95a-41ce-8c92-f1f16477c8c2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:36Z"
+  },
+  {
+    "id": "aws_80a9eb3621947f6735bc",
+    "stationId": "awb_1b9b1fc18f057170f887",
+    "name": "iFolklor rádio",
+    "country": "CZ",
+    "url": "https://radio.ifolklor.cz/listen/ifolklor_radio/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "14fb6841-e5b3-4934-907b-7a9b0b92265c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:50:10Z"
   },
   {
     "id": "aws_d7f3ffa4f15462948615",
@@ -2608,7 +2722,7 @@
       "d5b6be0e-7d96-4ac7-b310-2ef5bfcafd47"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:58:00Z"
+    "lastCheckedAt": "2026-12-01T23:16:52Z"
   },
   {
     "id": "aws_cf4023d224bac2a0cefb",
@@ -2627,7 +2741,26 @@
       "2b24a3e9-a8a8-43a3-8299-8534b474bd74"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T23:01:03Z"
+    "lastCheckedAt": "2026-12-02T23:15:20Z"
+  },
+  {
+    "id": "aws_f3ae249b9a7519d93c98",
+    "stationId": "awb_fd1018650166d69f001e",
+    "name": "KEMP Impuls",
+    "country": "CZ",
+    "url": "https://stream.sepia.sk:8000/kemp128.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8a95e95e-a4b6-4836-a742-8f37322ee3cf"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:39Z"
   },
   {
     "id": "aws_5ca90819ccbcb0742bc2",
@@ -2646,7 +2779,7 @@
       "960ed37d-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:51:13Z"
+    "lastCheckedAt": "2026-12-01T23:39:54Z"
   },
   {
     "id": "aws_eed3a8e08e149828c100",
@@ -2665,7 +2798,7 @@
       "961edb13-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:55:12Z"
+    "lastCheckedAt": "2026-12-02T15:22:31Z"
   },
   {
     "id": "aws_e7916351faec8078d84a",
@@ -2684,7 +2817,7 @@
       "960d5c99-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:14:31Z"
+    "lastCheckedAt": "2026-12-02T02:22:53Z"
   },
   {
     "id": "aws_dced2f024555afdb040a",
@@ -2703,7 +2836,7 @@
       "961ed5ff-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:13:36Z"
+    "lastCheckedAt": "2026-12-02T02:01:13Z"
   },
   {
     "id": "aws_d48517f8cb25fc619d25",
@@ -2724,7 +2857,7 @@
       "fac2e54e-c199-46fb-afd9-e47b6f7ee5d4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:54:53Z"
+    "lastCheckedAt": "2026-12-02T06:59:24Z"
   },
   {
     "id": "aws_75d9cf47171edbcb6d1e",
@@ -2745,7 +2878,26 @@
       "CZ:la-radio-plus-annecy"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:28:21Z"
+    "lastCheckedAt": "2026-12-02T00:57:34Z"
+  },
+  {
+    "id": "aws_390dc9fbe0c41938f308",
+    "stationId": "awb_8cfd0c90c1e05dee699a",
+    "name": "LOVE Impuls",
+    "country": "CZ",
+    "url": "https://stream.sepia.sk:8000/love128.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4a9de9eb-9d06-4408-b24f-fe2a32df43a8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:50:08Z"
   },
   {
     "id": "aws_bb60d593248278d929d9",
@@ -2766,7 +2918,26 @@
       "c9323802-ed08-433d-b777-a5a05a7dd240"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:29:56Z"
+    "lastCheckedAt": "2026-12-02T01:52:24Z"
+  },
+  {
+    "id": "aws_6eb71db6b1751b5294e6",
+    "stationId": "awb_d22186417cc2a10f0d89",
+    "name": "MAX Rádio",
+    "country": "CZ",
+    "url": "https://live.topradio.cz:8443/max128",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "049aba97-d4bf-49d7-a7a6-87bfb7bacab5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:20Z"
   },
   {
     "id": "aws_291a28505e172c409937",
@@ -2785,7 +2956,7 @@
       "15580ab2-1817-11e9-a80b-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:45:13Z"
+    "lastCheckedAt": "2026-12-02T06:04:30Z"
   },
   {
     "id": "aws_5da0b5b1406649fb395b",
@@ -2806,7 +2977,7 @@
       "b565f9c1-212b-4e4b-9175-9f1f089dfc2d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:31:06Z"
+    "lastCheckedAt": "2026-12-02T05:42:23Z"
   },
   {
     "id": "aws_88b4b4ff4d57fc2be0ea",
@@ -2825,7 +2996,7 @@
       "961d4cf1-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:54:44Z"
+    "lastCheckedAt": "2026-12-02T04:02:20Z"
   },
   {
     "id": "aws_21d890fd7944581e5888",
@@ -2834,7 +3005,7 @@
     "country": "CZ",
     "url": "https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8",
     "codec": "aac,h.264",
-    "bitrate": 3311,
+    "bitrate": 3444,
     "protocol": "https",
     "hls": true,
     "sources": [
@@ -2844,7 +3015,7 @@
       "60df337a-fd2d-435e-83ef-8cf6ae395779"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:44:43Z"
+    "lastCheckedAt": "2026-12-02T06:48:30Z"
   },
   {
     "id": "aws_48615e03651cf5c19089",
@@ -2882,7 +3053,26 @@
       "a075e70f-2177-487e-87de-9a76a71bbbee"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:12:38Z"
+    "lastCheckedAt": "2026-12-02T03:09:21Z"
+  },
+  {
+    "id": "aws_b245a2562cc149f4c536",
+    "stationId": "awb_6f41f2f123c4b556da7f",
+    "name": "Music Dreamer",
+    "country": "CZ",
+    "url": "https://icecast9.play.cz/music-dreamer.mp3",
+    "codec": "mp3",
+    "bitrate": 160,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "136a0e3e-ea3b-4901-a1de-520b76c45f2d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:22Z"
   },
   {
     "id": "aws_25d9acf728761d02aa7c",
@@ -2903,7 +3093,7 @@
       "CZ:netro-life-radio-100-8-fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:56:08Z"
+    "lastCheckedAt": "2026-12-02T00:52:09Z"
   },
   {
     "id": "aws_ecfed57243d54214a737",
@@ -2941,7 +3131,7 @@
       "9815961b-c3f7-4fca-b911-bd4ee63c2dfe"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:46:11Z"
+    "lastCheckedAt": "2026-12-02T06:35:55Z"
   },
   {
     "id": "aws_be3cd60c9ab518e25121",
@@ -2960,7 +3150,7 @@
       "64059b8b-db39-4414-8f0c-fec635744cfc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:32:55Z"
+    "lastCheckedAt": "2026-12-02T02:09:00Z"
   },
   {
     "id": "aws_ad7b442d0fd74ade806e",
@@ -2979,7 +3169,7 @@
       "eb2c518f-2279-45df-beba-ce5293897479"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:11:18Z"
+    "lastCheckedAt": "2026-12-02T12:37:10Z"
   },
   {
     "id": "aws_eb43a4f0cf7fd7c3ade3",
@@ -2998,7 +3188,7 @@
       "3321ebec-e7f8-46bc-bf47-3a4de512ecf1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:26:47Z"
+    "lastCheckedAt": "2026-12-02T06:39:20Z"
   },
   {
     "id": "aws_18900e0392d44ec99754",
@@ -3017,7 +3207,7 @@
       "d328cbff-5cd6-49fc-bf14-2f020a1204d5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:27:21Z"
+    "lastCheckedAt": "2026-12-02T04:41:57Z"
   },
   {
     "id": "aws_c424ca290b40be810777",
@@ -3057,7 +3247,7 @@
       "CZ:phonk-nation-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:34:28Z"
+    "lastCheckedAt": "2026-12-02T03:49:14Z"
   },
   {
     "id": "aws_d5a2cde526ef9240c10e",
@@ -3095,7 +3285,7 @@
       "edbb4c24-20ff-49a9-889e-7faeaa98c2cd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:46:20Z"
+    "lastCheckedAt": "2026-12-02T05:57:02Z"
   },
   {
     "id": "aws_0e4926220f02107d0b81",
@@ -3114,7 +3304,7 @@
       "72e15a70-d929-11e9-a861-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:48:30Z"
+    "lastCheckedAt": "2026-12-02T02:01:14Z"
   },
   {
     "id": "aws_560c68ca5edc5c1b888b",
@@ -3133,7 +3323,7 @@
       "9eb9bcda-d929-11e9-a861-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:37:36Z"
+    "lastCheckedAt": "2026-12-02T09:50:32Z"
   },
   {
     "id": "aws_3e524cbea7713cdd34cf",
@@ -3152,7 +3342,7 @@
       "3fda342d-d929-11e9-a861-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:21:38Z"
+    "lastCheckedAt": "2026-12-02T05:01:33Z"
   },
   {
     "id": "aws_af590bf4d120f42f533b",
@@ -3171,7 +3361,7 @@
       "8e221247-8103-4209-a119-519b4bd9fb93"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:38:45Z"
+    "lastCheckedAt": "2026-12-02T04:25:27Z"
   },
   {
     "id": "aws_911f246ef3028f41fe92",
@@ -3192,7 +3382,7 @@
       "CZ:povidka"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:15:15Z"
+    "lastCheckedAt": "2026-12-02T02:51:29Z"
   },
   {
     "id": "aws_d12abfb0b15da9c00bf9",
@@ -3211,7 +3401,7 @@
       "628ae621-9cdf-4f69-b638-8f40d69e8fc2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:30:57Z"
+    "lastCheckedAt": "2026-12-02T04:19:51Z"
   },
   {
     "id": "aws_1b9f2619cafdd510ba09",
@@ -3230,7 +3420,7 @@
       "20489f66-8d40-493b-bf8a-36f2941237c8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:34:20Z"
+    "lastCheckedAt": "2026-12-02T05:27:27Z"
   },
   {
     "id": "aws_9d8dc6b04285ac2455ec",
@@ -3251,7 +3441,7 @@
       "CZ:radia-cz-birds"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:51:43Z"
+    "lastCheckedAt": "2026-12-02T09:01:43Z"
   },
   {
     "id": "aws_fc508e675e795a94bf9e",
@@ -3272,7 +3462,7 @@
       "CZ:radia-cz-fire"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:15:47Z"
+    "lastCheckedAt": "2026-12-02T01:19:42Z"
   },
   {
     "id": "aws_b2cd8c15b6881b09c6a9",
@@ -3293,7 +3483,7 @@
       "CZ:radia-cz-sea"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:29:28Z"
+    "lastCheckedAt": "2026-12-02T15:12:39Z"
   },
   {
     "id": "aws_398cdd75fb90c83fad7d",
@@ -3314,7 +3504,7 @@
       "CZ:radia-cz-train"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:22:46Z"
+    "lastCheckedAt": "2026-12-02T09:53:39Z"
   },
   {
     "id": "aws_da7f592edb74dde4e5fe",
@@ -3333,7 +3523,7 @@
       "961001b0-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T21:51:40Z"
+    "lastCheckedAt": "2026-12-01T21:53:46Z"
   },
   {
     "id": "aws_4361dd3d26a1408c774f",
@@ -3352,7 +3542,7 @@
       "bfed09a5-8ea4-45f9-916f-e3e5b8f6e4b4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:55:56Z"
+    "lastCheckedAt": "2026-12-02T06:01:25Z"
   },
   {
     "id": "aws_f82589c2e676932d7cdc",
@@ -3428,7 +3618,7 @@
       "4b42896a-5fd7-4f9a-bc35-32d93ef650e3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:03:55Z"
+    "lastCheckedAt": "2026-12-02T16:13:55Z"
   },
   {
     "id": "aws_cc21e229667ae4945407",
@@ -3447,7 +3637,7 @@
       "4cf99ab0-79f3-45bf-8dca-7fa71002c716"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:21:53Z"
+    "lastCheckedAt": "2026-12-02T07:51:55Z"
   },
   {
     "id": "aws_2bdccd2beef96da15f11",
@@ -3466,7 +3656,7 @@
       "75d183c0-73b1-4f9e-a305-a429064f7ca4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:57:20Z"
+    "lastCheckedAt": "2026-12-02T07:12:36Z"
   },
   {
     "id": "aws_1bbb6e52ef490b5ad433",
@@ -3487,7 +3677,7 @@
       "c80ec3dc-15ca-4b52-8dcd-c03efa77c95c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:26:40Z"
+    "lastCheckedAt": "2026-12-02T03:01:27Z"
   },
   {
     "id": "aws_e7411a009848648d4bc7",
@@ -3506,7 +3696,7 @@
       "48b6108e-3cf5-4985-843f-25a5380a494a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:52:49Z"
+    "lastCheckedAt": "2026-12-02T00:11:43Z"
   },
   {
     "id": "aws_41f4c489bc15b0b61a88",
@@ -3565,7 +3755,7 @@
       "CZ:radio-blanik"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:14:27Z"
+    "lastCheckedAt": "2026-12-02T03:10:14Z"
   },
   {
     "id": "aws_33080555daea35a049bb",
@@ -3584,7 +3774,7 @@
       "eac6a047-c06e-42bf-a504-09ace8f810a3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:40:40Z"
+    "lastCheckedAt": "2026-12-02T08:59:03Z"
   },
   {
     "id": "aws_f513f1ec9791e0120beb",
@@ -3603,7 +3793,7 @@
       "964e8c15-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:12:07Z"
+    "lastCheckedAt": "2026-12-02T15:20:57Z"
   },
   {
     "id": "aws_46dadea0abb0286de3e4",
@@ -3624,7 +3814,7 @@
       "CZ:radio-blanik-morava-a-slezsko"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:54:46Z"
+    "lastCheckedAt": "2026-12-02T03:57:10Z"
   },
   {
     "id": "aws_ed0940664a3394a64947",
@@ -3645,7 +3835,7 @@
       "CZ:radio-blanik-oldies"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:25:13Z"
+    "lastCheckedAt": "2026-12-02T06:14:24Z"
   },
   {
     "id": "aws_f6b2605045f44fc91f86",
@@ -3664,7 +3854,7 @@
       "960ec4c7-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:37:03Z"
+    "lastCheckedAt": "2026-12-02T02:45:30Z"
   },
   {
     "id": "aws_6006ea2fe50ac896ae88",
@@ -3683,7 +3873,7 @@
       "0b03c88e-42c4-43fc-884b-f2db4421fc92"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:39:32Z"
+    "lastCheckedAt": "2026-12-02T10:14:40Z"
   },
   {
     "id": "aws_d734bc661c7bd6a403b5",
@@ -3704,7 +3894,7 @@
       "CZ:radio-bonton"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:26:06Z"
+    "lastCheckedAt": "2026-12-02T06:35:57Z"
   },
   {
     "id": "aws_ad6d6042a5f9b146ba94",
@@ -3723,7 +3913,7 @@
       "84e39c40-439c-4b6b-911a-5f5086722434"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:03:04Z"
+    "lastCheckedAt": "2026-12-02T03:54:06Z"
   },
   {
     "id": "aws_ea945e67107a24717292",
@@ -3742,7 +3932,7 @@
       "d8b251be-d16e-4aef-ab1b-21f054d0445b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:22:45Z"
+    "lastCheckedAt": "2026-12-01T22:46:43Z"
   },
   {
     "id": "aws_4c3d63b6ec25e7e791ee",
@@ -3761,7 +3951,7 @@
       "8214fbd9-51be-4222-b9a6-47aa0c6c71a0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:53:33Z"
+    "lastCheckedAt": "2026-12-01T23:41:19Z"
   },
   {
     "id": "aws_c1f2a7baac87c6b486e6",
@@ -3782,7 +3972,7 @@
       "f65738f3-ddd7-49fc-bf72-15a1ad472338"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:30:13Z"
+    "lastCheckedAt": "2026-12-02T14:08:41Z"
   },
   {
     "id": "aws_d1615abecbaa3323741b",
@@ -3839,7 +4029,7 @@
       "960c7093-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:37:19Z"
+    "lastCheckedAt": "2026-12-02T05:51:29Z"
   },
   {
     "id": "aws_5ebe7d1a14e7649c9449",
@@ -3858,7 +4048,7 @@
       "ca2f254a-1908-42a7-aefc-85e7a0984b2c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:40:15Z"
+    "lastCheckedAt": "2026-12-02T07:07:10Z"
   },
   {
     "id": "aws_9fab522422f0361218f8",
@@ -3896,7 +4086,7 @@
       "90762bd0-8a7f-4015-b00a-111c305699b2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:04:06Z"
+    "lastCheckedAt": "2026-12-02T08:56:31Z"
   },
   {
     "id": "aws_264013937466208e8bd8",
@@ -3917,7 +4107,7 @@
       "d28e2fc3-2b9e-4a56-a34c-ef139a9dffce"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:14:09Z"
+    "lastCheckedAt": "2026-12-01T22:23:02Z"
   },
   {
     "id": "aws_1fcc96dab8f6590d7dfb",
@@ -3938,7 +4128,7 @@
       "CZ:radio-dnb-tv"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:04:04Z"
+    "lastCheckedAt": "2026-12-02T14:26:39Z"
   },
   {
     "id": "aws_57166611b297fc7ad374",
@@ -3959,7 +4149,7 @@
       "CZ:radio-energic"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T21:37:42Z"
+    "lastCheckedAt": "2026-12-01T21:38:53Z"
   },
   {
     "id": "aws_a539dd7fcd4594a6d5ad",
@@ -3997,7 +4187,7 @@
       "2111400a-69b3-4302-bee9-a80460b57bfd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:02:31Z"
+    "lastCheckedAt": "2026-12-02T07:19:57Z"
   },
   {
     "id": "aws_7ee803399bd8d20ebbd2",
@@ -4016,7 +4206,7 @@
       "00a169e2-99be-4eb5-88f6-e32960718882"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:38:49Z"
+    "lastCheckedAt": "2026-12-02T08:53:58Z"
   },
   {
     "id": "aws_edc2ed12cf37c5831daf",
@@ -4037,7 +4227,7 @@
       "CZ:radio-fonlord"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:59:02Z"
+    "lastCheckedAt": "2026-12-01T23:09:01Z"
   },
   {
     "id": "aws_2cca97a37a050de86733",
@@ -4056,7 +4246,7 @@
       "e95f6195-0adf-40d8-b9e8-e630adc1b561"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:00:11Z"
+    "lastCheckedAt": "2026-12-02T03:06:44Z"
   },
   {
     "id": "aws_865ed6678b7d2167af32",
@@ -4075,7 +4265,7 @@
       "6726334b-7ec2-49af-aa11-3ad83a2bbbb9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:20:11Z"
+    "lastCheckedAt": "2026-12-02T08:07:24Z"
   },
   {
     "id": "aws_bdf7db1cfd63ed244a39",
@@ -4094,7 +4284,7 @@
       "1c2591b7-7f69-4144-a366-8e4c87f947a1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:45:41Z"
+    "lastCheckedAt": "2026-12-02T03:49:16Z"
   },
   {
     "id": "aws_3af595ed5fede6ba0441",
@@ -4113,7 +4303,7 @@
       "960ec633-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:24:42Z"
+    "lastCheckedAt": "2026-12-02T08:52:13Z"
   },
   {
     "id": "aws_135baeaab2f5ba14a04c",
@@ -4134,7 +4324,26 @@
       "CZ:radio-humor-2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:26:45Z"
+    "lastCheckedAt": "2026-12-02T00:30:44Z"
+  },
+  {
+    "id": "aws_23cd10f5d6856bb479d6",
+    "stationId": "awb_0195cf4703036c7faeac",
+    "name": "Rádio IN",
+    "country": "CZ",
+    "url": "https://ice5.abradio.cz/inradio128.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7f4d3ad6-8dfe-4b00-9023-22d116b5897a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:59Z"
   },
   {
     "id": "aws_93b052be692e1aa53adf",
@@ -4153,7 +4362,7 @@
       "281c9866-2b6d-47ed-840e-49055f6d94c8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:01:14Z"
+    "lastCheckedAt": "2026-12-02T01:52:24Z"
   },
   {
     "id": "aws_c79afdb95ceffb56b251",
@@ -4174,7 +4383,7 @@
       "CZ:radio-jih"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:03:10Z"
+    "lastCheckedAt": "2026-12-02T01:50:03Z"
   },
   {
     "id": "aws_a33ab5043c13de785844",
@@ -4212,7 +4421,7 @@
       "2577a021-2392-4baa-8f6c-bcdefeab7957"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:45:43Z"
+    "lastCheckedAt": "2026-12-02T03:50:09Z"
   },
   {
     "id": "aws_7efd670756521380eec9",
@@ -4250,7 +4459,7 @@
       "2f6e1b51-69d4-4280-ab8d-ab9f8dc75530"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:54:59Z"
+    "lastCheckedAt": "2026-12-02T02:57:48Z"
   },
   {
     "id": "aws_8cc62d3b838426d09dbc",
@@ -4269,7 +4478,7 @@
       "72fd7498-b41e-448d-9f1a-b8a00e3b8ca8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:22:21Z"
+    "lastCheckedAt": "2026-12-02T16:15:56Z"
   },
   {
     "id": "aws_77e6f28cfa98fd092832",
@@ -4290,7 +4499,7 @@
       "CZ:radio-kiss"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:19:26Z"
+    "lastCheckedAt": "2026-12-02T00:24:12Z"
   },
   {
     "id": "aws_1ff9f8b34a3323d9a5cb",
@@ -4311,7 +4520,7 @@
       "CZ:radio-koleda"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:09:51Z"
+    "lastCheckedAt": "2026-12-02T11:06:52Z"
   },
   {
     "id": "aws_80b03f709720507a7afe",
@@ -4330,7 +4539,7 @@
       "5275df88-4198-4524-acf3-abc564737131"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:26:39Z"
+    "lastCheckedAt": "2026-12-02T00:09:46Z"
   },
   {
     "id": "aws_93d9ce2a11dfe4d92c53",
@@ -4387,7 +4596,7 @@
       "c721d0bb-a343-4ef2-8b3d-27e317411628"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:43:28Z"
+    "lastCheckedAt": "2026-12-02T01:18:10Z"
   },
   {
     "id": "aws_eafc9688e2d226033661",
@@ -4425,7 +4634,7 @@
       "ccc6b59f-e9bb-4373-9f29-eeecf4c98342"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:21:56Z"
+    "lastCheckedAt": "2026-12-02T06:03:25Z"
   },
   {
     "id": "aws_1961d3dfc23758085373",
@@ -4446,7 +4655,45 @@
       "CZ:radio-mb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:49:31Z"
+    "lastCheckedAt": "2026-12-02T07:20:01Z"
+  },
+  {
+    "id": "aws_e0d8120aa87586c3d907",
+    "stationId": "awb_15538b989829e8d0e535",
+    "name": "Radio Metropole",
+    "country": "CZ",
+    "url": "https://icecast9.play.cz/metropole128.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "89aaa3db-7997-428f-b4b4-6a3a0481da3b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:23Z"
+  },
+  {
+    "id": "aws_c59103b80946eed9fb00",
+    "stationId": "awb_d6f74605f0ac07e7a031",
+    "name": "Rádio Most",
+    "country": "CZ",
+    "url": "https://live.topradio.cz:8443/radiomost128",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c33e9137-5f47-4ca2-80d5-698b0cad8346"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:44Z"
   },
   {
     "id": "aws_8cb72955f2d054ebea76",
@@ -4486,7 +4733,7 @@
       "CZ:radio-nostalgie"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:12:43Z"
+    "lastCheckedAt": "2026-12-02T02:21:42Z"
   },
   {
     "id": "aws_3a67f8210f675e5c31d2",
@@ -4507,7 +4754,7 @@
       "CZ:radio-o106"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:03:57Z"
+    "lastCheckedAt": "2026-12-02T01:56:59Z"
   },
   {
     "id": "aws_a91798685db1990c1932",
@@ -4547,7 +4794,7 @@
       "CZ:radio-orlicko"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:37:21Z"
+    "lastCheckedAt": "2026-12-02T01:56:06Z"
   },
   {
     "id": "aws_19b5bb13b4cbad49c81a",
@@ -4566,7 +4813,7 @@
       "be44d41e-f9c0-410a-89c2-a5d631377817"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:53:19Z"
+    "lastCheckedAt": "2026-12-02T01:57:48Z"
   },
   {
     "id": "aws_b92d15671224a7ed7e89",
@@ -4585,7 +4832,7 @@
       "65beccff-268e-401e-8dda-d8147a398c5a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:30:49Z"
+    "lastCheckedAt": "2026-12-02T03:32:45Z"
   },
   {
     "id": "aws_7cb6fa3b4a311a6ec0db",
@@ -4644,7 +4891,7 @@
       "ddaead89-3868-4d31-8934-29f254f198a1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:13:34Z"
+    "lastCheckedAt": "2026-12-02T02:12:56Z"
   },
   {
     "id": "aws_232a2d41aeb9299a8a76",
@@ -4663,7 +4910,7 @@
       "9646c6ce-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:43:35Z"
+    "lastCheckedAt": "2026-12-02T01:17:15Z"
   },
   {
     "id": "aws_d4702a02806c2e17681b",
@@ -4684,7 +4931,7 @@
       "CZ:radio-pohadka"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:02:57Z"
+    "lastCheckedAt": "2026-12-02T03:31:54Z"
   },
   {
     "id": "aws_37521ef34ddbf9252403",
@@ -4705,7 +4952,7 @@
       "cc5d7674-3c52-495c-becc-7e2cd4cf6f55"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:37:47Z"
+    "lastCheckedAt": "2026-12-02T15:43:27Z"
   },
   {
     "id": "aws_65148c4b0ed8d18225ee",
@@ -4726,7 +4973,7 @@
       "ded23118-e7ba-40a6-a104-173959417ebd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:06:18Z"
+    "lastCheckedAt": "2026-12-02T03:18:39Z"
   },
   {
     "id": "aws_9ce73469fe3ece40338d",
@@ -4745,7 +4992,7 @@
       "573c39a8-734d-476c-8f64-df296527dd58"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:45:31Z"
+    "lastCheckedAt": "2026-12-02T05:56:18Z"
   },
   {
     "id": "aws_66da55730d8498756b23",
@@ -4764,7 +5011,7 @@
       "964f22ad-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:58:51Z"
+    "lastCheckedAt": "2026-12-02T09:21:01Z"
   },
   {
     "id": "aws_342d6fc4a6199a09aa88",
@@ -4802,7 +5049,7 @@
       "e843dbaf-4021-4594-ba0d-c3e85024954c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:55:05Z"
+    "lastCheckedAt": "2026-12-02T04:07:52Z"
   },
   {
     "id": "aws_0e07b20500e3b7693c7b",
@@ -4821,7 +5068,7 @@
       "962b436c-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:55:56Z"
+    "lastCheckedAt": "2026-12-02T06:12:32Z"
   },
   {
     "id": "aws_6afa3c94099b3e6bd754",
@@ -4842,7 +5089,7 @@
       "CZ:radio-prostor"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:52:14Z"
+    "lastCheckedAt": "2026-12-02T09:19:47Z"
   },
   {
     "id": "aws_7757143b71e730d87c5d",
@@ -4899,7 +5146,7 @@
       "6f7fbb27-d7ec-445a-a6d5-91c822fb00d2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T13:43:13Z"
+    "lastCheckedAt": "2026-12-02T14:10:03Z"
   },
   {
     "id": "aws_f1916f821ee5684970c0",
@@ -4918,7 +5165,26 @@
       "d7415eb0-4f23-11e9-a4d7-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:53:45Z"
+    "lastCheckedAt": "2026-12-02T07:01:41Z"
+  },
+  {
+    "id": "aws_9ae4cbf61da0de29653f",
+    "stationId": "awb_8fc4e5d5c1276f58ef10",
+    "name": "Rádio Rokec",
+    "country": "CZ",
+    "url": "https://live.topradio.cz:8443/rokec128",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cd624de8-af1a-4271-92ca-edefe1b9e10d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:49:46Z"
   },
   {
     "id": "aws_0328b5d41e8255f8261d",
@@ -4937,7 +5203,7 @@
       "a6d008c4-2085-4816-801c-9310f66c4fb0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:43:19Z"
+    "lastCheckedAt": "2026-12-02T03:59:17Z"
   },
   {
     "id": "aws_228cf1bc9f5642723bc6",
@@ -4956,7 +5222,7 @@
       "145f24ec-56b3-11e9-aa33-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:53:07Z"
+    "lastCheckedAt": "2026-12-02T09:19:46Z"
   },
   {
     "id": "aws_674c0da32b19a2537742",
@@ -4977,7 +5243,7 @@
       "CZ:radio-samson"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:43:11Z"
+    "lastCheckedAt": "2026-12-02T16:26:13Z"
   },
   {
     "id": "aws_cdf765909c02cb00df06",
@@ -4996,7 +5262,7 @@
       "5f8ff326-922f-445d-a544-7e73d946da55"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:44:03Z"
+    "lastCheckedAt": "2026-12-02T15:37:05Z"
   },
   {
     "id": "aws_fd065cd22dc04b75ea05",
@@ -5017,7 +5283,7 @@
       "CZ:radio-sazava"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:40:35Z"
+    "lastCheckedAt": "2026-12-02T09:40:18Z"
   },
   {
     "id": "aws_4b09179d5fcab51b04eb",
@@ -5038,7 +5304,7 @@
       "CZ:radio-slobodna-evropa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:43:06Z"
+    "lastCheckedAt": "2026-12-01T23:59:29Z"
   },
   {
     "id": "aws_d672f5ede6832e83d3ed",
@@ -5057,7 +5323,7 @@
       "8cdf37a5-303a-4f50-8395-623466abdacb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:28:41Z"
+    "lastCheckedAt": "2026-12-02T08:42:31Z"
   },
   {
     "id": "aws_37ee5676467a752f8d7b",
@@ -5078,7 +5344,7 @@
       "CZ:radio-svoboda-ru-official-stream"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:36:14Z"
+    "lastCheckedAt": "2026-12-01T22:52:41Z"
   },
   {
     "id": "aws_2d9677a64e079ff2d48a",
@@ -5097,7 +5363,7 @@
       "22427bf9-3ae6-11ea-8dd7-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:41:44Z"
+    "lastCheckedAt": "2026-12-02T08:46:25Z"
   },
   {
     "id": "aws_4ddd101d3ec0fba6214f",
@@ -5119,6 +5385,25 @@
     "lastCheckedAt": "2026-12-01T12:10:05Z"
   },
   {
+    "id": "aws_46b0a94c03cb6be9132c",
+    "stationId": "awb_7a5f13dbed2300651df0",
+    "name": "Rádio Vratislavice",
+    "country": "CZ",
+    "url": "https://ice4.abradio.cz/vratislavice128.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dbe8c176-0b87-4c7e-9ed6-b6bcd8432852"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:50:03Z"
+  },
+  {
     "id": "aws_fc4f33f32f7b29037572",
     "stationId": "awb_49d7a8f3fa80bf719691",
     "name": "Radio Wave",
@@ -5135,7 +5420,7 @@
       "9d87a8ad-edfc-41b3-9ca8-ad2bca01208c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:44:05Z"
+    "lastCheckedAt": "2026-12-02T05:33:54Z"
   },
   {
     "id": "aws_5811244a3a367fdeb5b3",
@@ -5154,7 +5439,7 @@
       "f5b421b3-a688-4a60-a2ce-5baf482b4c56"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:50:53Z"
+    "lastCheckedAt": "2026-12-02T04:58:02Z"
   },
   {
     "id": "aws_dd09909b1232c1e4a8cc",
@@ -5194,14 +5479,14 @@
       "CZ:radio-ipip-cz-cherry80"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:10:43Z"
+    "lastCheckedAt": "2026-12-02T11:24:36Z"
   },
   {
     "id": "aws_6d757ebe652b083b5de3",
     "stationId": "awb_b8dd2a78ae17cf1b79b7",
     "name": "RADIO1",
     "country": "CZ",
-    "url": "http://icecast2.play.cz/radio1-192.mp3",
+    "url": "http://icecast2.play.cz/radio1-64.mp3",
     "codec": "mp3",
     "bitrate": 0,
     "protocol": "http",
@@ -5213,7 +5498,7 @@
       "a097a164-e995-4925-83ec-823392dbfd98"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:56:13Z"
+    "lastCheckedAt": "2026-12-02T01:22:44Z"
   },
   {
     "id": "aws_0a0d4f191736f05c4ad9",
@@ -5232,7 +5517,7 @@
       "9a8a6f92-c904-4586-ac23-15ccef1c2c41"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:21:15Z"
+    "lastCheckedAt": "2026-12-02T08:19:50Z"
   },
   {
     "id": "aws_1d124e8b37de6cc4eda1",
@@ -5251,7 +5536,7 @@
       "e0f8233c-0c5b-4aaf-bbc5-0b0c2b38fa62"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T21:14:48Z"
+    "lastCheckedAt": "2026-12-02T21:15:14Z"
   },
   {
     "id": "aws_9abcd28bceb868f25e59",
@@ -5272,7 +5557,7 @@
       "CZ:radioparty-pl"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:17:56Z"
+    "lastCheckedAt": "2026-12-01T23:32:54Z"
   },
   {
     "id": "aws_a21c0809187db0359b40",
@@ -5291,7 +5576,7 @@
       "7d80ec27-c20e-44f7-bc6b-68981f289b5f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:10:07Z"
+    "lastCheckedAt": "2026-12-01T23:59:32Z"
   },
   {
     "id": "aws_0bae9cc668167758be3a",
@@ -5310,7 +5595,7 @@
       "f80785d4-ff58-4559-a1ae-b44640ad2348"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:39:22Z"
+    "lastCheckedAt": "2026-12-02T08:22:37Z"
   },
   {
     "id": "aws_dd460546e120d54deae9",
@@ -5338,7 +5623,7 @@
     "country": "CZ",
     "url": "http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8",
     "codec": "aac",
-    "bitrate": 3196,
+    "bitrate": 3192,
     "protocol": "http",
     "hls": true,
     "sources": [
@@ -5348,7 +5633,7 @@
       "38dd84f1-4954-4311-ae11-ba189b528801"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:36:16Z"
+    "lastCheckedAt": "2026-12-01T23:46:34Z"
   },
   {
     "id": "aws_2424fd0d64939f518c51",
@@ -5367,7 +5652,7 @@
       "245b213b-e8c1-496b-a963-450286f216f8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:29:54Z"
+    "lastCheckedAt": "2026-12-02T03:07:37Z"
   },
   {
     "id": "aws_d16ebad71a43b989285c",
@@ -5405,7 +5690,7 @@
       "96494925-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:52:25Z"
+    "lastCheckedAt": "2026-12-02T02:32:31Z"
   },
   {
     "id": "aws_bae95a6886b8873990eb",
@@ -5424,7 +5709,7 @@
       "1961d0d5-e080-43ad-bf48-7a5e8424f6fe"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:40:50Z"
+    "lastCheckedAt": "2026-12-02T02:42:32Z"
   },
   {
     "id": "aws_8d76477e9fa118755e21",
@@ -5445,7 +5730,7 @@
       "c15295f4-561f-47a5-8c4f-9bdb40210582"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:07:46Z"
+    "lastCheckedAt": "2026-12-01T23:47:33Z"
   },
   {
     "id": "aws_fe0e35d1140891175336",
@@ -5464,7 +5749,7 @@
       "4e53a730-c4b6-4a36-8745-b5912044e456"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T18:31:26Z"
+    "lastCheckedAt": "2026-12-02T18:31:47Z"
   },
   {
     "id": "aws_8231301d53ed0ca5d35c",
@@ -5485,7 +5770,7 @@
       "f74b1240-0198-4828-91a8-ef7718cd255b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:40:44Z"
+    "lastCheckedAt": "2026-12-02T04:01:20Z"
   },
   {
     "id": "aws_f1945bf39d2c48b8b5a0",
@@ -5561,7 +5846,7 @@
       "96209a4c-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T21:55:45Z"
+    "lastCheckedAt": "2026-12-01T22:01:43Z"
   },
   {
     "id": "aws_f4258fe7af87a315c59b",
@@ -5580,7 +5865,7 @@
       "960e4c91-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:07:35Z"
+    "lastCheckedAt": "2026-12-02T14:06:18Z"
   },
   {
     "id": "aws_dfade68269a5726bb291",
@@ -5599,7 +5884,26 @@
       "12e7ad0f-e9a3-45d1-9056-7d5af606d401"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:56:51Z"
+    "lastCheckedAt": "2026-12-02T04:12:10Z"
+  },
+  {
+    "id": "aws_aede2955c68368789535",
+    "stationId": "awb_ed4549099b9554288c08",
+    "name": "Roma Rádio",
+    "country": "CZ",
+    "url": "https://ice5.radia.cz/romaradio128.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2b598541-f325-421b-a9b5-f6164d3e0d10"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:50:05Z"
   },
   {
     "id": "aws_a3545b5e3448172c6080",
@@ -5618,7 +5922,7 @@
       "4837625e-7d95-42a1-8f13-3f796568d5f4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T01:56:30Z"
+    "lastCheckedAt": "2026-12-02T01:57:41Z"
   },
   {
     "id": "aws_2b0239f26731b4a9ce62",
@@ -5637,7 +5941,7 @@
       "40b1f7b6-93da-4187-9f4b-76b1a9ba8f1c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:15:20Z"
+    "lastCheckedAt": "2026-12-02T02:35:04Z"
   },
   {
     "id": "aws_e940d49acfa69dd82248",
@@ -5658,7 +5962,7 @@
       "CZ:shinto"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:39:24Z"
+    "lastCheckedAt": "2026-12-02T04:40:03Z"
   },
   {
     "id": "aws_41b7370d97bfed6016bc",
@@ -5677,7 +5981,7 @@
       "bc95343c-2d65-11ea-aa0c-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:07:35Z"
+    "lastCheckedAt": "2026-12-02T09:33:03Z"
   },
   {
     "id": "aws_baf242b1d9f1cd153e5e",
@@ -5696,7 +6000,7 @@
       "fc58b020-2d65-11ea-aa0c-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:36:22Z"
+    "lastCheckedAt": "2026-12-02T05:53:59Z"
   },
   {
     "id": "aws_b004f55829defdbd0a4b",
@@ -5715,7 +6019,7 @@
       "0d96bce2-55dd-4099-8e5a-f42653409406"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T10:01:08Z"
+    "lastCheckedAt": "2026-12-02T15:30:51Z"
   },
   {
     "id": "aws_1a66bdfb48c48cb2351a",
@@ -5736,7 +6040,7 @@
       "CZ:slagr-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:51:44Z"
+    "lastCheckedAt": "2026-12-02T02:30:47Z"
   },
   {
     "id": "aws_812a6ddf21a828c769d8",
@@ -5755,7 +6059,7 @@
       "f0658213-b5f4-46b7-964d-795792601aed"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:11:09Z"
+    "lastCheckedAt": "2026-12-02T09:19:47Z"
   },
   {
     "id": "aws_9adac59e2c86371ce9e3",
@@ -5774,7 +6078,7 @@
       "d9b2425b-7ab7-4c91-b20c-2af7a11a726d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T00:39:00Z"
+    "lastCheckedAt": "2026-12-03T00:39:28Z"
   },
   {
     "id": "aws_da155f874f827e513eaf",
@@ -5796,6 +6100,25 @@
     "lastCheckedAt": "2026-12-01T12:10:05Z"
   },
   {
+    "id": "aws_80c47791d799a9d6c94c",
+    "stationId": "awb_195724afdb3b728665a5",
+    "name": "Stanice Hvězda",
+    "country": "CZ",
+    "url": "https://live.hvezda.info/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "68a51be0-50b5-488f-af0b-1512851ee134"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T19:50:06Z"
+  },
+  {
     "id": "aws_385886867e15339faeb8",
     "stationId": "awb_b1d22cf6b9521102c273",
     "name": "StreamCP Demo FM",
@@ -5812,7 +6135,7 @@
       "ab5960c0-aa0e-4b8c-bd96-a9dc69142b48"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:16:20Z"
+    "lastCheckedAt": "2026-12-02T02:20:49Z"
   },
   {
     "id": "aws_1bcb0f1c4980e5386b0b",
@@ -5833,7 +6156,7 @@
       "f6bc1537-107b-46a1-9c81-f25839474911"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:48:33Z"
+    "lastCheckedAt": "2026-12-02T11:28:15Z"
   },
   {
     "id": "aws_0de4efa018f6a0d19679",
@@ -5852,7 +6175,7 @@
       "94850cb6-4bcd-11e8-a4d1-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:34:07Z"
+    "lastCheckedAt": "2026-12-02T00:58:35Z"
   },
   {
     "id": "aws_9bc1442108727a66f11f",
@@ -5871,7 +6194,7 @@
       "c6dbc068-03f6-486e-bf74-bbd13c75d1c2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:01:09Z"
+    "lastCheckedAt": "2026-12-02T02:17:50Z"
   },
   {
     "id": "aws_c63abf33cf61606926b1",
@@ -5890,7 +6213,7 @@
       "014a73bb-b743-4619-a2b5-103a333022ac"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:06:43Z"
+    "lastCheckedAt": "2026-12-01T22:12:48Z"
   },
   {
     "id": "aws_030bff2e98e141bb6843",
@@ -5911,7 +6234,7 @@
       "CZ:we-house-radio-aac-high"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T00:00:33Z"
+    "lastCheckedAt": "2026-12-02T00:19:49Z"
   },
   {
     "id": "aws_73a7e4d88c9d0942752a",
@@ -5930,7 +6253,7 @@
       "c9b32b22-7823-11e9-aa30-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T09:13:42Z"
+    "lastCheckedAt": "2026-12-02T09:30:45Z"
   },
   {
     "id": "aws_dbcaa6488274fb812e3a",
@@ -5949,7 +6272,7 @@
       "c47820b3-e0ec-49f6-b51b-d88b604e1d2b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T22:18:11Z"
+    "lastCheckedAt": "2026-12-01T22:47:39Z"
   },
   {
     "id": "aws_ccb97ec1ba7b62d5e164",
@@ -5970,7 +6293,7 @@
       "CZ:wehouseradio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T02:32:54Z"
+    "lastCheckedAt": "2026-12-02T04:40:09Z"
   },
   {
     "id": "aws_1641f6c83a13b968eec3",
@@ -5991,7 +6314,7 @@
       "a0c12bdc-290e-4121-b6f6-933dd1a24bac"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:57:18Z"
+    "lastCheckedAt": "2026-12-02T14:36:17Z"
   },
   {
     "id": "aws_43fb83461df80f0838f1",
@@ -6031,7 +6354,7 @@
       "c79485f1-013e-46ec-a2ef-8eb3cef2d6dd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T04:00:42Z"
+    "lastCheckedAt": "2026-12-02T04:12:09Z"
   },
   {
     "id": "aws_49b7717d6efb5a6a6f6b",
@@ -6050,7 +6373,7 @@
       "e24d6fd1-3c8f-4e18-b898-cd3fd29dde55"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T23:20:25Z"
+    "lastCheckedAt": "2026-12-01T23:47:31Z"
   },
   {
     "id": "aws_5ff0504ec51cad814c1c",
@@ -6071,7 +6394,7 @@
       "CZ:zun-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T05:18:07Z"
+    "lastCheckedAt": "2026-12-02T05:25:10Z"
   },
   {
     "id": "aws_fcd4c8a85d778acb0d09",
@@ -6092,7 +6415,7 @@
       "fbc0f7d3-49e6-4dbb-b768-c4a4318be7ee"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T08:33:24Z"
+    "lastCheckedAt": "2026-12-02T14:15:19Z"
   },
   {
     "id": "aws_60fef0a3d0011f7b2b7d",
@@ -6111,7 +6434,7 @@
       "d3bd0cbb-993e-4673-81b4-d74f6cc498e7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:48:55Z"
+    "lastCheckedAt": "2026-12-02T10:12:30Z"
   },
   {
     "id": "aws_349429b9c044fe92f531",
@@ -6130,6 +6453,6 @@
       "3b7fc8b5-c929-47ab-b203-ededce877a24"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T03:45:42Z"
+    "lastCheckedAt": "2026-12-02T03:52:17Z"
   }
 ]

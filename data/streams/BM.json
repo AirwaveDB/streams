@@ -19,6 +19,25 @@
     "lastCheckedAt": "2026-08-23"
   },
   {
+    "id": "aws_d1a00ee56df4e6d3c627",
+    "stationId": "awb_6b15766f0c2de5b534e8",
+    "name": "CRCB Internet Radio",
+    "country": "BM",
+    "url": "https://or.mysonicserver.com/8042/stream",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5c4dedb8-2c00-422f-a3f7-63419df85f0b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T14:00:25Z"
+  },
+  {
     "id": "aws_68e0e938c349e5989988",
     "stationId": "awb_a05d588269c74ee2ef83",
     "name": "Dr Dick's Dub Shack",
@@ -35,7 +54,7 @@
       "2ec7eddc-d75e-46b5-8995-3b5cd799a44f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:17:03Z"
+    "lastCheckedAt": "2026-12-02T06:59:23Z"
   },
   {
     "id": "aws_495282f944de1cb8271c",
@@ -54,7 +73,7 @@
       "dd0d0d41-ee8c-11e8-a471-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-26T21:50:37Z"
+    "lastCheckedAt": "2026-12-01T22:03:56Z"
   },
   {
     "id": "aws_b994e68d50200b4c16ba",
@@ -75,7 +94,26 @@
       "BM:dr-dick-s-dub-shack"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:27:59Z"
+    "lastCheckedAt": "2026-12-02T07:30:31Z"
+  },
+  {
+    "id": "aws_14dfa34b58b13ca63d9e",
+    "stationId": "awb_3b19f74ee2a38a64a52b",
+    "name": "Hott FM",
+    "country": "BM",
+    "url": "https://iic.streamguys1.com/HOTT?starttime=1586769753",
+    "codec": "mp3",
+    "bitrate": 80,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b7b12be9-bf46-46d8-bcfc-234872f1c79c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T14:00:25Z"
   },
   {
     "id": "aws_2d6a5266a1053b4acf03",
@@ -96,7 +134,45 @@
       "a6b1cd92-1d80-406c-bb3a-7bd2f8dc65e7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T06:51:41Z"
+    "lastCheckedAt": "2026-12-02T07:49:55Z"
+  },
+  {
+    "id": "aws_ac2ce86e154af057f385",
+    "stationId": "awb_7b6da7bcaf86d6052d95",
+    "name": "Irie FM",
+    "country": "BM",
+    "url": "https://usa19.fastcast4u.com:7430/",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1ac4e2d2-2eb1-4874-907e-b66cab3ba2fd"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T14:00:23Z"
+  },
+  {
+    "id": "aws_b1b5dd7cbcc9549091f0",
+    "stationId": "awb_bbb84dddcb092f7f772b",
+    "name": "Magic 102.7 FM",
+    "country": "BM",
+    "url": "https://iic.streamguys1.com/MAGIC",
+    "codec": "mp3",
+    "bitrate": 80,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dc21ad68-27c9-4a77-9dd2-561c136366c8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T14:00:24Z"
   },
   {
     "id": "aws_409497cf4e1918c35b33",
@@ -122,7 +198,7 @@
     "stationId": "awb_531b4a335c9b4f80d31c",
     "name": "Slow Radio",
     "country": "BM",
-    "url": "http://stream3.slowradio.com/",
+    "url": "http://stream6.slowradio.com/",
     "codec": "mp3",
     "bitrate": 192,
     "protocol": "http",
@@ -134,6 +210,44 @@
       "bef68c12-0df5-490b-8a0f-48f5923d96db"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-27T07:49:00Z"
+    "lastCheckedAt": "2026-12-02T13:37:56Z"
+  },
+  {
+    "id": "aws_bb54b5d3d9e8935e4c2f",
+    "stationId": "awb_4fed87c6b2e73b6f838d",
+    "name": "Vibe 103 FM",
+    "country": "BM",
+    "url": "https://cp11.serverse.com/proxy/fwincknq/stream",
+    "codec": "mp3",
+    "bitrate": 80,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5d8e3ea5-f710-418c-ac35-12653e9108c3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T14:00:22Z"
+  },
+  {
+    "id": "aws_f291c9e04f7c32887cc1",
+    "stationId": "awb_67f96fd82789e61d37f2",
+    "name": "Vogue Play | Bermuda",
+    "country": "BM",
+    "url": "https://stream.zeno.fm/gtvdg7xqc18uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7c4f7e64-d9e1-4998-b79a-1f93e045ddc0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-02T14:00:25Z"
   }
 ]
