@@ -2123,6 +2123,10 @@ https://liveradio.swr.de/sw331ch/raka21/
 https://icecast.tagesschau.de/ndr/tagesschau24/live/mp3/128/stream.mp3
 #EXTINF:-1 station-id="awb_7e800f8f78d47edd063d" stream-id="aws_df9f9673d9f67abf9b03" codec="aac" bitrate="2147",ARD-alpha HD
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 station-id="awb_54df3aaf13f793a714d9" stream-id="aws_eb457a8c0cbe4499fa83" codec="mp3" bitrate="0",ARTEX-EXT-REDIR
+https://httpbin.org/redirect-to?url=https%3A%2F%2Fhttpbin.org%2Fresponse-headers%3FServer%3DARTEXREDIRECT%26Content-Type%3Daudio%2Fmpeg%26icy-name%3DARTEXREDNAME
+#EXTINF:-1 station-id="awb_544286f41468396608ab" stream-id="aws_534db61638706d4a057c" codec="mp3" bitrate="0",ARTEX5293-HDR
+https://httpbin.org/response-headers?Server=ARTEX5293SRV&Content-Type=audio/mpeg&icy-name=ARTEX5293NAME&icy-description=ARTEX5293DESC&icy-url=http%3A%2F%2Fartex5293.example%2F&icy-genre=ARTEX5293GENRE
 #EXTINF:-1 station-id="awb_b517dbbf9695c2dd6506" stream-id="aws_ae0547a81e42980630b4" codec="mp3" bitrate="0",ARTEXICY-OVR-1
 https://httpbin.org/response-headers?Server=ARTEXICYSRV&Content-Type=audio/mpeg&icy-name=ARTEXICYNAME&icy-description=ARTEXICYDESC&icy-url=http%3A%2F%2Fartexicy.example%2F&icy-genre=ARTEXICYGENRE
 #EXTINF:-1 station-id="awb_495a05b2aecfae576693" stream-id="aws_a814294c6d46350cd566" codec="mp3" bitrate="0",ARTEXOVR-META-1
