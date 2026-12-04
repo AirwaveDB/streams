@@ -54,7 +54,7 @@
       "8f4e547c-015d-48fd-8ea5-117daed6befa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:01Z"
+    "lastCheckedAt": "2026-12-03T04:26:32Z"
   },
   {
     "id": "aws_c3eb73be58a58a75445d",
@@ -2954,7 +2954,7 @@
       "5801c181-7c9d-42c4-a383-5ea012b673ae"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:51:02Z"
+    "lastCheckedAt": "2026-12-03T06:51:39Z"
   },
   {
     "id": "aws_379cf25f711d7f27d5c5",
@@ -3400,6 +3400,25 @@
     "lastCheckedAt": "2026-12-02T02:06:38Z"
   },
   {
+    "id": "aws_baa31b8e2fd6690d75d1",
+    "stationId": "awb_8de1b17711c67112405f",
+    "name": "BRILL RADIO",
+    "country": "RU",
+    "url": "https://radio.brill.city/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "58bbe986-0f5e-4d1f-b8de-a420a8ef1adf"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T15:27:27Z"
+  },
+  {
     "id": "aws_b82a39a95fce4c2144ad",
     "stationId": "awb_a142366c42e7a3a965f6",
     "name": "Brill Radio / 2381e4ba-0117-4693-b103-8347a62d7cc0",
@@ -3473,7 +3492,7 @@
       "f79ddc19-c7b3-4a32-8d1a-1c05c157c589"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:50:32Z"
+    "lastCheckedAt": "2026-12-03T06:51:01Z"
   },
   {
     "id": "aws_bd9e52e29fc38959ef49",
@@ -5829,7 +5848,7 @@
       "e248b080-9195-42e1-909f-b43a7a3d935f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:58Z"
+    "lastCheckedAt": "2026-12-03T04:27:34Z"
   },
   {
     "id": "aws_6d35c8ff0c37d378f3bc",
@@ -6378,6 +6397,101 @@
     "lastCheckedAt": "2026-12-02T05:19:34Z"
   },
   {
+    "id": "aws_25ff9344f4ecc5b489d6",
+    "stationId": "awb_cb5e2db80d4e6ad5ca07",
+    "name": "Disco Magic",
+    "country": "RU",
+    "url": "https://radio.discomagic.ru/all",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cc669c1e-564c-4bbb-9e90-d9d859f861ef"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T17:26:31Z"
+  },
+  {
+    "id": "aws_6abc8c197e519210aaf9",
+    "stationId": "awb_5980cdca59d77fc8d8d2",
+    "name": "Disco Magic - Eurodance",
+    "country": "RU",
+    "url": "https://radio.discomagic.ru/genre-eurodance",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f3b9964f-24b1-4209-a7f5-923f172b22fc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T17:26:31Z"
+  },
+  {
+    "id": "aws_77ffd664b0b8a36b47c8",
+    "stationId": "awb_a69ba79f106d62949ffa",
+    "name": "Disco Magic - Italo Disco",
+    "country": "RU",
+    "url": "https://radio.discomagic.ru/genre-italo-disco",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f3323e04-34cf-4843-bf02-bf005e4d2dab"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T17:26:31Z"
+  },
+  {
+    "id": "aws_92fedbfaf392861ebbeb",
+    "stationId": "awb_a511430794c73da257a0",
+    "name": "Disco Magic - Новогоднее",
+    "country": "RU",
+    "url": "https://radio.discomagic.ru/mood-novogodnee",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1ef2e85e-7179-423f-9cf4-4eca982caf58"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T17:26:31Z"
+  },
+  {
+    "id": "aws_05a3b1b6377ddc8a9da6",
+    "stationId": "awb_45979915ddfe99e2f72c",
+    "name": "Disco Magic - Топ",
+    "country": "RU",
+    "url": "https://radio.discomagic.ru/top",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4e1e8209-18e2-4436-bf30-6df5978f3657"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T17:26:31Z"
+  },
+  {
     "id": "aws_fc9c35184b9b887be7cc",
     "stationId": "awb_bea1f58bb1fde6d50d8b",
     "name": "Discothec 80-90",
@@ -6586,7 +6700,7 @@
       "f62a6a9d-37f0-427d-8580-4a654937f1ad"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:49Z"
+    "lastCheckedAt": "2026-12-03T03:10:47Z"
   },
   {
     "id": "aws_5e3c46d166be1dc712c3",
@@ -26099,7 +26213,7 @@
       "e6a73b71-bcdf-4ef2-beeb-3bc76f1c7813"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:51:02Z"
+    "lastCheckedAt": "2026-12-03T06:51:39Z"
   },
   {
     "id": "aws_59ce139172e9e70dc232",
@@ -27534,7 +27648,7 @@
       "a5c3d561-c485-4d71-807a-3f0ed52dfdef"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T12:59:35Z"
+    "lastCheckedAt": "2026-12-03T13:12:02Z"
   },
   {
     "id": "aws_e19a443cfa8dd570547c",
@@ -27724,7 +27838,7 @@
       "0f7b9948-42d5-4246-b30e-a6104baefe53"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T15:09:00Z"
+    "lastCheckedAt": "2026-12-03T15:11:39Z"
   },
   {
     "id": "aws_908c1323f4af87935177",

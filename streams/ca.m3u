@@ -1223,8 +1223,6 @@ https://rogers-hls.leanstream.co/rogers/vic985.stream/playlist.m3u8
 https://radio01.websavers.ca/proxy/qmyiqygl/stream
 #EXTINF:-1 station-id="awb_334972d5948937b9ae3e" stream-id="aws_3caa6a4691933fb312bf" codec="mp3" bitrate="96",CIOE-FM 97.5 Lower Sackville, NS
 http://s5.voscast.com:10432/stream
-#EXTINF:-1 station-id="awb_32f1c0c40e207ce830c4" stream-id="aws_5f1bebc9f8b71de9a897" codec="aac+" bitrate="128",CIOG 91.3 'PEI's Inspire FM' - Charlottetown, Prince Edward Island
-https://harvestersciog.radioca.st/CIOG
 #EXTINF:-1 station-id="awb_45d2bacfcf74488b5bac" stream-id="aws_39e24af797afd3973d33" codec="mp3" bitrate="96",CIOK 100.5 'K-100' Saint John, NB
 http://mbsradio.leanstream.co/CIOKFM-MP3
 #EXTINF:-1 station-id="awb_6b5a58b502cb67e6b59f" stream-id="aws_2323e59a29b01b06709d" codec="mp3" bitrate="128",CION-FM Radio Galilee
@@ -2125,6 +2123,8 @@ https://sc2.dubplate.fm/radio/8010/urbanboogie/uhifi
 http://streams.calmradio.com:16128/stream/1/
 #EXTINF:-1 station-id="awb_299cf38437e313a5099f" stream-id="aws_16cace05a15a812269e8" codec="mp3" bitrate="128",Easy Like Sunday Morning Radio
 https://stream.zeno.fm/1tcpv7b2mqzuv
+#EXTINF:-1 station-id="awb_0caca990d8ace23a3ae3" stream-id="aws_709ded745ee5a5456e36" codec="mp3" bitrate="128",Easy Listening Christmas
+https://jenny.torontocast.com:2000/stream/easy-listening-christmas
 #EXTINF:-1 station-id="awb_cef76842a0796a9810ff" stream-id="aws_168b5ac248dc2f905a40" codec="mp3" bitrate="320",Easy Music Plus
 https://cheetah.streemlion.com:3545/stream
 #EXTINF:-1 station-id="awb_b83b1fb584c8b5a6bf8c" stream-id="aws_436613cee6344f700a7f" codec="mp3" bitrate="96",Edmonton Sports Talk
@@ -2375,6 +2375,10 @@ https://mediacp.jb-radio.net:8001/live
 https://mediacp.jb-radio.net:8001/flac
 #EXTINF:-1 station-id="awb_4cb0df3d08368af2801d" stream-id="aws_f09271a8f5284dea4b14" codec="aac" bitrate="320",JB Radio-2 (AAC)
 https://mediacp.jb-radio.net:8001/aac
+#EXTINF:-1 station-id="awb_eaccd8242559e3656df3" stream-id="aws_572121cb2f1e14fb3224" codec="mp3" bitrate="0",JCO Music Radio
+http://140-238-139-54.sslip.io:8000/jcomusic.mp3
+#EXTINF:-1 station-id="awb_eaccd8242559e3656df3" stream-id="aws_16b482e1735c1783353c" codec="mp3" bitrate="0",JCO Music Radio
+https://140-238-139-54.sslip.io/jcomusic.mp3
 #EXTINF:-1 station-id="awb_0f1acf8b3934aeca5cc5" stream-id="aws_8231f3d28e2608c3d516" codec="mp3" bitrate="128",Jeepney Pinoy Radio
 https://usa5.fastcast4u.com/proxy/mcbnjpr?mp=%2F1
 #EXTINF:-1 station-id="awb_e807410ceadc345c2e8b" stream-id="aws_121c2074d814342ceea5" codec="mp3" bitrate="192",Journeyscapes Radio
@@ -2911,6 +2915,8 @@ https://us10a.serverse.com/proxy/rqi1
 https://streamer.radio.co/se3e1e3815/low
 #EXTINF:-1 station-id="awb_f4b90040831fd3f21f6a" stream-id="aws_cc96efc6df4209e470a3" codec="mp3" bitrate="128",Radio Shalom
 https://radio9.pro-fhi.net:19036/stream
+#EXTINF:-1 station-id="awb_55274f985d3d2fb4a4e5" stream-id="aws_0ba8427e9933b4edbd42" codec="mp3" bitrate="128",radio shoppe (Eastern Time)
+https://etstream.radio-shoppe.com/
 #EXTINF:-1 station-id="awb_26eee8dc6f7af1ee7b94" stream-id="aws_8bf4dfbea347e9aa7b1d" codec="aac+" bitrate="56",Radio Sport Montréal
 https://playerservices.streamtheworld.com/api/livestream-redirect/CHMPFMAAC%20.aac
 #EXTINF:-1 station-id="awb_c4038cc0e31c7541faf1" stream-id="aws_79c210916f393292bb54" codec="mp3" bitrate="192",Radio Stonata
@@ -3149,6 +3155,8 @@ https://hel-ais-relay3.leanstream.co/goldenwest/CFXOFM.stream/playlist.m3u8
 https://ais-sa1.streamon.fm/7737_128k.aac
 #EXTINF:-1 station-id="awb_8ae13f514ed818e25736" stream-id="aws_c597b222a3c5f00cefcd" codec="mp3" bitrate="128",Taal Radio
 http://radio.punjabrocks.com:9998/taal
+#EXTINF:-1 station-id="awb_a9abaaf14776277f3b9a" stream-id="aws_be720e6b480d7924f590" codec="mp3" bitrate="0",Tamil.radio
+https://stream.tamil.radio/live.mp3
 #EXTINF:-1 station-id="awb_7efcf2314814cdf2e935" stream-id="aws_a246c376a1764fe1c2b7" codec="mp3" bitrate="320",Techno.FM
 https://stream.techno.fm/radio1-320k.mp3
 #EXTINF:-1 station-id="awb_11ba82bea355757efb5f" stream-id="aws_259cd050d57a850e7643" codec="mp3" bitrate="192",Techno.FM (CA) 192k MP3

@@ -3001,7 +3001,7 @@
       "9a1b998d-8d39-451a-8aaa-6bdb564ca39a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:53Z"
+    "lastCheckedAt": "2026-12-03T03:10:42Z"
   },
   {
     "id": "aws_55ab6636f31481e49ce0",
@@ -3210,7 +3210,7 @@
       "e51eeb89-aedc-4a0e-bd9d-5cd60fc38e9b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T07:11:24Z"
+    "lastCheckedAt": "2026-12-03T07:13:38Z"
   },
   {
     "id": "aws_d4cd54ab49b8be13e1a1",
@@ -3647,7 +3647,7 @@
       "e2f8ccf2-5d6b-49e9-8667-e89c8195a4cf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:33:41Z"
+    "lastCheckedAt": "2026-12-03T06:34:03Z"
   },
   {
     "id": "aws_718557def8bb8f7eaa8f",
@@ -4160,7 +4160,7 @@
       "ad67ae0b-bb68-4e1a-a79f-05d4791ae129"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T05:50:26Z"
+    "lastCheckedAt": "2026-12-03T05:50:50Z"
   },
   {
     "id": "aws_919508737452ca4a222c",
@@ -13168,6 +13168,44 @@
     "lastCheckedAt": "2026-12-02T10:24:11Z"
   },
   {
+    "id": "aws_3068d5dd602d77d459b9",
+    "stationId": "awb_2f045113f97771ce9952",
+    "name": "Hola FM Culiacán 91.5",
+    "country": "MX",
+    "url": "https://a6.asurahosting.com:7600/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7ba8d304-b980-431b-b13f-a9e38076a012"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-04T01:15:57Z"
+  },
+  {
+    "id": "aws_3153892b21aeadcddf3c",
+    "stationId": "awb_519c095660f1f1b30ee3",
+    "name": "Hola FM Mazatlán 98.3",
+    "country": "MX",
+    "url": "https://a5.asurahosting.com:7250/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7388ab61-d6d1-4290-9368-1f10fb955ad8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-04T01:04:46Z"
+  },
+  {
     "id": "aws_3ae7af582490dba556ed",
     "stationId": "awb_ae89ef1ee7a8940ce67d",
     "name": "HORIZONTE 107.9 (CDMX) - 107.9 FM - XHIMR-FM - IMER - Ciudad de México",
@@ -13564,7 +13602,7 @@
       "6c85b049-f955-4482-b595-c04eaded0456"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T07:49:32Z"
+    "lastCheckedAt": "2026-12-03T07:50:00Z"
   },
   {
     "id": "aws_d2f3a6b051ec900036f7",
@@ -20036,7 +20074,7 @@
       "e111cdf0-2516-4da7-b847-503356909b57"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:55Z"
+    "lastCheckedAt": "2026-12-03T03:10:42Z"
   },
   {
     "id": "aws_50abbc9f44980881ff20",
@@ -21655,7 +21693,7 @@
       "15414df7-4010-4531-afb5-7c9ed29c532e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:54Z"
+    "lastCheckedAt": "2026-12-03T03:10:45Z"
   },
   {
     "id": "aws_1b15ae4bbce646ed9dbe",
@@ -23603,7 +23641,7 @@
       "cad5dd7f-66bb-440d-9967-56221e68da0f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:56Z"
+    "lastCheckedAt": "2026-12-03T04:27:28Z"
   },
   {
     "id": "aws_f3bd3ad74441e702cb11",
@@ -23622,7 +23660,7 @@
       "92391d02-f8bb-4c38-bd12-a7230db1abd6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T08:21:07Z"
+    "lastCheckedAt": "2026-12-03T08:21:39Z"
   },
   {
     "id": "aws_2c917267bd1264623f32",
@@ -24594,6 +24632,25 @@
     "lastCheckedAt": "2026-08-24"
   },
   {
+    "id": "aws_186812edf9446a577dc6",
+    "stationId": "awb_5348d800a7102da37040",
+    "name": "MIXIA FM México",
+    "country": "MX",
+    "url": "https://mixiafm.floot.app/_cdn/senal/mixia-fm-mx.m3u8",
+    "codec": "mp3",
+    "bitrate": 110,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "15811395-d395-48b6-9433-4041e5fc5cda"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T11:16:35Z"
+  },
+  {
     "id": "aws_777d8b64d7dc31bc5d5b",
     "stationId": "awb_e20f4e6faf7294f69781",
     "name": "MLO RADIO",
@@ -24610,7 +24667,7 @@
       "996a5b67-4e46-42db-a4f9-add098042d01"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:16:27Z"
+    "lastCheckedAt": "2026-12-03T03:16:48Z"
   },
   {
     "id": "aws_34b674c1770d2aaee3dc",
@@ -25222,7 +25279,7 @@
       "b53cf027-6047-4264-ab0e-70dc5f3b238c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:41Z"
+    "lastCheckedAt": "2026-12-03T02:45:13Z"
   },
   {
     "id": "aws_04d3edad327f3f0b53d0",
@@ -25680,7 +25737,7 @@
       "768a4c81-7641-474e-9afc-1ae37735d797"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T07:15:44Z"
+    "lastCheckedAt": "2026-12-03T07:16:07Z"
   },
   {
     "id": "aws_045318b95f1f5f516d3a",
@@ -25737,7 +25794,7 @@
       "cfea81a6-f241-44a7-9147-a07e81c5f9af"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:53Z"
+    "lastCheckedAt": "2026-12-03T03:10:50Z"
   },
   {
     "id": "aws_f0c50f1cdd92ea42e110",
@@ -26841,7 +26898,7 @@
       "12ecf045-9ded-4464-a589-115e3f337050"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:50:33Z"
+    "lastCheckedAt": "2026-12-03T06:51:05Z"
   },
   {
     "id": "aws_6a3eb6cd112b9949c2dd",
@@ -29021,7 +29078,7 @@
       "7715abde-de1e-46a5-b20b-e9636c5d3198"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T08:59:20Z"
+    "lastCheckedAt": "2026-12-03T09:10:04Z"
   },
   {
     "id": "aws_d5321e0d6dd8857c1047",
@@ -29801,6 +29858,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T09:57:53Z"
+  },
+  {
+    "id": "aws_3f78b920bbbfb63d6657",
+    "stationId": "awb_136627f8b63b5e6b74ef",
+    "name": "Radio Nopal (canal dos)",
+    "country": "MX",
+    "url": "https://radio.mensajito.mx/nopalVentana",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "826b49df-b1f0-4140-b028-74914d569622"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T05:08:41Z"
+  },
+  {
+    "id": "aws_e3c8f8cb5836dd2e994e",
+    "stationId": "awb_1e37f5ba9341dae48641",
+    "name": "Radio Nopal (canal uno)",
+    "country": "MX",
+    "url": "https://radio.mensajito.mx/nopalA",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c9d4ab74-5366-4367-a922-7d56029317cc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T05:08:43Z"
   },
   {
     "id": "aws_24c683c3046668c918b3",
@@ -32332,7 +32427,7 @@
       "df819ad6-0457-44af-a7ea-c5d8235bc9e6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T13:01:41Z"
+    "lastCheckedAt": "2026-12-03T13:12:02Z"
   },
   {
     "id": "aws_e53d2315e39251ac3367",
@@ -34405,7 +34500,7 @@
       "54017f80-1b5b-4894-b564-a93b856588bc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:47:19Z"
+    "lastCheckedAt": "2026-12-03T06:47:40Z"
   },
   {
     "id": "aws_1fd1796d144fba77ef25",
@@ -35321,7 +35416,7 @@
       "d5527d4c-7c22-46c0-a870-7be61e8e539c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T07:06:14Z"
+    "lastCheckedAt": "2026-12-03T07:11:59Z"
   },
   {
     "id": "aws_f56e5a3e233c5a3a3508",

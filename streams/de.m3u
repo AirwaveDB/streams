@@ -2123,6 +2123,14 @@ https://liveradio.swr.de/sw331ch/raka21/
 https://icecast.tagesschau.de/ndr/tagesschau24/live/mp3/128/stream.mp3
 #EXTINF:-1 station-id="awb_7e800f8f78d47edd063d" stream-id="aws_df9f9673d9f67abf9b03" codec="aac" bitrate="2147",ARD-alpha HD
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 station-id="awb_b517dbbf9695c2dd6506" stream-id="aws_ae0547a81e42980630b4" codec="mp3" bitrate="0",ARTEXICY-OVR-1
+https://httpbin.org/response-headers?Server=ARTEXICYSRV&Content-Type=audio/mpeg&icy-name=ARTEXICYNAME&icy-description=ARTEXICYDESC&icy-url=http%3A%2F%2Fartexicy.example%2F&icy-genre=ARTEXICYGENRE
+#EXTINF:-1 station-id="awb_495a05b2aecfae576693" stream-id="aws_a814294c6d46350cd566" codec="mp3" bitrate="0",ARTEXOVR-META-1
+https://httpbin.org/response-headers?Server=ARTEXOVRMETA&Content-Type=audio/mpeg
+#EXTINF:-1 station-id="awb_44b2092f103b57d264e7" stream-id="aws_549e662c605eb2c1fa82" codec="mp3" bitrate="0",ARTEXRF27990-2
+https://httpbin.org/response-headers?Server=ARTEXSRV02&Content-Type=audio/mpeg
+#EXTINF:-1 station-id="awb_b65df2a8c316e37f944c" stream-id="aws_f3e7a6d16137093b9c95" codec="" bitrate="0",ARTEXRF27990-3
+https://httpbin.org/anything/ARTEXBODY03
 #EXTINF:-1 station-id="awb_9f6c026e52f2cc2ab155" stream-id="aws_6efab15d7b8622d1b0dc" codec="mp3" bitrate="192",as.if.records | radio
 https://stream.as-if-records.com/listen/as.if.records/radio.mp3
 #EXTINF:-1 station-id="awb_16f440330590dd526e71" stream-id="aws_826f4f601d6f7a193ae7" codec="mp3" bitrate="128",Astounded Old School Radio
@@ -3185,8 +3193,6 @@ http://dance-wave-radio.stream.laut.fm/dance-wave-radio
 http://dance-wave-radio.stream.laut.fm/dance-wave-radio?t302=2026-12-02_05-39-45&uuid=604b6301-bed2-196a-dee2-014b84d16652
 #EXTINF:-1 station-id="awb_9ff2fe8ef99a3d3a442a" stream-id="aws_71cfdddbf10c79b52faf" codec="mp3" bitrate="128",DANCE WAVE RADIO
 https://dance-wave-radio.stream.laut.fm/dance-wave-radio?uuid=6548d621-9165-6e2a-2c37-24cb61791558&t302=2026-12-02_07-57-42
-#EXTINF:-1 station-id="awb_12f4d75fe91165f196d0" stream-id="aws_65751b495ceee88b5ad2" codec="ogg" bitrate="96",Dance Wave! | OPUS
-https://dancewave.online/dance.opus
 #EXTINF:-1 station-id="awb_2afbe3e7cde2447c4403" stream-id="aws_f97852fd2b16bd302d97" codec="mp3" bitrate="128",DanceClub
 https://stream.laut.fm/danceclub
 #EXTINF:-1 station-id="awb_91c8b1df8a9eecbb7850" stream-id="aws_b7cbeed21f38ea35220f" codec="mp3" bitrate="128",Dancefloor FM
@@ -5595,6 +5601,8 @@ http://rhm1.de/listen.mp3
 http://fallout.stream.laut.fm/fallout
 #EXTINF:-1 station-id="awb_2004552674a4f5a4631c" stream-id="aws_d39cfdf9912fa9af1c1e" codec="mp3" bitrate="128",https://burg-lindenfels.de/
 https://s3.genx-stream.de:9952/
+#EXTINF:-1 station-id="awb_a80dd790bea471573475" stream-id="aws_77ebd0cd2895af777b7f" codec="mp3" bitrate="128",https://stream.laut.fm/bluesfan
+https://stream.laut.fm/bluesfan
 #EXTINF:-1 station-id="awb_433f9079351227316edb" stream-id="aws_3a123253694c6748cdef" codec="mp3" bitrate="128",https://stream.laut.fm/heinsbergradio
 https://stream.laut.fm/heinsbergradio
 #EXTINF:-1 station-id="awb_c2c644eed36822442e60" stream-id="aws_928c79f59606f8957e0e" codec="mp3" bitrate="128",HUGE FM
@@ -9521,6 +9529,8 @@ https://stream.lokalradio.nrw/4454253?t=1782131925909
 http://stream.lohro.de/lohro_opus.ogg
 #EXTINF:-1 station-id="awb_8c3c39bdf9e904e3401a" stream-id="aws_0cb4f9c72241984be1ac" codec="mp3" bitrate="0",Radio LORA
 https://stream.lora924.de:8080/lora-mp3-256.mp3
+#EXTINF:-1 station-id="awb_5d72db4e7bcbab8bc322" stream-id="aws_d5df7f16ace807d90797" codec="mp3" bitrate="128",Radio LOTTE Weimar
+https://stream.radio-bf.de/listen/lotte/ssl.mp3
 #EXTINF:-1 station-id="awb_efd6b1670a68db00dc60" stream-id="aws_ddc3dacab3fd9ef38fc2" codec="mp3" bitrate="128",Radio Love On Air 2010
 http://stream.enet24.de:9600/
 #EXTINF:-1 station-id="awb_fc788ddf6f260f5c0097" stream-id="aws_8c37490861ce8638585d" codec="mp3" bitrate="0",Radio Lübeck
@@ -10361,8 +10371,12 @@ http://stream.radiox.de:8000/live
 https://stream.radiox.de:8443/live
 #EXTINF:-1 station-id="awb_0dfc78bb8dc4b69a6309" stream-id="aws_cbcd751942e88cb91258" codec="mp3" bitrate="128",Radio X Frankfurter Stadtradio
 http://stream.radiox.de:8000/live
+#EXTINF:-1 station-id="awb_186711f97e59a0cb39b8" stream-id="aws_0f91de8d265b18e4985b" codec="mp3" bitrate="256",Radio Z
+http://stream.radio-z.net/Radio-Z
 #EXTINF:-1 station-id="awb_186711f97e59a0cb39b8" stream-id="aws_74e7911e5ef78bc806a6" codec="mp3" bitrate="256",Radio Z
 https://stream.radio-z.net/Radio-Z
+#EXTINF:-1 station-id="awb_d5e53f09ba137495db36" stream-id="aws_f054a0c567786837ac04" codec="mp3" bitrate="128",Radio Zeitreise
+https://radiozeitreise.radiohost.net/stream
 #EXTINF:-1 station-id="awb_6a18a54d2f13e9e31252" stream-id="aws_3f8574bda6cfadc97bab" codec="mp3" bitrate="192",Radio Zeitz - normal ist anders...
 http://media.radio-zeitz.de/
 #EXTINF:-1 station-id="awb_f5a079cf79cc71dc9c7b" stream-id="aws_4d8043844b8ebe87b482" codec="unknown" bitrate="0",Radio Zett

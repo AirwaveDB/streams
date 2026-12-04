@@ -1104,7 +1104,7 @@
       "615e909d-318d-4446-8ea8-7537042f3b9b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:27:00Z"
+    "lastCheckedAt": "2026-12-03T04:27:34Z"
   },
   {
     "id": "aws_c1c5ece2197b230a885b",
@@ -11732,25 +11732,6 @@
     "lastCheckedAt": "2026-12-01T23:34:54Z"
   },
   {
-    "id": "aws_5f1bebc9f8b71de9a897",
-    "stationId": "awb_32f1c0c40e207ce830c4",
-    "name": "CIOG 91.3 \"PEI's Inspire FM\" - Charlottetown, Prince Edward Island",
-    "country": "CA",
-    "url": "https://harvestersciog.radioca.st/CIOG",
-    "codec": "aac+",
-    "bitrate": 128,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "fccdf1da-21c1-46cf-aabf-d28934b0b965"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:27:00Z"
-  },
-  {
     "id": "aws_39e24af797afd3973d33",
     "stationId": "awb_45d2bacfcf74488b5bac",
     "name": "CIOK 100.5 \"K-100\" Saint John, NB",
@@ -12683,7 +12664,7 @@
       "819d1b08-ea3d-471f-ab3c-5e2e051241a6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:50:07Z"
+    "lastCheckedAt": "2026-12-03T06:50:33Z"
   },
   {
     "id": "aws_7d2606d018521debc804",
@@ -14445,7 +14426,7 @@
       "a037856a-ad2e-4042-803a-d97e8f242eb7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:27:01Z"
+    "lastCheckedAt": "2026-12-03T04:27:35Z"
   },
   {
     "id": "aws_71b4a43e3df666d2cf25",
@@ -17492,7 +17473,7 @@
       "a9430598-6b22-48d0-a421-57a6adf72ea0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:41Z"
+    "lastCheckedAt": "2026-12-03T02:45:14Z"
   },
   {
     "id": "aws_d32459187151a2b50e7d",
@@ -19624,7 +19605,7 @@
       "214ca0e7-63fd-4bff-b81f-d3fdf68ef68e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:27:01Z"
+    "lastCheckedAt": "2026-12-03T04:27:30Z"
   },
   {
     "id": "aws_b1be7c57a6375beb1558",
@@ -20354,6 +20335,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T06:02:27Z"
+  },
+  {
+    "id": "aws_709ded745ee5a5456e36",
+    "stationId": "awb_0caca990d8ace23a3ae3",
+    "name": "Easy Listening Christmas",
+    "country": "CA",
+    "url": "https://jenny.torontocast.com:2000/stream/easy-listening-christmas",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "50e1c225-e827-485d-bc9e-fcb7e1e7ff0b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T22:19:29Z"
   },
   {
     "id": "aws_168b5ac248dc2f905a40",
@@ -22202,7 +22202,7 @@
       "42441cb5-d519-4ca9-ae03-2f1c5db5e002"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:50:34Z"
+    "lastCheckedAt": "2026-12-03T06:51:02Z"
   },
   {
     "id": "aws_8dcab3a4ac3930039970",
@@ -22664,7 +22664,7 @@
       "4691f398-5790-4384-ad67-6ce4ab0253c1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:56:33Z"
+    "lastCheckedAt": "2026-12-03T07:12:36Z"
   },
   {
     "id": "aws_26505e0519b965e7db8f",
@@ -22743,6 +22743,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-24"
+  },
+  {
+    "id": "aws_572121cb2f1e14fb3224",
+    "stationId": "awb_eaccd8242559e3656df3",
+    "name": "JCO Music Radio",
+    "country": "CA",
+    "url": "http://140-238-139-54.sslip.io:8000/jcomusic.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a648d126-5834-4d44-89ba-cb17f8381584"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T06:42:01Z"
+  },
+  {
+    "id": "aws_16b482e1735c1783353c",
+    "stationId": "awb_eaccd8242559e3656df3",
+    "name": "JCO Music Radio",
+    "country": "CA",
+    "url": "https://140-238-139-54.sslip.io/jcomusic.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f0b5ba10-529c-40a4-a7db-1f80e3620b68"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T16:11:54Z"
   },
   {
     "id": "aws_8231f3d28e2608c3d516",
@@ -26220,7 +26258,7 @@
       "f0759035-79dd-413b-b28a-df9b2225c0ca"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:01:55Z"
+    "lastCheckedAt": "2026-12-03T06:10:56Z"
   },
   {
     "id": "aws_e8c63c4843d530491fd9",
@@ -27248,7 +27286,7 @@
       "9711d46f-fb54-4f01-9b7e-c19f62472cbb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:05Z"
+    "lastCheckedAt": "2026-12-03T02:44:37Z"
   },
   {
     "id": "aws_3c44d9a8f6e33d069d36",
@@ -27859,6 +27897,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-30T19:38:03Z"
+  },
+  {
+    "id": "aws_0ba8427e9933b4edbd42",
+    "stationId": "awb_55274f985d3d2fb4a4e5",
+    "name": "radio shoppe (Eastern Time)",
+    "country": "CA",
+    "url": "https://etstream.radio-shoppe.com/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f5ce9efe-953b-48fe-936f-6152e6b3d0ad"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T16:20:54Z"
   },
   {
     "id": "aws_8bf4dfbea347e9aa7b1d",
@@ -29052,7 +29109,7 @@
       "13e104d0-1f3a-4844-b47b-c8947e4a89dd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:18:52Z"
+    "lastCheckedAt": "2026-12-03T03:19:16Z"
   },
   {
     "id": "aws_6b6f28be2c613efd7e36",
@@ -29396,7 +29453,7 @@
       "5ccfa446-f84e-4705-872f-ee0a6aadd65a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:58Z"
+    "lastCheckedAt": "2026-12-03T04:27:29Z"
   },
   {
     "id": "aws_5974fbeae32ddda17a92",
@@ -29778,7 +29835,7 @@
       "cc33894c-0f86-488f-b427-f266600147c2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T16:06:04Z"
+    "lastCheckedAt": "2026-12-03T16:12:18Z"
   },
   {
     "id": "aws_fcf854c57c07c46f1513",
@@ -30144,6 +30201,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T10:08:07Z"
+  },
+  {
+    "id": "aws_be720e6b480d7924f590",
+    "stationId": "awb_a9abaaf14776277f3b9a",
+    "name": "Tamil.radio",
+    "country": "CA",
+    "url": "https://stream.tamil.radio/live.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "205f4518-062d-428d-be25-54b256f7cd0b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T04:22:54Z"
   },
   {
     "id": "aws_a246c376a1764fe1c2b7",
@@ -30854,7 +30930,7 @@
       "339d3591-c1ca-44ec-925d-5ea20802a319"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:06Z"
+    "lastCheckedAt": "2026-12-03T02:44:36Z"
   },
   {
     "id": "aws_270a4f2e7484f35b0f02",

@@ -5109,7 +5109,7 @@
       "4a891591-3ee3-4de9-8d30-b1e842792ffe"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:37Z"
+    "lastCheckedAt": "2026-12-03T02:45:07Z"
   },
   {
     "id": "aws_6c498b71b452fc742702",
@@ -9430,7 +9430,7 @@
       "43212eac-b561-4443-b752-f5e05d4c664b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T07:49:53Z"
+    "lastCheckedAt": "2026-12-03T07:50:23Z"
   },
   {
     "id": "aws_b716f8dc1634f96ad73d",
@@ -12014,7 +12014,7 @@
       "17aaf07c-84c9-4d98-a1be-9302c1857525"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:50:37Z"
+    "lastCheckedAt": "2026-12-03T06:51:02Z"
   },
   {
     "id": "aws_43433ad09a7a2865dac8",
@@ -12128,7 +12128,7 @@
       "eaef888e-0e78-11e9-a80b-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:37Z"
+    "lastCheckedAt": "2026-12-03T02:45:13Z"
   },
   {
     "id": "aws_8bec480c7db9d24d8e71",
@@ -16104,7 +16104,7 @@
       "3f676fb0-3870-4494-8ef2-8ea05ae97300"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:00Z"
+    "lastCheckedAt": "2026-12-03T04:26:32Z"
   },
   {
     "id": "aws_7c750c5551f154543258",
@@ -17816,7 +17816,7 @@
       "71fc0b8a-1ea0-4383-a246-01dbe1909241"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T08:37:24Z"
+    "lastCheckedAt": "2026-12-03T08:37:56Z"
   },
   {
     "id": "aws_9b0f898f291343ce8fbb",
@@ -19318,7 +19318,7 @@
       "057e96d6-88a7-4ca9-a9ef-8f88a85e5414"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:06Z"
+    "lastCheckedAt": "2026-12-03T02:44:41Z"
   },
   {
     "id": "aws_e294d750cb19a7e813e3",
@@ -20288,6 +20288,82 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T03:07:37Z"
+  },
+  {
+    "id": "aws_ae0547a81e42980630b4",
+    "stationId": "awb_b517dbbf9695c2dd6506",
+    "name": "ARTEXICY-OVR-1",
+    "country": "DE",
+    "url": "https://httpbin.org/response-headers?Server=ARTEXICYSRV&Content-Type=audio/mpeg&icy-name=ARTEXICYNAME&icy-description=ARTEXICYDESC&icy-url=http%3A%2F%2Fartexicy.example%2F&icy-genre=ARTEXICYGENRE",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3ffe6648-b012-44ad-ba58-b54d1c21ba39"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T16:42:45Z"
+  },
+  {
+    "id": "aws_a814294c6d46350cd566",
+    "stationId": "awb_495a05b2aecfae576693",
+    "name": "ARTEXOVR-META-1",
+    "country": "DE",
+    "url": "https://httpbin.org/response-headers?Server=ARTEXOVRMETA&Content-Type=audio/mpeg",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e3475e5b-6a7f-44d5-9540-7e14fffc2ce2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T16:42:45Z"
+  },
+  {
+    "id": "aws_549e662c605eb2c1fa82",
+    "stationId": "awb_44b2092f103b57d264e7",
+    "name": "ARTEXRF27990-2",
+    "country": "DE",
+    "url": "https://httpbin.org/response-headers?Server=ARTEXSRV02&Content-Type=audio/mpeg",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6542a2ab-f344-4f2f-b4fd-88613e71d083"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T16:37:15Z"
+  },
+  {
+    "id": "aws_f3e7a6d16137093b9c95",
+    "stationId": "awb_b65df2a8c316e37f944c",
+    "name": "ARTEXRF27990-3",
+    "country": "DE",
+    "url": "https://httpbin.org/anything/ARTEXBODY03",
+    "codec": null,
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a6bb10f1-9bca-4c0f-b111-a6b00796b92d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": null
   },
   {
     "id": "aws_6efab15d7b8622d1b0dc",
@@ -27446,7 +27522,7 @@
       "8a71972e-1c28-4116-9c7f-5e3fcaa2c648"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T13:40:55Z"
+    "lastCheckedAt": "2026-12-03T13:41:16Z"
   },
   {
     "id": "aws_2d87fc14d2a116f821a9",
@@ -30396,25 +30472,6 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T06:59:28Z"
-  },
-  {
-    "id": "aws_65751b495ceee88b5ad2",
-    "stationId": "awb_12f4d75fe91165f196d0",
-    "name": "Dance Wave! | OPUS",
-    "country": "DE",
-    "url": "https://dancewave.online/dance.opus",
-    "codec": "ogg",
-    "bitrate": 96,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "b943ed28-3edd-4638-8754-cdd9953af2e3"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-03T00:36:33Z"
   },
   {
     "id": "aws_f97852fd2b16bd302d97",
@@ -36517,7 +36574,7 @@
       "37e54711-3d68-4ce4-a616-334650a0a56a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:52Z"
+    "lastCheckedAt": "2026-12-03T03:10:49Z"
   },
   {
     "id": "aws_9225ad4c7ba9d579a94d",
@@ -50450,7 +50507,7 @@
       "9226fcee-dcaa-42e6-a030-3bce71ca46fa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:57Z"
+    "lastCheckedAt": "2026-12-03T04:27:32Z"
   },
   {
     "id": "aws_d325687a9f79b0a261d7",
@@ -53320,6 +53377,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T03:16:26Z"
+  },
+  {
+    "id": "aws_77ebd0cd2895af777b7f",
+    "stationId": "awb_a80dd790bea471573475",
+    "name": "https://stream.laut.fm/bluesfan",
+    "country": "DE",
+    "url": "https://stream.laut.fm/bluesfan",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "aec23828-3248-476f-9a18-3f5d52a8d68e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T15:51:26Z"
   },
   {
     "id": "aws_3a123253694c6748cdef",
@@ -57922,7 +57998,7 @@
       "963d0354-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:55Z"
+    "lastCheckedAt": "2026-12-03T04:27:33Z"
   },
   {
     "id": "aws_7da478dfae89dcc16351",
@@ -68687,7 +68763,7 @@
       "41d097e1-ee51-43bd-b04a-c3a6129d6a9c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T07:58:24Z"
+    "lastCheckedAt": "2026-12-03T08:09:58Z"
   },
   {
     "id": "aws_2120776c50a69c7158f6",
@@ -69238,7 +69314,7 @@
       "827240e5-6653-46cd-bd20-ca8d61ae3d7d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T13:50:53Z"
+    "lastCheckedAt": "2026-12-03T13:51:17Z"
   },
   {
     "id": "aws_eecc7a88a58c67e0af18",
@@ -70910,7 +70986,7 @@
       "14d31dc6-d7c4-42c8-9154-350007ae3a6e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T06:50:34Z"
+    "lastCheckedAt": "2026-12-03T06:51:05Z"
   },
   {
     "id": "aws_a8dae9449993a18b8ca1",
@@ -76160,7 +76236,7 @@
       "fbae666a-56ad-4c9e-9c51-3f9073c71212"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:01Z"
+    "lastCheckedAt": "2026-12-03T04:26:33Z"
   },
   {
     "id": "aws_ea554dc13b8ae26af6c2",
@@ -76559,7 +76635,7 @@
       "a3e92cb0-6cbc-4044-a49b-54852ebba383"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T15:40:29Z"
+    "lastCheckedAt": "2026-12-03T15:40:55Z"
   },
   {
     "id": "aws_9b31a5627080fb765161",
@@ -80647,7 +80723,7 @@
       "f014e1b3-78ce-4e64-9b05-bc41d5995b22"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:45:34Z"
+    "lastCheckedAt": "2026-12-03T02:46:02Z"
   },
   {
     "id": "aws_f00f838649a1202ae288",
@@ -84053,7 +84129,7 @@
       "fbe679cc-98a7-44a2-8d2b-4a11c56db589"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T02:44:42Z"
+    "lastCheckedAt": "2026-12-03T02:45:12Z"
   },
   {
     "id": "aws_628f0becf3f198cab91b",
@@ -90651,6 +90727,25 @@
     "lastCheckedAt": "2026-12-02T14:37:17Z"
   },
   {
+    "id": "aws_d5df7f16ace807d90797",
+    "stationId": "awb_5d72db4e7bcbab8bc322",
+    "name": "Radio LOTTE Weimar",
+    "country": "DE",
+    "url": "https://stream.radio-bf.de/listen/lotte/ssl.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "00f1b851-feca-454c-85ac-a3d62f9130f0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T14:42:59Z"
+  },
+  {
     "id": "aws_ddc3dacab3fd9ef38fc2",
     "stationId": "awb_efd6b1670a68db00dc60",
     "name": "Radio Love On Air 2010",
@@ -92399,7 +92494,7 @@
       "e5eb795e-08e2-414b-9b8f-567bd1af5acc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T12:55:46Z"
+    "lastCheckedAt": "2026-12-03T13:12:01Z"
   },
   {
     "id": "aws_56153df452588894f1f5",
@@ -98636,6 +98731,25 @@
     "lastCheckedAt": "2026-12-02T05:20:33Z"
   },
   {
+    "id": "aws_0f91de8d265b18e4985b",
+    "stationId": "awb_186711f97e59a0cb39b8",
+    "name": "Radio Z",
+    "country": "DE",
+    "url": "http://stream.radio-z.net/Radio-Z",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "af6f06c0-2ebf-4a12-bd86-2e6e4b359623"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T18:34:08Z"
+  },
+  {
     "id": "aws_74e7911e5ef78bc806a6",
     "stationId": "awb_186711f97e59a0cb39b8",
     "name": "Radio Z",
@@ -98653,6 +98767,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-29T12:47:59Z"
+  },
+  {
+    "id": "aws_f054a0c567786837ac04",
+    "stationId": "awb_d5e53f09ba137495db36",
+    "name": "Radio Zeitreise",
+    "country": "DE",
+    "url": "https://radiozeitreise.radiohost.net/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d047ecb9-bba0-4824-8738-5cc1f9e31d63"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-03T10:40:55Z"
   },
   {
     "id": "aws_3f8574bda6cfadc97bab",
@@ -103863,7 +103996,7 @@
       "b8927613-63dd-47e9-9be7-8225af2aa0d6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:53Z"
+    "lastCheckedAt": "2026-12-03T03:10:46Z"
   },
   {
     "id": "aws_79e39016b21d9c8519be",
@@ -105276,7 +105409,7 @@
       "61ad7600-60c3-4751-bc86-2cc9d9252b49"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T04:26:58Z"
+    "lastCheckedAt": "2026-12-03T04:27:30Z"
   },
   {
     "id": "aws_0040683b2c0fe095828a",
@@ -113773,7 +113906,7 @@
       "7523c1b1-57cd-45c0-907b-cc8524650407"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:49Z"
+    "lastCheckedAt": "2026-12-03T03:10:50Z"
   },
   {
     "id": "aws_4126d9ef92404249819d",
@@ -114590,7 +114723,7 @@
       "7e487787-b12d-47c8-8764-158731c05a59"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-11-28T03:07:52Z"
+    "lastCheckedAt": "2026-12-03T03:10:50Z"
   },
   {
     "id": "aws_c2bfb9b2571cc75bdaec",
