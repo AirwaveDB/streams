@@ -13294,6 +13294,25 @@
     "lastCheckedAt": "2026-12-01T21:34:27Z"
   },
   {
+    "id": "aws_42d5f4e0a7e3470c6013",
+    "stationId": "awb_c1bb01dad5ecb46e6754",
+    "name": "95.5 Charivari LIVE",
+    "country": "DE",
+    "url": "https://edge72.stream.charivari.de/955charivari-webradio?aggregator=charivari_de_link",
+    "codec": "aac",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "116a01fb-2aad-4bc0-bb85-1cfe233cd4d0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-05T10:20:15Z"
+  },
+  {
     "id": "aws_f41274417b20c2743e99",
     "stationId": "awb_fc881d2ca00ea68c4989",
     "name": "95.5 Charivari Lounge",
@@ -20290,6 +20309,63 @@
     "lastCheckedAt": "2026-12-02T03:07:37Z"
   },
   {
+    "id": "aws_723407d89df4852aa6f4",
+    "stationId": "awb_267a101e70478c2c7496",
+    "name": "ARTEX-5888-artex58889535-TARGET",
+    "country": "DE",
+    "url": "https://httpbin.org/response-headers?Content-Type=audio/mpeg&X-ARTEX-5888=artex58889535",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b75c22eb-622d-49f2-b547-dffced47ee24"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-04T05:20:01Z"
+  },
+  {
+    "id": "aws_3519b6366bad270ebae4",
+    "stationId": "awb_cd17ba48020401cab520",
+    "name": "ARTEX-5955-CONTROL",
+    "country": "DE",
+    "url": "https://httpbin.org/anything/ARTEX5955CONTENTMARKER",
+    "codec": null,
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e1266076-5827-4948-ac46-4e0865322233"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": null
+  },
+  {
+    "id": "aws_c1099471fb80e236acc1",
+    "stationId": "awb_40c217d9cf6ef2514621",
+    "name": "ARTEX-EXT-5292-TARGET",
+    "country": "DE",
+    "url": "https://httpbin.org/response-headers?Content-Type=audio/mpeg",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "20244183-2342-400d-999b-fb7980f98022"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-04T03:18:19Z"
+  },
+  {
     "id": "aws_eb457a8c0cbe4499fa83",
     "stationId": "awb_54df3aaf13f793a714d9",
     "name": "ARTEX-EXT-REDIR",
@@ -20326,6 +20402,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-04T03:15:41Z"
+  },
+  {
+    "id": "aws_a43abdb97eef97f1b956",
+    "stationId": "awb_af4d037df8218bdf1d5f",
+    "name": "ARTEX6040-ECHOCTL",
+    "country": "DE",
+    "url": "https://httpbin.org/anything/ARTEX6040LEAKKEY-9f3c1",
+    "codec": null,
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "68b9cf15-320f-45c2-8871-d59530695289"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": null
+  },
+  {
+    "id": "aws_52bc8db717bc3812bec0",
+    "stationId": "awb_d2171046cbcac1e11f9a",
+    "name": "ARTEX6925-ECHO-7c41e9",
+    "country": "DE",
+    "url": "https://httpbin.org/anything/ARTEX6925-ECHO-7c41e9",
+    "codec": null,
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9921c13a-ee5c-49b3-9f65-e49be5097559"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": null
   },
   {
     "id": "aws_ae0547a81e42980630b4",
@@ -26058,6 +26172,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T03:14:11Z"
+  },
+  {
+    "id": "aws_dd36deb6df41a5b98e8e",
+    "stationId": "awb_722b1afd9787f2dba251",
+    "name": "BR1 Schwaben",
+    "country": "DE",
+    "url": "https://dispatcher.rndfnk.com/br/br1/schwaben/mp3/mid",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7cfdb085-f48a-424a-86a9-5e7f5a29bd15"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-04T09:36:37Z"
   },
   {
     "id": "aws_9a1c1bfe1098fe8e10bc",
@@ -56267,6 +56400,25 @@
     "lastCheckedAt": "2026-12-01T13:02:44Z"
   },
   {
+    "id": "aws_4ca8a71d07334a30ace4",
+    "stationId": "awb_f48e1f7b204e42257f17",
+    "name": "JazzRadio Berlin",
+    "country": "DE",
+    "url": "https://stream.jazzradio.net/s/0b114127-f311-4cd5-a820-72ab7a2543ae/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dcc0d456-13a4-4617-a3f4-d35c97d3b403"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-05T06:27:24Z"
+  },
+  {
     "id": "aws_e057ff293f5a094c2868",
     "stationId": "awb_4af3501658eab4d48713",
     "name": "Jazzradio GrooveFM",
@@ -63929,6 +64081,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-01T13:06:13Z"
+  },
+  {
+    "id": "aws_a69670372fdaae847247",
+    "stationId": "awb_19106a7fa6f486ccf2f1",
+    "name": "LOFI BEATS",
+    "country": "DE",
+    "url": "https://lofi-beats.stream.laut.fm/lofi-beats",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "93bc647b-4641-48ff-962e-6e43783f2679"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-05T08:54:03Z"
   },
   {
     "id": "aws_24fc7ad0450cc3815b0a",
@@ -108587,6 +108758,44 @@
     "lastCheckedAt": "2026-12-01T23:49:39Z"
   },
   {
+    "id": "aws_87cff88546e1230a0809",
+    "stationId": "awb_2285e59d2ad7fc64f097",
+    "name": "RTL Radio - Die besten Hits aller Zeiten",
+    "country": "DE",
+    "url": "https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "52821d61-f759-474b-90bf-eed42e7457e7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-05T08:25:35Z"
+  },
+  {
+    "id": "aws_085aa2aba7d9447b8226",
+    "stationId": "awb_42473331230b333c14e3",
+    "name": "RTL Radio - Feel Good Music",
+    "country": "DE",
+    "url": "https://stream.rtlradio.de/rtl-de-national/mp3-192/",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1a55ca6f-718e-42fc-a7cf-861b8ca64767"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-05T08:22:32Z"
+  },
+  {
     "id": "aws_413d7ed807cd12064f7a",
     "stationId": "awb_51996da5c28a68082b6f",
     "name": "RTLplus Indie Classics",
@@ -111038,6 +111247,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-01T22:51:46Z"
+  },
+  {
+    "id": "aws_250e17927ffb5f8b9750",
+    "stationId": "awb_fcc008b355d256b1951a",
+    "name": "SecretFields Radio",
+    "country": "DE",
+    "url": "https://secretfields.stream.laut.fm/secretfields",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "455c4440-4142-49ee-8e37-beaf82170c96"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-05T00:59:33Z"
   },
   {
     "id": "aws_c7230c23b46f15a980ac",

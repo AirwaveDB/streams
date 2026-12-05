@@ -6000,6 +6000,25 @@
     "lastCheckedAt": "2026-12-02T05:17:31Z"
   },
   {
+    "id": "aws_8f864fa3a64da872b9d9",
+    "stationId": "awb_22a6756742ab1051335d",
+    "name": "Radio Aktywne",
+    "country": "PL",
+    "url": "https://listen.radioaktywne.pl/ramp3",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1995e321-c59f-4bc5-b612-a581a48909ff"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-04T17:10:05Z"
+  },
+  {
     "id": "aws_ff84dc768846f328d161",
     "stationId": "awb_26d696688fbd22c1d394",
     "name": "Radio Alex",
@@ -6789,6 +6808,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-11-29T16:22:48Z"
+  },
+  {
+    "id": "aws_e8f390dc445f9d09e9a5",
+    "stationId": "awb_d842b21aa99334db51c3",
+    "name": "Radio Dawne Przeboje",
+    "country": "PL",
+    "url": "https://s3.slotex.pl:7052/stream/;",
+    "codec": "mp3",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d1f80225-5bfa-41b2-9b36-7c7508bb9b0a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-04T18:16:21Z"
   },
   {
     "id": "aws_bc90152e68666d4de70f",
