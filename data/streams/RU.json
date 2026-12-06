@@ -11518,6 +11518,25 @@
     "lastCheckedAt": "2026-12-02T05:29:46Z"
   },
   {
+    "id": "aws_b74f9093844fb04185eb",
+    "stationId": "awb_903633a13b62819d725f",
+    "name": "Maximum",
+    "country": "RU",
+    "url": "https://hls-01-maximum.hostingradio.ru/maximum/playlist.m3u8?radiostatistica=other",
+    "codec": "aac",
+    "bitrate": 100,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bac43f07-3f63-4fea-af3d-c137b0fac942"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-05T19:14:54Z"
+  },
+  {
     "id": "aws_1f09cd58a15c62e9a8af",
     "stationId": "awb_715142a1f89a991d008a",
     "name": "Maximum Heavy Monday",
@@ -42601,6 +42620,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T01:55:22Z"
+  },
+  {
+    "id": "aws_26255e5c0ddaa7ef174e",
+    "stationId": "awb_73b08585e9683a25ea90",
+    "name": "Радио стиховед",
+    "country": "RU",
+    "url": "http://91.188.238.54:8000/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c3f93701-afa9-41af-b709-2a936e5ccb54"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-06T03:38:44Z"
   },
   {
     "id": "aws_781c9102030f2097be99",
