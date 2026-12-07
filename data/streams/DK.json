@@ -1533,6 +1533,25 @@
     "lastCheckedAt": "2026-12-02T01:51:06Z"
   },
   {
+    "id": "aws_681d160adffd600a5f6e",
+    "stationId": "awb_5be9efe6f6a572f2caf2",
+    "name": "DR P5 Esbjerg AAC 320 kbps",
+    "country": "DK",
+    "url": "https://drliveradio2.akamaized.net/hls/live/2118698/p5esbjerg/playlist-320000.m3u8",
+    "codec": "unknown",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7d49f2cf-253a-4e0d-a781-0d6d3b3eea88"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-06T13:57:23Z"
+  },
+  {
     "id": "aws_91c91af9ddde11a96e48",
     "stationId": "awb_5625fd1cb5bc495ff7b1",
     "name": "DR P5 Fyn",
@@ -4146,6 +4165,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T09:06:12Z"
+  },
+  {
+    "id": "aws_ea308e11be5d3f82994f",
+    "stationId": "awb_3351222be25d8fb88a7a",
+    "name": "Radio Sabur",
+    "country": "DK",
+    "url": "https://dzemat.sabur.dk/radio/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8357fa72-6ea2-44ec-9145-47c95e232a22"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-06T16:05:57Z"
   },
   {
     "id": "aws_8414493e953700b643a7",

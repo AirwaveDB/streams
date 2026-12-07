@@ -553,6 +553,25 @@
     "lastCheckedAt": "2026-12-02T04:41:57Z"
   },
   {
+    "id": "aws_52ba6c5fbc026750e74e",
+    "stationId": "awb_f9c07ff71e57a25c3745",
+    "name": "FM Rio 105.1",
+    "country": "PY",
+    "url": "https://streaming01.radiosenlinea.com.ar:10390/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "88eb3d35-169b-419d-847d-95464f19da91"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-06T15:08:56Z"
+  },
+  {
     "id": "aws_83fb6b610c9f093188fa",
     "stationId": "awb_6fe0934dd7a5b915cb3f",
     "name": "GO Radio",
@@ -2543,6 +2562,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T12:57:47Z"
+  },
+  {
+    "id": "aws_158d08c59730f72d75ce",
+    "stationId": "awb_3c93b5b5ba0c46da2658",
+    "name": "RQP Paraguay",
+    "country": "PY",
+    "url": "https://ddycmnicl95kp.cloudfront.net/live/ekhafm3q14dj/master.m3u8",
+    "codec": "aac",
+    "bitrate": 162,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0d3d485c-19b3-4fc9-a929-02de35981369"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-07T03:08:31Z"
   },
   {
     "id": "aws_af420b0fdf44f6843b58",

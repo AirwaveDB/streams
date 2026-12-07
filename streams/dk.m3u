@@ -157,6 +157,8 @@ https://drliveradio1.akamaized.net/hls/live/2097651/p5bornholm/masterab.m3u8
 https://live-icy.dr.dk/A/A26H.mp3
 #EXTINF:-1 station-id="awb_cabd547eb347c3ac64eb" stream-id="aws_45ca4a9945e71bb6354e" codec="aac" bitrate="324",DR P5 Esbjerg (AAC)
 https://drliveradio1.akamaized.net/hls/live/2097651/p5esbjerg/masterab.m3u8
+#EXTINF:-1 station-id="awb_5be9efe6f6a572f2caf2" stream-id="aws_681d160adffd600a5f6e" codec="unknown" bitrate="0",DR P5 Esbjerg AAC 320 kbps
+https://drliveradio2.akamaized.net/hls/live/2118698/p5esbjerg/playlist-320000.m3u8
 #EXTINF:-1 station-id="awb_5625fd1cb5bc495ff7b1" stream-id="aws_91c91af9ddde11a96e48" codec="mp3" bitrate="128",DR P5 Fyn
 https://live-icy.dr.dk/A/A02H.mp3
 #EXTINF:-1 station-id="awb_50f666b94e78388dab2c" stream-id="aws_d3741d31043e3f0f98d8" codec="aac" bitrate="324",DR P5 Fyn (AAC)
@@ -425,6 +427,8 @@ http://stream02.radioplayback.dk/stream
 https://stream02.radioplayback.dk/stream
 #EXTINF:-1 station-id="awb_d793e772ec4c61bd628d" stream-id="aws_5895e8f18bd7a22eff1d" codec="mp3" bitrate="128",Radio Ringkøbing
 http://netradio.radioringkobing.dk:8000/;
+#EXTINF:-1 station-id="awb_3351222be25d8fb88a7a" stream-id="aws_ea308e11be5d3f82994f" codec="mp3" bitrate="128",Radio Sabur
+https://dzemat.sabur.dk/radio/radio.mp3
 #EXTINF:-1 station-id="awb_6b8977045272a5f6cadb" stream-id="aws_8414493e953700b643a7" codec="mp3" bitrate="128",Radio Silkeborg
 https://radioserver.dk/silkeborg
 #EXTINF:-1 station-id="awb_6f057a0e83d257150c3f" stream-id="aws_b0b18db4691eff803958" codec="mp3" bitrate="256",Radio Skive
