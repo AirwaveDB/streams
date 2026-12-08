@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 station-id="awb_2f660888205f71ea9bca" stream-id="aws_27df805c12b5a651d484" codec="aac+" bitrate="96",00's Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac
+#EXTINF:-1 station-id="awb_568288901366fad484a1" stream-id="aws_9e1a9488e7b5d4f02ed2" codec="aac+" bitrate="95",00's Hits (original stream)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac?direct=true&aisGetOriginalStream=true
 #EXTINF:-1 station-id="awb_f74bd075d2271bd64666" stream-id="aws_2e565456f39ded715fea" codec="aac+" bitrate="95",10's Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP13.aac
 #EXTINF:-1 station-id="awb_f603fd3fb73dbab84b6a" stream-id="aws_49ca84d2490766a874bb" codec="mp3" bitrate="192",100% Kim Larsen
@@ -31,6 +33,8 @@ http://stream.anr.dk/anr
 https://live-bauerdk.sharp-stream.com/RP10_premium_96.aac
 #EXTINF:-1 station-id="awb_ada5fbcb5ec3573e18d9" stream-id="aws_ddc7ec4d39b823e23a7a" codec="mp3" bitrate="320",Charlie Classical
 https://ec6.yesstreaming.net:4365/stream
+#EXTINF:-1 station-id="awb_c263891fb2d4278b3867" stream-id="aws_3126f6d3aaa5da55516c" codec="mp3" bitrate="320",Charlie Hit Radio
+https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/95661600-b4b9-438f-a3d3-09e246f5be67/320.mp3
 #EXTINF:-1 station-id="awb_7d676721dd560311a9c7" stream-id="aws_1d46c439f026c84f9723" codec="mp3" bitrate="320",Charlie Tourist (Sydvest)
 https://ec6.yesstreaming.net:4385/stream
 #EXTINF:-1 station-id="awb_1cd56d71010c74661642" stream-id="aws_96feac289abba7e4be7c" codec="aac+" bitrate="96",Classic 80s Rock

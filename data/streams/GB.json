@@ -4172,6 +4172,25 @@
     "lastCheckedAt": "2026-12-02T02:29:02Z"
   },
   {
+    "id": "aws_f8d2521f42f46a6695c9",
+    "stationId": "awb_f5a81428058ce22d4bdc",
+    "name": "BBC Radio 1Xtra (320k)",
+    "country": "GB",
+    "url": "https://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio=320000.norewind.m3u8",
+    "codec": "unknown",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d7acc20c-aef9-4132-9c4e-ad2a6e511e11"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-07T20:47:20Z"
+  },
+  {
     "id": "aws_f64cf8ab8bf10182ea8e",
     "stationId": "awb_c64257bc357d451e6270",
     "name": "BBC Radio 2",
@@ -15752,6 +15771,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T00:34:26Z"
+  },
+  {
+    "id": "aws_858212ce8960f6d44efc",
+    "stationId": "awb_a31f8c6e15c48f6bd619",
+    "name": "Hayes FM 91.8",
+    "country": "GB",
+    "url": "http://s19.myradiostream.com:8026/listen.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "69b780d6-85c1-4124-ab9a-2a62fb0d5641"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-08T12:24:28Z"
   },
   {
     "id": "aws_5bf3b05e8bc8d7bf30c8",
@@ -33030,6 +33068,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T04:21:36Z"
+  },
+  {
+    "id": "aws_3aeeaddf35b06b3a478b",
+    "stationId": "awb_343610556d92bb3620eb",
+    "name": "Soul Food Gospel Radio",
+    "country": "GB",
+    "url": "https://phoebe.streamerr.co:3555/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "47ed7490-012f-4167-bb28-ff6490fccc86"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-08T08:05:09Z"
   },
   {
     "id": "aws_0e41b08e3c341fc19f79",
