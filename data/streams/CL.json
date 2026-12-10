@@ -4743,6 +4743,25 @@
     "lastCheckedAt": "2026-12-02T11:56:29Z"
   },
   {
+    "id": "aws_9e4a7170e8a7f257b397",
+    "stationId": "awb_19109386d8d05401eda9",
+    "name": "OZCILA Radio",
+    "country": "CL",
+    "url": "https://radio.ozcila.com/vivo.m3u8",
+    "codec": "unknown",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "106df73e-7b89-43cf-97cb-1d2b3467baa1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-10T06:16:42Z"
+  },
+  {
     "id": "aws_ecac365e342d2ed68622",
     "stationId": "awb_e7e2ef51b839d3d7f3b6",
     "name": "PalMundo FM",
@@ -14211,6 +14230,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-24"
+  },
+  {
+    "id": "aws_52c0078d91559093ae44",
+    "stationId": "awb_7ea50e9e11b938e62ae3",
+    "name": "Super45.fm",
+    "country": "CL",
+    "url": "https://app.super45.fm/stream/live",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-10T15:16:20Z"
   },
   {
     "id": "aws_27d36292df6dbf943d73",

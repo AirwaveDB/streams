@@ -71523,6 +71523,44 @@
     "lastCheckedAt": "2026-12-01T21:33:32Z"
   },
   {
+    "id": "aws_6b46f773a454d3ce512a",
+    "stationId": "awb_4aad61546a916e16054d",
+    "name": "NDR 2 - Niedersachsen (mp3)",
+    "country": "DE",
+    "url": "https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f4a8cecb-87d6-4034-afce-722732a5eb0b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-09T23:00:58Z"
+  },
+  {
+    "id": "aws_a5640ef0699d2be6684f",
+    "stationId": "awb_c27c4ef1976a9ddfacf1",
+    "name": "NDR 2 - Niedersachsen j",
+    "country": "DE",
+    "url": "https://ndr-radio.ard-mcdn.de/ndr/radio/ndr2nds/hls/master.m3u8",
+    "codec": "aac",
+    "bitrate": 102,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3d6045cb-441c-433a-9336-516ad25b8065"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-09T23:00:58Z"
+  },
+  {
     "id": "aws_8e3ae62d580e9871ab19",
     "stationId": "awb_36f4399da4862665a78c",
     "name": "NDR 2 (Hamburg)",
@@ -74470,6 +74508,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T06:12:30Z"
+  },
+  {
+    "id": "aws_2c2b24378ee95c78bd41",
+    "stationId": "awb_41955e414a1701eb949b",
+    "name": "Oldieschlagerradio laut.fm",
+    "country": "DE",
+    "url": "https://stream.laut.fm/oldieschlager",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9611852d-550d-4a76-9cb1-3c3ed373718c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-10T15:53:28Z"
   },
   {
     "id": "aws_fffaffc7817222493d3d",
@@ -85120,6 +85177,25 @@
     "lastCheckedAt": "2026-12-02T10:14:45Z"
   },
   {
+    "id": "aws_493ffa8e3fd413e329f8",
+    "stationId": "awb_35be3b0344de9a7da1a7",
+    "name": "Radio CBROM live",
+    "country": "DE",
+    "url": "https://icecast.cbromlive.de/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8c814c3f-c173-41fa-ac52-eefbb7a7cb64"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-10T14:57:31Z"
+  },
+  {
     "id": "aws_2ffb89bf82f29e9e1814",
     "stationId": "awb_9d0a843ccfec61d94a4d",
     "name": "Radio Charivari Regensburg",
@@ -91789,6 +91865,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-02T02:17:45Z"
+  },
+  {
+    "id": "aws_9acf88882b124bc119de",
+    "stationId": "awb_adc80846bab1641b4eb3",
+    "name": "Radio Monacensis – Munich",
+    "country": "DE",
+    "url": "https://monacensis.stream.laut.fm/monacensis",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3dfc978a-83c9-4857-9a99-bbd2613c74ab"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-09T16:03:07Z"
   },
   {
     "id": "aws_41d67b18434a9fd072f7",
@@ -101334,6 +101429,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-01T13:23:28Z"
+  },
+  {
+    "id": "aws_681a2a58d6c899f5ba89",
+    "stationId": "awb_0247b70e362fb34daaae",
+    "name": "RadioMonsterFM - Tophits",
+    "country": "DE",
+    "url": "https://tophits.radiomonster.fm/ultra",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "338c4cc8-9947-4080-aa30-4283ea59fd49"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-09T23:12:54Z"
   },
   {
     "id": "aws_6c16fba56fab35ed652e",
