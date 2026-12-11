@@ -163,6 +163,8 @@ https://c2.radioboss.fm:8494/stream
 https://stream.dmusic.be/listen/dmusic/radio.mp3
 #EXTINF:-1 station-id="awb_93e9bb4e2193cdf95ba6" stream-id="aws_d111cfc2aaceca8d1318" codec="mp3" bitrate="320",DooBeeSummer
 http://stream.noordzee105.be:8000/zomer
+#EXTINF:-1 station-id="awb_11dacda2ca6ee7949d54" stream-id="aws_81d72238cf49c3ce6709" codec="mp3" bitrate="192",DOPNOT Radio
+https://stream.sendfm.com/listen/dopnot/radio.mp3?type=http
 #EXTINF:-1 station-id="awb_43e669fbbbfc6b58c87b" stream-id="aws_013c7409733a7c19e61c" codec="mp3" bitrate="128",Elisa FM
 https://radiohuis.com/ElisaFM
 #EXTINF:-1 station-id="awb_db3a801389f20b44c4a6" stream-id="aws_4a58b642b9fd85bc3130" codec="mp3" bitrate="128",Elisa FM, Brugge, be
@@ -226,7 +228,7 @@ https://onair.goldfm.be:8000/stream
 #EXTINF:-1 station-id="awb_aa56452511a7ea2e6e87" stream-id="aws_4883cb22e53634af140e" codec="mp3" bitrate="192",Golden Country Songs
 https://goldencountry-radiohosting.radioca.st/stream
 #EXTINF:-1 station-id="awb_2955e490d44739ed1775" stream-id="aws_0e59054b67d54ded504a" codec="mp3" bitrate="128",Goldies Radio
-http://goldiesradio.radioca.st:8565/stream
+http://eu1.reliastream.com:7064/stream
 #EXTINF:-1 station-id="awb_bb6723a39849bf08099f" stream-id="aws_e4fc13b2f5bc8bc889a5" codec="mp3" bitrate="128",Goodies
 https://goodies.stream.laut.fm/goodies
 #EXTINF:-1 station-id="awb_845daa98f297a65b8036" stream-id="aws_29b442d2228bab6ada72" codec="mp3" bitrate="128",Gothville radio
@@ -275,7 +277,7 @@ https://listen.radioking.com/radio/754016/stream/820880
 https://samcloud.spacial.com/api/listen?sid=116882&rid=214688
 #EXTINF:-1 station-id="awb_c8a10fff9c3e00e3ed6d" stream-id="aws_eb06a0910fbedfcbf252" codec="mp3" bitrate="128",JOE
 https://icecast-qmusicbe-cdp.triple-it.nl/joe.mp3
-#EXTINF:-1 station-id="awb_bcc72b2a94fbecc4a236" stream-id="aws_0c2ca69764dafac73913" codec="aac+" bitrate="96",Joe
+#EXTINF:-1 station-id="awb_bcc72b2a94fbecc4a236" stream-id="aws_0c2ca69764dafac73913" codec="aac+" bitrate="95",Joe
 https://streams.radio.dpgmedia.cloud/redirect/joe_fm/aac
 #EXTINF:-1 station-id="awb_42c834a95e6b386449c6" stream-id="aws_6790f374c88ca0b6c43d" codec="mp3" bitrate="128",Joe - All the way
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOE.mp3
@@ -301,7 +303,7 @@ https://streams.radio.dpgmedia.cloud/redirect/joe_gold/mp3
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_easy.aac?aw_0_1st.skey=1686378120&aw_0_1st.playerid=site-player
 #EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_4b3c4cf519714e66b29d" codec="mp3" bitrate="128",Joe Lage Landen
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_lage_landen.mp3
-#EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_49b943138edc722ae3c8" codec="aac+" bitrate="96",joe lage landen
+#EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_49b943138edc722ae3c8" codec="aac+" bitrate="95",joe lage landen
 https://streams.radio.dpgmedia.cloud/redirect/joe_lage_landen/aac
 #EXTINF:-1 station-id="awb_74a266983bead203b0bf" stream-id="aws_5b3fdf1fc66ee4390667" codec="aac+" bitrate="96",joe top 2000
 https://streams.radio.dpgmedia.cloud/redirect/top2000/aac
@@ -345,11 +347,11 @@ http://komilfoo.radioca.st:8195/stream
 https://quincy.torontocast.com:3195/stream
 #EXTINF:-1 station-id="awb_9598627334b12c53bb59" stream-id="aws_6446112450faa8895365" codec="mp3" bitrate="192",La Classica
 http://stream.laclassica.be:8023/stream
-#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_365f7db918f48ca2f40b" codec="aac+" bitrate="64",La Classica
+#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_365f7db918f48ca2f40b" codec="aac+" bitrate="63",La Classica
 http://stream.laclassica.be:8023/stream2
 #EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_f8056aa7dc996d3080bf" codec="mp3" bitrate="192",La Classica
 https://stream.laclassica.be:18023/stream
-#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_faa7661630b941f8c489" codec="aac+" bitrate="64",La Classica
+#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_faa7661630b941f8c489" codec="aac+" bitrate="63",La Classica
 https://stream.laclassica.be:18023/stream2
 #EXTINF:-1 station-id="awb_ceffcb67271944a53ce7" stream-id="aws_696a51771c3bec3077aa" codec="mp3" bitrate="0",La Première - Bruxelles
 http://radios.rtbf.be/laprem1erebxl-128.mp3
@@ -454,7 +456,7 @@ https://stream.rcs.revma.com/5gd04cwptg0uv
 #EXTINF:-1 station-id="awb_532c53d5e8b1f8934b3a" stream-id="aws_9e84df1fa79096f1e7ef" codec="aac" bitrate="0",Nostalgie Belgique Live
 https://stream.rcs.revma.com/gk3466c9rv3vv
 #EXTINF:-1 station-id="awb_42262cbcba5653d40882" stream-id="aws_138cce8f6cdcc964fb17" codec="aac" bitrate="0",Nostalgie Camping
-https://n01-eu1.rcs.revma.com/8cshgmq4ehuvv?rj-ttl=5&rj-tok=AAABojsaSxAAYbTBcrqfHxZvMg
+https://n01-eu2.rcs.revma.com/8cshgmq4ehuvv?rj-ttl=5&rj-tok=AAABomT10bMAvJGK3eZukXuCWA
 #EXTINF:-1 station-id="awb_ec95573237ab3cbd353b" stream-id="aws_fcd03e32473cffb41962" codec="aac" bitrate="0",Nostalgie Cinema
 https://stream.rcs.revma.com/urds0v43ehuvv
 #EXTINF:-1 station-id="awb_43da6c47568451f79436" stream-id="aws_890b344701e50bee9f63" codec="mp3" bitrate="192",Nostalgie Extra (What a Feeling)
@@ -825,7 +827,7 @@ http://stream.radiostars.be:8000/RadioStars.mka
 http://stream.radiostars.be:9850/RadioStars.mka
 #EXTINF:-1 station-id="awb_decddf2a086abd12b2aa" stream-id="aws_16405eeafa0d510a3976" codec="aac+" bitrate="64",Radio Stars FM & DAB+
 https://proxy-us.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
-#EXTINF:-1 station-id="awb_729e501c454597497e1c" stream-id="aws_dc75f45436ae8049bb58" codec="mp3" bitrate="128",Radio Sud
+#EXTINF:-1 station-id="awb_729e501c454597497e1c" stream-id="aws_dc75f45436ae8049bb58" codec="mp3" bitrate="192",Radio Sud
 https://streaming.domainepublic.net/radiosud.mp3
 #EXTINF:-1 station-id="awb_0b5cd19dd3dacf126dbd" stream-id="aws_a02931bb3b11f2570988" codec="mp3" bitrate="192",Radio Sunshine 97,5 Ostbelgien
 http://streamlive.syndicationradio.fr:8158/stream
