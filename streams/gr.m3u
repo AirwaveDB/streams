@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 station-id="awb_f5f40894daec9900cad0" stream-id="aws_a164968ed22ca2423b09" codec="mp3" bitrate="128",'Αρωμα 88.2
 https://streams.enjoyfm.gr:48502/aroma.mp3
-#EXTINF:-1 station-id="awb_71586057e67d45137d76" stream-id="aws_10d7e6ab7e075bbcf8af" codec="mp3" bitrate="192",02 radio station
+#EXTINF:-1 station-id="awb_71586057e67d45137d76" stream-id="aws_10d7e6ab7e075bbcf8af" codec="mp3" bitrate="128",02 radio station
 https://centova.gr-net.gr/proxy/dimitrio/stream
 #EXTINF:-1 station-id="awb_2b11cf7b1d275f556df6" stream-id="aws_bd216549afd0ca94aa01" codec="mp3" bitrate="128",06.Σπορ fm
 http://netradio.live24.gr/sportfm7712
@@ -265,10 +265,8 @@ http://cast.innviweb.com:9030/stream?type=http&nocache=624478
 http://s4.onweb.gr:8442/;
 #EXTINF:-1 station-id="awb_1654fc1e16e7f690fc1f" stream-id="aws_f17cf92b9e3f6985cea3" codec="mp3" bitrate="320",Amvrakia 91.9
 https://ice.streams.ovh:1195/stream
-#EXTINF:-1 station-id="awb_b437eb1460a9ca867d2f" stream-id="aws_9ecdb15be615febe1fed" codec="mp3" bitrate="192",An Radio
-http://anradio.duckdns.org:8090/listen/an_radio/radio.mp3
-#EXTINF:-1 station-id="awb_a871db17f4a770dc3ef6" stream-id="aws_8f1a96d1fb4dbbb36b7f" codec="mp3" bitrate="192",An Radio
-https://slowly-hit-representing-crm.trycloudflare.com/listen/an_radio/radio.mp3
+#EXTINF:-1 station-id="awb_f5bddb0fbfce6289ddbd" stream-id="aws_16edaed8c5cd3840bf46" codec="mp3" bitrate="320",Amvrakia FM 91.9
+https://ice.streams.ovh:1195/stream?1797078071
 #EXTINF:-1 station-id="awb_e7642cad64c3a73ba415" stream-id="aws_b097e72052dafa8c9df7" codec="mp3" bitrate="128",Analog
 https://cloud.playradio.one:8555/pro0004.mp3
 #EXTINF:-1 station-id="awb_d54b198c0e2040868027" stream-id="aws_b86e1d608f96a43a9e4b" codec="mp3" bitrate="0",Anapnoi Radio
@@ -617,7 +615,7 @@ https://ccradio.ellak.gr/listen/gfoss_ccradio/radio.mp3
 https://sc2.streamwithq.com:2000/stream/offifans
 #EXTINF:-1 station-id="awb_3c2c23298aaaaccd4e47" stream-id="aws_6cbb11326e9cd3ec516a" codec="mp3" bitrate="320",Creta Radio
 https://everest.streams.ovh:1145/stream?x=1741852250498
-#EXTINF:-1 station-id="awb_d2e9375bad2f56e4a718" stream-id="aws_6baa56a120bf586d7af7" codec="aac,h.264" bitrate="1401",Creta TV
+#EXTINF:-1 station-id="awb_d2e9375bad2f56e4a718" stream-id="aws_6baa56a120bf586d7af7" codec="aac,h.264" bitrate="1436",Creta TV
 https://live.streams.ovh/tvcreta/tvcreta/playlist.m3u8
 #EXTINF:-1 station-id="awb_4283123b0b6561fc9f81" stream-id="aws_bd8c53bca8201f59b787" codec="mp3" bitrate="192",CretaOne FM 102.3
 https://netradio.live24.gr/radio1023crete?1600.mp3
@@ -1121,7 +1119,7 @@ https://ath10400fm.live24.gr/ath10400fm
 https://stream.zeno.fm/tz0kctmyuk8uv
 #EXTINF:-1 station-id="awb_54fbf1c8250c5598cfc0" stream-id="aws_05cb551d6e08273f4849" codec="mp3" bitrate="128",Happy Radio GR
 https://stream-151.zeno.fm/tz0kctmyuk8uv?zs=u78BsiJAQWW8GeRk3bDkJQ&rj-ttl=5&rj-tok=AAABeMSpgiIAMNS_xu4818fpVg
-#EXTINF:-1 station-id="awb_b8b52cfb156aae97128b" stream-id="aws_15374e0dfd703c8e68ed" codec="mp3" bitrate="192",Heart 94.2
+#EXTINF:-1 station-id="awb_b8b52cfb156aae97128b" stream-id="aws_15374e0dfd703c8e68ed" codec="mp3" bitrate="320",Heart 94.2
 http://netradio.live24.gr/heart942
 #EXTINF:-1 station-id="awb_ccfddd6f502753e17ffa" stream-id="aws_6cec97f553c5e79823d7" codec="mp3" bitrate="128",Heartbeat Radio
 https://a3.asurahosting.com:6840/radio.mp3
@@ -1937,7 +1935,7 @@ https://stream.radiojar.com/pepper
 http://n0b.radiojar.com/s87smqqfewzuv?rj-ttl=5&rj-tok=AAABePDGEF4AVlnUeTPoZNV1Dw
 #EXTINF:-1 station-id="awb_c9e747abbe9161da6027" stream-id="aws_d28b5695c8818525a399" codec="mp3" bitrate="0",Picasso 102.7
 http://n12.radiojar.com/s87smqqfewzuv?rj-ttl=5&rj-tok=AAABhEP6hUMANppKTlsRRGUGvA
-#EXTINF:-1 station-id="awb_9e6e516ba93cda3fd64c" stream-id="aws_eaa6a858a49c968e003f" codec="mp3" bitrate="0",Pirate Radio GR
+#EXTINF:-1 station-id="awb_9e6e516ba93cda3fd64c" stream-id="aws_eaa6a858a49c968e003f" codec="mp3" bitrate="192",Pirate Radio GR
 https://live.piratefm.net/top
 #EXTINF:-1 station-id="awb_0478db738d90e871b86a" stream-id="aws_1a615508eb304253f756" codec="mp3" bitrate="192",Planet 102.3
 http://nemstream.ddns.net:12032/stream?type=http&nocache=25
@@ -2065,7 +2063,7 @@ https://cast4.my-control-panel.com/proxy/anastas2/stream
 https://cast.magicstreams.gr:9064/live
 #EXTINF:-1 station-id="awb_f619eea9ff62c153addf" stream-id="aws_b963d9f0faf9458877cc" codec="mp3" bitrate="320",Radio Akou+
 https://everest.streams.ovh/akousyn
-#EXTINF:-1 station-id="awb_4f1f118d4363c1e0b465" stream-id="aws_85d91be2ca9a0163f8fe" codec="aac+" bitrate="128",Radio Amfissa
+#EXTINF:-1 station-id="awb_4f1f118d4363c1e0b465" stream-id="aws_85d91be2ca9a0163f8fe" codec="aac+" bitrate="192",Radio Amfissa
 https://stream1.468.gr/8104/stream
 #EXTINF:-1 station-id="awb_9aaf098bb6daa0b8fb01" stream-id="aws_8551aba3ffb8e64838a6" codec="mp3" bitrate="128",RADIO AMORE 87,5 FM
 https://sh.onweb.gr:7072/;
@@ -2896,7 +2894,7 @@ https://eu7.fastcast4u.com/proxy/sohosfm?mp=/1
 #EXTINF:-1 station-id="awb_dd7e74f02cc5bca286a6" stream-id="aws_ff865874bb66ed788cba" codec="mp3" bitrate="128",Sohos FM
 https://solid55.streamupsolutions.com/proxy/zskzsrci?mp=/1
 #EXTINF:-1 station-id="awb_034897947226fdd13036" stream-id="aws_594d9c5d1e6ac938374b" codec="mp3" bitrate="128",Sohos FM 88.7
-http://178.32.146.187:2046/stream
+http://212.95.45.82:32032/stream
 #EXTINF:-1 station-id="awb_505c5347632d182a824f" stream-id="aws_12a3dbde9fb57138c9d2" codec="aac" bitrate="0",Sok 103.3
 https://n09-eu1.rcs.revma.com/sb84xcs9g8nwv?rj-ttl=5&rj-tok=AAABoUWWx7MAelEx5JBKepfBJA
 #EXTINF:-1 station-id="awb_36d146cd532b56a3477b" stream-id="aws_4a3998d15d60a5247171" codec="mp3" bitrate="320",SOK RADIO
@@ -3029,7 +3027,7 @@ https://onairmediagroup.live24.gr/virus1055xanthi
 https://radiostreaming.ert.gr/ert-seasonal
 #EXTINF:-1 station-id="awb_dd8986d0cfd08c2ade94" stream-id="aws_c6a526b85c2a476f5687" codec="mp3" bitrate="128",Super 104.1
 https://tls-chrome.live24.gr/3310?http://sp.19clouds.net:8068
-#EXTINF:-1 station-id="awb_7f975b7b0a16145902a6" stream-id="aws_ebddf58e11b152e85e64" codec="mp3" bitrate="256",Super 90.4
+#EXTINF:-1 station-id="awb_7f975b7b0a16145902a6" stream-id="aws_ebddf58e11b152e85e64" codec="mp3" bitrate="320",Super 90.4
 http://dione.shoutca.st:8530/;?1644228381005
 #EXTINF:-1 station-id="awb_756654e15a1078a44c32" stream-id="aws_551bde852ecddf9693c8" codec="mp3" bitrate="160",Super FM 101 Thessaloniki
 http://ice.greekstream.net/superfm
@@ -3185,7 +3183,7 @@ http://152.53.229.53:8000/radio.mp3
 https://metromedia.live24.gr/velvetrockthess
 #EXTINF:-1 station-id="awb_5bdcb6f0fe8a82efa94f" stream-id="aws_89b6b560c2c19bdd2fca" codec="mp3" bitrate="128",venus
 https://sh.onweb.gr/8410/;
-#EXTINF:-1 station-id="awb_1a2e320bd49c49f52e64" stream-id="aws_4f65b88d1993ad2df648" codec="mp3" bitrate="320",Venus 91
+#EXTINF:-1 station-id="awb_1a2e320bd49c49f52e64" stream-id="aws_4f65b88d1993ad2df648" codec="mp3" bitrate="128",Venus 91
 http://dos.venus91.gr:9100/stream
 #EXTINF:-1 station-id="awb_5ad87b06eb29c2712a6d" stream-id="aws_fc2fb3cdfc0ea0a17299" codec="aac" bitrate="160",Venus Mykonos
 https://politismedia-sec.live24.gr/streameemykonos
@@ -3874,7 +3872,7 @@ https://rasp35.ddnsfree.com:3535/pngpls
 #EXTINF:-1 station-id="awb_837cf00dd2ba55712caa" stream-id="aws_3d624bef2f15338e6e5f" codec="mp3" bitrate="32",Ορθοδοξία Σωτηρόπουλος
 https://rasp35.ddnsfree.com:3535/strpls
 #EXTINF:-1 station-id="awb_cdfabf3b98a03ec2de32" stream-id="aws_17446b6846409d1c51ad" codec="mp3" bitrate="128",Ορθοδοξία Ύμνοι
-https://radio.rasp35.ddnsfree.com/ymnoi
+https://rasp35.ddnsfree.com:3535/ymnoi
 #EXTINF:-1 station-id="awb_18144c4ae4440f10fb8e" stream-id="aws_1570f4fd63569fef9669" codec="mp3" bitrate="192",Ορθόδοξο Φως
 https://solid41.streamupsolutions.com/proxy/jkkumoxy/stream
 #EXTINF:-1 station-id="awb_e22284b49865e8930f34" stream-id="aws_b80663ff96164db9e137" codec="mp3" bitrate="32",Ορθόδοξος λόγος
@@ -4163,11 +4161,11 @@ https://netradio.live24.gr/ydrogeios1069her
 http://netradio.live24.gr/ydrogeios1069her
 #EXTINF:-1 station-id="awb_257adcdc003bc5efa675" stream-id="aws_256ef385db9a1d55e094" codec="mp3" bitrate="320",Υπάρχω 101.4
 https://cast4.magicstreams.gr:2200/ssl/sc_gr40c?mp=/stream
-#EXTINF:-1 station-id="awb_61138d7bb34f6005ac31" stream-id="aws_c95cf8fe76cc41ec6138" codec="mp3" bitrate="256",Υπάρχω 103.7
+#EXTINF:-1 station-id="awb_61138d7bb34f6005ac31" stream-id="aws_c95cf8fe76cc41ec6138" codec="mp3" bitrate="64",Υπάρχω 103.7
 http://s4.onweb.gr:8080/;
 #EXTINF:-1 station-id="awb_7f2776908615d1e9ac13" stream-id="aws_f967607f1e5143b01f6e" codec="mp3" bitrate="320",ΥΠΑΡΧΩ FM 101.4
 https://cast4.magicstreams.gr:2200/ssl/sc_gr40c?mp=/stream&title=%CE%A5%CE%A0%CE%91%CE%A1%CE%A7%CE%A9%20FM%20101.4&name=Listen.pls
-#EXTINF:-1 station-id="awb_996137fdd145c569131e" stream-id="aws_4fcc346af3e89c7f4f69" codec="mp3" bitrate="160",Φάρος 104
+#EXTINF:-1 station-id="awb_996137fdd145c569131e" stream-id="aws_4fcc346af3e89c7f4f69" codec="mp3" bitrate="170",Φάρος 104
 https://s41.myradiostream.com/:28554/listen.mp3?nocache=1669310210
 #EXTINF:-1 station-id="awb_dea184a3ba72b1f065e1" stream-id="aws_1bda2d5247cd28f35287" codec="mp3" bitrate="128",Φάρος 91.8
 http://s3.onweb.gr:8012/;
@@ -4187,7 +4185,7 @@ https://cast2.radiohost.ovh/xiakos?mp=/stream
 https://cast.radiohost.ovh/radioxronos?mp=/default
 #EXTINF:-1 station-id="awb_68e57da54774ba52105a" stream-id="aws_1c28971c72387a6e708f" codec="mp3" bitrate="128",Χρυσές Νότες
 http://cast.radiohost.ovh:9031/live
-#EXTINF:-1 station-id="awb_f3f990203e644d20ea8c" stream-id="aws_c5a9c35d28f43a5c4084" codec="mp3" bitrate="128",Χρώμα 102.1
+#EXTINF:-1 station-id="awb_f3f990203e644d20ea8c" stream-id="aws_c5a9c35d28f43a5c4084" codec="mp3" bitrate="0",Χρώμα 102.1
 http://streams.enjoyfm.gr:48500/xroma.mp3
 #EXTINF:-1 station-id="awb_668fc96c826f0a4e6a91" stream-id="aws_fa67fb5f2a9cc63c7c05" codec="mp3" bitrate="128",Χρώμα 105,8 Θεσσαλονίκη
 https://hroma1058thess.live24.gr/hroma1058thess

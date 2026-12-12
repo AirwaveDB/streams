@@ -238,7 +238,7 @@ https://ice.abradio.cz/cernahora64.mp3
 #EXTINF:-1 station-id="awb_6ce582784bce5f05912d" stream-id="aws_68399b1c00935f3447dc" codec="mp3" bitrate="128",Hitrádio Černá Hora 128
 https://ice.abradio.cz/cernahora128.mp3
 #EXTINF:-1 station-id="awb_c97c110f711a74b34ae6" stream-id="aws_8b569f99a13c26b7c113" codec="aac+" bitrate="128",Hitrádio City 93.7 FM
-http://25503.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
+http://25553.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
 #EXTINF:-1 station-id="awb_9c649a8726ba4c18bd6e" stream-id="aws_f04d5be201481cdf8dbc" codec="mp3" bitrate="128",Hitrádio City Brno
 http://ice.abradio.cz/magicbrno128.mp3
 #EXTINF:-1 station-id="awb_1691b64504cd1754c4fa" stream-id="aws_71e209579d23dc0c0346" codec="mp3" bitrate="128",hitradio City zona Lasky
@@ -318,7 +318,7 @@ https://icecast9.play.cz/music-dreamer.mp3
 #EXTINF:-1 station-id="awb_bf8b9843d7e50b90f876" stream-id="aws_25d9acf728761d02aa7c" codec="mp3" bitrate="192",Netro Life Radio 100,8 FM
 https://icecast9.play.cz/netro-life-radio.mp3
 #EXTINF:-1 station-id="awb_8847ec2b9f4cba513f45" stream-id="aws_ecfed57243d54214a737" codec="mp3" bitrate="128",no name
-http://12901.cloudrad.io:9306/live
+https://audio.cloudrad.io/97e05041/live
 #EXTINF:-1 station-id="awb_ba569cd7dfbc8fe86178" stream-id="aws_e75a93671fea0d22a5d1" codec="mp3" bitrate="128",NONSTOPRADIO CZ
 http://stream.nonstopradio.cz:8080/
 #EXTINF:-1 station-id="awb_b7701ec7b598243b0ea1" stream-id="aws_be3cd60c9ab518e25121" codec="unknown" bitrate="0",Óčko
@@ -562,7 +562,7 @@ https://stream.radiojar.com/2h1bhm7zhxquv
 #EXTINF:-1 station-id="awb_43ece0fddd4c6290d82e" stream-id="aws_3c358c56079dcedb9a12" codec="mp3" bitrate="256",RADIO.IPIP.CZ: Cherry80
 https://icecast.beatzone.cz/radio/8630/cherry.mp3
 #EXTINF:-1 station-id="awb_b8dd2a78ae17cf1b79b7" stream-id="aws_6d757ebe652b083b5de3" codec="mp3" bitrate="0",RADIO1
-http://icecast2.play.cz/radio1-64.mp3
+http://icecast2.play.cz/radio1-192.mp3
 #EXTINF:-1 station-id="awb_c9c72ef9d381ba2663e4" stream-id="aws_0a0d4f191736f05c4ad9" codec="aac+" bitrate="32",Radio7
 http://icecast8.play.cz/radio7-32aac
 #EXTINF:-1 station-id="awb_fc479e56f40d8792f885" stream-id="aws_1d124e8b37de6cc4eda1" codec="mp3" bitrate="0",RadioB
@@ -637,8 +637,6 @@ http://svobodneradio.radioca.st:8859/stream
 http://stream.svobodny-vysilac.cz:8000/live.mp3
 #EXTINF:-1 station-id="awb_fff2d89d1b59866f0111" stream-id="aws_c63abf33cf61606926b1" codec="ogg" bitrate="0",Svobodný vysílač
 http://stream.svobodny-vysilac.cz:8000/live.ogg
-#EXTINF:-1 station-id="awb_b48a0f732b093e2ce754" stream-id="aws_030bff2e98e141bb6843" codec="aac" bitrate="128",We House Radio (AAC+ High)
-https://stream.zunradio.cz/zun1.aac
 #EXTINF:-1 station-id="awb_a1c27a373049854a5d98" stream-id="aws_73a7e4d88c9d0942752a" codec="mp3" bitrate="128",WebRadio Epigon
 http://ice3.abradio.cz/epigon128.mp3
 #EXTINF:-1 station-id="awb_33d35b951ea5a2e18ccc" stream-id="aws_1641f6c83a13b968eec3" codec="mp3" bitrate="320",WorldRadio
@@ -647,10 +645,10 @@ https://worldradio100.radioca.st/stream
 https://stream.zeno.fm/ere0xqyp5tzuv
 #EXTINF:-1 station-id="awb_81c23eb6cade26627fad" stream-id="aws_a41b4b8920dfa51fb005" codec="mp3" bitrate="128",Známka Punku
 https://ice.abradio.cz/znamkapunku128.mp3
-#EXTINF:-1 station-id="awb_58e64db56a0b45c70512" stream-id="aws_49b7717d6efb5a6a6f6b" codec="mp3" bitrate="192",Zoner Underground Network
-https://stream.zunradio.cz/zun3.mp3
-#EXTINF:-1 station-id="awb_80d5278788e1c7b4bfba" stream-id="aws_5ff0504ec51cad814c1c" codec="aac" bitrate="64",ZUN rádio
+#EXTINF:-1 station-id="awb_5ba1e40eadfc55ac408d" stream-id="aws_5ff0504ec51cad814c1c" codec="aac" bitrate="64",ZUN radio
 https://icecast9.play.cz/zun48.aac
+#EXTINF:-1 station-id="awb_5ba1e40eadfc55ac408d" stream-id="aws_030bff2e98e141bb6843" codec="aac" bitrate="128",ZUN radio
+https://stream.zunradio.cz/zun1.aac
 #EXTINF:-1 station-id="awb_5ba1e40eadfc55ac408d" stream-id="aws_dbcaa6488274fb812e3a" codec="aac" bitrate="64",ZUN radio
 https://stream.zunradio.cz/zun2.aac
 #EXTINF:-1 station-id="awb_5ba1e40eadfc55ac408d" stream-id="aws_ccb97ec1ba7b62d5e164" codec="mp3" bitrate="192",ZUN radio

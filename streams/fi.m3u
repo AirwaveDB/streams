@@ -51,7 +51,7 @@ http://stream.kaaosradio.fi:8000/chill
 http://stream.kaaosradio.fi:8000/chip
 #EXTINF:-1 station-id="awb_e49772ae7d6409f3f7b5" stream-id="aws_d4d255a4831ee2efe0ae" codec="mp3" bitrate="0",Kaaos Radio Techno Electro
 http://stream.kaaosradio.fi:8000/stream2
-#EXTINF:-1 station-id="awb_b8d99af341dfc167e93b" stream-id="aws_98adb44cefd01e942fc1" codec="mp3" bitrate="0",Kaaosradio - 24h
+#EXTINF:-1 station-id="awb_b8d99af341dfc167e93b" stream-id="aws_98adb44cefd01e942fc1" codec="mp3" bitrate="320",Kaaosradio - 24h
 http://stream.kaaosradio.fi:8000/stream
 #EXTINF:-1 station-id="awb_1a96547e2983eb63d496" stream-id="aws_6e23ea7fdba17cfaeabc" codec="mp3" bitrate="0",Kaaosradio Chiptune
 https://kaaosradio.fi:8001/chip
@@ -87,7 +87,7 @@ https://hls.navahang.live/hls/stream.m3u8
 https://stream.pcradio.ru/Nightwish-hi
 #EXTINF:-1 station-id="awb_6e0952f91ef5392c1c23" stream-id="aws_cffcb7640351198de725" codec="mp3" bitrate="0",NinjaBox 24/7
 https://djuplink.com/ninjabox.mp3
-#EXTINF:-1 station-id="awb_06689e2644e78394ac81" stream-id="aws_eb8d817d6608925c8f6f" codec="aac" bitrate="64",Nostalgia
+#EXTINF:-1 station-id="awb_06689e2644e78394ac81" stream-id="aws_eb8d817d6608925c8f6f" codec="aac" bitrate="63",Nostalgia
 https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 #EXTINF:-1 station-id="awb_903cf4fb00d38eb812e7" stream-id="aws_889db85792f81a484caa" codec="aac" bitrate="64",NRJ
 https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
@@ -97,13 +97,15 @@ http://stream.nsp.se:8000/pop
 https://stream.madmenmedia.se/popfm
 #EXTINF:-1 station-id="awb_ec352c393c856f6e8a75" stream-id="aws_67d048b75767a8ef1d87" codec="mp3" bitrate="128",Pride Radio
 https://streaming.radioplay.fi/fi_pride_128.mp3
+#EXTINF:-1 station-id="awb_f32f04bd7b8174c14df9" stream-id="aws_72c275beb16ffe675a6c" codec="mp3" bitrate="0",Radio 316
+https://live.radio316.fi/listen/radio316/radio.mp3
 #EXTINF:-1 station-id="awb_fbaea53bdc7653d22608" stream-id="aws_77fd8e0098bf07e900b6" codec="mp3" bitrate="128",Radio 957
 https://stream-redirect.bauermedia.fi/radio957/radio957_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 #EXTINF:-1 station-id="awb_6df4ae1937d0cc33e057" stream-id="aws_225d262abe74acf0d85a" codec="mp3" bitrate="128",Radio Auran Aallot
 https://streaming.radioplay.fi/fi_auranaallot_128.mp3
 #EXTINF:-1 station-id="awb_b32b4d16acf3bf88e4f7" stream-id="aws_dea10e7fc438ed8292c5" codec="mp3" bitrate="256",Radio Boofi
 https://radio.iranian.fi/listen/vip/radio.mp3
-#EXTINF:-1 station-id="awb_08d6d1d7ef37f872aaca" stream-id="aws_d7f65edd539b8ceb5d66" codec="aac" bitrate="63",Radio City
+#EXTINF:-1 station-id="awb_08d6d1d7ef37f872aaca" stream-id="aws_d7f65edd539b8ceb5d66" codec="aac" bitrate="64",Radio City
 https://stream-redirect.bauermedia.fi/radiocity/radiocity_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 #EXTINF:-1 station-id="awb_dc20f61b2104865627c2" stream-id="aws_39e1e36c66b60033f072" codec="mp3" bitrate="128",Radio City
 https://streaming.radioplay.fi/fi_radiocity_128.mp3
@@ -163,7 +165,7 @@ http://n09.radiojar.com/n6yg5q0z8vzuv.m4a
 https://streaming.radioplay.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_ukrp&aw_0_req.userConsentV2=~TCSTRING~&rp_source=1&aw_0_1st.skey=1770708690
 #EXTINF:-1 station-id="awb_9b6b0b46bb53d10e7951" stream-id="aws_21911b96f1124ce57cfd" codec="aac" bitrate="68",Radio Nova
 http://live-bauerfi.sharp-stream.com/fi_radionova_64.aac?direct=true&aw_0_1st.playerid=BMUK_inpage_html5&aw_0_1st.skey=1784119314&aw_0_1st.bauer_loggedin=true
-#EXTINF:-1 station-id="awb_d3e8af6d931a43c1e418" stream-id="aws_87325cf99ea20b02c13f" codec="aac" bitrate="63",Radio Nova
+#EXTINF:-1 station-id="awb_d3e8af6d931a43c1e418" stream-id="aws_87325cf99ea20b02c13f" codec="aac" bitrate="64",Radio Nova
 https://stream-redirect.bauermedia.fi/radionova/radionova_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 #EXTINF:-1 station-id="awb_2a76bc070d38ad45a9c8" stream-id="aws_90859be7e2529a91dd0f" codec="mp3" bitrate="128",Radio Patmos
 http://s3.yesstreaming.net:7011/radio

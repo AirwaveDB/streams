@@ -51,6 +51,8 @@ https://live.radio.si/Koroski
 http://frekvenca.eu:8000/radiomars.mp3
 #EXTINF:-1 station-id="awb_560339332631d3b75fc7" stream-id="aws_ed58fef596bcb292a05d" codec="aac" bitrate="192",Muravidéki Magyar Rádió
 http://mp3.rtvslo.si/mmr
+#EXTINF:-1 station-id="awb_69cfdf69b3fe839842e9" stream-id="aws_97ed875876c9b6c00645" codec="mp3" bitrate="192",Primorski val
+https://altair.streamerr.co/stream/primorskival
 #EXTINF:-1 station-id="awb_6ac1e281d6eb9e0f5b9b" stream-id="aws_f84b7123c44c584f0825" codec="unknown" bitrate="0",Radi Frajer
 https://stream2.nextmedia.si/hls/frj/128k/frj-128.m3u8
 #EXTINF:-1 station-id="awb_03fd749ded6c5960b78f" stream-id="aws_90b5c0c022d5257f11a8" codec="mp3" bitrate="128",Radio 1
@@ -111,7 +113,7 @@ http://stream02.exit.si:8000/POLETJE?
 http://stream02.exit.si:8000/ROCK?
 #EXTINF:-1 station-id="awb_874003bd9519859e174b" stream-id="aws_d7e396ee967df79bd998" codec="mp3" bitrate="128",Radio Capris SLO
 http://stream02.exit.si:8000/SLO?
-#EXTINF:-1 station-id="awb_f659e01bf8c4ffe5fd12" stream-id="aws_3031e98d082a375b78b6" codec="mp3" bitrate="128",Radio Celje
+#EXTINF:-1 station-id="awb_f659e01bf8c4ffe5fd12" stream-id="aws_3031e98d082a375b78b6" codec="mp3" bitrate="0",Radio Celje
 https://stream.rgl.si/Celje
 #EXTINF:-1 station-id="awb_ee738a1655c35f4c2b89" stream-id="aws_e2daca772675a00f9519" codec="aac+" bitrate="128",Radio Center 80s
 http://stream2.radioekspres.si:8064/stream
@@ -245,7 +247,7 @@ https://zvok.ragla.si/gr?1670057106819
 http://live.rockmaribor.si/RockMB
 #EXTINF:-1 station-id="awb_12f65033eaa44eb59d53" stream-id="aws_d8136f4a16b07215a483" codec="mp3" bitrate="0",Rock Maribor
 https://live.radio.si/RockMB?t=1732114443550
-#EXTINF:-1 station-id="awb_54235945fdc96e1838fb" stream-id="aws_cc7bda541b9509577a30" codec="aac+" bitrate="144",Rock Radio
+#EXTINF:-1 station-id="awb_54235945fdc96e1838fb" stream-id="aws_cc7bda541b9509577a30" codec="aac+" bitrate="160",Rock Radio
 http://stream3.radiocenter.si:9032/;
 #EXTINF:-1 station-id="awb_54235945fdc96e1838fb" stream-id="aws_8e5827bf5cacbb80f25d" codec="mp3" bitrate="128",Rock Radio
 https://stream.nextmedia.si/proxy/rockr1_1?mp=/rock;
