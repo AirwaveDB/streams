@@ -395,7 +395,7 @@ http://s3.slotex.pl:7260/stream
 https://s3.slotex.pl:7008/stream/1/
 #EXTINF:-1 station-id="awb_f3e7919767d4a614000e" stream-id="aws_d462721368a163e4e083" codec="mp3" bitrate="128",MasteRMXMusic
 https://s3.slotex.pl/shoutcast/7008/stream?sid=1
-#EXTINF:-1 station-id="awb_83a2beba2c26d424b7fb" stream-id="aws_08c128d0e7412ac76cbb" codec="mp3" bitrate="64",MaxPlay FM
+#EXTINF:-1 station-id="awb_83a2beba2c26d424b7fb" stream-id="aws_08c128d0e7412ac76cbb" codec="mp3" bitrate="96",MaxPlay FM
 https://s1.slotex.pl/shoutcast/8880/stream
 #EXTINF:-1 station-id="awb_adf948de3a25ff3f660b" stream-id="aws_3e0fb9bf510927fc7adf" codec="mp3" bitrate="128",Mazurske Radijo
 https://stream-172.zeno.fm/h6af85mhunhvv
@@ -573,7 +573,7 @@ https://sluchaj.link:5443/popradio
 https://stream12.polskieradio.pl/pr2/pr2.sdp/chunklist_w869575357.m3u8
 #EXTINF:-1 station-id="awb_625b43f11dcc6367c391" stream-id="aws_9e8e9b6ecd5c2bbe38a1" codec="mp3" bitrate="192",PR KIEROWCÓW
 http://stream3.polskieradio.pl:8918/;
-#EXTINF:-1 station-id="awb_625b43f11dcc6367c391" stream-id="aws_9c8f64f3e01d44d7e284" codec="aac" bitrate="195",PR KIEROWCÓW
+#EXTINF:-1 station-id="awb_625b43f11dcc6367c391" stream-id="aws_9c8f64f3e01d44d7e284" codec="aac" bitrate="194",PR KIEROWCÓW
 https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8
 #EXTINF:-1 station-id="awb_636ae1fe5c1abcd2aea0" stream-id="aws_ec2b74aff8a7fe134643" codec="aac" bitrate="128",PR PRZEBOJE PRL
 https://mpantusa-danidi01.radioca.st/id1
@@ -723,8 +723,8 @@ http://maggie.torontocast.com:8100/stream/3/
 https://radiodht.com/stream_main/
 #EXTINF:-1 station-id="awb_9182953ab02393f59d73" stream-id="aws_b87ef274dcb1bb033b25" codec="aac+" bitrate="208",Radio DHT (Pepis)
 https://radiodht.com/stream_pepis/
-#EXTINF:-1 station-id="awb_f3833b776a285dbea98a" stream-id="aws_5b8e084b88ac0f47ac8a" codec="aac+" bitrate="64",Radio Dimash
-http://29327.live.streamtheworld.com/SAM02AAC364_SC
+#EXTINF:-1 station-id="awb_f3833b776a285dbea98a" stream-id="aws_5b8e084b88ac0f47ac8a" codec="mp3" bitrate="128",Radio Dimash
+http://radiodimash.stream.laut.fm:8080/radiodimash
 #EXTINF:-1 station-id="awb_e272aead6d613a742ce3" stream-id="aws_fa67ba0f2b9e612d8642" codec="mp3" bitrate="96",Radio Diminet
 https://eu4.fastcast4u.com/proxy/bondpley/stream
 #EXTINF:-1 station-id="awb_6a47e6547c4ebcc6743e" stream-id="aws_2414b2a12e7cab9dda74" codec="mp3" bitrate="128",Radio Disco Party - Club
@@ -833,7 +833,7 @@ http://62.133.128.22:8000/relay
 https://s3.slotex.pl:7284/stream/1/
 #EXTINF:-1 station-id="awb_a4b6c5a08bb0b7bf793d" stream-id="aws_28ea5f2b5cfa018e3f31" codec="mp3" bitrate="320",Radio Fiorda
 https://radiofiorda.pl/stream/
-#EXTINF:-1 station-id="awb_14dfa3f7312dcda66a95" stream-id="aws_db4f4ad9194b4a15ef1e" codec="mp3" bitrate="96",Radio Forever
+#EXTINF:-1 station-id="awb_14dfa3f7312dcda66a95" stream-id="aws_db4f4ad9194b4a15ef1e" codec="mp3" bitrate="320",Radio Forever
 http://s1.slotex.pl:7134/
 #EXTINF:-1 station-id="awb_cab7cb5cbee9264dde0e" stream-id="aws_60b35be5c1e3895d49de" codec="mp3" bitrate="128",Radio Forte
 http://s1.slotex.pl:7856/
@@ -1171,10 +1171,10 @@ http://stream.radiopik.pl:9004/
 http://stream.radioplonsk.pl:9360/
 #EXTINF:-1 station-id="awb_34d31d1cad1f258244e3" stream-id="aws_7693a7bb78b06ab98d7c" codec="mp3" bitrate="128",RADIO PLUS
 http://ic1.smcdn.pl/4990-1.mp3
+#EXTINF:-1 station-id="awb_b09cd24c57fc53748562" stream-id="aws_237e238221d9eb5e7b31" codec="mp3" bitrate="128",radio plus
+http://plus-warszawa-01.eurozet.pl:8500/listen.pls
 #EXTINF:-1 station-id="awb_1e9f831bffdee06227b7" stream-id="aws_9a5be0ede119e285e795" codec="aac+" bitrate="64",Radio Plus
 http://waw.ic.smcdn.pl/4990-1.aac
-#EXTINF:-1 station-id="awb_b09cd24c57fc53748562" stream-id="aws_237e238221d9eb5e7b31" codec="mp3" bitrate="128",radio plus
-https://pl.cdn.eurozet.pl/plu-waw.mp3
 #EXTINF:-1 station-id="awb_1e9f831bffdee06227b7" stream-id="aws_cc56b08182381ea41765" codec="mp3" bitrate="128",Radio Plus
 https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02
 #EXTINF:-1 station-id="awb_1ea6cfc6f74c327c075a" stream-id="aws_8b8ee8773cfaf7560ef1" codec="mp3" bitrate="128",Radio Plus 106.1 Kraków
@@ -1252,9 +1252,9 @@ http://195.150.20.7/2000
 #EXTINF:-1 station-id="awb_40f0258daa1b638a7e9a" stream-id="aws_528154710723e3808793" codec="aac+" bitrate="64",Radio RMF - 80s Disco
 http://31.192.216.10/80SDISCO
 #EXTINF:-1 station-id="awb_16eab9b2c589c9a8d630" stream-id="aws_00a8070f64932c5024c5" codec="mp3" bitrate="128",Radio RMF Classic
-http://31.192.216.3/rmf_classic
+https://rs203-krk.rmfstream.pl/rmf_classic
 #EXTINF:-1 station-id="awb_bc3f90b9739e47543bcc" stream-id="aws_b6043c0a396516d4e072" codec="mp3" bitrate="128",Radio RMF FM
-https://rs202-krk.rmfstream.pl/rmf_fm
+https://rs101-krk.rmfstream.pl/rmf_fm
 #EXTINF:-1 station-id="awb_bc3f90b9739e47543bcc" stream-id="aws_b63a30286bfb6c73fd6c" codec="mp3" bitrate="128",Radio RMF FM
 https://rs203-krk-cyfronet.rmfstream.pl/rmf_fm
 #EXTINF:-1 station-id="awb_98c913864343b5089960" stream-id="aws_3697d55aae1832c213c8" codec="aac+" bitrate="64",Radio RMF Hard and Heavy
@@ -1499,7 +1499,7 @@ https://s1.cmp3.eu/edm256
 https://s.radiocmp3.eu/djset256
 #EXTINF:-1 station-id="awb_95cd269c4c05e765860a" stream-id="aws_280527ce0b73cac463bb" codec="mp3" bitrate="128",RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny
 https://s1.cmp3.eu/stream128
-#EXTINF:-1 station-id="awb_b293de5c6a53a0d9339f" stream-id="aws_35769be5ef84350d838f" codec="mp3" bitrate="64",RadioDanceMaxMusic
+#EXTINF:-1 station-id="awb_b293de5c6a53a0d9339f" stream-id="aws_35769be5ef84350d838f" codec="mp3" bitrate="128",RadioDanceMaxMusic
 https://s3.slotex.pl:7468/stream?icy=http
 #EXTINF:-1 station-id="awb_e5dc054f82f774dcbdc8" stream-id="aws_42831ff540d73c19f6b0" codec="mp3" bitrate="192",RadioFEST
 https://play.radiofest.pl:8443/fest
@@ -1588,7 +1588,7 @@ https://rs6-krk2.rmfstream.pl/rmf_4
 #EXTINF:-1 station-id="awb_0b0fcc2c007cd2d085d5" stream-id="aws_95e799a14ca6922898f1" codec="aac+" bitrate="64",RMF 5 Lagodne Przeboje
 http://31.192.216.8/RMF5
 #EXTINF:-1 station-id="awb_0b0fcc2c007cd2d085d5" stream-id="aws_d47eeab7561bbea69bc7" codec="mp3" bitrate="128",RMF 5 Lagodne Przeboje
-https://rs201-krk.rmfstream.pl/rmf_5
+https://rs102-krk.rmfstream.pl/rmf_5
 #EXTINF:-1 station-id="awb_6939dc2feff05a8d25c1" stream-id="aws_107cba45c399bfee7874" codec="aac+" bitrate="64",RMF 5 Lagodne Przeboje + FAKTY
 http://31.192.216.8/RMF5F
 #EXTINF:-1 station-id="awb_27f0dbfce6dbde20bd01" stream-id="aws_e8f21901e67077b6a97c" codec="aac+" bitrate="64",RMF 50s
@@ -1678,7 +1678,7 @@ https://rs103-krk.rmfstream.pl/rmf_classicplus_tho
 #EXTINF:-1 station-id="awb_b377daf32205f8567844" stream-id="aws_fa61b8a770d5f0282d2a" codec="aac+" bitrate="64",RMF Club
 http://31.192.216.7/CLUB
 #EXTINF:-1 station-id="awb_b377daf32205f8567844" stream-id="aws_7eb4721ae5a5c444df78" codec="mp3" bitrate="128",RMF Club
-https://rs101-krk-cyfronet.rmfstream.pl/rmf_club
+https://rs103-krk-cyfronet.rmfstream.pl/rmf_club
 #EXTINF:-1 station-id="awb_7aa4e20062664f8969e4" stream-id="aws_8716c8803fdab55dd105" codec="aac+" bitrate="64",RMF Club + FAKTY
 http://31.192.216.7/CLUBF
 #EXTINF:-1 station-id="awb_ed5c6ebb9c3cc278a183" stream-id="aws_e0f3fed841ba248043ce" codec="aac+" bitrate="64",RMF Dance
@@ -1768,7 +1768,7 @@ https://rs103-krk-cyfronet.rmfstream.pl/MAXXXPOZ
 #EXTINF:-1 station-id="awb_bcf660570815b4114f5c" stream-id="aws_c4d0ebd6a6fb2b2e93c9" codec="aac+" bitrate="48",RMF MAXX ŚLĄSK
 https://rs202-krk-cyfronet.rmfstream.pl/MAXXXSLK?aw_0_req.gdpr=true&aw_0_req.userConsentV2=CPwKwZzPwKwZzFKACAPLDNCsAP_AAEPAAB5YJitX_H__bW9r8f7_aft0eY1P9_j77uQxBhfJk-4F3LvW-JwX52E5NF36tqoKmR4Eu3LBIUNlHNHUTVmwaokVryHsak2cpTNKJ6BEkHMRM2dYCF5rmxtjeQKY5_p_d3fx2D-t_dv839z3z81Xn3dZf--0-PCdU5-9Dfn9fRfb-9IP9_78v8v8_9_rk2_eT13_79_7_D9-f_87_WCYoBJhqXEAXYEDITaBhFCiBGFYQEUCgAAAEgaICAFwYFOiMAn1gMgBQigCOCAEMAKMiAQAAAQBIRABIEWCAACAQCAAEACAQCAAgYABQAWAgEAAIDoGKYUACgWECRAREKYEJUCQQEtlQglBdIaYQBVlgBQCI2CgARAACKwABAWLgGCJASoSCBLqDaAAAgAQCiVCsQSemgAUEjZagAAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=false
 #EXTINF:-1 station-id="awb_cfd1ea94130ded95814a" stream-id="aws_97b1aa01791f7226f496" codec="mp3" bitrate="128",RMF Maxx Włocławek
-https://rs102-krk-cyfronet.rmfstream.pl/rmf_maxxx_wlc
+https://rs103-krk.rmfstream.pl/rmf_maxxx_wlc
 #EXTINF:-1 station-id="awb_9e65b3fcaf93b0f3a0cc" stream-id="aws_57122b107cb55489fc14" codec="mp3" bitrate="128",RMF MAXXX 99.7 Pomorze
 https://rs202-krk-cyfronet.rmfstream.pl/rmf_maxxx?aw_0_1st.playerid=RMF_TuneIn&skey=1616600473
 #EXTINF:-1 station-id="awb_2810d7fc90fb29b323df" stream-id="aws_f5a8810638333d3d3061" codec="aac+" bitrate="64",RMF MAXXX Hop bec
@@ -1782,7 +1782,7 @@ https://rs102-krk.rmfstream.pl/MAXXXKRA
 #EXTINF:-1 station-id="awb_920bc9cefb762b1f417e" stream-id="aws_010d42dd97555119e63e" codec="mp3" bitrate="128",RMF MAXXX KROSNO
 http://rs6-krk2.rmfstream.pl/rmf_maxxx_ksn
 #EXTINF:-1 station-id="awb_265f3a0cda1cca35e77f" stream-id="aws_6dbea9639d45c72e76bf" codec="mp3" bitrate="128",RMF MAXXX Mazowsze
-http://217.74.72.6/rmf_maxxx_cie
+https://rs102-krk-cyfronet.rmfstream.pl/rmf_maxxx_cie
 #EXTINF:-1 station-id="awb_2514fd1a8dcc0e2ca52a" stream-id="aws_7920d9651910bf45c903" codec="mp3" bitrate="128",RMF MAXXX Szczecin
 http://217.74.72.10/rmf_maxxx_szc
 #EXTINF:-1 station-id="awb_e198b2d62df387f01027" stream-id="aws_48f1709ac10e35de9e4d" codec="mp3" bitrate="128",RMF Muzyka Klasyczna
@@ -1792,7 +1792,7 @@ http://31.192.216.4/rmf_muzyka_filmowa
 #EXTINF:-1 station-id="awb_cb2cc6596cca361e39fd" stream-id="aws_74e4ed22d6698b78ce41" codec="mp3" bitrate="128",RMF Na wiosnę
 https://rs103-krk.rmfstream.pl/rmf_top14
 #EXTINF:-1 station-id="awb_b0881900fab775986f08" stream-id="aws_23aa23566ea381c467a9" codec="mp3" bitrate="128",RMF Najwieksze Polskie Przeboje
-https://rs203-krk.rmfstream.pl/npp_rmf_on
+https://rs202-krk-cyfronet.rmfstream.pl/npp_rmf_on
 #EXTINF:-1 station-id="awb_8a08cbf5aa6d8b1bd91c" stream-id="aws_3c92424ddf2108a79398" codec="aac+" bitrate="64",RMF Niezapomniane melodie
 http://31.192.216.10/NIEZAPOMNIANEMELODIE
 #EXTINF:-1 station-id="awb_e7facdb34c86d01be1f6" stream-id="aws_a1c4d780621e147c437c" codec="aac+" bitrate="64",RMF Niezapomniane melodie + FAKTY
@@ -1806,7 +1806,7 @@ http://195.150.20.7/PARTYF
 #EXTINF:-1 station-id="awb_5c4790d9447f8b6ef88b" stream-id="aws_3de02a072a6c240355fc" codec="mp3" bitrate="128",RMF PIOSENKA FILMOWA
 http://217.74.72.10/rmf_piosenka_filmowa
 #EXTINF:-1 station-id="awb_5c4790d9447f8b6ef88b" stream-id="aws_4bb694bea6731db77e4a" codec="mp3" bitrate="128",RMF Piosenka Filmowa
-https://rs102-krk-cyfronet.rmfstream.pl/rmf_piosenka_filmowa
+https://rs201-krk.rmfstream.pl/rmf_piosenka_filmowa
 #EXTINF:-1 station-id="awb_e8fae5dd35aa7daa5e01" stream-id="aws_cc46e2710ec43d25da5f" codec="aac+" bitrate="64",RMF Piosenka literacka
 http://31.192.216.7/PIOSENKALITERACKA
 #EXTINF:-1 station-id="awb_e8fae5dd35aa7daa5e01" stream-id="aws_c305c14fc4c6ccaf3f50" codec="mp3" bitrate="128",RMF Piosenka literacka
@@ -1818,7 +1818,7 @@ https://rs103-krk-cyfronet.rmfstream.pl/rmf_pobudka
 #EXTINF:-1 station-id="awb_2d25369dfd829934d338" stream-id="aws_90a73b11bc2dfc6e56ce" codec="aac+" bitrate="64",RMF Polska Alternatywa
 http://195.150.20.7/POLSKAALTERNATYWA
 #EXTINF:-1 station-id="awb_f9a8a800bd7f9b52873d" stream-id="aws_37718e43c16ed5df4690" codec="mp3" bitrate="128",RMF Polska prywatka
-https://rs203-krk-cyfronet.rmfstream.pl/rmf_polska_prywatka
+https://rs203-krk.rmfstream.pl/rmf_polska_prywatka
 #EXTINF:-1 station-id="awb_9d03ad207717632591ff" stream-id="aws_d7688ed386c274f9452b" codec="mp3" bitrate="128",RMF Polski Hip Hop
 http://217.74.72.10/rmf_trend_sounds
 #EXTINF:-1 station-id="awb_fdccb2df408f38ef066f" stream-id="aws_7ceea981ffad22c810d5" codec="mp3" bitrate="128",RMF Polski Rock
@@ -1854,7 +1854,7 @@ http://195.150.20.8/ROCKPROGRESYWNYF
 #EXTINF:-1 station-id="awb_6655cf5ed8cc7111bcbd" stream-id="aws_8dcdd22fb6af964d6a71" codec="aac+" bitrate="64",RMF Sloneczne Przeboje
 http://195.150.20.8/SPRZEBOJE
 #EXTINF:-1 station-id="awb_6655cf5ed8cc7111bcbd" stream-id="aws_0cf31b879ee39579e339" codec="mp3" bitrate="128",RMF Sloneczne Przeboje
-https://rs103-krk-cyfronet.rmfstream.pl/rmf_sloneczne_przeboje
+https://rs102-krk.rmfstream.pl/rmf_sloneczne_przeboje
 #EXTINF:-1 station-id="awb_7f7b37f4b9b21593d3ea" stream-id="aws_4e249a38da02810a6293" codec="aac+" bitrate="64",RMF Sloneczne Przeboje + FAKTY
 http://195.150.20.8/SPRZEBOJEF
 #EXTINF:-1 station-id="awb_27e5645abeb5fc348ba9" stream-id="aws_ae9cdc1e019dd05f6542" codec="aac+" bitrate="64",RMF Smooth Jazz
@@ -1910,7 +1910,7 @@ http://195.150.20.8/RMF3
 #EXTINF:-1 station-id="awb_a9435c457cb1d9f0c8a8" stream-id="aws_77a8ee44fd82e4eac818" codec="mp3" bitrate="128",rmfa classic
 http://195.150.20.242:8000/rmf_classic
 #EXTINF:-1 station-id="awb_609ce5ad54e40f8774ba" stream-id="aws_bd7e57f152f4cc611364" codec="mp3" bitrate="128",RMFmaxx
-http://195.150.20.3/rmf_maxxx
+https://rs103-krk-cyfronet.rmfstream.pl/rmf_maxxx
 #EXTINF:-1 station-id="awb_cef173fc6f518d1a58b3" stream-id="aws_2b3e4a5755b154feaf9b" codec="aac+" bitrate="64",Rock Radio
 https://radiostream.pl/tuba8-1.aac
 #EXTINF:-1 station-id="awb_1188cdcc4768aa9caf7e" stream-id="aws_d4e4adb1324aadf28fec" codec="mp3" bitrate="128",Rock Radio
@@ -2043,8 +2043,8 @@ https://ic2.smcdn.pl/6490-1.aac
 https://radio.castpol.pl:8060/radio
 #EXTINF:-1 station-id="awb_54bd4d585d19d60d312a" stream-id="aws_75ed3f0a03af0d204ce3" codec="mp3" bitrate="128",VOX DJ Mix
 http://waw.ic.smcdn.pl/6020-1.mp3
-#EXTINF:-1 station-id="awb_436695d65d5cd6d4f3c8" stream-id="aws_11e30a4ed8b49e1f9f48" codec="aac+" bitrate="64",VOX FM
-http://ic2.smcdn.pl/3990-1.aac
+#EXTINF:-1 station-id="awb_436695d65d5cd6d4f3c8" stream-id="aws_11e30a4ed8b49e1f9f48" codec="mp3" bitrate="128",VOX FM
+http://ic2.smcdn.pl/3990-1.mp3
 #EXTINF:-1 station-id="awb_bafc933639e956fae744" stream-id="aws_4b9df9b11becb139668d" codec="mp3" bitrate="128",VOX FM 128
 https://ic2.smcdn.pl/3990-1.mp3
 #EXTINF:-1 station-id="awb_723f9daa02fb99b05e74" stream-id="aws_ae860621d4efbd3e30f3" codec="mp3" bitrate="128",VOX FM 128kbps
@@ -2089,8 +2089,8 @@ https://zt.cdn.eurozet.pl/ZETSWI.mp3
 https://zt.cdn.eurozet.pl/ZETPL1.mp3
 #EXTINF:-1 station-id="awb_d03aba731057bd6d39a6" stream-id="aws_dec1e7f08367aafd9324" codec="mp3" bitrate="128",ZET Pop Rock
 https://zt.cdn.eurozet.pl/ZETPRK.mp3
-#EXTINF:-1 station-id="awb_dab64ec55dd36aff5f16" stream-id="aws_35b3449c88d3d46007bf" codec="mp3" bitrate="128",Zet Radio
-http://redir.atmcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
+#EXTINF:-1 station-id="awb_dab64ec55dd36aff5f16" stream-id="aws_35b3449c88d3d46007bf" codec="aac" bitrate="128",Zet Radio
+http://redir.atmcdn.pl/sc/o2/Eurozet/live/audio.livx
 #EXTINF:-1 station-id="awb_2f9809bff44476885617" stream-id="aws_cbb221184dc55424ea37" codec="mp3" bitrate="128",ZET Same Hity
 https://zt.cdn.eurozet.pl/ZETHIT.mp3
 #EXTINF:-1 station-id="awb_c47e738ca06f372ccda7" stream-id="aws_bffae22f3c4ddc86f86a" codec="mp3" bitrate="128",Złote Przeboje Bydgoszcz

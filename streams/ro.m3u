@@ -341,7 +341,7 @@ https://s3.radio.co/s1492c0564/listen
 http://91.250.252.251:8001/;
 #EXTINF:-1 station-id="awb_a4f0ab7c411ea71df484" stream-id="aws_015db36bfb89a4ba3bbc" codec="aac+" bitrate="56",Favorit FM -Oradea 92,6 FM
 http://91.250.252.251:8001/
-#EXTINF:-1 station-id="awb_1da64ac784a7c6b7627a" stream-id="aws_fe4773bc43c08fed075e" codec="aac" bitrate="128",FavoriteFM
+#EXTINF:-1 station-id="awb_1da64ac784a7c6b7627a" stream-id="aws_fe4773bc43c08fed075e" codec="aac" bitrate="127",FavoriteFM
 https://media.xseu.net/FavoriteFM
 #EXTINF:-1 station-id="awb_cfe377e77cbd0d563b96" stream-id="aws_309b70abdc9e518a6d2d" codec="mp3" bitrate="320",Five FM Romania
 https://c22.radioboss.fm:8700/stream
@@ -808,7 +808,7 @@ https://live.radiobrasov.ro/stream.mp3
 #EXTINF:-1 station-id="awb_86ddb818668a1c4b2164" stream-id="aws_40503d1ba72f4725c2d6" codec="mp3" bitrate="192",Radio Brașov
 https://live.radiobrasov.ro/stream.mp3?nocache=${Math.random()}
 #EXTINF:-1 station-id="awb_35a4ca09c8f6d99d87a3" stream-id="aws_47584fb54e004c03ec24" codec="mp3" bitrate="128",Radio Bucovina
-http://mp3.radiohot.ro:8000/
+http://live.radiobucovina.ro:8000/
 #EXTINF:-1 station-id="awb_16808ecd2aa3a60ecddb" stream-id="aws_3ff645777d2186b4e90e" codec="mp3" bitrate="256",Radio Bucuresti FM
 http://89.238.227.6:8032/;stream/1
 #EXTINF:-1 station-id="awb_f329176491b5a92afd5a" stream-id="aws_8ff44ec59694c2432895" codec="aac+" bitrate="72",Radio Cafe RO
@@ -1513,8 +1513,8 @@ https://live3.radioplay.ro/mp3
 https://mscp1.gazduireradio.ro:1130/stream
 #EXTINF:-1 station-id="awb_7d3b9f71959e0a5bf4bd" stream-id="aws_4ac94990436db4a61177" codec="mp3" bitrate="128",RadioPlay Retro Romania -Cluj Napoca
 https://mscp1.gazduireradio.ro:1360/stream
-#EXTINF:-1 station-id="awb_c408bc8c480ab65ed6f0" stream-id="aws_f000e0acab3b8a460512" codec="mp3" bitrate="128",RadioPlay Trance
-https://trance.radioplay.ro/mp3
+#EXTINF:-1 station-id="awb_c408bc8c480ab65ed6f0" stream-id="aws_f000e0acab3b8a460512" codec="aac+" bitrate="64",RadioPlay Trance
+https://mscp1.gazduireradio.ro/radioplay-trance
 #EXTINF:-1 station-id="awb_f45d247d38b7a94c46de" stream-id="aws_d9ba53c99c72f9db9986" codec="mp3" bitrate="128",RadioPlay Trance Romania -Cluj Napoca
 https://mscp1.gazduireradio.ro:1220/stream
 #EXTINF:-1 station-id="awb_c1c669c316be3c7f2d23" stream-id="aws_b6c6c44302533861d4bc" codec="mp3" bitrate="0",RadioReintregirea Alba Iulia

@@ -179,6 +179,12 @@ https://stream.protonbroadcast.com:8443/ramona.mp3
 https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1 station-id="awb_fbbe232872a537fce48b" stream-id="aws_988cae7c5fcfa79b9041" codec="aac" bitrate="262",Radio Rock
 https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8
+#EXTINF:-1 station-id="awb_db39c24901842df4a171" stream-id="aws_c21452cffcf29e23a241" codec="unknown" bitrate="0",Radio Rock Classics
+https://ext-stream-pl01.nm-elemental.nelonenmedia.fi/HEC/index.m3u8
+#EXTINF:-1 station-id="awb_ddc4c7c178858e0fe11a" stream-id="aws_365227a0ad1b15546dad" codec="unknown" bitrate="0",Radio Rock Lite
+https://ext-stream-pl02.nm-elemental.nelonenmedia.fi/HEI/index.m3u8
+#EXTINF:-1 station-id="awb_79238ea7d66d1dd86335" stream-id="aws_010c0d14a9ee1418ccfc" codec="unknown" bitrate="0",Radio Rock Metal
+https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/a/v1/manifest/3d6abdb5591f08900cb040536f41dd5f29b64e7b/ext-stream-pl03/5f01c140-d4e5-497b-a0ad-18b71ff4d83d/0.m3u8
 #EXTINF:-1 station-id="awb_e42a57d485e7f8f3d780" stream-id="aws_7dbb08c87fecf7be0a73" codec="mp3" bitrate="128",Radio Sandels
 https://radiosandels.radiotaajuus.fi:9050/radio
 #EXTINF:-1 station-id="awb_635c68e7d8f6d157d363" stream-id="aws_0434b2cd79fbe7edabef" codec="mp3" bitrate="128",Radio Santa Claus
@@ -313,5 +319,5 @@ http://icecast.live.yle.fi/radio/YleX/icecast.audio
 https://icecast.live.yle.fi/radio/YleX/icecast.audio
 #EXTINF:-1 station-id="awb_ab446f9fe1d20f166a67" stream-id="aws_082fd19388d7289e542c" codec="mp3" bitrate="128",Ysäri
 https://stream-redirect.bauermedia.fi/ysari/ysari_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
-#EXTINF:-1 station-id="awb_ab446f9fe1d20f166a67" stream-id="aws_cd8e94d8583850338e88" codec="aac" bitrate="63",Ysäri
+#EXTINF:-1 station-id="awb_ab446f9fe1d20f166a67" stream-id="aws_cd8e94d8583850338e88" codec="aac" bitrate="64",Ysäri
 https://stream-redirect.bauermedia.fi/ysari/ysari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein

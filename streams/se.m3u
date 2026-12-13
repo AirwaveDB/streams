@@ -405,6 +405,8 @@ https://relayseven.se/relayseven
 https://replaynewsse.ice.infomaniak.ch/replaynewsse-128.mp3
 #EXTINF:-1 station-id="awb_c03735c22e828af236ee" stream-id="aws_d04eda857061007e6525" codec="mp3" bitrate="192",Retreat Radio
 http://retreatradio.out.airtime.pro:8000/retreatradio_b
+#EXTINF:-1 station-id="awb_00a8e04f69b10aa45d11" stream-id="aws_cc9dad86b301dfcb4c01" codec="aac" bitrate="96",Retro FM
+https://fm21-ice.stream.khz.se/fm21_aac
 #EXTINF:-1 station-id="awb_d2fd137aa9d98164fd8f" stream-id="aws_b1e9d8b1f7bdad01d9fa" codec="aac" bitrate="96",Retro FM Skåne
 https://live-bauerse-fm.sharp-stream.com/retrofm_aacp?ua=WEB&aw_0_1st.playerid=SBS_RP_WEB&aw_0_1st.skey=1575715192&companionAds=true&listenerId=@@GUID@@
 #EXTINF:-1 station-id="awb_db6b386109bf42c2f1c3" stream-id="aws_7fe7ce4776124c96de6a" codec="aac" bitrate="0",Retro FM Sverige
@@ -465,7 +467,7 @@ https://ljud2-cdn.sr.se/lc/p2/p2_128.pls
 https://live1.sr.se/p4jkpg-aac-320
 #EXTINF:-1 station-id="awb_b4e2e9733728ac0d1c54" stream-id="aws_4ad53c4a3b1ce21efe4e" codec="mp3" bitrate="152",SR P4 Malmöhus
 https://live1.sr.se/p4malm-mp3-96
-#EXTINF:-1 station-id="awb_abe907dac1ecdb6f9c50" stream-id="aws_a2ce6bdff801df09f55b" codec="mp3" bitrate="130",SR P4 Radio Malmöhus
+#EXTINF:-1 station-id="awb_abe907dac1ecdb6f9c50" stream-id="aws_a2ce6bdff801df09f55b" codec="mp3" bitrate="88",SR P4 Radio Malmöhus
 https://live1.sr.se/p4malm-mp3-96
 #EXTINF:-1 station-id="awb_abe907dac1ecdb6f9c50" stream-id="aws_538a218955544f4fd0d0" codec="aac" bitrate="37",SR P4 Radio Malmöhus
 https://ljud1-cdn.sr.se/lc/p4malm.m3u8
@@ -490,7 +492,7 @@ http://live.narradio.se:8020/;stream.mp3
 #EXTINF:-1 station-id="awb_a6f81bdd50527f59d209" stream-id="aws_a442fc0b4b5bf3ec56c8" codec="mp3" bitrate="128",Stockholm FM 101,1 Sweden
 http://radiostreamone.mine.nu/18020
 #EXTINF:-1 station-id="awb_795dd64c067f10cec9fa" stream-id="aws_9eb9393be27a97dcddfd" codec="mp3" bitrate="128",Stockholm FM 88,0 Sweden
-http://radiostreamtwo.mine.nu/18000
+http://radiostreamtwo.mine.nu:18000/
 #EXTINF:-1 station-id="awb_f7b9e099bfbe95993354" stream-id="aws_c76ed20297ef2d71b13e" codec="mp3" bitrate="128",Stockholm Närradio FM 101.1
 http://live.narradio.se:8030/;stream.mp3
 #EXTINF:-1 station-id="awb_9bea6cb65ee0cd194186" stream-id="aws_e75b000b3fb4f7437e83" codec="mp3" bitrate="128",Stockholm Närradio FM 88.0
@@ -525,7 +527,7 @@ https://sverigesradio.se/topsy/ljudfil/srse/8266576.mp3
 https://live1.sr.se/p4plus-aac-320
 #EXTINF:-1 station-id="awb_a65efbbaaf7e54756f62" stream-id="aws_3fc3ec18def862eae061" codec="mp3" bitrate="164",Sveriges Radio - P4 Sjuhärad
 https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
-#EXTINF:-1 station-id="awb_46a6ca83996d6c455fa5" stream-id="aws_50b122acc578870e47b5" codec="mp3" bitrate="114",Sveriges Radio - P4 Väst
+#EXTINF:-1 station-id="awb_46a6ca83996d6c455fa5" stream-id="aws_50b122acc578870e47b5" codec="mp3" bitrate="118",Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1 station-id="awb_8a7a0069739324c51fd2" stream-id="aws_e53909481dc169591e0e" codec="aac" bitrate="336",Sveriges Radio - P6
 https://live1.sr.se/p6-aac-320
@@ -555,6 +557,8 @@ https://live1.sr.se/p4gbg-aac-320
 https://live1.sr.se/p4hall-aac-128
 #EXTINF:-1 station-id="awb_7719a8d0e740fa121eba" stream-id="aws_e8f32787fb048ad7ad05" codec="mp3" bitrate="184",Sveriges Radio P4 Jönköping
 https://live1.sr.se/p4jkpg-mp3-96
+#EXTINF:-1 station-id="awb_67a9ad6e4b5249257fc6" stream-id="aws_f22f321071c8bf8aec6a" codec="mp3" bitrate="146",Sveriges Radio P4 Kronoberg
+https://live1.sr.se/p4kron-mp3-96
 #EXTINF:-1 station-id="awb_5e26f96559ab410880cb" stream-id="aws_52a0f3cd8d3da9d045ce" codec="aac" bitrate="128",Sveriges Radio P4 Malmöhus
 https://live1.sr.se/p4malm-aac-32
 #EXTINF:-1 station-id="awb_5e26f96559ab410880cb" stream-id="aws_191d386243c704eb71cf" codec="mp3" bitrate="130",Sveriges Radio P4 Malmöhus
