@@ -51,7 +51,7 @@ http://stream.kaaosradio.fi:8000/chill
 http://stream.kaaosradio.fi:8000/chip
 #EXTINF:-1 station-id="awb_e49772ae7d6409f3f7b5" stream-id="aws_d4d255a4831ee2efe0ae" codec="mp3" bitrate="0",Kaaos Radio Techno Electro
 http://stream.kaaosradio.fi:8000/stream2
-#EXTINF:-1 station-id="awb_b8d99af341dfc167e93b" stream-id="aws_98adb44cefd01e942fc1" codec="mp3" bitrate="320",Kaaosradio - 24h
+#EXTINF:-1 station-id="awb_b8d99af341dfc167e93b" stream-id="aws_98adb44cefd01e942fc1" codec="mp3" bitrate="0",Kaaosradio - 24h
 http://stream.kaaosradio.fi:8000/stream
 #EXTINF:-1 station-id="awb_1a96547e2983eb63d496" stream-id="aws_6e23ea7fdba17cfaeabc" codec="mp3" bitrate="0",Kaaosradio Chiptune
 https://kaaosradio.fi:8001/chip
@@ -247,7 +247,7 @@ https://s3.myradiostream.com/4976/listen.mp3
 http://s3.myradiostream.com:4976/;
 #EXTINF:-1 station-id="awb_799c541e529db23d562e" stream-id="aws_31c4c964efad87dd37ba" codec="mp3" bitrate="128",SuomiRap
 https://streaming.radioplay.fi/fi_suomirap_128.mp3
-#EXTINF:-1 station-id="awb_799c541e529db23d562e" stream-id="aws_7b5f1e50dba372944d80" codec="aac" bitrate="64",SuomiRap
+#EXTINF:-1 station-id="awb_799c541e529db23d562e" stream-id="aws_7b5f1e50dba372944d80" codec="aac" bitrate="63",SuomiRap
 https://suomirap-redirect.vercel.app/api/suomirap
 #EXTINF:-1 station-id="awb_7bb7226bd35aa46ed880" stream-id="aws_2a4cf0cc772df184ea89" codec="aac" bitrate="312",Sveriges Radio - SR Sisuradio
 https://live1.sr.se/finska-aac-320

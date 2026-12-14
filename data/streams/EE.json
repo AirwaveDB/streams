@@ -36,7 +36,7 @@
       "df8d900f-9d12-48d2-978b-9bf078f22de0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-13T10:05:32Z"
+    "lastCheckedAt": "2026-12-14T04:25:11Z"
   },
   {
     "id": "aws_ed3d27dc5968681bf469",
@@ -57,7 +57,7 @@
       "a2a7db6e-e625-11e8-a9cc-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:30:45Z"
+    "lastCheckedAt": "2026-12-13T19:36:58Z"
   },
   {
     "id": "aws_cd069964fd6a15038e9c",
@@ -95,7 +95,7 @@
       "46859921-bec2-4326-a085-bb1d4728c9b3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T02:30:04Z"
+    "lastCheckedAt": "2026-12-14T04:30:26Z"
   },
   {
     "id": "aws_292ea83c619649731aea",
@@ -136,25 +136,6 @@
     "lastCheckedAt": "2026-12-13T15:48:07Z"
   },
   {
-    "id": "aws_49f0e188e4aabedefc1c",
-    "stationId": "awb_7457fe8e8d05aaa3f9c5",
-    "name": "Duo Gold (Estonia)",
-    "country": "EE",
-    "url": "https://le302.euddn.net/2a5d8920cf2e94969317ddf9ea3310aa49a74cc2a0f90031a3b58ffd3ff1bd7eab212cb8cae59faa2d9da74a2e3d0f4c667b5ccfcb5d5ebfa6031342446e75b88c83971155212983c5a12ce3c4cad5be2decc01b86b8aba4f716c4aac8aec29b606fa5798b5c2c94380474a8b752c37a3dc8cc341ecb1f5d3f40262c230d0f4eabfd39383d5dfae932c2877bc6bc3ac7224e991df26dbe905a064ddfebf396cb7ae94426b1576e16aa69b78230af8c9e/kuld.aac",
-    "codec": "aac",
-    "bitrate": 192,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "266acf45-a1ad-4a67-9a81-3cdf54dc8ceb"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:17:49Z"
-  },
-  {
     "id": "aws_b2e7bd64e3df9694241a",
     "stationId": "awb_7457fe8e8d05aaa3f9c5",
     "name": "Duo Gold (Estonia)",
@@ -174,11 +155,30 @@
     "lastCheckedAt": "2026-08-23"
   },
   {
+    "id": "aws_49f0e188e4aabedefc1c",
+    "stationId": "awb_7457fe8e8d05aaa3f9c5",
+    "name": "Duo Gold (Estonia)",
+    "country": "EE",
+    "url": "https://le303.euddn.net/e1f9bc636a82781243c2f591ffed0d3cafb26a838325484e82c952a194bc8f0516970081c0b72525d792c3ac2ee46c505bf4f5343613595cdd953771b4ccacb9897aaeb11675bac5057c4369d6edb8b5aa5c3bb1b55df6dcfe7e09340afef02bd9a29efbbd073039940986181a603dd76f5f217ec55e231a7d5f50eaf3ce5f1b2ae89294a052084fd5d34dd4e4c0cc050d944c36e3af8193c9f2fdd09909292e849935a093c984ec7cb58d59449ac9ed/kuld.aac",
+    "codec": "aac",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "266acf45-a1ad-4a67-9a81-3cdf54dc8ceb"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-13T21:34:48Z"
+  },
+  {
     "id": "aws_66741b27289264c07ace",
     "stationId": "awb_923a63d81f8d49000b22",
     "name": "Duo GreatestHits (Estonia)",
     "country": "EE",
-    "url": "http://le303.euddn.net/f757ce25e244acfe81eaf89f9e6c8d072711e5b61393a9da42f6a98543ebc98e817824dfd23928bc3daea64662ab9395fbe9b2e219ce944dec9c4b91af3b55a6c4a278666a870c02e6070e5c47137bcb11f09584bb55a855287d782ee1a4792306fca4fbebf3de80751a9d4dd7b2fc6a98d1006cf60af1c76194b5cb5596838c6fe0557ddfc0df06b2fecdfbe0e6b51d096e29046ed26e64b1f1c76b76b94a53c0090b8498ebb7347b237e209e20be7f/hitmix.aac",
+    "url": "http://le304.euddn.net/c5e6343b5addd2b908ea33f41d9e258b3dc8415a9aaf609939a756d9de2ae077d357ad948890354a19b25b77a2d190f58c7c8b28222d225237a197d939f54b731e5088307b7ac700b1e19c1eeb4d0e9393620e8becf507f20e11b06dcd3a4e114e51859a8b9936cea3b2b421bffaa12b3e29abdc1bce1f16f6df6020c113019ac47c4ea266563d5ad7d26629b3b6f7caa9d21a8603047090e751127c5d738a4265cbaf5d900f909a95ee6f865a07e6b7/hitmix.aac",
     "codec": "aac",
     "bitrate": 192,
     "protocol": "http",
@@ -190,26 +190,7 @@
       "99a610a0-0126-4527-975e-9e74c981ee56"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T23:13:30Z"
-  },
-  {
-    "id": "aws_2315e2a191908089e46b",
-    "stationId": "awb_7dc8e5919714cc25a35c",
-    "name": "Duo Party",
-    "country": "EE",
-    "url": "https://le301.euddn.net/bdad6b11dc5aaffd5e5e79cdf884aa8dc78f8fa9a3ca42faa6d28d1574d6ee8b65bccaa7082a650fe9feda064112f6d1b1259d4f4aab4fc14d11b6b73154c7c16bff5ac37d013d8f31d0b69dbee4c66dade2ef094f226aa6f4524e10f1466783d047f8e27927d0aeaa2de120d2b90c07a8399bf00b98cc85599ecc95f398f468db750408e14fb726251a7b1367783bf00d39f98630dfb37206baab97b6f5a89f313f697c6957c8a9e361fbcb6ea6abc5/duodance.aac",
-    "codec": "aac",
-    "bitrate": 192,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "7cde649e-2976-4311-8e6a-62cdcd6edb44"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T02:53:21Z"
+    "lastCheckedAt": "2026-12-14T00:08:12Z"
   },
   {
     "id": "aws_e21d1614c01aabaa8bee",
@@ -231,11 +212,30 @@
     "lastCheckedAt": "2026-08-23"
   },
   {
+    "id": "aws_2315e2a191908089e46b",
+    "stationId": "awb_7dc8e5919714cc25a35c",
+    "name": "Duo Party",
+    "country": "EE",
+    "url": "https://le302.euddn.net/fe4618c3ea8660c9e45e2308dadf28c5ba5b18aa88199c1e43ab0cff3666fcf793564d4106101394bd85b87dc28b9c7b8ba9ae3976c807a21a6730b5499aa29b328c9b93079fc45d8d1be17f991a40b6b72b2f3617d64af6064dcd8950360d094f9bf1450f9daac5f88f865ed8fc99e48772794e938b2591344671da8e8b4fcbb073242e5f281b31ffa2e8aeb89b531780909cd537b6d91e53e4a93afd0db870178a01d907b2f59431a1dbbbba5f53e2/duodance.aac",
+    "codec": "aac",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7cde649e-2976-4311-8e6a-62cdcd6edb44"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-14T05:22:54Z"
+  },
+  {
     "id": "aws_c544e4a61fd498b9c27e",
     "stationId": "awb_670a19055ec364a7b3ae",
     "name": "Duo Rock",
     "country": "EE",
-    "url": "http://le304.euddn.net/19960d836b2fa67124d900b225fc00033a20dade46b6cd7c1b2b7f2221d251fff6d9b26d3dd15a82108d5a7f61808765ecb82e103784ac1ea21cdd19c2c513fb87755ffb406dff4d42f6f38121b2f72715f5cace2b059f85a6386a18c7b246fe1afb156af54a3a309e29228d6e945a4eb487af7a429d81403a506a18617bfd074628b86f183e87245a40143e7a88c217d84449cb10326e44af7711ec8232b6ef67d312e25a6a372d6be555bd604567cc/rokk.aac",
+    "url": "http://le306.euddn.net/eb15f770c9171dd96fc170c10564cfa8a4eb80e3318a5feb61e8103eff4e1bd73863ad184219372576302e7932598107d4c6360c004bd3c35295f6fc40437cfaa0c0427f66e272a6e750123087d5b2a50eb6a03d784756d864e32d7cc5f82b6780d115a5cd1c10a8a2cdb7bb01341823e821f6808f1b63a88d577637d25bc2c576350ec22fc027a2500a5ecb9ecd7db734dd4ac60ea19e994f272d6edb2740468d1b8cb6727b6b8e07eef166095db3e8/rokk.aac",
     "codec": "aac",
     "bitrate": 192,
     "protocol": "http",
@@ -247,14 +247,14 @@
       "499138df-1d11-4cda-ba38-d9deaa15ee8f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T23:36:04Z"
+    "lastCheckedAt": "2026-12-14T00:29:16Z"
   },
   {
     "id": "aws_a74e39abe1473e038fca",
     "stationId": "awb_b866d93daf90b0648c87",
     "name": "Elmari ballaadid",
     "country": "EE",
-    "url": "https://le302.euddn.net/662a969bfc692359af41b63a99c08723253bbe4e41d9f3b522f394500778b6c8e8939a91df37a21f3320b0f74b620ced236d0bbb2df31e891b7582e6caaa2634fca69cfe2beed3591a58efb0c9760347c2db3d9f41be7b956961fd9a46280d3e483f6256e41aa7cf072166390b784d997855a3ce6415f2f223b5ab21aa6473a85c5c3f12f4aa59f3168d7422e1b0efe2bec7317ba6b25e00479ce2654e89adc19d381354d391de7d7ed86246b57571578a425bc08c7fe86fa47def3c3a5cc2c3/EB_elmariballaadid.aac",
+    "url": "https://le306.euddn.net/3dbd6e836ed2533194c259d77be397396e964d8e56c013c89cfd0e30bf56b227296a3d29987837540e13e46934091a4b700ebd8624dcd7217e90e1cf39bbb133e604f6599bc41c545d4c9c866cad726989615f515fe6c6fcbe3d19aacaf0bb50a7e7e7225e5db73d154de0c527e02211cb85fdf7846cf088150cbe2f67710b32b195aa06e5ee551783341c77c54d1852f593e6138699c565f28ade4deda146abf5a3a4f943a9858f343d272baadd239af1bbc79a69fed18e0cb85d93ddd938c7/EB_elmariballaadid.aac",
     "codec": "aac",
     "bitrate": 128,
     "protocol": "https",
@@ -266,7 +266,7 @@
       "d797889f-bf90-4a46-bd94-82b5b53388e2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T03:29:21Z"
+    "lastCheckedAt": "2026-12-14T04:30:12Z"
   },
   {
     "id": "aws_817a5da6f66c1bf64780",
@@ -344,7 +344,7 @@
       "c3989383-e624-11e8-a9cc-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:31:13Z"
+    "lastCheckedAt": "2026-12-13T22:02:30Z"
   },
   {
     "id": "aws_4cce22fcd3bf4d93b314",
@@ -363,7 +363,7 @@
       "962039d2-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T00:26:35Z"
+    "lastCheckedAt": "2026-12-14T04:51:08Z"
   },
   {
     "id": "aws_9a4252147babd8a73533",
@@ -422,7 +422,7 @@
       "EE:finest-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:46:52Z"
+    "lastCheckedAt": "2026-12-13T20:37:11Z"
   },
   {
     "id": "aws_8c056129f975653e3630",
@@ -441,7 +441,7 @@
       "4b889ec9-03bd-4926-9daf-492883756e55"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:49:11Z"
+    "lastCheckedAt": "2026-12-13T21:02:19Z"
   },
   {
     "id": "aws_daedd8c488be323c14e2",
@@ -481,7 +481,7 @@
       "EE:hitmix-estonia"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:57:41Z"
+    "lastCheckedAt": "2026-12-13T19:02:45Z"
   },
   {
     "id": "aws_e2f54855fda8c24dd00f",
@@ -502,7 +502,7 @@
       "EE:hits-radio-estonia"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T03:29:30Z"
+    "lastCheckedAt": "2026-12-14T04:32:09Z"
   },
   {
     "id": "aws_921947d1adcb4c06550a",
@@ -521,7 +521,7 @@
       "b759ab6c-2a20-4b05-bf27-d29100716029"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:12:15Z"
+    "lastCheckedAt": "2026-12-13T21:16:34Z"
   },
   {
     "id": "aws_9fb46d9712aff4f336c6",
@@ -559,7 +559,7 @@
       "d949f80a-9a36-4b8e-b128-4fb6f3750a83"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:53:57Z"
+    "lastCheckedAt": "2026-12-13T20:28:59Z"
   },
   {
     "id": "aws_28b83751c74c9081fa34",
@@ -580,7 +580,7 @@
       "EE:hps-bassline"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T22:02:25Z"
+    "lastCheckedAt": "2026-12-13T22:21:03Z"
   },
   {
     "id": "aws_0fe4167b78cc376f5ac8",
@@ -639,7 +639,7 @@
       "f62e23d6-8104-44e4-a994-5007428289d6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:41:32Z"
+    "lastCheckedAt": "2026-12-13T19:45:18Z"
   },
   {
     "id": "aws_90b897df128f0e807e70",
@@ -698,7 +698,7 @@
       "af59d217-e29d-4274-b817-6be6dd78d54c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:51:19Z"
+    "lastCheckedAt": "2026-12-13T18:54:42Z"
   },
   {
     "id": "aws_e3c7eba29337adf4c971",
@@ -778,7 +778,7 @@
       "bea3ee49-f679-47f4-ba33-4188bf3f79cb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:13:53Z"
+    "lastCheckedAt": "2026-12-13T21:19:02Z"
   },
   {
     "id": "aws_da227c2ba2fed2de4be4",
@@ -799,7 +799,7 @@
       "EE:klara-nostalgia"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:44:57Z"
+    "lastCheckedAt": "2026-12-13T21:10:14Z"
   },
   {
     "id": "aws_c6ca7a732da9da3eba13",
@@ -818,7 +818,7 @@
       "4f188dc4-3f0d-4429-9597-e1b3eb612705"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T03:48:53Z"
+    "lastCheckedAt": "2026-12-14T04:40:36Z"
   },
   {
     "id": "aws_70f8f53442fcc2995b9e",
@@ -837,7 +837,7 @@
       "5502ef32-d037-4730-89c6-f574d3be3d72"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:23:27Z"
+    "lastCheckedAt": "2026-12-13T21:25:50Z"
   },
   {
     "id": "aws_5e0896d96e1d98a89473",
@@ -877,14 +877,14 @@
       "278b3d8e-8f30-43cd-853d-a0cd7aba4894"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:44:37Z"
+    "lastCheckedAt": "2026-12-13T18:47:28Z"
   },
   {
     "id": "aws_4ee49ef1af531aa2ab93",
     "stationId": "awb_f4dbfb18d8cbb0cc3e06",
     "name": "MyHits",
     "country": "EE",
-    "url": "http://le305.euddn.net/23536b000fa29060f24f5c5d0a8e5151abee188b2a8953c7ee4b082ff8ad01e7da1b1fadf3f1e0a4ca98bae6eb3d819a65c94f900bd75267cd97a8f00a473ea16ecd40e0d05951420b0c31f72d935886dbb100334e8c5eb740a1c941c754930acc34a204f64905e574e1744feeb9d199ea952243c3ec97f871b381fe22a580f7dcc620cc32804e38bbcba9638e0e3c0af009e29a13abae603c11f8b8dbc2e2823adaf7903f85c8c8c8c2953fa23399dd/myhits.aac",
+    "url": "http://le305.euddn.net/a4c7cb5f62691fd23f803e7841555df3be4bb756f948469c92b575953cc63a84e0f3dc4b6db41cb8d38db1bcab3614383aa5211c8d44bf5fbbf523d2165ceb6ca581f578c4f9fd3d4330e47ed18bfd72b924e33902dbdda75cc69f8b149669c8639ca77ec4ab87cbc3c2668f3b0fb3558afbc59a1d85ba21aa320c188aedca8fe5a2812f47bfd4e9dfcb02929ddae4d8a03bcc388abffd261b59e48edfbcd7a511350f5fc8a4f0a45d9abbadba8e14ee/myhits.aac",
     "codec": "aac",
     "bitrate": 192,
     "protocol": "http",
@@ -896,14 +896,14 @@
       "e549ebd3-b019-477d-9606-5dacfd6171be"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:13:07Z"
+    "lastCheckedAt": "2026-12-13T21:16:33Z"
   },
   {
     "id": "aws_7435bb8964e775c3c4fa",
     "stationId": "awb_8160daec5a5e3ecd4c70",
     "name": "MyHits Dance",
     "country": "EE",
-    "url": "https://le302.euddn.net/d4d9ca98f5984b34338d7fd545d35ec48a38588bed7c5de07e03eb06248a5dba6a27124d24d48cad8cfe34c2201d8c6bd311a9942bf710606f9e1b9d2a3455a3027795497d2bad4ee498606924b8eaa37557cb3ccade55d1340bb05b06b4256afca0ac5a7c70b247d08254d1be1e2cb6837ebef217262faefbc046a28d5a4e4086f3779becc69add0baa1be99ee6659bc9fa9854641a092d6b0ca912bfaa14124511dbaf1a26728e1b5e26134a63ec56/md_mhdance.aac",
+    "url": "https://le302.euddn.net/6784b273f5b262c26a54a39839a24adce259eaed9a3f9b650254fe1c8e3ca7e6587a9fa90b02b15bc35b94cb1ad106f482c378a5e677cb47f0f0afe761abf429cde0cf353a72cb6d682eed71a82951cc84dcb8c6b401d9a030d64a14505a40497ae9ccbd8da6d4ab8b8354f1215e4d7aee31352598c13cba589c84b997c13016b5f920526c9c62138fd804601582c11de88654b4bb11fe999fd68ad84725872ab4f98c46ae5c9253ce8d63f2753c26de/md_mhdance.aac",
     "codec": "aac",
     "bitrate": 160,
     "protocol": "https",
@@ -915,14 +915,14 @@
       "8cca3d09-a483-4709-af7e-482eb0f62b37"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:21:21Z"
+    "lastCheckedAt": "2026-12-13T21:34:47Z"
   },
   {
     "id": "aws_780a11ca33548c2f8470",
     "stationId": "awb_6211069292e4487b3936",
     "name": "MyHits Rock",
     "country": "EE",
-    "url": "https://le303.euddn.net/28813d44f1205f2a9e1da0f120ed6178b6a55825166c077059cbdd70d99ac5e60e8ec0871adc837f3377dd4b0f2ec8419905b6cbfb930cac1bd46e1f63faf78ac77ba692a04412b30d03e543d0ab0bc705c5392f4f0481a7bb8b9d8170d5b5a3c0712db3f39746f8db4ad63798fd658e8ccaf19af61383252b656d6adae7b3cbcea13ed6ab531266d5500ae4aaaebf3faf51d56ba9eeab44bf14c7b2c4c968de87093217a5cbc5e4274ccaa6ee2c2233a93ba177cc7f95eb94eab4eeeb801e46/MHR_myhitsrock.aac",
+    "url": "https://le305.euddn.net/c2f8401706e0a47abbea1312f5954e1bc24f1f61aa12caecb9963b181cf01a6d0811d33488b862000902caac0047f8733721fe63a6de7abda5e77a89427c9f5637ea2262c9fec20273e5364507c722a355fb794fc1cfcd570c998f0d3073cb76c746c7a35e22bfd5d607e06d79b7b9967e8bc58c88321343a0752fd9fbb7f6ba04cdefdb06b1b002003030cad605634ba53185a4501ae2cbc165d67c19e69d60ee7f4cccdc8ee388080ab507b198f810631f36b60eda0cae43c9fa1006e5c8d8/MHR_myhitsrock.aac",
     "codec": "aac",
     "bitrate": 128,
     "protocol": "https",
@@ -934,7 +934,7 @@
       "4ba1954b-b9a5-47c5-91e4-13439cfdfdfc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T03:19:44Z"
+    "lastCheckedAt": "2026-12-14T05:14:22Z"
   },
   {
     "id": "aws_b7058f35c22bd456a135",
@@ -953,7 +953,7 @@
       "63605956-305a-4806-80a0-c3da8e62f3ff"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:01:01Z"
+    "lastCheckedAt": "2026-12-13T18:07:10Z"
   },
   {
     "id": "aws_a6d924e281fb6f5b1319",
@@ -972,7 +972,7 @@
       "d296125e-d64a-491c-9873-003c8191786b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T01:02:54Z"
+    "lastCheckedAt": "2026-12-14T01:06:11Z"
   },
   {
     "id": "aws_9957bce72f61e2e82379",
@@ -993,7 +993,7 @@
       "a2cbad2f-eaef-4c44-9a9a-c162d7dd301d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:17:55Z"
+    "lastCheckedAt": "2026-12-13T21:26:57Z"
   },
   {
     "id": "aws_637935e6bbeacd46dcbf",
@@ -1012,7 +1012,7 @@
       "d12b1da7-33ca-42a3-bfd3-6d5fc7da5c21"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T22:55:09Z"
+    "lastCheckedAt": "2026-12-14T00:52:21Z"
   },
   {
     "id": "aws_f5d3b25947056537d6f2",
@@ -1031,7 +1031,7 @@
       "cbc3d2c2-133d-4efc-97f8-875e560c9344"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:30:17Z"
+    "lastCheckedAt": "2026-12-13T20:35:05Z"
   },
   {
     "id": "aws_f5e4eb6da071e4b8f68b",
@@ -1052,7 +1052,7 @@
       "f3fe9e03-7cb6-42b3-a71a-f5a94885d0da"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T01:36:29Z"
+    "lastCheckedAt": "2026-12-14T01:52:22Z"
   },
   {
     "id": "aws_f45b806ba53d278f927d",
@@ -1092,7 +1092,7 @@
       "59635e48-2f8a-4043-a061-8d656f6d07b4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:52:10Z"
+    "lastCheckedAt": "2026-12-13T19:14:26Z"
   },
   {
     "id": "aws_d8718145e6812d6dafab",
@@ -1151,7 +1151,7 @@
       "cd706e3b-e435-4e5a-bf8e-c0e2c5072de0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T02:46:00Z"
+    "lastCheckedAt": "2026-12-14T03:06:32Z"
   },
   {
     "id": "aws_791e2b5ec486ebf4402f",
@@ -1170,7 +1170,7 @@
       "dccda812-d94d-4619-89d5-81ec9f5d75d0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T22:31:35Z"
+    "lastCheckedAt": "2026-12-14T00:05:31Z"
   },
   {
     "id": "aws_c7fa58bcda2f3303ea69",
@@ -1191,7 +1191,7 @@
       "EE:r2-eesti"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:16:38Z"
+    "lastCheckedAt": "2026-12-13T19:24:49Z"
   },
   {
     "id": "aws_55e60381ce56841b5652",
@@ -1210,7 +1210,7 @@
       "a3590066-ae93-4b1d-8559-ec5c6f9b8afa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T02:50:23Z"
+    "lastCheckedAt": "2026-12-14T03:44:39Z"
   },
   {
     "id": "aws_2c47b30e7acd71151c63",
@@ -1248,7 +1248,7 @@
       "1e549790-a0fe-4b30-82fb-8a8976448cb0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:44:59Z"
+    "lastCheckedAt": "2026-12-13T20:47:57Z"
   },
   {
     "id": "aws_a1d03350c38daf1cedaf",
@@ -1267,7 +1267,7 @@
       "655edb47-5ad8-49ea-b8d2-e3fd2100f2b5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:30:28Z"
+    "lastCheckedAt": "2026-12-13T18:31:44Z"
   },
   {
     "id": "aws_0881fd00ace7eb5ff5b0",
@@ -1286,7 +1286,7 @@
       "67ef69d8-a798-458b-b693-75a377839fab"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T00:36:41Z"
+    "lastCheckedAt": "2026-12-14T02:12:35Z"
   },
   {
     "id": "aws_3973b7e1ecc111f30d93",
@@ -1305,7 +1305,7 @@
       "f5debda7-7f2a-4bdc-a37f-fe260cfb60a3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T01:33:01Z"
+    "lastCheckedAt": "2026-12-14T03:03:56Z"
   },
   {
     "id": "aws_54452d5c1b232fe32f37",
@@ -1324,7 +1324,7 @@
       "50db1f55-91da-45e8-9e5c-06a7e18ba890"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T22:06:28Z"
+    "lastCheckedAt": "2026-12-13T22:57:35Z"
   },
   {
     "id": "aws_cf851ff8ecd835e5cd12",
@@ -1343,7 +1343,7 @@
       "4d391e03-b4f6-4cbd-8c9d-e1593b8c9ab3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T02:27:05Z"
+    "lastCheckedAt": "2026-12-14T03:20:49Z"
   },
   {
     "id": "aws_db8ecbf4ac671f2b8d0c",
@@ -1383,7 +1383,7 @@
       "EE:r2p"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T23:58:02Z"
+    "lastCheckedAt": "2026-12-14T03:06:47Z"
   },
   {
     "id": "aws_dacdfb71a973a2675ebc",
@@ -1402,7 +1402,7 @@
       "e693901a-1ffd-44f8-b92e-f3a9d3d80d9a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:39:27Z"
+    "lastCheckedAt": "2026-12-13T20:42:09Z"
   },
   {
     "id": "aws_164c799c71118c82641c",
@@ -1421,7 +1421,7 @@
       "6e25ec62-c2d4-4d80-9f22-cb9edc3157a8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:06:32Z"
+    "lastCheckedAt": "2026-12-13T20:07:41Z"
   },
   {
     "id": "aws_cd3bcc73371c021cb799",
@@ -1460,7 +1460,7 @@
       "ad50048b-9f2a-4b2c-97ee-9aafa6e9857f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:02:13Z"
+    "lastCheckedAt": "2026-12-13T21:28:30Z"
   },
   {
     "id": "aws_4527c992687f39e776f8",
@@ -1521,7 +1521,7 @@
       "EE:raadio-duo"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:48:01Z"
+    "lastCheckedAt": "2026-12-13T21:02:20Z"
   },
   {
     "id": "aws_58ff599053b545f3cfb0",
@@ -1547,7 +1547,7 @@
     "stationId": "awb_fb44a811b8ba3241c79c",
     "name": "Raadio Elmar",
     "country": "EE",
-    "url": "https://le304.euddn.net/74a00e0390124e1d43de78c745c1ad45eaa1676a54e9b455101f3dd0c9950a43ec5e3c46e5c4eb217ade7c6d2ad064968d31d7064f3f806ecc76659d85ead8efc7b38159b7fa3004c80163552d6699669152ab966966487fac3c2221e6435b158fca2a2d05b4b81817506ef1b42c02fb13565e86125d09ee348c3572b06b5d8d066660edc1aa5ba0cedcc35339796bfc8f8edb10ba90275abc3767ecf78ccee737e5e4fff0ebdf8c30d336430c80b601/elmar.aac",
+    "url": "https://le305.euddn.net/89f46b5e8f9ca8ceaeb136e0b1b6f3d4ad430569781fed3004599e24c18e350f16aaafd20437b86ee6dde98c74b8d298d0962f0210beeea693c555ebb09b899aacaa1bbff3c4c2793440de0c2a1d053fe76df88661626ecfc8b764e1ced294e798e99ee2121dd2f846ab56fa4eb01085ddfe4cc98227c5d16b83185416147f696a2de64c38328a71b6f6950fa4467a8f8099a10ffa84fb658631458beab675aaf402144fed4ad49b59205a26c8af4b85/elmar.aac",
     "codec": "aac",
     "bitrate": 192,
     "protocol": "https",
@@ -1559,7 +1559,7 @@
       "1ee96040-bfb6-4209-9ab8-14a26ff73ad0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T00:34:09Z"
+    "lastCheckedAt": "2026-12-14T01:01:25Z"
   },
   {
     "id": "aws_da8a42360c8f9eaf1af2",
@@ -1580,7 +1580,7 @@
       "EE:raadio-kadi"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T22:33:26Z"
+    "lastCheckedAt": "2026-12-13T22:44:53Z"
   },
   {
     "id": "aws_377077d53c8ef0f6131c",
@@ -1625,7 +1625,7 @@
     "stationId": "awb_6718c94cef0448567cd6",
     "name": "Raadio KUKU",
     "country": "EE",
-    "url": "http://le305.euddn.net/7de368eba886390cea5b4d2678671c9a4110d04b2292bef426d63e6a3798da4ea6dbc70737a2043c66de873ac9a9427395b3abadfa6ab9012af8df0edcfd97fe0594dfc91054db2bb139c4fd7768595112cf26ebcbae46eae0d707eb01a14a5c86f760508c96b8d52e1338b41ff0de2dfe81b4df8b740baaebf92bc4773e0f4860ef436d0b7a8e86c298695dd567fb16d0e06665079a40003cdcdc555e9f7c8999245c10b73aa3d26983605b4eeddcf2/kuku_low.mp3",
+    "url": "http://le306.euddn.net/c522bb97ced3693396c8cb60c47d237bf9ca2d8830b6d97df50c434603d5617b9d82dfa47c2a542b50e94aa936488951e9172cba3e85a1e3d0d5cb8d0a78be5ca8f4d09f968b10c781b2d7188c8d7ba1900ee09e8b986f5877b29824e822d98783b2343114a295479237ad96d6e32a5c058f642578a16d6dbabd678ad8c3acc4fbdf66a83478e7d9a64a8b635e033a0608b6039fa8c8d5b8354997efd54966473968f0cac1df3e3083737e2ae3bb372e/kuku_low.mp3",
     "codec": "mp3",
     "bitrate": 128,
     "protocol": "http",
@@ -1637,7 +1637,26 @@
       "7288ee15-12f6-42d9-9c93-216f5240efc0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:51:17Z"
+    "lastCheckedAt": "2026-12-13T18:58:01Z"
+  },
+  {
+    "id": "aws_8c6b40c1897e950334c9",
+    "stationId": "awb_6718c94cef0448567cd6",
+    "name": "Raadio Kuku",
+    "country": "EE",
+    "url": "https://le301.euddn.net/2705259a4e3470773d9d74ef2e19d37bb2bd2f6660c5a67b97281b38c3650d8076cb332877fd252079ab623e2bf1a344f927658878d2bf412aea7d5d0e4f074ac73663ece0091abd4ad121c4aad29b51f13e81816a324853ae94b8e2706529c27a54845e2f3b45cc1a5828d5ab4f5388e61e790b63b7eddf529bf88034d1a39c45deec0597f7fd2326ea68aab5cc0aeeb33cb6f57589011714ce46877cd082d9669f8b629e4a32d80e16865a0f17f3fd/kuku_high.mp3",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "841ec916-508c-4948-9c16-6208f1e5015c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-14T01:50:12Z"
   },
   {
     "id": "aws_91869382d604211ac6ba",
@@ -1657,25 +1676,6 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-23"
-  },
-  {
-    "id": "aws_8c6b40c1897e950334c9",
-    "stationId": "awb_6718c94cef0448567cd6",
-    "name": "Raadio Kuku",
-    "country": "EE",
-    "url": "https://le306.euddn.net/b5f283f65eefc950a9506da6b9ca1b46de8fe0127b658c3f42a9826daa6b5fe36efed9a4b772432993ce6774ba080f2570bcacd52320c23b6ff789377f092eee2a72e019c7cb4cd58d7da493998d58d676051f194ef090c30aefffc98f3c912d83384e9fa7d0983f3aacdd810efec19fc465e48231f7ac77e07ea76d033de98d5c34716adbefcd8324536d978124de11a11fc1f51b2dc3c3bb0dce50cc159edd6331e26e36e7db33c5f02c06ce408b28/kuku_high.mp3",
-    "codec": "mp3",
-    "bitrate": 320,
-    "protocol": "https",
-    "hls": false,
-    "sources": [
-      "radio-browser"
-    ],
-    "sourceIds": [
-      "841ec916-508c-4948-9c16-6208f1e5015c"
-    ],
-    "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T01:44:47Z"
   },
   {
     "id": "aws_0a08afb54d6d6de1360d",
@@ -1732,7 +1732,7 @@
       "19d7d7ff-a49d-432e-b709-6bc3a82fac22"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:49:10Z"
+    "lastCheckedAt": "2026-12-13T21:19:57Z"
   },
   {
     "id": "aws_e7657936e9bb297ed101",
@@ -1791,7 +1791,7 @@
       "EE:radio-azathoth-revival"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:35:43Z"
+    "lastCheckedAt": "2026-12-13T19:49:10Z"
   },
   {
     "id": "aws_725772fe20da4bb31383",
@@ -1829,7 +1829,7 @@
       "3bf46ae3-91e6-4e80-87a9-78fd99119d52"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:02:39Z"
+    "lastCheckedAt": "2026-12-13T18:04:53Z"
   },
   {
     "id": "aws_6205ef995410f14266d5",
@@ -1848,7 +1848,7 @@
       "6d6de9a4-da28-44f6-ab3c-b1f415cc70d0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T11:52:42Z"
+    "lastCheckedAt": "2026-12-14T11:52:52Z"
   },
   {
     "id": "aws_532a85c644a2217f532d",
@@ -1926,7 +1926,7 @@
       "fde1bf20-db90-4691-a10f-18f91599e597"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T00:36:35Z"
+    "lastCheckedAt": "2026-12-14T00:47:39Z"
   },
   {
     "id": "aws_d9830256632215b96258",
@@ -1945,7 +1945,7 @@
       "ca99e935-84e5-4c9f-9d98-f6b85987104d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:51:57Z"
+    "lastCheckedAt": "2026-12-13T19:52:47Z"
   },
   {
     "id": "aws_34acb2076b6fc4aa44fe",
@@ -2004,7 +2004,7 @@
       "3d02a973-8cde-45db-9185-07438068f548"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:17:21Z"
+    "lastCheckedAt": "2026-12-13T18:20:13Z"
   },
   {
     "id": "aws_77de57d426bc2d1be9ec",
@@ -2042,7 +2042,7 @@
       "a627e7d9-6152-4a0e-8533-0cc22ab80491"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T01:33:07Z"
+    "lastCheckedAt": "2026-12-14T01:54:03Z"
   },
   {
     "id": "aws_6b6dc0227cb53174616f",
@@ -2099,7 +2099,7 @@
       "36fdf13a-63f4-48cf-8bf2-721067f607fa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:08:38Z"
+    "lastCheckedAt": "2026-12-13T21:37:07Z"
   },
   {
     "id": "aws_e2007995b7be011f9ad5",
@@ -2137,7 +2137,7 @@
       "dd6671b8-263a-43d8-95be-a6cb08de6b20"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:55:57Z"
+    "lastCheckedAt": "2026-12-14T00:18:55Z"
   },
   {
     "id": "aws_6d0b70340f6e68b5d12c",
@@ -2175,7 +2175,7 @@
       "3b85b6f7-ea2e-49a5-bf2c-3c8134fb9e51"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T23:54:13Z"
+    "lastCheckedAt": "2026-12-14T00:52:14Z"
   },
   {
     "id": "aws_2494ce5d2cba2ecc4d36",
@@ -2196,7 +2196,7 @@
       "EE:rock-fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T03:25:51Z"
+    "lastCheckedAt": "2026-12-14T04:59:33Z"
   },
   {
     "id": "aws_f7b4948d9e5de1e62778",
@@ -2255,7 +2255,7 @@
       "08124bf3-9169-4fd2-bbaf-4fd1541cca63"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T03:31:42Z"
+    "lastCheckedAt": "2026-12-14T03:38:31Z"
   },
   {
     "id": "aws_b8be0664f21f2408b6c2",
@@ -2274,7 +2274,7 @@
       "3f930fbb-d418-459e-8923-3584620a2428"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T19:47:44Z"
+    "lastCheckedAt": "2026-12-13T19:52:55Z"
   },
   {
     "id": "aws_f42792f115e8ec94f889",
@@ -2295,7 +2295,7 @@
       "EE:sky-plus"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T23:29:24Z"
+    "lastCheckedAt": "2026-12-13T23:57:52Z"
   },
   {
     "id": "aws_be7e062f0161b2f00561",
@@ -2413,7 +2413,7 @@
       "EE:star-fm-2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T21:11:07Z"
+    "lastCheckedAt": "2026-12-13T21:23:25Z"
   },
   {
     "id": "aws_08b00642c8622c38de46",
@@ -2493,7 +2493,7 @@
       "4500023c-8d14-4a1e-8913-a405c58ab6ed"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:06:34Z"
+    "lastCheckedAt": "2026-12-13T20:47:47Z"
   },
   {
     "id": "aws_6d35d3c9810b06f42ebf",
@@ -2512,7 +2512,7 @@
       "8f5a0564-651e-40cc-9740-a2e98d795d9d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T22:12:46Z"
+    "lastCheckedAt": "2026-12-13T22:43:49Z"
   },
   {
     "id": "aws_7d541f2f35ecebdc3c13",
@@ -2531,7 +2531,7 @@
       "aaa0d15b-f0c1-4128-8379-71cb34108b18"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T23:50:58Z"
+    "lastCheckedAt": "2026-12-14T02:28:37Z"
   },
   {
     "id": "aws_14285d9d326fe1e29acd",
@@ -2592,7 +2592,7 @@
       "EE:tre-raadio-ring-fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T22:22:35Z"
+    "lastCheckedAt": "2026-12-13T22:31:33Z"
   },
   {
     "id": "aws_b6befe7064bb0f929cd6",
@@ -2669,7 +2669,7 @@
       "6b2be64f-bc1e-4076-b447-853c4da80cb8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T18:02:42Z"
+    "lastCheckedAt": "2026-12-13T18:08:26Z"
   },
   {
     "id": "aws_79e4fc1b036f4e683508",
@@ -2688,7 +2688,7 @@
       "dbc2c642-d8d8-44ec-8b6d-e37baf84de1d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:37:38Z"
+    "lastCheckedAt": "2026-12-13T22:04:37Z"
   },
   {
     "id": "aws_f7fd995bf14013ff747b",
@@ -2728,7 +2728,7 @@
       "89b39e02-0aba-4c39-b767-984ac7db1859"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-11T20:06:33Z"
+    "lastCheckedAt": "2026-12-13T20:24:16Z"
   },
   {
     "id": "aws_49aa5eff5becd8de3861",
@@ -2785,7 +2785,7 @@
       "d05bcf11-56bd-41f9-a380-fc735de0e3cb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T03:23:45Z"
+    "lastCheckedAt": "2026-12-14T03:46:53Z"
   },
   {
     "id": "aws_a567c8c6d13d582050f8",
@@ -2804,6 +2804,6 @@
       "2fa88d22-f282-4f4b-8c9c-70c6937fa502"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-12T00:09:36Z"
+    "lastCheckedAt": "2026-12-14T00:19:58Z"
   }
 ]

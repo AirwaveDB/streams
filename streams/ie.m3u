@@ -287,7 +287,7 @@ https://edge.audioxi.com/NT
 https://stream.audioxi.com/NT
 #EXTINF:-1 station-id="awb_f266e0918864b9b1fe27" stream-id="aws_3e59a20a688e1db660ac" codec="mp3" bitrate="128",Newstalk Ireland
 https://edge.audioxi.com/NT
-#EXTINF:-1 station-id="awb_b0d3b9c5c53b9ba625db" stream-id="aws_f811bf773a59ea30303c" codec="aac+" bitrate="64",Newstalk Ireland AAC
+#EXTINF:-1 station-id="awb_b0d3b9c5c53b9ba625db" stream-id="aws_f811bf773a59ea30303c" codec="aac+" bitrate="63",Newstalk Ireland AAC
 https://live-bauerie.sharp-stream.com/NTAAC
 #EXTINF:-1 station-id="awb_5d59816b1ee1eba882fa" stream-id="aws_aeaa43802de86449daa5" codec="mp3" bitrate="128",Northern Sound
 http://19983.live.streamtheworld.com/NORTHERN_SOUND_SC
@@ -323,7 +323,7 @@ https://listen.openstream.co/6525/audio
 https://fast.citrus3.com:8302/stream
 #EXTINF:-1 station-id="awb_4d832c74b7b97b36efcc" stream-id="aws_e198e49f8ee84a9e57ff" codec="mp3" bitrate="256",Pacific FM
 https://radiozender.mpbnetwerken.nl/pacificfm
-#EXTINF:-1 station-id="awb_5e59c5ae9a0c0ea48652" stream-id="aws_988ee1ad9564dd0092e6" codec="mp3" bitrate="320",Phantom Radio Ireland
+#EXTINF:-1 station-id="awb_5e59c5ae9a0c0ea48652" stream-id="aws_988ee1ad9564dd0092e6" codec="mp3" bitrate="128",Phantom Radio Ireland
 https://streaming05.liveboxstream.uk/proxy/prienter?mp=/stream&_=1739569292206
 #EXTINF:-1 station-id="awb_21c6d0b637c9c15cc0ab" stream-id="aws_3632e275d4febcd791ef" codec="mp3" bitrate="192",Phever Dublin
 http://uk1.internet-radio.com:8200/live
@@ -399,6 +399,8 @@ https://christmasfm.cdnstream1.com/2551_128.mp3
 https://icecast.rte.ie/2fm
 #EXTINF:-1 station-id="awb_fffbd00be4359752f17f" stream-id="aws_3879de1f0c254fbf4084" codec="aac" bitrate="128",RTÉ 2FM
 https://liveaudio.rte.ie/hls-radio/2fm/chunklist.m3u8
+#EXTINF:-1 station-id="awb_3850eea2073614e70ba9" stream-id="aws_3d5cfe39842e5907cbd2" codec="mp3" bitrate="160",RTÉ Gold
+http://icecast.rte.ie/gold
 #EXTINF:-1 station-id="awb_3850eea2073614e70ba9" stream-id="aws_7dd834035353d8ebd0e3" codec="aac" bitrate="128",RTÉ Gold
 https://liveaudio.rte.ie/hls-radio/gold/chunklist.m3u8
 #EXTINF:-1 station-id="awb_76f00986b9b7a75d194f" stream-id="aws_b13e9425f0de0839e07e" codec="mp3" bitrate="160",RTÉ lyric fm
@@ -419,6 +421,8 @@ https://s4.radio.co/s87ac5cf5a/listen
 https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM.mp3
 #EXTINF:-1 station-id="awb_4f3298990287a598d4df" stream-id="aws_4b4cfef4e6bf692106ed" codec="mp3" bitrate="192",Shuffle Radio
 https://artemis.streamerr.co/listen/shuffleradio/radio.mp3
+#EXTINF:-1 station-id="awb_114ec17113f00507b3c7" stream-id="aws_77020a55ae0ba8299a72" codec="mp3" bitrate="320",SMOOTH GOLD RADIO IRELAND
+https://az10.yesstreaming.net:8000/radio.mp3
 #EXTINF:-1 station-id="awb_7b170b449604bb5a8a6c" stream-id="aws_37a78caf6e51760301f4" codec="mp3" bitrate="128",Smooth Gold Radio Ireland
 https://az11.yesstreaming.net:8060/radio.mp3
 #EXTINF:-1 station-id="awb_e8430b77a8c6e9565f3e" stream-id="aws_c3af15bb9bcaad04c95a" codec="mp3" bitrate="320",SOLID GOLD RADIO IRELAND
@@ -426,7 +430,7 @@ https://a1.asurahosting.com:10000/radio.mp3
 #EXTINF:-1 station-id="awb_e8430b77a8c6e9565f3e" stream-id="aws_07c00ea99fbf831bcac0" codec="mp3" bitrate="320",SOLID GOLD RADIO IRELAND
 https://az11.yesstreaming.net:8020/radio.mp3
 #EXTINF:-1 station-id="awb_6eb80855ca4ba1c7c6ef" stream-id="aws_1a0cfdc60eaaefce94d6" codec="mp3" bitrate="320",SOLID GOLD RADIO IRELAND 1
-https://az10.yesstreaming.net:8580/radio.mp3
+https://az11.yesstreaming.net:8020/radio.mp3
 #EXTINF:-1 station-id="awb_25914653aead057e262f" stream-id="aws_54b61562b812d113437a" codec="mp3" bitrate="128",South East Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIO.mp3
 #EXTINF:-1 station-id="awb_b7daa873c495a2be1bc4" stream-id="aws_7f0beb85de70e4e61058" codec="mp3" bitrate="192",Spin 103.8
@@ -445,8 +449,6 @@ http://uk2.streamingpulse.com:8042/stream
 https://de2.streamingpulse.com/ssl/8042
 #EXTINF:-1 station-id="awb_436fafdbf60ae39506d7" stream-id="aws_93338195b8d1b357316a" codec="mp3" bitrate="128",St. Itas Hospital Radio
 http://uk1.streamingpulse.com:7022/stream
-#EXTINF:-1 station-id="awb_01bc88d249bdd08d2a0d" stream-id="aws_fe6b6758e54cf3613582" codec="mp3" bitrate="0",Storm North East Ireland
-https://stormnortheast.com:8443/storm
 #EXTINF:-1 station-id="awb_56ab67b6d4873c2a08ce" stream-id="aws_304ec16e38b008d0c1e6" codec="mp3" bitrate="192",Studio 15 - Stradbally
 https://stream.zeno.fm/ny52cgqpdg8uv
 #EXTINF:-1 station-id="awb_00d3fcdbfa25d2f5eefb" stream-id="aws_c01d0c5274f4997f7168" codec="aac" bitrate="128",SUGUD RADIO – The Frequency of Life
@@ -471,7 +473,7 @@ https://de2.streamingpulse.com/ssl/THRCL
 https://rsstreaming.com/proxy/tippmwr/stream?type=.mp3
 #EXTINF:-1 station-id="awb_5dbfe49d049c6cda272d" stream-id="aws_4a567c68f6368531470d" codec="mp3" bitrate="192",today evangelho line online
 https://stream2.svrdedicado.org/8474/stream
-#EXTINF:-1 station-id="awb_937725138f025209e840" stream-id="aws_42eeffe0b58d08e05356" codec="aac+" bitrate="64",Today FM
+#EXTINF:-1 station-id="awb_937725138f025209e840" stream-id="aws_42eeffe0b58d08e05356" codec="aac+" bitrate="63",Today FM
 https://live-bauerie.sharp-stream.com/TDAAC
 #EXTINF:-1 station-id="awb_937725138f025209e840" stream-id="aws_7054385d3b6f65e30b91" codec="mp3" bitrate="128",Today FM
 https://stream.audioxi.com/TD

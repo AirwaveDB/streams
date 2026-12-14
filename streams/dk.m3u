@@ -1,9 +1,9 @@
 #EXTM3U
 #EXTINF:-1 station-id="awb_2f660888205f71ea9bca" stream-id="aws_27df805c12b5a651d484" codec="aac+" bitrate="96",00's Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac
-#EXTINF:-1 station-id="awb_568288901366fad484a1" stream-id="aws_9e1a9488e7b5d4f02ed2" codec="aac+" bitrate="96",00's Hits (original stream)
+#EXTINF:-1 station-id="awb_568288901366fad484a1" stream-id="aws_9e1a9488e7b5d4f02ed2" codec="aac+" bitrate="95",00's Hits (original stream)
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac?direct=true&aisGetOriginalStream=true
-#EXTINF:-1 station-id="awb_f74bd075d2271bd64666" stream-id="aws_2e565456f39ded715fea" codec="aac+" bitrate="96",10's Hits
+#EXTINF:-1 station-id="awb_f74bd075d2271bd64666" stream-id="aws_2e565456f39ded715fea" codec="aac+" bitrate="95",10's Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP13.aac
 #EXTINF:-1 station-id="awb_f603fd3fb73dbab84b6a" stream-id="aws_49ca84d2490766a874bb" codec="mp3" bitrate="192",100% Kim Larsen
 http://stream2.wlmm.dk/kimlarsenmp3
@@ -29,7 +29,7 @@ http://radioserver.dk/alwayselvisradio
 https://radioserver.dk/alwayselvisradio
 #EXTINF:-1 station-id="awb_f03ba92d95b260b8dc8b" stream-id="aws_d6d05cef487cf6f8a552" codec="aac+" bitrate="256",ANR
 http://stream.anr.dk/anr
-#EXTINF:-1 station-id="awb_3e50eb97f5a72eecaa88" stream-id="aws_12cfba2a07efb45fa1bb" codec="aac+" bitrate="95",Boybands Forever
+#EXTINF:-1 station-id="awb_3e50eb97f5a72eecaa88" stream-id="aws_12cfba2a07efb45fa1bb" codec="aac+" bitrate="96",Boybands Forever
 https://live-bauerdk.sharp-stream.com/RP10_premium_96.aac
 #EXTINF:-1 station-id="awb_ada5fbcb5ec3573e18d9" stream-id="aws_ddc7ec4d39b823e23a7a" codec="mp3" bitrate="320",Charlie Classical
 https://ec6.yesstreaming.net:4365/stream
@@ -67,11 +67,11 @@ http://live-icy.dr.dk/A/A13H.mp3
 https://live-icy.dr.dk/A/A29H.mp3
 #EXTINF:-1 station-id="awb_f513ecb5650ee95e2348" stream-id="aws_f5ea53faf97692164c63" codec="aac+" bitrate="95",Danske 80'er Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP05.aac
-#EXTINF:-1 station-id="awb_f803b99069c7a03f22cb" stream-id="aws_ace3d40ab499c448b50f" codec="aac+" bitrate="95",Dansktop Favoritter
+#EXTINF:-1 station-id="awb_f803b99069c7a03f22cb" stream-id="aws_ace3d40ab499c448b50f" codec="aac+" bitrate="96",Dansktop Favoritter
 https://live-bauerdk.sharp-stream.com/RP38_premium_96.aac
 #EXTINF:-1 station-id="awb_8fd94037d50a98816b42" stream-id="aws_a56b722ae699831fed13" codec="mp3" bitrate="192",Dansktop Kanalen
 https://netradio.classicfm.dk/dansktop
-#EXTINF:-1 station-id="awb_d953db60a85b8b3d3f48" stream-id="aws_cf9662571a1794d09da4" codec="aac+" bitrate="95",De Største Filmklassikere
+#EXTINF:-1 station-id="awb_d953db60a85b8b3d3f48" stream-id="aws_cf9662571a1794d09da4" codec="aac+" bitrate="96",De Største Filmklassikere
 https://live-bauerdk.sharp-stream.com/RP20_premium_96.aac
 #EXTINF:-1 station-id="awb_98f67f46836da8183b42" stream-id="aws_6e4222f42678e104c4d8" codec="aac+" bitrate="96",Dennis' Weekendmix
 https://live-bauerdk.sharp-stream.com/RP27_premium_96.aac
@@ -215,6 +215,18 @@ https://drliveradio2.akamaized.net/hls/live/2118698/p8/playlist-320000.m3u8
 http://live-icy.gss.dr.dk/A/A24H.mp3
 #EXTINF:-1 station-id="awb_39eb719c8b469a079003" stream-id="aws_eac61189398528363e4b" codec="mp3" bitrate="256",DRR
 http://radioserver.dk/abc
+#EXTINF:-1 station-id="awb_97677325d276934d8405" stream-id="aws_9d9480cf7cfa52d33488" codec="mp3" bitrate="192",Embla SearXNG Ollama running metasearch b18ea9 P11434
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P11434
+#EXTINF:-1 station-id="awb_0533b165806c3c4730b0" stream-id="aws_6a413dcbd9714c6e1c55" codec="mp3" bitrate="192",Embla SearXNG Ollama running metasearch b18ea9 P3000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P3000
+#EXTINF:-1 station-id="awb_efeeef078f2295e20671" stream-id="aws_e3bfe1a439c460e7b6f6" codec="mp3" bitrate="192",Embla SearXNG Ollama running metasearch b18ea9 P4000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P4000
+#EXTINF:-1 station-id="awb_61ddca075a04be261303" stream-id="aws_4b5067e9f6b03b4bc440" codec="mp3" bitrate="192",Embla SearXNG Ollama running metasearch b18ea9 P5000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P5000
+#EXTINF:-1 station-id="awb_e2f4ddda48914eb4870f" stream-id="aws_14fcbd2273c95fcc03e1" codec="mp3" bitrate="192",Embla SearXNG Ollama running metasearch b18ea9 P8000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P8000
+#EXTINF:-1 station-id="awb_a2d24453ef38d294849e" stream-id="aws_4e6c4933e96af3e97255" codec="mp3" bitrate="192",Embla SearXNG Ollama running metasearch b18ea9 P9000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P9000
 #EXTINF:-1 station-id="awb_d33292adf57dfdcb1d1f" stream-id="aws_8b29c012f3a9b8266487" codec="mp3" bitrate="192",Esbjerg Classic FM
 https://webradio.classicfm.dk/classicvejle
 #EXTINF:-1 station-id="awb_3467f3d9f5e8d26b5153" stream-id="aws_3bab177fa08562a8f80f" codec="mp3" bitrate="128",Folkets Radio
@@ -251,6 +263,34 @@ https://netradio.julekanalen.dk/julekanalen
 https://knr.gl/radiolivestream
 #EXTINF:-1 station-id="awb_1b3c2f74a0b0e66655de" stream-id="aws_776b686e88e54ca38a97" codec="mp3" bitrate="192",København Jazz Radio
 https://asima.out.airtime.pro:8000/radiojazzcopenhagen_a
+#EXTINF:-1 station-id="awb_388dbea8604b0b9d167d" stream-id="aws_d9fe9747e1fc41eaa0dd" codec="mp3" bitrate="192",Kvaegtorv Parser b18ea9 ctl
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9Xctl
+#EXTINF:-1 station-id="awb_f8f155217ea2620d7fcb" stream-id="aws_903d3efbc44981b09939" codec="mp3" bitrate="192",Kvaegtorv Parser b18ea9 nest
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9Xnest
+#EXTINF:-1 station-id="awb_a7abf41650d3008a7793" stream-id="aws_21b804451b225ade1835" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 A
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9A
+#EXTINF:-1 station-id="awb_199a9b421eaae3d7118f" stream-id="aws_c6ca994da96746a5f04d" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 B
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9B
+#EXTINF:-1 station-id="awb_1756ffa89ecebdb35df3" stream-id="aws_f26482c34cca37662fdf" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 C
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9C
+#EXTINF:-1 station-id="awb_09fa93f42e1a73b32c5d" stream-id="aws_3b77a9354950cb7abc87" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 D
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9D
+#EXTINF:-1 station-id="awb_a40968e5ef8717573319" stream-id="aws_693b529d5088335a2a23" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 E
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9E
+#EXTINF:-1 station-id="awb_4bc73934b80d21ac9267" stream-id="aws_229aed1fcd8334964b7c" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 F
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9F
+#EXTINF:-1 station-id="awb_895fb0c49ffb99fc87b4" stream-id="aws_3703172e50f1557889c8" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 G
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9G
+#EXTINF:-1 station-id="awb_7301b09df09053282e0d" stream-id="aws_02cf429f0bea0fbce595" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 H
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9H
+#EXTINF:-1 station-id="awb_a892490c5404d131316f" stream-id="aws_d59d1d99c2cce07aeee9" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 I
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9I
+#EXTINF:-1 station-id="awb_c47e99060e97ff72e439" stream-id="aws_60f85ad53d8b8907dd7b" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 J
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9J
+#EXTINF:-1 station-id="awb_31d41e8af16000e675e3" stream-id="aws_009e24880a5df557b110" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 K
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9K
+#EXTINF:-1 station-id="awb_791e7b414068c9e330d5" stream-id="aws_9933e10a2a390e15ebcc" codec="mp3" bitrate="192",Kvaegtorv Probe b18ea9 L
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9L
 #EXTINF:-1 station-id="awb_b2f175d417c00f207820" stream-id="aws_24a201ccb14b8c429b06" codec="mp3" bitrate="128",Limfjord Mix
 https://media.limfjordnetradio.dk/limfjord128
 #EXTINF:-1 station-id="awb_c70d0cf4947a2af1f202" stream-id="aws_3c84f04a911d6b7e2661" codec="mp3" bitrate="128",Limfjord Plus
@@ -267,7 +307,7 @@ http://stream2.wlmm.dk/syddanmark.m3u
 https://fra-pioneer01.dedicateware.com:1465/stream
 #EXTINF:-1 station-id="awb_58467c399062f2b354ae" stream-id="aws_09d593b3030b32fea685" codec="mp3" bitrate="128",Magic Lumora Radio
 https://streaming.radio.co/sea3f7bae2/listen
-#EXTINF:-1 station-id="awb_d0b030e36feed1d67275" stream-id="aws_e07cdc6360f36cc63d4d" codec="aac+" bitrate="95",Meditation
+#EXTINF:-1 station-id="awb_d0b030e36feed1d67275" stream-id="aws_e07cdc6360f36cc63d4d" codec="aac+" bitrate="96",Meditation
 https://live-bauerdk.sharp-stream.com/RP12_premium_96.aac
 #EXTINF:-1 station-id="awb_edfd0de7dcd361e8cd0c" stream-id="aws_ac8e94953b9073decfc0" codec="mp3" bitrate="128",Midtfjord Radio / Radio Nibenitten
 http://stream.midtfjordradio.dk/netradio
@@ -299,7 +339,7 @@ https://northernsounds.stream.laut.fm/northernsounds
 http://live-bauerdk.sharp-stream.com/nova128.mp3
 #EXTINF:-1 station-id="awb_b1a411e1929edf146003" stream-id="aws_b0aec7b959b5411f2347" codec="mp3" bitrate="128",NOVA - Horsens 103.6 FM
 https://live-bauerdk.sharp-stream.com/nova_dk_mp3
-#EXTINF:-1 station-id="awb_de800d748b6f8cbff630" stream-id="aws_cda9e6c2aec8e607816b" codec="aac+" bitrate="96",Nova 100 Dansk
+#EXTINF:-1 station-id="awb_de800d748b6f8cbff630" stream-id="aws_cda9e6c2aec8e607816b" codec="aac+" bitrate="95",Nova 100 Dansk
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac
 #EXTINF:-1 station-id="awb_d6512f017acc6a28f724" stream-id="aws_0b4ea8a789c154dc5d8f" codec="mp3" bitrate="128",Nova FM
 https://live-bauerdk.sharp-stream.com/nova_dk_mp3
@@ -325,7 +365,7 @@ https://live-bauerdk.sharp-stream.com/popfm90_prem_aac
 http://live-bauerdk.sharp-stream.com/popfm128.mp3
 #EXTINF:-1 station-id="awb_046db3f4fb28fcfd22cd" stream-id="aws_b7d53567f3fdfea90e6a" codec="mp3" bitrate="128",Psyradio - Chillout
 http://komplex2.psyradio.org:8020/chillout/;
-#EXTINF:-1 station-id="awb_d4102ef52a2528ef216e" stream-id="aws_991ab3c97f578591e999" codec="aac+" bitrate="96",R&B Classics
+#EXTINF:-1 station-id="awb_d4102ef52a2528ef216e" stream-id="aws_991ab3c97f578591e999" codec="aac+" bitrate="95",R&B Classics
 https://live-bauerdk.sharp-stream.com/RP33_premium_96.aac
 #EXTINF:-1 station-id="awb_b4db0d9498b61eedeffb" stream-id="aws_971ca1638d54c696cb95" codec="aac+" bitrate="96",R&B Modern
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP34.aac
@@ -481,7 +521,7 @@ http://netradio.radio4.dk/radio4
 http://play.radioflr.dk:9000/stream
 #EXTINF:-1 station-id="awb_1b893e683fd05f0ff724" stream-id="aws_feaadd5b00ed088d0ca7" codec="mp3" bitrate="128",Radiomojn-gold.dk
 https://listen.radioking.com/radio/698273/stream/763235
-#EXTINF:-1 station-id="awb_27712858fa166528df31" stream-id="aws_96b4d0ca0e2f45d72326" codec="aac+" bitrate="47",Rar
+#EXTINF:-1 station-id="awb_27712858fa166528df31" stream-id="aws_96b4d0ca0e2f45d72326" codec="aac" bitrate="47",Rar
 http://techno-low.rautemusik.fm/
 #EXTINF:-1 station-id="awb_3706abc88b0ec532463d" stream-id="aws_e533b0dbb04d15e9953c" codec="mp3" bitrate="192",Retro Millennium
 https://tx-2.retro-radio.dk/TX-2
@@ -537,7 +577,7 @@ https://usa18.fastcast4u.com/proxy/tanderse2?mp=%2F1
 https://s2.radio.co/s6f04f551c/listen
 #EXTINF:-1 station-id="awb_c56a43c13c6c0db48440" stream-id="aws_f14d00dfee0a1f84cd10" codec="mp3" bitrate="192",UMLANDO Radio
 https://a2.asurahosting.com:6520/radio.mp3
-#EXTINF:-1 station-id="awb_c778f7dc238f959e5a9c" stream-id="aws_0c3828e2abf571f51768" codec="aac+" bitrate="95",Valentines Radio
+#EXTINF:-1 station-id="awb_c778f7dc238f959e5a9c" stream-id="aws_0c3828e2abf571f51768" codec="aac+" bitrate="96",Valentines Radio
 https://live-bauerdk.sharp-stream.com/RP18_premium_96.aac
 #EXTINF:-1 station-id="awb_936216eb1a08524da015" stream-id="aws_d2217d90d7a6c08547aa" codec="mp3" bitrate="128",Vendsyssel FM
 http://voksenradio.dk:8002/
