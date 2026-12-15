@@ -287,7 +287,7 @@ http://stream.zenolive.com/s10z665mz9duv
 https://stream.zeno.fm/s10z665mz9duv
 #EXTINF:-1 station-id="awb_4362050782a0eaebe338" stream-id="aws_df4c620d00b7a32587b5" codec="aac" bitrate="96",Bombo Radyo Koronadal
 http://stream.zenolive.com/s81g7zfnz9duv
-#EXTINF:-1 station-id="awb_0e5f029703dec518fb52" stream-id="aws_64f79f741b565f324e91" codec="aac" bitrate="128",Bombo Radyo La Union
+#EXTINF:-1 station-id="awb_0e5f029703dec518fb52" stream-id="aws_64f79f741b565f324e91" codec="aac" bitrate="64",Bombo Radyo La Union
 https://stream.zenolive.com/n6wgdtu78heuv
 #EXTINF:-1 station-id="awb_3005dd4fde1b1cd2ce8d" stream-id="aws_b7e5208d7861509f9830" codec="aac" bitrate="160",Bombo Radyo Laoag
 https://stream.zenolive.com/gzvmgtp78heuv
@@ -353,7 +353,7 @@ http://18.141.67.248:8032/stream/1/
 https://kalibostream.brigadanews.ph/
 #EXTINF:-1 station-id="awb_09a816ab7925d70ff092" stream-id="aws_6eebcc9be6cc1401c4bb" codec="mp3" bitrate="192",Brigada News FM Koronadal
 https://koronadalstream.brigadanews.ph/
-#EXTINF:-1 station-id="awb_77ef4bc2188cdd626afa" stream-id="aws_8a8ee93d5925750807c1" codec="mp3" bitrate="128",Brigada News FM Lucena
+#EXTINF:-1 station-id="awb_77ef4bc2188cdd626afa" stream-id="aws_8a8ee93d5925750807c1" codec="mp3" bitrate="24",Brigada News FM Lucena
 https://lucenastream.brigadanews.ph/
 #EXTINF:-1 station-id="awb_d6a2a47a76e0e6b183fc" stream-id="aws_49011e02da7307a733df" codec="mp3" bitrate="128",Brigada News FM Mega Manila
 http://18.141.67.248:8068/stream/1/
@@ -467,7 +467,7 @@ https://stream.dxbh.net/main_mp3
 https://ph.amfm.link:8020/dxgp
 #EXTINF:-1 station-id="awb_ba0ddae6e2b89137d8ce" stream-id="aws_2572d3472b2d4fcccd73" codec="aac" bitrate="64",DXGT RADYO ABANTE
 https://stream.zeno.fm/z80zubtvrf9uv
-#EXTINF:-1 station-id="awb_2dc5981972d0552dd9bc" stream-id="aws_9de16cb657ba2a9fd045" codec="mp3" bitrate="96",DXKI Strong Radio Cagayan de Oro
+#EXTINF:-1 station-id="awb_2dc5981972d0552dd9bc" stream-id="aws_9de16cb657ba2a9fd045" codec="mp3" bitrate="64",DXKI Strong Radio Cagayan de Oro
 https://stream.zeno.fm/femnnphrtcltv
 #EXTINF:-1 station-id="awb_46163874fb1464abed47" stream-id="aws_dcaf7f92063d95ed2fcb" codec="mp3" bitrate="96",DXMY 90.9 RMN Cotabato
 https://livestream.rmn.ph/dxmycotabato
@@ -573,7 +573,7 @@ https://cd.radyoph.com:8010/fahr_tagum
 https://stream.zeno.fm/8yak4n5qf48uv
 #EXTINF:-1 station-id="awb_bc7ec987b4970c181a94" stream-id="aws_1dc4b175161e6877809b" codec="mp3" bitrate="192",FIA Radio
 https://www.fiaradio.org:8000/radio.mp3
-#EXTINF:-1 station-id="awb_01824baad94998c67086" stream-id="aws_b1af7226950b3df7d48b" codec="mp3" bitrate="128",Filipino Music Central
+#EXTINF:-1 station-id="awb_01824baad94998c67086" stream-id="aws_b1af7226950b3df7d48b" codec="mp3" bitrate="64",Filipino Music Central
 https://stream.zeno.fm/yqkru9yv3yzuv
 #EXTINF:-1 station-id="awb_2d37d495b1295b6701fd" stream-id="aws_41b92ad9a802ef2e169b" codec="mp3" bitrate="128",filswissfm
 https://usa2.bntworxtv.com/listen/filswissfm/radio.mp3
@@ -689,6 +689,8 @@ http://stream.zeno.fm/yy0d3w86zxhvv
 http://104.7.66.64:8009/;?icy=http
 #EXTINF:-1 station-id="awb_911f54000d13aaacc066" stream-id="aws_681f6e882c3855eecdee" codec="mp3" bitrate="320",Islamic Radio Filipino
 http://islamicbulletin.site:8030/stream
+#EXTINF:-1 station-id="awb_64943f207fd99063843f" stream-id="aws_de13829f6e84c538b5ce" codec="mp3" bitrate="192",JAG Music Radio
+https://radio.jagmusic.com/listen/romyaj_rom_radio/radio.mp3
 #EXTINF:-1 station-id="awb_bf6937bf196eb42825c5" stream-id="aws_8e8f0ca2c18d3765825f" codec="mp3" bitrate="128",Jam 88.3
 http://sg-icecast.eradioportal.com:8000/jam883
 #EXTINF:-1 station-id="awb_6e66ef9a5474a5f00283" stream-id="aws_8254f6a8e59c2eee5c11" codec="mp3" bitrate="128",Jeepney Pinoy Radio
@@ -787,10 +789,10 @@ http://lovemalaybalay.radioca.st:8828/stream
 http://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3
 #EXTINF:-1 station-id="awb_d478f33655f12e56e442" stream-id="aws_792cb967b03bf2f148c1" codec="mp3" bitrate="320",Love Radio Manila
 https://a8.asurahosting.com:6820/radio.mp3
-#EXTINF:-1 station-id="awb_6f715b02d86cdaddfdbc" stream-id="aws_eff982bf38bf1ffa71b4" codec="mp3" bitrate="64",Love Radio Naga
-http://138.201.52.248:8070/stream
 #EXTINF:-1 station-id="awb_b266a8a514454dab35a3" stream-id="aws_b5c8d37c856e93f878c8" codec="mp3" bitrate="64",Love Radio Naga
 http://loveradionaga.radioca.st:8070/stream
+#EXTINF:-1 station-id="awb_6f715b02d86cdaddfdbc" stream-id="aws_eff982bf38bf1ffa71b4" codec="mp3" bitrate="64",Love Radio Naga
+http://philae.shoutca.st:14188/stream
 #EXTINF:-1 station-id="awb_adc34a400b02ef76005d" stream-id="aws_ccc819565f3469d2dae3" codec="mp3" bitrate="128",Love Radio Palawan
 http://138.201.198.218:8256/stream
 #EXTINF:-1 station-id="awb_b280dcb54656775d4524" stream-id="aws_009d930d5ec40070beba" codec="mp3" bitrate="128",Love Radio Palawan
@@ -854,11 +856,11 @@ http://198.27.74.142:6004/stream
 #EXTINF:-1 station-id="awb_59e9f67de67dcb126cdf" stream-id="aws_94ebc2a8b257789ce61b" codec="mp3" bitrate="64",MOR Cebu 97.1 - DYLS
 http://uk14freenew.listen2myradio.com:7811/
 #EXTINF:-1 station-id="awb_e65c69f3c3b5573914f5" stream-id="aws_f7bd20d636e9d8105544" codec="aac+" bitrate="64",MOR Entertainment
-http://22283.live.streamtheworld.com:3690/MORFM_S01AAC_SC
-#EXTINF:-1 station-id="awb_2cb950ba17247926979f" stream-id="aws_241e6cb265156fef7d09" codec="aac" bitrate="128",MOR Entertainment
+http://28093.live.streamtheworld.com/MORFM_S01AAC_SC
+#EXTINF:-1 station-id="awb_2cb950ba17247926979f" stream-id="aws_241e6cb265156fef7d09" codec="aac" bitrate="64",MOR Entertainment
 https://stream-37.zeno.fm/26ea0anpms8uv
 #EXTINF:-1 station-id="awb_ff01efca1b94e79ffd2e" stream-id="aws_7d7a3cadb24728dbb160" codec="mp3" bitrate="96",MOR Entertainment (PLS Format)
-http://22273.live.streamtheworld.com/MORFM_S01_SC
+http://28103.live.streamtheworld.com/MORFM_S01_SC
 #EXTINF:-1 station-id="awb_09169d304f2525b4f854" stream-id="aws_72e7ca8b710d230acbce" codec="mp3" bitrate="96",MOR Philippines
 https://playerservices.streamtheworld.com/api/livestream-redirect/MORFM_S01.mp3
 #EXTINF:-1 station-id="awb_dfbb4e566f239f69bb8a" stream-id="aws_798340d43f1d890eca8c" codec="aac+" bitrate="64",MORe - Mindanao
@@ -993,7 +995,7 @@ https://cd.amfm.link:8010/bandera_trento
 https://xcite.radyoph.com:8000/rbvalencia64
 #EXTINF:-1 station-id="awb_a4e7986f7564dc0b397d" stream-id="aws_c4bc17282f9c8a459168" codec="mp3" bitrate="128",Radyo Bandilyo DYWC 801 AM Dumaguete
 https://stream.surfernetwork.com/y44vjussapdvv
-#EXTINF:-1 station-id="awb_de916b20692ef53e4af9" stream-id="aws_a2fed4d01e69936f994e" codec="aac+" bitrate="48",Radyo Kaibigan Valencia
+#EXTINF:-1 station-id="awb_de916b20692ef53e4af9" stream-id="aws_a2fed4d01e69936f994e" codec="aac" bitrate="48",Radyo Kaibigan Valencia
 http://148.72.153.65:8119/high
 #EXTINF:-1 station-id="awb_d5bee219ed35c878649a" stream-id="aws_676250ad0b6023f36584" codec="aac" bitrate="64",Radyo Katribu Philippines Teleradyo
 https://io.radyoph.com:8020/katribu
@@ -1163,8 +1165,6 @@ https://cd.radyoph.com:8000/rns128
 http://58.97.187.52:5001/rp1
 #EXTINF:-1 station-id="awb_590b29a9adcaac05ade1" stream-id="aws_1a417b8cab70f2009f40" codec="aac" bitrate="64",Radyo Pilipinas Davao
 http://148.72.153.65:9210/stream
-#EXTINF:-1 station-id="awb_c47769529c53a8d205a4" stream-id="aws_c411db0dfef7eb95958a" codec="mp3" bitrate="128",Radyo Pilipino Cebu
-http://uk24freenew.listen2myradio.com:28038/
 #EXTINF:-1 station-id="awb_00a049bd667b929fd435" stream-id="aws_6618e9f84ccc7baa46fa" codec="mp3" bitrate="128",Radyo Pilipino Ozamiz
 http://uk14freenew.listen2myradio.com:33122/
 #EXTINF:-1 station-id="awb_64f49e842ed488c1d171" stream-id="aws_d5cd1517c088371a1498" codec="mp3" bitrate="128",Radyo Pilipino Tarlac
@@ -1209,8 +1209,6 @@ https://livestream.rmn.ph/dxdcdavao
 https://stream.zeno.fm/qrrgyy1hyuatv
 #EXTINF:-1 station-id="awb_116d6825c62bab3fbd98" stream-id="aws_a788813002ab486671e0" codec="mp3" bitrate="128",RMN DXDR 981 Dipolog
 https://livestream.rmn.ph/dxdrdipolog
-#EXTINF:-1 station-id="awb_8694159cb8772c2d358a" stream-id="aws_91af1b5ce526185f47fe" codec="mp3" bitrate="96",RMN DXPR 603 Pagadian
-http://livestream.rmn.ph:8000/603pagadian
 #EXTINF:-1 station-id="awb_66bb68c17df9eaf33849" stream-id="aws_ea440a2eef7e9ee1c0ed" codec="aac+" bitrate="24",RMN DYHB Bacolod
 http://148.72.153.65:8848/stream
 #EXTINF:-1 station-id="awb_66bb68c17df9eaf33849" stream-id="aws_591b8134faf5ea0614e3" codec="aac+" bitrate="24",RMN DYHB Bacolod
@@ -1235,7 +1233,7 @@ https://dxks-rpnradio.radioca.st/stream?1729944678085
 http://88.198.70.25:8236/stream
 #EXTINF:-1 station-id="awb_0dea9dd6f6935e43c2db" stream-id="aws_e63a4c2e880993742846" codec="mp3" bitrate="128",RPN DZBS Baguio
 http://88.198.70.25:8169/stream
-#EXTINF:-1 station-id="awb_fcf1e495db74a4f66801" stream-id="aws_1338342a5c9b40b1d1b4" codec="aac+" bitrate="52",RPN DZKB Radyo Ronda 990 AM Manila
+#EXTINF:-1 station-id="awb_fcf1e495db74a4f66801" stream-id="aws_1338342a5c9b40b1d1b4" codec="aac+" bitrate="56",RPN DZKB Radyo Ronda 990 AM Manila
 http://dwizmanila.radioca.st:9079/stream
 #EXTINF:-1 station-id="awb_2455bebc3d5d609fafd4" stream-id="aws_69774528d41a9e987642" codec="mp3" bitrate="64",RPN DZRL Batac
 http://88.198.70.25:8956/stream
@@ -1293,8 +1291,6 @@ https://stream.zeno.fm/g1pmt17nz9duv
 https://stream.zeno.fm/6qehcpd29heuv
 #EXTINF:-1 station-id="awb_c4dca14555be97d43a34" stream-id="aws_309eb85810a5c1dd1a65" codec="aac" bitrate="128",STARR Radio Tayasan
 http://cast5.asurahosting.com/proxy/mosfet/stream
-#EXTINF:-1 station-id="awb_6806a27571970e33fb94" stream-id="aws_29a5191f98c4c7d24d7f" codec="mp3" bitrate="320",Subic Bay Radio
-http://uk3freenew.listen2myradio.com:10128/
 #EXTINF:-1 station-id="awb_507d5dc7d66826875623" stream-id="aws_8d657e8d5ec00a2c67eb" codec="mp3" bitrate="24",Super Radyo DYSS Cebu
 http://uk6freenew.listen2myradio.com:29654/
 #EXTINF:-1 station-id="awb_63ed773ef69669c64817" stream-id="aws_118e4b01b58ab1b7a1bc" codec="mp3" bitrate="128",Sweet 97.7 FM Santiago
@@ -1369,7 +1365,7 @@ https://stream-42.zeno.fm/1noxhem5qpkuv
 https://stream.zeno.fm/1noxhem5qpkuv
 #EXTINF:-1 station-id="awb_3622a7cca4fb9527fa69" stream-id="aws_21e7fc80d94273056912" codec="mp3" bitrate="128",Win Radio Iloilo
 http://stream.zeno.fm/kzncgr5orumuv
-#EXTINF:-1 station-id="awb_3f454bfbc415ebccce61" stream-id="aws_c9228054296f97faf837" codec="aac" bitrate="128",Win Radio Naga
+#EXTINF:-1 station-id="awb_3f454bfbc415ebccce61" stream-id="aws_c9228054296f97faf837" codec="aac" bitrate="96",Win Radio Naga
 https://stream.zeno.fm/sxzgyqjtehntv
 #EXTINF:-1 station-id="awb_9fc6b00039032043b29f" stream-id="aws_fdbb5ee184e27e712fca" codec="aac" bitrate="96",Win Radio Valencia
 https://stream.zeno.fm/1uphwerxpnquv
@@ -1381,7 +1377,7 @@ https://ph.amfm.link:8030/wowradio
 https://edge.mixlr.com/channel/lldmm
 #EXTINF:-1 station-id="awb_efb41eb64923d60ff01f" stream-id="aws_ea6b48d8b41a7ea11901" codec="mp3" bitrate="0",WXB102
 https://edge.mixlr.com/channel/lldmm
-#EXTINF:-1 station-id="awb_252e086c543828b05526" stream-id="aws_c15737d27883e8241bee" codec="aac+" bitrate="128",X FM Naga City, Philippines
+#EXTINF:-1 station-id="awb_252e086c543828b05526" stream-id="aws_c15737d27883e8241bee" codec="aac+" bitrate="96",X FM Naga City, Philippines
 https://stream.impnlee.com/xfmnaga
 #EXTINF:-1 station-id="awb_4a35b0d6b220e0004fa1" stream-id="aws_b551278f56414ba02d89" codec="aac+" bitrate="64",XFM 100.7 DAVAO REGION
 https://us1.amfmph.com/ssl/xfmdavao?mp=/live
@@ -1411,7 +1407,7 @@ http://95.217.34.48:8253/stream
 http://95.217.34.48:8253/stream
 #EXTINF:-1 station-id="awb_e378f81c69f47bc239e4" stream-id="aws_5d8d73622fc7ad9d1a4e" codec="mp3" bitrate="96",Yes FM Cebu
 http://5.9.13.49:8040/stream
-#EXTINF:-1 station-id="awb_b54bf7874bcb9b5a776b" stream-id="aws_5b083d3c45f7f903ac09" codec="mp3" bitrate="64",Yes FM Cebu
+#EXTINF:-1 station-id="awb_b54bf7874bcb9b5a776b" stream-id="aws_5b083d3c45f7f903ac09" codec="mp3" bitrate="96",Yes FM Cebu
 http://95.217.34.48:9136/stream
 #EXTINF:-1 station-id="awb_18c7d1b08dc1e64311c7" stream-id="aws_7fdb8c7e1027371e2a73" codec="mp3" bitrate="96",Yes FM Dumaguete
 http://148.251.43.231:8406/stream

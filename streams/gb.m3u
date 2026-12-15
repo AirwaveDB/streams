@@ -147,7 +147,7 @@ https://uk7.internet-radio.com/proxy/242radio?mp=/stream&1705137844878
 https://uk7.internet-radio.com/proxy/242radio?mp=/stream&1740815149872
 #EXTINF:-1 station-id="awb_be6e7c66e675f3e13dd2" stream-id="aws_b436d9ed77eb793b8ccd" codec="mp3" bitrate="128",242Radio
 http://eu1.reliastream.com:8021/stream
-#EXTINF:-1 station-id="awb_751ce899b980e3e62aa2" stream-id="aws_ff54cf45f9c4b06791d1" codec="mp3" bitrate="320",246 Bajan Vibes Radio
+#EXTINF:-1 station-id="awb_751ce899b980e3e62aa2" stream-id="aws_ff54cf45f9c4b06791d1" codec="mp3" bitrate="192",246 Bajan Vibes Radio
 http://s32.myradiostream.com:6006/live
 #EXTINF:-1 station-id="awb_07d86bacd27454b06770" stream-id="aws_4e073ca7928570179650" codec="aac" bitrate="128",24K UK Radio
 http://cupcake.citrus3.com:8228/stream
@@ -321,7 +321,7 @@ https://live.argyllfm.com/stream
 https://acrlive.radioca.st/stream?type=http&nocache=1702573713796
 #EXTINF:-1 station-id="awb_298278a8879a2d67ad94" stream-id="aws_771140c2aca661ce8cb0" codec="mp3" bitrate="320",ARP Radio
 https://arpradio.com:8443/listen/arp_radio/arp.mp3
-#EXTINF:-1 station-id="awb_5a125050fc6cba033424" stream-id="aws_005dfde5a7a240f49070" codec="mp3" bitrate="128",Arrowe Sound
+#EXTINF:-1 station-id="awb_5a125050fc6cba033424" stream-id="aws_005dfde5a7a240f49070" codec="mp3" bitrate="192",Arrowe Sound
 http://proxima.shoutca.st:8897/;
 #EXTINF:-1 station-id="awb_bc4e2a54fc63f773497d" stream-id="aws_d771413a1147898b194b" codec="mp3" bitrate="128",Ashdown Radio
 https://streaming.broadcast.radio/uckfieldfmmp3?_=365639
@@ -666,7 +666,7 @@ https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs13.aac
 #EXTINF:-1 station-id="awb_e3d94b348d1037f86f8a" stream-id="aws_68eb56099a47500dfab6" codec="aac+" bitrate="64",BFBS Beats
 https://edge-audio-01-cr.sharp-stream.com/ssvcbfbs20.aac?device=bfbs_beats
 #EXTINF:-1 station-id="awb_d426552c2058bae73131" stream-id="aws_4f8b62fc0669c552be00" codec="mp3" bitrate="128",BFBS Edge
-http://edge-audio-w1-04.sharp-stream.com/ssvcbfbs22.mp3
+http://edge-audio-w1-02.sharp-stream.com/ssvcbfbs22.mp3
 #EXTINF:-1 station-id="awb_185b72a003550c54289e" stream-id="aws_b98fa95210d1afca2b92" codec="aac+" bitrate="64",BFBS UK
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs1.aac
 #EXTINF:-1 station-id="awb_2c7b8cfe594d0d35be2b" stream-id="aws_98f0208bc661164960d1" codec="mp3" bitrate="64",BHBN Radio
@@ -725,7 +725,7 @@ https://radio.canstream.co.uk:8083/live.mp3
 https://s8.ssl-stream.com:1175/stream
 #EXTINF:-1 station-id="awb_cd46799a7fb5ae876646" stream-id="aws_d2ef10755d91999bd9f2" codec="mp3" bitrate="192",Boogaloo Radio
 https://streams.radio.co/sb88c742f0/listen
-#EXTINF:-1 station-id="awb_d4cc10356536b3daa495" stream-id="aws_24be92c5d78197ebb907" codec="aac" bitrate="128",Boom Light
+#EXTINF:-1 station-id="awb_d4cc10356536b3daa495" stream-id="aws_24be92c5d78197ebb907" codec="aac" bitrate="127",Boom Light
 https://listen-boomradio.sharp-stream.com/65_boom_light_128_aac
 #EXTINF:-1 station-id="awb_2141748dd4864b88351d" stream-id="aws_d2fce14e9d9240ffe3d4" codec="mp3" bitrate="128",Boom Radio
 https://listen-boomradio.sharp-stream.com/65_boom_radio_live_128
@@ -1047,8 +1047,6 @@ https://listen-colourful.sharp-stream.com/colourfulmid.mp3
 https://stream.rcs.revma.com/cp7w38a8hxnwv
 #EXTINF:-1 station-id="awb_24d47cc88b4b485d4ad0" stream-id="aws_850089d24fc89d50dce8" codec="mp3" bitrate="192",Copper Box Radio
 https://radiocp.co.uk/8026/stream
-#EXTINF:-1 station-id="awb_bea96d89b4f5d6147b99" stream-id="aws_c31797c2f1e7c2a60fa2" codec="aac+" bitrate="320",COSMIC FUZZ FM
-https://24293.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1 station-id="awb_bea96d89b4f5d6147b99" stream-id="aws_0f4923de34ec1020d9d5" codec="mp3" bitrate="320",COSMIC FUZZ FM
 https://26343.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1 station-id="awb_562a9dbb0ac72937460e" stream-id="aws_197af2de7840698202d1" codec="aac" bitrate="64",Cosoro Afrobeats
@@ -1087,6 +1085,8 @@ http://streaming04.liveboxstream.uk:8094/stream
 http://stream.crossrhythms.co.uk/city/hq.mp3
 #EXTINF:-1 station-id="awb_775781130fb631e65e25" stream-id="aws_ed613a1b09868a26ce4c" codec="mp3" bitrate="0",CrossRhythms Plymouth
 http://stream.crossrhythms.co.uk/plymouth/hq.mp3
+#EXTINF:-1 station-id="awb_756c7d165a14fa8feed0" stream-id="aws_1bd40160a40d594cee2e" codec="mp3" bitrate="0",CROSSROADSPODCAST UK
+https://listen.nobexradio.com/station_crossroadspodcastuk?ref=radiobrowser
 #EXTINF:-1 station-id="awb_7bb514a15b5ac18afe9b" stream-id="aws_ef763c8c0c691ea36088" codec="mp3" bitrate="0",Crucial Hip Hop and Electro
 https://uksoutha.streaming.broadcast.radio/crucial
 #EXTINF:-1 station-id="awb_6500782d15b6c6a14b69" stream-id="aws_1aeb39ff39460397456e" codec="mp3" bitrate="320",crucial sounds radio
@@ -1342,7 +1342,7 @@ https://s1.myradiostream.com/8838/listen.mp3
 #EXTINF:-1 station-id="awb_5146251937ae7055d3cc" stream-id="aws_7371d8e8f942d2a94aee" codec="mp3" bitrate="128",Energy FM - Dance Music Radio
 https://radio.streemlion.com:1875/stream
 #EXTINF:-1 station-id="awb_c9829d245ddccbab022d" stream-id="aws_3984fb191d307eba232e" codec="mp3" bitrate="128",Energy FM Old School Classics
-http://radio.streemlion.com:1680/
+https://radio.streemlion.com:1045/stream
 #EXTINF:-1 station-id="awb_800f4ea4f0b3232276c7" stream-id="aws_bbd2216f8a431bece676" codec="mp3" bitrate="128",England - Heart London Radio
 http://ice-the.musicradio.com/HeartLondonMP3
 #EXTINF:-1 station-id="awb_4d9254c9a97825136b17" stream-id="aws_9bd651883369463ea421" codec="mp3" bitrate="128",England Radio (MP3)
@@ -1515,13 +1515,13 @@ http://stream.gaydio.co.uk/gaydiosc.mp3
 https://listen-gaydio.sharp-stream.com/472_gaydio_london_128_mp3
 #EXTINF:-1 station-id="awb_dea05c26c99d4788d134" stream-id="aws_c1744d8451a8036bffff" codec="mp3" bitrate="128",Gaydio London
 https://listen-gaydio.sharp-stream.com/gaydionw.mp3
-#EXTINF:-1 station-id="awb_7b70761a5529b3c939d1" stream-id="aws_34aa78f664550940566d" codec="aac+" bitrate="128",gb news
+#EXTINF:-1 station-id="awb_7b70761a5529b3c939d1" stream-id="aws_34aa78f664550940566d" codec="aac+" bitrate="127",gb news
 http://listen-gbnews.sharp-stream.com/gbnews.aac?ref=RF
 #EXTINF:-1 station-id="awb_6e5da42eaabe2de89d33" stream-id="aws_55efca9c6937eb454129" codec="mp3" bitrate="128",GB News
 http://listen-gbnews.sharp-stream.com/gbnews.mp3
 #EXTINF:-1 station-id="awb_ae9d843dceb7e81ca84d" stream-id="aws_99648c9896049f7d7853" codec="aac" bitrate="1020",GB News
 https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist/amg01076-lightningintern-gbnews-samsunguk/playlist.m3u8
-#EXTINF:-1 station-id="awb_b9be93fd5b5df0cc2b02" stream-id="aws_48958d822892d01b24bc" codec="aac+" bitrate="128",GB News (UK) 48k eAAC+
+#EXTINF:-1 station-id="awb_b9be93fd5b5df0cc2b02" stream-id="aws_48958d822892d01b24bc" codec="aac+" bitrate="127",GB News (UK) 48k eAAC+
 http://listen-gbnews.sharp-stream.com/gbnews.aac
 #EXTINF:-1 station-id="awb_c8bef8730ddde20bc836" stream-id="aws_7e28e72b5c61c699aecd" codec="mp3" bitrate="128",GCRadio
 http://65.108.98.93:8529/stream
@@ -1611,7 +1611,7 @@ https://stream-mz.hellorayo.co.uk/net2devon.mp3?aw_0_1st.skey=1602676850
 https://stream-al.hellorayo.co.uk/ghr60s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 station-id="awb_10c253e1366e17f6a00c" stream-id="aws_a4689cbfe2290d8cd78d" codec="aac+" bitrate="47",Greatest Hits Radio 70s
 https://stream-al.hellorayo.co.uk/ghr70s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
-#EXTINF:-1 station-id="awb_b6f9cb2b50802fee917b" stream-id="aws_da3d4c7f42dc958c6634" codec="aac+" bitrate="47",Greatest Hits Radio 80s
+#EXTINF:-1 station-id="awb_b6f9cb2b50802fee917b" stream-id="aws_da3d4c7f42dc958c6634" codec="aac+" bitrate="48",Greatest Hits Radio 80s
 https://stream-al.hellorayo.co.uk/ghr80s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 station-id="awb_2ba3457b07b7dcb9cdd1" stream-id="aws_4b8660b873fe49428f79" codec="mp3" bitrate="128",GreekBeat Radio
 http://s2.voscast.com:9576/1/stream
@@ -1681,6 +1681,8 @@ https://radio.hearme.fm:8056/stream
 https://radio.hearme.fm:8140/stream
 #EXTINF:-1 station-id="awb_e45d09353cb224021ac7" stream-id="aws_74577e12b981c032ee77" codec="mp3" bitrate="0",HearMe - trance
 https://radio.hearme.fm:8100/stream
+#EXTINF:-1 station-id="awb_fe1fb9d17d1ffd91e595" stream-id="aws_ea2e7804af155adc4da2" codec="mp3" bitrate="0",HearMe - Waltzes Polkas and Marches
+https://radio.hearme.fm:8242/stream
 #EXTINF:-1 station-id="awb_abcad61c831af2406eae" stream-id="aws_9ec34ecadd1a99021adc" codec="mp3" bitrate="0",HearMe 2010s pop music
 https://radio.hearme.fm:8030/stream
 #EXTINF:-1 station-id="awb_cd59af854b02c0721e14" stream-id="aws_d96e8e00e260f17e1b64" codec="mp3" bitrate="0",Hearme Baroque
@@ -1837,7 +1839,7 @@ https://solid55.streamupsolutions.com/proxy/mmbdfslu?mp=//stream
 https://streaming.broadcastradio.com:10905/hrcolchester
 #EXTINF:-1 station-id="awb_055f5be861f378709d21" stream-id="aws_fece51a3b6e6105a94be" codec="mp3" bitrate="128",Hospital Radio Exeter
 http://uk4-vn.mixstream.net:8130/listen.mp3
-#EXTINF:-1 station-id="awb_f5b6a904ca7fd4a331de" stream-id="aws_b44f8c579c665d56dd56" codec="mp3" bitrate="160",Hospital Radio Glamorgan
+#EXTINF:-1 station-id="awb_f5b6a904ca7fd4a331de" stream-id="aws_b44f8c579c665d56dd56" codec="mp3" bitrate="192",Hospital Radio Glamorgan
 http://mp3streaming.planetwideradio.com:8000/glamorg
 #EXTINF:-1 station-id="awb_f5b6a904ca7fd4a331de" stream-id="aws_59103cc5165cf7f59b97" codec="mp3" bitrate="160",Hospital Radio Glamorgan
 https://streaming.broadcastradio.com:8002/glamorg?1725024804656=
@@ -1845,7 +1847,7 @@ https://streaming.broadcastradio.com:8002/glamorg?1725024804656=
 http://streaming.broadcastradio.com:10040/hrhillingdonmp3
 #EXTINF:-1 station-id="awb_9f67da9d3e4f390441fb" stream-id="aws_173129d989168b941fe2" codec="mp3" bitrate="56",Hospital Radio Norwich
 https://hospita1.radioca.st/;
-#EXTINF:-1 station-id="awb_7bc7b694b999cc5dd66e" stream-id="aws_f6a25fba1ca08fbdf192" codec="mp3" bitrate="128",Hospital Radio Perth
+#EXTINF:-1 station-id="awb_7bc7b694b999cc5dd66e" stream-id="aws_f6a25fba1ca08fbdf192" codec="mp3" bitrate="0",Hospital Radio Perth
 http://streaming.broadcastradio.com:9222/perth
 #EXTINF:-1 station-id="awb_7ed1d83645abdb9a55e0" stream-id="aws_65d54514567a24461a4b" codec="aac" bitrate="128",Hospital Radio Plymouth
 https://hospitalradioplymouth.radioca.st/stream
@@ -2004,7 +2006,7 @@ https://joyhits.online/joyhits.aac
 #EXTINF:-1 station-id="awb_b54dd2de2de1a1a558dd" stream-id="aws_5db8f9bd782ba50284c0" codec="mp3" bitrate="128",Joy Radio UK
 http://uk5.internet-radio.com/proxy/joyradio?mp=/stream
 #EXTINF:-1 station-id="awb_7d63cd7f696aeb29ff54" stream-id="aws_d93af2985df3e4e76c68" codec="ogg" bitrate="0",Joyhits UK FLAC
-https://joyhits.online/joyhits.flac.ogg
+http://joyhits.online/joyhits.flac.ogg
 #EXTINF:-1 station-id="awb_958c0cd3d4af4f5b111a" stream-id="aws_587c842018e3bcb12a1e" codec="aac" bitrate="0",Judas Priest
 https://stream.pcradio.ru/judas_priest-hi
 #EXTINF:-1 station-id="awb_9eddec177c527e99c73c" stream-id="aws_23c928542ace41ca9288" codec="mp3" bitrate="0",Juice Radio
@@ -2053,7 +2055,7 @@ http://s3.radio.co/se1c4cc1fb/listen
 https://kinclubradio.com/kinclub-radio.mp3
 #EXTINF:-1 station-id="awb_abf714f9bada3c848939" stream-id="aws_6880e2374dcb2117346d" codec="mp3" bitrate="320",KINDRED
 https://kindred.radiocult.fm/stream
-#EXTINF:-1 station-id="awb_7177b24f31e723e48e5c" stream-id="aws_02ba7387dc9d6f3a402a" codec="aac+" bitrate="47",KISS - The Best Vibes & Energy
+#EXTINF:-1 station-id="awb_7177b24f31e723e48e5c" stream-id="aws_02ba7387dc9d6f3a402a" codec="aac+" bitrate="48",KISS - The Best Vibes & Energy
 https://live-bauerkiss.sharp-stream.com/kissnational.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858
 #EXTINF:-1 station-id="awb_85e5b8d8e88eb8af7673" stream-id="aws_9528e48bd1babc32eaf1" codec="mp3" bitrate="112",KISS (UK)
 https://live-bauerkiss.sharp-stream.com/kissnational.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -2069,7 +2071,7 @@ https://live-bauerkiss.sharp-stream.com/kissfresh.mp3?direct=true&aw_0_1st.skey=
 http://stream-kiss.planetradio.co.uk/kisstory.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
 #EXTINF:-1 station-id="awb_1adeb6def9eead3708bb" stream-id="aws_8c3104689d9aee60b1da" codec="mp3" bitrate="112",KISSTORY (UK)
 https://live-bauerkiss.sharp-stream.com/kisstory.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 station-id="awb_fba51796d946fa1c099b" stream-id="aws_e2a0c98df77059d7c125" codec="aac" bitrate="127",KISSTORY R&B (UK)
+#EXTINF:-1 station-id="awb_fba51796d946fa1c099b" stream-id="aws_e2a0c98df77059d7c125" codec="aac" bitrate="128",KISSTORY R&B (UK)
 https://live-bauerkiss.sharp-stream.com/kisstoryrb.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_a8ccdfb302a48f5f8dcc" stream-id="aws_f6d5266e68695849746b" codec="mp3" bitrate="192",KizzFM UK 90.9
 https://azura.kizzfmuk90-9.com/listen/kizzfmuk/radio.mp3?1689855016244
@@ -2385,11 +2387,11 @@ https://uksoutha.streaming.broadcast.radio/meridianfm
 https://stream.shoutcastservices.com/proxy/merseyradio/stream
 #EXTINF:-1 station-id="awb_980b91b3b3c891315f7e" stream-id="aws_35350758ccb2970c932a" codec="mp3" bitrate="128",Merseyland Alternative Radio
 http://centova2.whsh4u.com:9209/stream
-#EXTINF:-1 station-id="awb_48fc29a1330171c167e3" stream-id="aws_fae5c0063bbca00ff86a" codec="mp3" bitrate="160",Metal Radio UK
+#EXTINF:-1 station-id="awb_48fc29a1330171c167e3" stream-id="aws_fae5c0063bbca00ff86a" codec="mp3" bitrate="320",Metal Radio UK
 https://metal-radio-uk-c12658c4.radiocult.fm/stream
 #EXTINF:-1 station-id="awb_01143636d65ce98feabd" stream-id="aws_95b57f97e113cf58fee0" codec="mp3" bitrate="192",Metro Sound
 https://stream.onlineaudience.co.uk:8050/radio.mp3
-#EXTINF:-1 station-id="awb_237d25b8cbbb9debc7b8" stream-id="aws_3f416f49e0553de9d81f" codec="aac+" bitrate="48",MFR - Moray Firth Radio
+#EXTINF:-1 station-id="awb_237d25b8cbbb9debc7b8" stream-id="aws_3f416f49e0553de9d81f" codec="aac+" bitrate="47",MFR - Moray Firth Radio
 http://stream-mz.hellorayo.co.uk/mfrfm.aac?aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_3486059131b6524f9e32" stream-id="aws_bf758dfa073e97ab7b69" codec="mp3" bitrate="128",Mi-Soul Music
 https://securestreams.autopo.st:1186/stream
@@ -2441,6 +2443,8 @@ https://streamer.radio.co/s1afcca186/listen
 https://playerservices.streamtheworld.com/api/livestream-redirect/MONOCLE_24.mp3
 #EXTINF:-1 station-id="awb_9582315e5fc25dee0939" stream-id="aws_5693d61dacfaa8588261" codec="mp3" bitrate="192",Moon Phase Radio
 https://dc1.serverse.com/proxy/dnutqhxl/stream
+#EXTINF:-1 station-id="awb_3f7ad0f4ca5984ae9400" stream-id="aws_0475f42f33008579116b" codec="mp3" bitrate="128",Moore Student Radio
+https://stream.aiir.com/xf3iom1jotrvv
 #EXTINF:-1 station-id="awb_b4e4c5993f6718f93d3f" stream-id="aws_48f9bab7c40626a27342" codec="mp3" bitrate="128",Moorlands Radio
 http://eclipse.galaxywebsolutions.com:7722/stream
 #EXTINF:-1 station-id="awb_d4206d46291d54ea9d6b" stream-id="aws_9e41f8ece144434b24e8" codec="aac+" bitrate="48",More Radio Eastbourne
@@ -2507,7 +2511,7 @@ http://listen-nation.sharp-stream.com/nationhulldab.mp3?ref=RF
 http://listen-nation.sharp-stream.com/nationradio80s.mp3
 #EXTINF:-1 station-id="awb_8a4dba3ae566d963b58d" stream-id="aws_216ee0dd03f1aee777c1" codec="mp3" bitrate="320",Nation Radio South Coast Dorset
 http://listen-nation.sharp-stream.com/nationdorsetdab.mp3?ref=RF
-#EXTINF:-1 station-id="awb_c801eb9cc894ecabdc2c" stream-id="aws_f29d8f2e300f0cc69629" codec="aac+" bitrate="48",Nation Rocks
+#EXTINF:-1 station-id="awb_c801eb9cc894ecabdc2c" stream-id="aws_f29d8f2e300f0cc69629" codec="aac+" bitrate="47",Nation Rocks
 http://listen-nation.sharp-stream.com/nationrocks.aac?ref=RF
 #EXTINF:-1 station-id="awb_c801eb9cc894ecabdc2c" stream-id="aws_8182cfa5fcee951a59a2" codec="mp3" bitrate="320",Nation Rocks
 http://listen-nation.sharp-stream.com/nationrocksdab.mp3?ref=RFn
@@ -2888,7 +2892,7 @@ http://sc2.radiocaroline.net:8100/;
 #EXTINF:-1 station-id="awb_bb7e7d1a26abb1ec552f" stream-id="aws_12bc0d20715e3546899a" codec="ogg" bitrate="0",Radio Carrylane
 http://www.carrybridge.co.uk:8000/rock.ogg
 #EXTINF:-1 station-id="awb_5d822bf6b7380653a217" stream-id="aws_6e9b13f9d3334b0b71b6" codec="mp3" bitrate="128",Radio Central 24
-http://138.201.52.248:8459/stream
+http://philae.shoutca.st:14176/stream
 #EXTINF:-1 station-id="awb_5d822bf6b7380653a217" stream-id="aws_e9ed840616e287fdabe4" codec="mp3" bitrate="128",Radio Central 24
 http://philae.shoutca.st:8459/
 #EXTINF:-1 station-id="awb_5d822bf6b7380653a217" stream-id="aws_7966a0e83fffbc315846" codec="mp3" bitrate="128",Radio Central 24
@@ -2899,7 +2903,7 @@ https://uk6.internet-radio.com/proxy/cherwell?mp=/stream
 https://live2.mystreaming.net/radiochristmas/radiochristmas/icecast.audio
 #EXTINF:-1 station-id="awb_23340f0fca475d4d48ce" stream-id="aws_8d3740145345f1157e77" codec="aac" bitrate="52",Radio Damblagii
 https://radio.rodnuk.com/hls/radio_damblagii/Radio-Damblagii.m3u8
-#EXTINF:-1 station-id="awb_1901e2770fdfa52b976c" stream-id="aws_633c7e7dac4801d21005" codec="aac+" bitrate="322",RADIO DANCE 90s
+#EXTINF:-1 station-id="awb_1901e2770fdfa52b976c" stream-id="aws_633c7e7dac4801d21005" codec="aac+" bitrate="320",RADIO DANCE 90s
 https://radiodance.streamingmedia.it/uk.aac
 #EXTINF:-1 station-id="awb_8e7abebbf7b94cbc44fd" stream-id="aws_d4eb0382741dd839f623" codec="mp3" bitrate="128",Radio Drake UK
 http://quasar.shoutca.st:8015/stream
@@ -2917,6 +2921,8 @@ https://edge.mixlr.com/channel/xssdg
 http://stream3.themediasite.co.uk:8032/stream
 #EXTINF:-1 station-id="awb_7c170e0dea6cb2fcf892" stream-id="aws_a384a3109954a4914453" codec="mp3" bitrate="256",Radio Essex
 https://stream.aiir.com/ujzy590c3stvv
+#EXTINF:-1 station-id="awb_5de4f297d6abe700f0af" stream-id="aws_2d796ccdb910c42ed18a" codec="mp3" bitrate="0",Radio Exe Devon
+http://n01-eu3.rcs.revma.com/rkefvzqakm3vv
 #EXTINF:-1 station-id="awb_ee511f708445a3c50899" stream-id="aws_21ce460d6418ead86e29" codec="mp3" bitrate="160",Radio Eyesee
 https://icecast.bkwsu.eu/radio-eyesee.mp3
 #EXTINF:-1 station-id="awb_6002b7bd1e7677c1bc6e" stream-id="aws_a0b44bfe02ae6cc94fd0" codec="mp3" bitrate="128",Radio Frimley Park
@@ -2973,6 +2979,8 @@ https://hello.citrus3.com:2020/9012/stream
 https://streaming06.liveboxstream.uk/proxy/leyland2?mp=/stream
 #EXTINF:-1 station-id="awb_0f181f9228eabc6c1130" stream-id="aws_b22ba401403c7f3a7f4a" codec="mp3" bitrate="320",Radio Maesteg
 https://halo.streamerr.co/listen/radiomaesteg/livehi.mp3
+#EXTINF:-1 station-id="awb_0835903cc6aa188a6276" stream-id="aws_f61690b7ac06b4c3f054" codec="mp3" bitrate="0",Radio Margaret
+https://radiomargaret.co.uk/station/live.mp3
 #EXTINF:-1 station-id="awb_05c43c8820c460df9824" stream-id="aws_cf4509fb2229f4fe48d0" codec="aac+" bitrate="128",Radio Maria England
 https://dreamsiteradiocp5.com/proxy/rmengland?mp=/stream
 #EXTINF:-1 station-id="awb_68ceee6057861476dd2c" stream-id="aws_5aa3703603828e4cff2d" codec="mp3" bitrate="0",Radio Mason
@@ -3097,9 +3105,9 @@ https://n18a-eu.rcs.revma.com/nye22yatz42vv?rj-ttl=5&rj-tok=AAABm86No4cAj3cUwHek
 https://c30.radioboss.fm:8613/stream
 #EXTINF:-1 station-id="awb_b5de2e2a08aba2fed949" stream-id="aws_4aa3ec946cfd67963101" codec="mp3" bitrate="128",Radio2Funky
 https://s6.citrus3.com:8006/stream
-#EXTINF:-1 station-id="awb_1e2a5d23854d121842f8" stream-id="aws_e43638bce9be8d476307" codec="mp3" bitrate="48",radioalfa15 latin hits
+#EXTINF:-1 station-id="awb_1e2a5d23854d121842f8" stream-id="aws_e43638bce9be8d476307" codec="mp3" bitrate="128",radioalfa15 latin hits
 http://stream.zeno.fm/034v7pbzxwzuv
-#EXTINF:-1 station-id="awb_9408a08bef885c73defc" stream-id="aws_70d6feffc8e28c8c0db6" codec="mp3" bitrate="48",radioalfa16 latin hits
+#EXTINF:-1 station-id="awb_9408a08bef885c73defc" stream-id="aws_70d6feffc8e28c8c0db6" codec="mp3" bitrate="128",radioalfa16 latin hits
 http://stream.zeno.fm/zxh8nt5dtwzuv
 #EXTINF:-1 station-id="awb_25a95db0e22f2e53fb0c" stream-id="aws_c547d217db4e7590ade0" codec="mp3" bitrate="128",radioalfa17 latin hits
 http://stream.zeno.fm/9cw9n1nm0d0uv
@@ -3107,7 +3115,7 @@ http://stream.zeno.fm/9cw9n1nm0d0uv
 http://stream.zeno.fm/d8gdu7nm0d0uv
 #EXTINF:-1 station-id="awb_fd35a1ff9b3825fbe622" stream-id="aws_2b6caae0f367dab2c54b" codec="mp3" bitrate="128",radioalfa19 latin hits
 http://stream.zeno.fm/5ue6sepm0d0uv
-#EXTINF:-1 station-id="awb_b5afa4ae5849487e3385" stream-id="aws_08e01b585a8cce71dc5e" codec="mp3" bitrate="48",radioalfa20 latin hits
+#EXTINF:-1 station-id="awb_b5afa4ae5849487e3385" stream-id="aws_08e01b585a8cce71dc5e" codec="mp3" bitrate="128",radioalfa20 latin hits
 http://stream.zeno.fm/nh4m3mpm0d0uv
 #EXTINF:-1 station-id="awb_c316772443711b9e7f0b" stream-id="aws_87c4f0fd8b154bc028e2" codec="mp3" bitrate="128",radioalfa6 latin hits
 http://stream.zeno.fm/t1q7vkkavqzuv
@@ -3115,7 +3123,7 @@ http://stream.zeno.fm/t1q7vkkavqzuv
 http://stream.zeno.fm/gxpcf0kavqzuv
 #EXTINF:-1 station-id="awb_8c43ac999dddf18aba0c" stream-id="aws_06e5c9489243035dd5bc" codec="mp3" bitrate="128",radioalfa8 latin hits
 http://stream.zeno.fm/51z3n54r1qzuv
-#EXTINF:-1 station-id="awb_4e65371b72454bc4396e" stream-id="aws_db93e4b3385993180da1" codec="mp3" bitrate="48",radioalfa9 latin hits
+#EXTINF:-1 station-id="awb_4e65371b72454bc4396e" stream-id="aws_db93e4b3385993180da1" codec="mp3" bitrate="128",radioalfa9 latin hits
 http://stream.zeno.fm/4px23a06qtzuv
 #EXTINF:-1 station-id="awb_3d7b272e1bcf87f80395" stream-id="aws_79ab0b0877b33d6501c0" codec="mp3" bitrate="96",RadioArt: Greek Art for Kids
 http://live.radioart.com/fGreek_art_for_kids.mp3
@@ -3196,7 +3204,7 @@ https://s10.myradiostream.com/35820/listen.mp3
 #EXTINF:-1 station-id="awb_d9a558c77a4799b3fc3e" stream-id="aws_a94ea97a9b5993e7a79a" codec="mp3" bitrate="0",Reload Radio
 https://stream.rcs.revma.com/uevbqsdd52nwv
 #EXTINF:-1 station-id="awb_f50b83cf6e535117851e" stream-id="aws_9483925cf1b26b8a8a12" codec="mp3" bitrate="128",Renegade Radio
-https://149.255.60.195/proxy/renegade?mp=/stream
+http://149.255.60.195:8085/stream
 #EXTINF:-1 station-id="awb_77b4018d6a8ca6cc1bda" stream-id="aws_c03d33b894b04d6cebff" codec="mp3" bitrate="128",REPLAY NEWS - English News radio every 5 minutes
 https://replaynewsen.ice.infomaniak.ch/replaynewsen-128.mp3
 #EXTINF:-1 station-id="awb_5a8e01d91ff923a6c9dd" stream-id="aws_51e746940fa33c1a92a9" codec="mp3" bitrate="320",Reprezent Radio
@@ -3329,7 +3337,7 @@ https://radio.canstream.co.uk:8005/live.mp3
 http://radio.canstream.co.uk:8154/live.mp3
 #EXTINF:-1 station-id="awb_98ddca2f96d5c26d1ecc" stream-id="aws_43db53f219ad50e66da8" codec="mp3" bitrate="128",Salisbury Radio
 https://securestreams6.autopo.st:2139/stream.mp3
-#EXTINF:-1 station-id="awb_fee3a392a426af2bd398" stream-id="aws_479096b05f252056573e" codec="aac+" bitrate="47",SAM FM Hampshire
+#EXTINF:-1 station-id="awb_fee3a392a426af2bd398" stream-id="aws_479096b05f252056573e" codec="aac+" bitrate="48",SAM FM Hampshire
 https://listen-nation.sharp-stream.com/samfmhampshire.aac
 #EXTINF:-1 station-id="awb_fee3a392a426af2bd398" stream-id="aws_584ca6f8e05caf01e854" codec="mp3" bitrate="128",SAM FM Hampshire
 https://listen-nation.sharp-stream.com/samfmhampshire.mp3
@@ -3392,7 +3400,7 @@ http://stream.zeno.fm/gppe0uht9c0uv
 #EXTINF:-1 station-id="awb_a214a6e265bcb788db17" stream-id="aws_794f0e47b8603a879194" codec="mp3" bitrate="128",SlaveFM
 http://slavefm.duckdns.org/radio
 #EXTINF:-1 station-id="awb_8c5a544cfc790b8376fc" stream-id="aws_5c66c4535bd0a05b3a3a" codec="mp3" bitrate="128",SLAY Radio
-http://relay4.slayradio.org:8000/
+http://relay1.slayradio.org:8000/
 #EXTINF:-1 station-id="awb_e39e1943fb657da33006" stream-id="aws_8fa62dc023a8d6acfe2e" codec="mp3" bitrate="256",SLE Radio One
 https://engine.sleradiogroup.com/stream/sle-radio
 #EXTINF:-1 station-id="awb_e39e1943fb657da33006" stream-id="aws_1eb7472c6645bde1c49f" codec="aac" bitrate="256",SLE RADIO ONE
@@ -3797,7 +3805,7 @@ https://totallyradionetwork.co.uk/listen/totally70sradio/radio.mp3
 https://ukstream.radiohost.co.uk/listen/totally_80s_radio/radio.mp3
 #EXTINF:-1 station-id="awb_0d25063e81aa6b98edbd" stream-id="aws_81b3fdfa78b01fdbe084" codec="mp3" bitrate="192",Totally Wired Radio
 https://totallywired.out.airtime.pro/totallywired_a
-#EXTINF:-1 station-id="awb_3779f0d52ea582cfa904" stream-id="aws_c4e5345d6a01b4665423" codec="aac,h.264" bitrate="4840",Totalmusic 2000s
+#EXTINF:-1 station-id="awb_3779f0d52ea582cfa904" stream-id="aws_c4e5345d6a01b4665423" codec="aac,h.264" bitrate="4850",Totalmusic 2000s
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 station-id="awb_1b8c2c9909a2c1604771" stream-id="aws_646f5a1ff9e2af45410f" codec="mp3" bitrate="128",TotalRock Radio
 https://s3.citrus3.com:8056/stream

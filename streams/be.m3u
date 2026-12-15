@@ -67,7 +67,7 @@ https://stream.blackmetal.live:8443/stream.ogg
 https://stream.bnlradio.be/stream.mp3
 #EXTINF:-1 station-id="awb_b3895f849fa8c76ff227" stream-id="aws_73ff53a74989b21a144a" codec="mp3" bitrate="320",Boo 105.1 FM - Bilzen, be
 http://stream03.level27.be/;stream.mp3
-#EXTINF:-1 station-id="awb_4f9d2bc869aeef8fa42e" stream-id="aws_c6e541a19461d453a3c8" codec="mp3" bitrate="192",Boutersem On Air
+#EXTINF:-1 station-id="awb_4f9d2bc869aeef8fa42e" stream-id="aws_c6e541a19461d453a3c8" codec="mp3" bitrate="0",Boutersem On Air
 https://135.125.183.109/listen/boutersemonair/radio.mp3
 #EXTINF:-1 station-id="awb_01f7c9a2b37af4b70147" stream-id="aws_6ff1867e0cac8603f909" codec="mp3" bitrate="128",BRF1
 http://streaming.brf.be/brf1-high.mp3
@@ -201,7 +201,7 @@ https://stream.fmgoud.be/fm-goud-noord-limburg
 https://stream.fmgoud.be/fm-goud-maasland
 #EXTINF:-1 station-id="awb_3b5ab8b14881e2aa9693" stream-id="aws_4ab275762dcb81212ec1" codec="mp3" bitrate="192",FM Goud Tenerife
 https://stream.fmgoud.be/fm-goud-tenerife
-#EXTINF:-1 station-id="awb_8ddd19bac1ce159b9d37" stream-id="aws_13bcc8c02ebb0d13ec1c" codec="mp3" bitrate="0",Frequence Eghezee
+#EXTINF:-1 station-id="awb_8ddd19bac1ce159b9d37" stream-id="aws_13bcc8c02ebb0d13ec1c" codec="aac" bitrate="96",Frequence Eghezee
 http://stream.fr-eghezee.be:8054/FE
 #EXTINF:-1 station-id="awb_218b2ceeb7c95f6730af" stream-id="aws_dd17eb17ba2a10c017fe" codec="mp3" bitrate="192",Fréquence Plus Andenne
 http://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
@@ -211,8 +211,6 @@ https://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
 https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3
 #EXTINF:-1 station-id="awb_d7d5ffa8f2aebfc8a5fc" stream-id="aws_a93e261cbe529644f390" codec="mp3" bitrate="192",GALAXIE Belgium
 https://listen.radioking.com/radio/583019/stream/643364
-#EXTINF:-1 station-id="awb_5762e15be19574b135b1" stream-id="aws_0a1467f31ff9cc66bb50" codec="aac+" bitrate="0",Galaxie Radio Belgium
-https://listen.radioking.com/radio/309647/stream/356657
 #EXTINF:-1 station-id="awb_30ca1c5b989a8a1b2895" stream-id="aws_68519b5ea083a44c3476" codec="mp3" bitrate="0",galaxiebelgium.com
 https://listen.radioking.com/radio/309647/stream/356660
 #EXTINF:-1 station-id="awb_a231f0ed8a82800ecb6a" stream-id="aws_4b7fbc06ae726d65da3c" codec="mp3" bitrate="192",Gaveromroep
@@ -277,7 +275,7 @@ https://listen.radioking.com/radio/754016/stream/820880
 https://samcloud.spacial.com/api/listen?sid=116882&rid=214688
 #EXTINF:-1 station-id="awb_c8a10fff9c3e00e3ed6d" stream-id="aws_eb06a0910fbedfcbf252" codec="mp3" bitrate="128",JOE
 https://icecast-qmusicbe-cdp.triple-it.nl/joe.mp3
-#EXTINF:-1 station-id="awb_bcc72b2a94fbecc4a236" stream-id="aws_0c2ca69764dafac73913" codec="aac+" bitrate="95",Joe
+#EXTINF:-1 station-id="awb_bcc72b2a94fbecc4a236" stream-id="aws_0c2ca69764dafac73913" codec="aac+" bitrate="96",Joe
 https://streams.radio.dpgmedia.cloud/redirect/joe_fm/aac
 #EXTINF:-1 station-id="awb_42c834a95e6b386449c6" stream-id="aws_6790f374c88ca0b6c43d" codec="mp3" bitrate="128",Joe - All the way
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOE.mp3
@@ -299,7 +297,7 @@ https://streams.radio.dpgmedia.cloud/redirect/joe_easy/mp3
 https://streams.radio.dpgmedia.cloud/redirect/joe_gold/aac
 #EXTINF:-1 station-id="awb_2975664e262473fb4b1b" stream-id="aws_cdc5cf0a5dd79d4157ad" codec="mp3" bitrate="128",JOE Gold
 https://streams.radio.dpgmedia.cloud/redirect/joe_gold/mp3
-#EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_55e50434cecf6788a531" codec="aac+" bitrate="95",Joe Lage Landen
+#EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_55e50434cecf6788a531" codec="aac+" bitrate="96",Joe Lage Landen
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_easy.aac?aw_0_1st.skey=1686378120&aw_0_1st.playerid=site-player
 #EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_4b3c4cf519714e66b29d" codec="mp3" bitrate="128",Joe Lage Landen
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_lage_landen.mp3
@@ -351,7 +349,7 @@ http://stream.laclassica.be:8023/stream
 http://stream.laclassica.be:8023/stream2
 #EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_f8056aa7dc996d3080bf" codec="mp3" bitrate="192",La Classica
 https://stream.laclassica.be:18023/stream
-#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_faa7661630b941f8c489" codec="aac+" bitrate="64",La Classica
+#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_faa7661630b941f8c489" codec="aac+" bitrate="63",La Classica
 https://stream.laclassica.be:18023/stream2
 #EXTINF:-1 station-id="awb_ceffcb67271944a53ce7" stream-id="aws_696a51771c3bec3077aa" codec="mp3" bitrate="0",La Première - Bruxelles
 http://radios.rtbf.be/laprem1erebxl-128.mp3
@@ -456,7 +454,7 @@ https://stream.rcs.revma.com/5gd04cwptg0uv
 #EXTINF:-1 station-id="awb_532c53d5e8b1f8934b3a" stream-id="aws_9e84df1fa79096f1e7ef" codec="aac" bitrate="0",Nostalgie Belgique Live
 https://stream.rcs.revma.com/gk3466c9rv3vv
 #EXTINF:-1 station-id="awb_42262cbcba5653d40882" stream-id="aws_138cce8f6cdcc964fb17" codec="aac" bitrate="0",Nostalgie Camping
-https://n02-eu3.rcs.revma.com/8cshgmq4ehuvv?rj-ttl=5&rj-tok=AAABom9HEWAAJmZlBQv9T9u54g
+https://stream.rcs.revma.com/8cshgmq4ehuvv
 #EXTINF:-1 station-id="awb_ec95573237ab3cbd353b" stream-id="aws_fcd03e32473cffb41962" codec="aac" bitrate="0",Nostalgie Cinema
 https://stream.rcs.revma.com/urds0v43ehuvv
 #EXTINF:-1 station-id="awb_43da6c47568451f79436" stream-id="aws_890b344701e50bee9f63" codec="mp3" bitrate="192",Nostalgie Extra (What a Feeling)
@@ -505,8 +503,6 @@ https://str0.creacast.com/pharefm_mons
 https://www.clubfmserver.be/pink.mp3
 #EXTINF:-1 station-id="awb_c758a8e88a6ccf6fdcf4" stream-id="aws_b589dd244b00080c35a8" codec="mp3" bitrate="128",Poppi
 https://stream.laut.fm/radiopoppi
-#EXTINF:-1 station-id="awb_337bbc617665492b10c6" stream-id="aws_ade4b1ecda141c83a4ad" codec="mp3" bitrate="128",PowerTürk FM
-https://live.powerturkfm.be/8092/stream
 #EXTINF:-1 station-id="awb_2c0f7874005deb1eecab" stream-id="aws_a5bf5b1b843a1225420c" codec="mp3" bitrate="128",PROS
 https://stream4.audiostreamen.nl/radiopros
 #EXTINF:-1 station-id="awb_b51bbff92ab7d421e5f1" stream-id="aws_94eb1581b08b4360086e" codec="mp3" bitrate="0",Pure (FM)
@@ -525,7 +521,7 @@ https://icecast-qmusicbe-cdp.triple-it.nl/q-foute-radio.aac?aw_0_1st.skey=169150
 https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3
 #EXTINF:-1 station-id="awb_abf17d3ed5f1848b599c" stream-id="aws_6371a002bc9865428cc4" codec="mp3" bitrate="128",Q-Foute Radio BE
 https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3
-#EXTINF:-1 station-id="awb_51242c97ce196b35d17f" stream-id="aws_8568afaf38af1f38cf31" codec="aac+" bitrate="95",Q-Music
+#EXTINF:-1 station-id="awb_51242c97ce196b35d17f" stream-id="aws_8568afaf38af1f38cf31" codec="aac+" bitrate="96",Q-Music
 https://audio-streaming.qmusic.be/qmusic.aac
 #EXTINF:-1 station-id="awb_349285ac43c1a8d7111e" stream-id="aws_9a4d24956d2f46707d1e" codec="mp3" bitrate="128",Qmusic
 https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3
@@ -1042,7 +1038,7 @@ https://caster05.streampakket.com/proxy/8692/stream
 #EXTINF:-1 station-id="awb_151e8f5632b5145f7797" stream-id="aws_38de38414491114b3000" codec="mp3" bitrate="192",Studio Neau
 https://studioneau.out.airtime.pro/studioneau_a
 #EXTINF:-1 station-id="awb_58c8b379cda4577eb99e" stream-id="aws_91d510de987dab40dae7" codec="mp3" bitrate="96",SUDRADIO WEB BEL
-http://stream.ceit.be/sudradio-belgique
+https://stream1.sudradio.be/sudradio-web-bel
 #EXTINF:-1 station-id="awb_0458e9d4c814e537a0f4" stream-id="aws_8bf8d9a45a3add83c13a" codec="mp3" bitrate="320",Sunset Radio
 https://whsh4u-clients.com/proxy/cuntwjvs?mp=%2Fstream
 #EXTINF:-1 station-id="awb_8358c2a42865a9856564" stream-id="aws_d6a3f457115125f2b5ab" codec="mp3" bitrate="192",The Funky Channel

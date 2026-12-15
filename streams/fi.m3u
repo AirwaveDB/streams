@@ -139,10 +139,10 @@ http://isojako.radiodei.fi:8000/turkueurajoki
 http://hear.fi:8000/hear.mp3
 #EXTINF:-1 station-id="awb_bc31ea5e45a3cb629577" stream-id="aws_f9177d2c5d9699d41d1f" codec="mp3" bitrate="256",Radio Helsinki
 https://stream.radiohelsinki.fi/stream
-#EXTINF:-1 station-id="awb_77ec40fb04396e91571c" stream-id="aws_e51bbe7e3223de98c05a" codec="mp3" bitrate="256",Radio Helsinki 98,5 Mhz
-https://stream.radiohelsinki.fi/stream
 #EXTINF:-1 station-id="awb_77ec40fb04396e91571c" stream-id="aws_7974c8dcdcdee3217353" codec="mp3" bitrate="0",Radio Helsinki 98,5 Mhz
 https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1787325930&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.LogitechSqueezebox&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
+#EXTINF:-1 station-id="awb_77ec40fb04396e91571c" stream-id="aws_e51bbe7e3223de98c05a" codec="mp3" bitrate="0",Radio Helsinki 98,5 Mhz
+https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797330528&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
 #EXTINF:-1 station-id="awb_99198bf888d345efa9f5" stream-id="aws_869a2df5cf479f839200" codec="aac" bitrate="192",Radio Hiekka
 https://radiohiekka.ovh:8443/stream
 #EXTINF:-1 station-id="awb_1b5d3fda7aee78e4becb" stream-id="aws_18a649b0211e41b7c377" codec="aac" bitrate="96",Radio KAAKKO
@@ -211,7 +211,7 @@ https://kaupunkiradio.radiotaajuus.fi:9013/radio
 https://stream.protonbroadcast.com:8443/radiovaasa.mp3
 #EXTINF:-1 station-id="awb_dd771757705f2c7d264f" stream-id="aws_339f8059740bd1fc2284" codec="mp3" bitrate="320",Radio Voima
 https://cast2.radiovoima.fi/voima.mp3
-#EXTINF:-1 station-id="awb_018ca4da049f2801982a" stream-id="aws_609b65f8ffaca450f4b9" codec="mp3" bitrate="128",Radio W&M
+#EXTINF:-1 station-id="awb_018ca4da049f2801982a" stream-id="aws_609b65f8ffaca450f4b9" codec="mp3" bitrate="192",Radio W&M
 https://stream.zeno.fm/qgeotx9vzpluv
 #EXTINF:-1 station-id="awb_6f6cd56cc027b1c41fd7" stream-id="aws_b53a3aefbf213e41b1e4" codec="aac" bitrate="96",RadioSE.fi
 https://wr2.downtime.fi/kaakko.aac
@@ -247,7 +247,7 @@ https://s3.myradiostream.com/4976/listen.mp3
 http://s3.myradiostream.com:4976/;
 #EXTINF:-1 station-id="awb_799c541e529db23d562e" stream-id="aws_31c4c964efad87dd37ba" codec="mp3" bitrate="128",SuomiRap
 https://streaming.radioplay.fi/fi_suomirap_128.mp3
-#EXTINF:-1 station-id="awb_799c541e529db23d562e" stream-id="aws_7b5f1e50dba372944d80" codec="aac" bitrate="63",SuomiRap
+#EXTINF:-1 station-id="awb_799c541e529db23d562e" stream-id="aws_7b5f1e50dba372944d80" codec="aac" bitrate="64",SuomiRap
 https://suomirap-redirect.vercel.app/api/suomirap
 #EXTINF:-1 station-id="awb_7bb7226bd35aa46ed880" stream-id="aws_2a4cf0cc772df184ea89" codec="aac" bitrate="312",Sveriges Radio - SR Sisuradio
 https://live1.sr.se/finska-aac-320
@@ -300,7 +300,7 @@ http://icecast.live.yle.fi/radio/YleTurku/icecast.audio
 #EXTINF:-1 station-id="awb_11cd50ae6408165e75d0" stream-id="aws_9e87e361677355c59b4c" codec="aac+" bitrate="0",Yle radio Vega Östnyland
 https://icecast.live.yle.fi/radio/YleVegaOstnyland/icecast.audio
 #EXTINF:-1 station-id="awb_b4bdd8027bd400f8205a" stream-id="aws_6e7f8f283372489b65cb" codec="aac+" bitrate="0",Yle Sámi Radio
-http://icecast.live.yle.fi/radio/YleSami/icecast.audio
+https://icecast.live.yle.fi/radio/YleSami/icecast.audio
 #EXTINF:-1 station-id="awb_b94de56ebf70737f9d42" stream-id="aws_7b15d263446ca0bd07b6" codec="aac+" bitrate="0",Yle Vega Åboland
 https://icecast.live.yle.fi/radio/YleVegaAboland/icecast.audio
 #EXTINF:-1 station-id="awb_e6701288fb3edb548617" stream-id="aws_ddb37e260f9db7cc1ecf" codec="aac+" bitrate="0",Yle Vega Österbotten

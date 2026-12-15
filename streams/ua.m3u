@@ -111,9 +111,9 @@ https://online.radiojazz.ua/RadioJazz
 https://lux.radio.tvstitch.com/k-pop-sd
 #EXTINF:-1 station-id="awb_44da8f36eba601338eb6" stream-id="aws_6456eb8c7d31febc4945" codec="mp3" bitrate="128",K-Pop Radio
 https://online.radioplayer.ua/KpopRadio
-#EXTINF:-1 station-id="awb_da83ff492142a326f47c" stream-id="aws_429bc62d363b0cde4f20" codec="aac" bitrate="93",KEXXX FM
+#EXTINF:-1 station-id="awb_da83ff492142a326f47c" stream-id="aws_429bc62d363b0cde4f20" codec="mp3" bitrate="128",KEXXX FM
 https://listen6.myradio24.com/82192
-#EXTINF:-1 station-id="awb_072d0aed847be2f9d166" stream-id="aws_6a2454c98ec3b194c5fb" codec="mp3" bitrate="128",KEXXX.Rocks
+#EXTINF:-1 station-id="awb_072d0aed847be2f9d166" stream-id="aws_6a2454c98ec3b194c5fb" codec="mp3" bitrate="320",KEXXX.Rocks
 http://listen6.myradio24.com:9000/51020
 #EXTINF:-1 station-id="awb_e1ec03f3d58808990dec" stream-id="aws_37121ef6b1def0ce28bf" codec="mp3" bitrate="128",Kharkif Surf Rock
 http://stream-172.zeno.fm/td4yedynbwzuv
@@ -181,7 +181,7 @@ https://radio.mfm.ua/online128
 https://radio.mfm.ua/online128
 #EXTINF:-1 station-id="awb_d3f48e8ccac7a0ddfb90" stream-id="aws_e66611470b3e6350e8c3" codec="mp3" bitrate="128",Minatrix.FM: Независимое онлайн-радио и сообщество артистов для публикации музык
 https://minatrix.fm:8002/play
-#EXTINF:-1 station-id="awb_5699b8d2de5e43dba37a" stream-id="aws_6d045f4cdbca0a483ba6" codec="mp3" bitrate="128",Minatrix.FM: Независимое онлайн-радио и сообщество артистов для публикации музыки.
+#EXTINF:-1 station-id="awb_5699b8d2de5e43dba37a" stream-id="aws_6d045f4cdbca0a483ba6" codec="mp3" bitrate="0",Minatrix.FM: Независимое онлайн-радио и сообщество артистов для публикации музыки.
 https://minatrix.fm:8002/play
 #EXTINF:-1 station-id="awb_224fceca3a7f21d58e24" stream-id="aws_1ec357488a97a0e57ff8" codec="mp3" bitrate="128",Misto FM Juda
 https://stream.mistofm.com/listen/misto_fm_juda/radio.mp3
@@ -207,12 +207,14 @@ https://cast.brg.ua/powerfm_main_public_mp3_hq
 http://live.prodjradio.net:8000/?type=http&nocache=1489587513
 #EXTINF:-1 station-id="awb_d7cd8553a63220211a18" stream-id="aws_99ba6c0fba4101e54ba1" codec="mp3" bitrate="320",ProgressiveUA
 http://92.5.38.24:8000/radio.mp3
+#EXTINF:-1 station-id="awb_baa19da3217377ff2459" stream-id="aws_522570b79a4c5e41717f" codec="aac" bitrate="128",PROSTIR
+https://stream.zeno.fm/6pdqr93wavsuv
 #EXTINF:-1 station-id="awb_5637bc9755cc6619177d" stream-id="aws_bef0d5d095d2e4ba7198" codec="mp3" bitrate="128",Pulzus Rádió
 http://radio2.tirek.hu:8000/sionelo
 #EXTINF:-1 station-id="awb_fad1058ad12d2b7a0d8a" stream-id="aws_3f84f058ae2bc447dfd3" codec="mp3" bitrate="192",Radio «RAID»
 https://a9.asurahosting.com/listen/radio_raid/radio.mp3
 #EXTINF:-1 station-id="awb_ba03195b146d3476e97e" stream-id="aws_c2b17e110d4a5ecdafdc" codec="aac" bitrate="128",Radio 24
-http://lux.radio.tvstitch.com/kyiv/max_adv_sd
+http://icecast.luxnet.ua/radio24
 #EXTINF:-1 station-id="awb_97f7fdde154bff9b1b05" stream-id="aws_6219694054f52d7e0983" codec="mp3" bitrate="128",Radio Bayraktar
 https://online.radiobayraktar.ua/RadioBayraktar
 #EXTINF:-1 station-id="awb_d4bcf8463c7adef6dee5" stream-id="aws_df1680d0cce683bf5099" codec="mp3" bitrate="128",Radio Dance
@@ -229,8 +231,8 @@ https://online.radioplayer.ua/RadioItaliana
 https://online.radiojazz.ua/RadioJazz_Christmas_HD
 #EXTINF:-1 station-id="awb_b5048a71a3a02d189f7f" stream-id="aws_0d5c3653b70e064d2077" codec="mp3" bitrate="320",Radio Jazz Cover
 https://online.radiojazz.ua/RadioJazz_Cover_HD
-#EXTINF:-1 station-id="awb_2d2cced63c5e37a77a0f" stream-id="aws_b66137a04465fea807e1" codec="aac+" bitrate="32",Radio Jazz FM
-http://online.radiojazz.ua/RadioJazz_Christmas_Live
+#EXTINF:-1 station-id="awb_2d2cced63c5e37a77a0f" stream-id="aws_b66137a04465fea807e1" codec="mp3" bitrate="128",Radio Jazz FM
+http://online.radiojazz.ua/RadioJazz
 #EXTINF:-1 station-id="awb_a03b55b7d285a26c5727" stream-id="aws_2638cacf4a2e003ca8da" codec="mp3" bitrate="128",Radio Jazz FM Ukraine
 http://online.radiojazz.ua/RadioJazz
 #EXTINF:-1 station-id="awb_737c3b2f38ed469918f5" stream-id="aws_a208b031bf3a0d191adf" codec="mp3" bitrate="128",Radio Jazz Gold FM
@@ -329,8 +331,6 @@ http://air.volna.top/SFM
 http://7rays.stream.laut.fm/7rays
 #EXTINF:-1 station-id="awb_0440ab8f5421c903fe1f" stream-id="aws_8204e423a46305190fc3" codec="aac" bitrate="64",Smart Zeros
 https://s61.radiolize.com//radio//8000//radio.mp3
-#EXTINF:-1 station-id="awb_30bd516e33fc83db911f" stream-id="aws_a683a0930600adbce4e0" codec="mp3" bitrate="192",SOULLESS
-https://soullessradio.com/listen/soulless/radio.mp3
 #EXTINF:-1 station-id="awb_1ac5e875cdb7d9c85698" stream-id="aws_67ff90f786f2f907d940" codec="mp3" bitrate="128",Splash Jazz
 http://c4.auracast.net:8060/stream
 #EXTINF:-1 station-id="awb_2b57d140cda13208346b" stream-id="aws_58f16a4daf316d789f29" codec="mp3" bitrate="128",STYLE FM
@@ -396,7 +396,7 @@ https://radio.zfm.com.ua:8443/zfm
 #EXTINF:-1 station-id="awb_83bb1804262b5b44be9c" stream-id="aws_f437ad7da69f160b26df" codec="mp3" bitrate="320",Авторадіо
 https://cast.mediaonline.net.ua/avtoradio320
 #EXTINF:-1 station-id="awb_948644246e1ce59036d6" stream-id="aws_d60cc5139a8b6e715f55" codec="mp3" bitrate="128",Атмосфера лаундж
-https://listen10.myradio24.com/atmo
+https://myradio24.org/atmo
 #EXTINF:-1 station-id="awb_0440a35c1259bed75ada" stream-id="aws_16ee1bd260e3cc564a44" codec="mp3" bitrate="128",Балта FM
 https://podilske.com:8013/online
 #EXTINF:-1 station-id="awb_7edb51634e5fc9cc7bb0" stream-id="aws_e905187ce97f75d598e7" codec="mp3" bitrate="256",Бізнес Радіо
@@ -592,7 +592,7 @@ http://176.67.8.31:8000/stream
 #EXTINF:-1 station-id="awb_b66e9853a33b8bde9fc1" stream-id="aws_a1e1651a40be461d98bb" codec="aac" bitrate="128",Радіо Максимум
 https://lux.radio.tvstitch.com/kyiv/max_adv_sd
 #EXTINF:-1 station-id="awb_e39ad7d4fbd2d3e90542" stream-id="aws_9da227260b2caf601d19" codec="aac" bitrate="128",Радіо Максимум 94.2
-http://lux.radio.tvstitch.com/kyiv/max_adv_sd
+http://icecastdc.luxnet.ua/maximum_mp3_128
 #EXTINF:-1 station-id="awb_762e717ba9bb0535c10d" stream-id="aws_5c684f9252d132b889de" codec="mp3" bitrate="320",Радіо Мегаполіс (Кам'янське)
 https://cast.megapolis.fm/listen/kamyanske/radio.mp3
 #EXTINF:-1 station-id="awb_789b637fede29460b94f" stream-id="aws_dbe27cd7d0da3c1a5fb7" codec="mp3" bitrate="320",Радіо Місто над Бугом
