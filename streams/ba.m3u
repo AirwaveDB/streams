@@ -53,8 +53,6 @@ http://51.254.61.148:8152/;autostart=1
 https://webtvstream.bhtelecom.ba/imperia_radio.m3u8
 #EXTINF:-1 station-id="awb_ffc98e9711978c1f8c10" stream-id="aws_c9dc1bfa7ab3f7dff40d" codec="mp3" bitrate="96",Islamski Radio
 http://eu3.fastcast4u.com:5762/stream
-#EXTINF:-1 station-id="awb_679312c1d5b381920401" stream-id="aws_62dfbe1bff7f3a57299f" codec="mp3" bitrate="128",Jajce
-https://s8.iqstreaming.com:8034/stream
 #EXTINF:-1 station-id="awb_c07e32a98ce9db20694d" stream-id="aws_55ef63c79fb6be2018d6" codec="mp3" bitrate="96",Kakanj, Radio Kakanj
 http://cast2.name.ba:8067/
 #EXTINF:-1 station-id="awb_996c74113a56e9ecdcaa" stream-id="aws_7363987a1e6b2c97122e" codec="mp3" bitrate="128",Kalesijski Ba
@@ -307,6 +305,8 @@ https://otv.ovh/live_radio/orv/icecast.audio
 http://opportunity.shoutca.st:8038/
 #EXTINF:-1 station-id="awb_f3dad1d233d00aa459fb" stream-id="aws_4bc9a7a16f8d4b502c6a" codec="mp3" bitrate="128",Radio Visoko
 http://188.40.62.20:8080/
+#EXTINF:-1 station-id="awb_3822fe9a1f4d871f5e61" stream-id="aws_805448f22dd20ad08fc1" codec="mp3" bitrate="128",Radio Vitez
+http://solid41.streamupsolutions.com:8073/stream
 #EXTINF:-1 station-id="awb_3822fe9a1f4d871f5e61" stream-id="aws_7bd3ea608f1f81e6c9e7" codec="mp3" bitrate="128",RADIO VITEZ
 https://radio.iti.hr/listen/radio_vitez/radio.mp3
 #EXTINF:-1 station-id="awb_aeb92042855aaee7e025" stream-id="aws_ddb5534e72cb21208208" codec="unknown" bitrate="128",Radio Vogošća
@@ -352,7 +352,7 @@ http://79.120.77.11:8000/thrashmetal
 #EXTINF:-1 station-id="awb_20e9fdc1c33b96d66881" stream-id="aws_a1696e8f3519a510e6e7" codec="aac+" bitrate="128",TNT Radio Tuzla
 https://server1.tnt.ba/proxy/tnttuzla?mp=/stream1
 #EXTINF:-1 station-id="awb_61ef842cb5a10a2e2cf8" stream-id="aws_f8baf7ad18c98547a828" codec="mp3" bitrate="0",veljo radio
-https://dn710300.ca.archive.org/0/items/veljo-radio/veljo-radio.mp3
+https://archive.org/download/veljo-radio/veljo-radio.mp3
 #EXTINF:-1 station-id="awb_61ef842cb5a10a2e2cf8" stream-id="aws_4e01637181207045eba2" codec="mp3" bitrate="0",veljo radio
 https://velimir62.github.io/moja-muzika/001%20u%20najboljim%20godinama.mp3
 #EXTINF:-1 station-id="awb_df6bff9a155ec274327e" stream-id="aws_fb197212a7ed1d64ff51" codec="mp3" bitrate="128",Velkaton

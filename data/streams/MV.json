@@ -35,7 +35,7 @@
       "c3f86d22-54ef-45ad-8fdc-9689d360b678"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-13T23:37:06Z"
+    "lastCheckedAt": "2026-12-16T00:30:49Z"
   },
   {
     "id": "aws_2f3942984ac958e90256",
@@ -90,14 +90,31 @@
     "protocol": "https",
     "hls": false,
     "sources": [
-      "radio-browser",
       "verified-radio-streams"
     ],
     "sourceIds": [
-      "7d0e80cd-3152-47c8-813d-c7d61c2bc1d8",
       "MV:kinozal-tv"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-14T00:38:00Z"
+    "lastCheckedAt": "2026-08-23"
+  },
+  {
+    "id": "aws_e7c011ad8c69b9c1a15c",
+    "stationId": "awb_775c112d80feb463f6d9",
+    "name": "Kinozal.TV",
+    "country": "MV",
+    "url": "https://myradio24.org/kinozaltv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7d0e80cd-3152-47c8-813d-c7d61c2bc1d8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-16T02:05:35Z"
   }
 ]

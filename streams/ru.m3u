@@ -145,10 +145,6 @@ http://16bitfm.com:8000/btm_mp3_128
 http://16bitfm.com:8000/exb1_mp3
 #EXTINF:-1 station-id="awb_df07d636c07b25c7a6f3" stream-id="aws_b6ab32f07af5a0cbf7bf" codec="mp3" bitrate="192",16Bit.FM I.D.E.A.
 http://16bitfm.com:8000/idea_mp3_192
-#EXTINF:-1 station-id="awb_f256d27a4afa744c85d8" stream-id="aws_5aa5fa9b08a2d6627522" codec="mp3" bitrate="192",16Bit.FM iBeat
-http://16bitfm.com:8000/main_mp3_128
-#EXTINF:-1 station-id="awb_4f5d6b49a7f86fb30d34" stream-id="aws_e9a86b58ba5e5f864ce3" codec="mp3" bitrate="192",16Bit.FM iCafe
-http://16bitfm.com:8000/cafe_mp3_128
 #EXTINF:-1 station-id="awb_ac79255cffec47ad3a16" stream-id="aws_5673f68998268d77e6a3" codec="aac+" bitrate="320",1970's music collection
 http://213.141.131.10:8004/70collection
 #EXTINF:-1 station-id="awb_b05705668d62f2cf5ed8" stream-id="aws_7354224d1dbb6a670881" codec="mp3" bitrate="192",1Z1 Radio
@@ -172,7 +168,7 @@ https://stream.pcradio.ru/seven_b-hi
 #EXTINF:-1 station-id="awb_9dfda5c16084cdda8ccf" stream-id="aws_a07d660a83804e68de8e" codec="aac" bitrate="0",90 Hits
 https://stream.pcradio.ru/shitsradiopcradio90-hi
 #EXTINF:-1 station-id="awb_b4dfbf8b6474bb92bb4f" stream-id="aws_8e8d851c4c389d8fc66c" codec="aac" bitrate="0",90-Е
-https://stream03.pcradio.app/eradiopcradio90_2-hi
+https://stream.pcradio.ru/eradiopcradio90_2-hi
 #EXTINF:-1 station-id="awb_2425e8721cfa8f3fbd3a" stream-id="aws_00bc31d16a44bd2c559a" codec="aac" bitrate="0",90-е Россия
 https://stream03.pcradio.app/nineties_rus_pcradio-hi
 #EXTINF:-1 station-id="awb_56afef62734b44191247" stream-id="aws_fb025061387d827dcd89" codec="aac" bitrate="0",90RU
@@ -290,7 +286,7 @@ https://radiorecord.hostingradio.ru/armin96.aacp
 #EXTINF:-1 station-id="awb_d55b56a1108003d60c86" stream-id="aws_958e49cf48aeb3c02cbe" codec="mp3" bitrate="128",ART CITY
 https://listen7.myradio24.com/artcity
 #EXTINF:-1 station-id="awb_036ea7c29153d60acdfc" stream-id="aws_fa56daaf89fb33bd6b00" codec="mp3" bitrate="128",ART City Radio
-https://listen7.myradio24.com/artcity
+https://myradio24.org/artcity
 #EXTINF:-1 station-id="awb_320e923399a663d6a6f6" stream-id="aws_fa750a34584b4224da80" codec="mp3" bitrate="0",Ascior FM
 https://api.ascior.pw/ascior.mp3
 #EXTINF:-1 station-id="awb_be5b18b6b912a0dc31ca" stream-id="aws_fe7990d29f9f648f0349" codec="mp3" bitrate="320",ASMR
@@ -420,7 +416,7 @@ http://media-the.musicradio.com/ChillMP3
 #EXTINF:-1 station-id="awb_5e70f0fcf749cdc6777b" stream-id="aws_fbf7a140101b07769ef5" codec="mp3" bitrate="128",Chilz
 https://a5.radioheart.ru:9002/RH4016
 #EXTINF:-1 station-id="awb_1d122cbd5210e762f2e2" stream-id="aws_eec2d40ad7a57888d489" codec="mp3" bitrate="128",Christian Radio City of Eden
-http://listen7.myradio24.com/cityeden
+http://myradio24.org/cityeden
 #EXTINF:-1 station-id="awb_1d122cbd5210e762f2e2" stream-id="aws_316bdb51586a3d2b3f5c" codec="mp3" bitrate="128",Christian Radio City of Eden
 https://listen7.myradio24.com/cityeden
 #EXTINF:-1 station-id="awb_5f6f775485fd8ed2eb91" stream-id="aws_91df5d988ad57343cc08" codec="mp3" bitrate="128",City FM
@@ -429,7 +425,7 @@ https://city.stream.laut.fm/city?t302=2025-02-08_16-05-58&uuid=44ff3f84-de6c-4f4
 http://213.141.131.10:8002/clarinet
 #EXTINF:-1 station-id="awb_e5cc3d70fa58aece584b" stream-id="aws_0f2d354f4afb856320fb" codec="aac+" bitrate="320",Clarinet/Bassoon/Oboe - Radio Caprice
 http://213.141.131.10:8004/clarinet
-#EXTINF:-1 station-id="awb_3974dc97de0b6c0842fd" stream-id="aws_1150c9ccb9eb80a46dbd" codec="mp3" bitrate="128",Classic FM
+#EXTINF:-1 station-id="awb_3974dc97de0b6c0842fd" stream-id="aws_1150c9ccb9eb80a46dbd" codec="aac" bitrate="48",Classic FM
 https://classic.amgradio.ru/ClassicFM
 #EXTINF:-1 station-id="awb_ab7017e6744ce03c69ea" stream-id="aws_160f7f9b7a4ebccc5afa" codec="aac+" bitrate="320",Classical avant-garde - Radio Caprice
 http://213.141.131.10:8004/classavant
@@ -539,10 +535,6 @@ https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
 http://23.105.238.4/gpm-detifm495.aacp
 #EXTINF:-1 station-id="awb_bb12d924fb8b91f0e662" stream-id="aws_c57258c8735ad37124a3" codec="mp3" bitrate="80",DevZen Podcast
 https://live.devzen.ru/stream?type=.mp3
-#EXTINF:-1 station-id="awb_566accc8bd3b80684fe8" stream-id="aws_fed7989d97e17e007235" codec="mp3" bitrate="128",dewoq Lo-Fi Radio
-https://radio.dewoq.ru/listen/dewoq_lo-fi_radio/radio.mp3
-#EXTINF:-1 station-id="awb_0a34d1b7c20a39c3c654" stream-id="aws_7b9d2cb8e76f99d6c064" codec="mp3" bitrate="128",dewoq Radio
-https://radio.dewoq.ru/listen/dewoq_radio/radio.mp3
 #EXTINF:-1 station-id="awb_26756238c69c3115bd7d" stream-id="aws_501e02ab8cda194a722f" codec="aac" bitrate="0",DFM
 https://dfm.hostingradio.ru/dfm96.aacp?0.28225617725168517
 #EXTINF:-1 station-id="awb_48486e52910b6c7ea46e" stream-id="aws_ba22839bcf31a2f63d7a" codec="aac" bitrate="0",DFM
@@ -662,7 +654,7 @@ https://cast.severmedia.ru:5443/DIFM_11_01
 #EXTINF:-1 station-id="awb_eee3984c8cde68189bac" stream-id="aws_c0ba81ba15843d9fa8ef" codec="mp3" bitrate="192",Dharma1937
 http://second.dharma1937.fm:7777/live
 #EXTINF:-1 station-id="awb_6188bf5c0f51786f280f" stream-id="aws_d3a5667139db752fb000" codec="mp3" bitrate="256",Dinamit FM
-https://listen9.myradio24.com/76923
+https://myradio24.org/76923
 #EXTINF:-1 station-id="awb_970031092a1c3b502f02" stream-id="aws_352a24d6b42b67391856" codec="aac+" bitrate="320",Disco
 http://79.120.77.11:8000/disco
 #EXTINF:-1 station-id="awb_ef7facda2fc79b52e340" stream-id="aws_6fcef5eba6cb39c0b64d" codec="mp3" bitrate="128",DISCO 80-90
@@ -847,6 +839,8 @@ http://79.120.39.202:8000/futuregarage
 https://gachiradio.com/play
 #EXTINF:-1 station-id="awb_8b288df9707bf893d20e" stream-id="aws_e761431e6d28b2b16eac" codec="mp3" bitrate="128",GachiBass Radio
 https://radio.gachibass.us.to/fisting
+#EXTINF:-1 station-id="awb_081ce18c9bab9d6fde96" stream-id="aws_44c538fa9398ca416e31" codec="aac" bitrate="100",Gangsta Deep by DFM.ru
+https://hls-01-dfm.hostingradio.ru/gangstadeep/playlist.m3u8
 #EXTINF:-1 station-id="awb_30a8d23c92b72ef988d3" stream-id="aws_0f311e201e348247a16a" codec="mp3" bitrate="128",Garage FM
 https://garagefm.ru/streaming/Garagefm128
 #EXTINF:-1 station-id="awb_73543670c5a6a3fc5970" stream-id="aws_3366de9a6d5cb4212635" codec="mp3" bitrate="192",Garage FM Online
@@ -1065,7 +1059,7 @@ https://hitfm.hostingradio.ru/hitfm96.aacp
 https://hitfm.hostingradio.ru/hitfm96.aacp
 #EXTINF:-1 station-id="awb_781df6230dec759596e6" stream-id="aws_fa68b5fd6ebc6ca66713" codec="mp3" bitrate="128",Hitradio Center Megamix
 http://212.30.80.195:8066/stream
-#EXTINF:-1 station-id="awb_9d4d4fe24902684a2bcf" stream-id="aws_e85564629943bbbce9fe" codec="mp3" bitrate="128",Horoshee Radio
+#EXTINF:-1 station-id="awb_9d4d4fe24902684a2bcf" stream-id="aws_e85564629943bbbce9fe" codec="aac" bitrate="48",Horoshee Radio
 http://air7.amgradio.ru/Horoshee
 #EXTINF:-1 station-id="awb_c7caa5c135d9a655d004" stream-id="aws_03628fb2f1669329cef1" codec="aac+" bitrate="320",House
 http://79.120.77.11:8000/house
@@ -1286,7 +1280,7 @@ http://montecarlo.hostingradio.ru/mcsweet96.aacp
 #EXTINF:-1 station-id="awb_104670fc479383e10ffc" stream-id="aws_22de2e253835ad79ade1" codec="aac+" bitrate="96",MonteCarlo Chill-Lounge
 https://mc-chilllonge.hostingradio.ru/chilllonge96.aacp
 #EXTINF:-1 station-id="awb_b1baded1769fa113c107" stream-id="aws_6c3e33bde7159b2d9e5f" codec="aac" bitrate="128",MOSCOW MADNESS
-https://stream3.radiogoose.ru/listen/hardcore/play
+https://stream.radiogoose.ru/listen/hardcore/play
 #EXTINF:-1 station-id="awb_7c9ddfa720d8e9c132d4" stream-id="aws_e26bc72badcbe7375269" codec="mp3" bitrate="128",Moskva FM
 http://icecast.vgtrk.cdnvideo.ru/moscowfm128?v=1550419566950
 #EXTINF:-1 station-id="awb_1264e12be53849499d04" stream-id="aws_6390899b5ff45ea24fd1" codec="aac" bitrate="320",MOTORADIO
@@ -1696,7 +1690,7 @@ https://radio.aifm.su/listen/aifm/radio.mp3
 #EXTINF:-1 station-id="awb_516f3703bfb2025ed246" stream-id="aws_9eac0369ef6496ed4152" codec="mp3" bitrate="128",Radio AnimKLATU
 https://animklatu.stream.laut.fm/animklatu?t302=2026-08-22_03-28-34&uuid=a40653eb-16d1-4b55-8ef3-b0e225694357
 #EXTINF:-1 station-id="awb_516f3703bfb2025ed246" stream-id="aws_44765ce7a0d171d62362" codec="mp3" bitrate="128",Radio AnimKLATU
-https://animklatu.stream.laut.fm/animklatu?uuid=dd784680-b421-5030-3ee5-de2359a6e92a&t302=2026-12-14_03-52-43
+https://stream.laut.fm/animklatu
 #EXTINF:-1 station-id="awb_e62822366af99f02c1df" stream-id="aws_2c40344fe51d18cd313b" codec="mp3" bitrate="192",Radio Anonymous
 http://anon.fm:8000/radio
 #EXTINF:-1 station-id="awb_be626af254f6ba96f03e" stream-id="aws_e3757b3dd7fe35c5d41e" codec="mp3" bitrate="128",Radio Blago
@@ -2632,7 +2626,7 @@ https://myradio24.org/2666
 #EXTINF:-1 station-id="awb_1efb4b60aafd46490247" stream-id="aws_08fbdaeaf8d8797d697d" codec="mp3" bitrate="128",Radio Sputnik Mundo Latam
 https://icecast-rian.cdnvideo.ru/voicespa
 #EXTINF:-1 station-id="awb_0535ac472f5a0af2965e" stream-id="aws_5bd342fd4bbedd7bcd27" codec="mp3" bitrate="0",Radio Sputnik Volgograd 105.1FM
-https://stream1.sputnikfm.ru/sputnik_mp3
+https://online.sputnikfm.ru/sputnik_mp3
 #EXTINF:-1 station-id="awb_db35533823b040bc1253" stream-id="aws_610b8d747d7bc2ed54ae" codec="aac+" bitrate="96",Radio Svetigora
 http://159.69.117.253:8879/;
 #EXTINF:-1 station-id="awb_4aa0e175cf5fe40bd1f4" stream-id="aws_968abe09e3948a6344a5" codec="mp3" bitrate="0",Radio Tourist
@@ -2652,7 +2646,7 @@ http://91.203.176.214:8000/vesnafm
 #EXTINF:-1 station-id="awb_3c61d15b6725caece7c5" stream-id="aws_78f7351dd514225db86c" codec="mp3" bitrate="320",Radio Vibe
 http://live.lofiradio.ru:8000/vibe_mp3_320
 #EXTINF:-1 station-id="awb_5f1bc8916885dc99b643" stream-id="aws_808ad3239b314978f22c" codec="mp3" bitrate="128",Radio Voice of Burma
-http://listen7.myradio24.com/39982
+http://myradio24.org/39982
 #EXTINF:-1 station-id="awb_ff1d0f81b76194965b90" stream-id="aws_efc9dd26f15565919542" codec="mp3" bitrate="192",Radio Xammep
 https://studio.radioxammep.ru/listen/xammepdance/radio.mp3
 #EXTINF:-1 station-id="awb_d27274874130c3b7391f" stream-id="aws_99ce447b2f5c99960b02" codec="mp3" bitrate="0",Radio Yuldash
@@ -2905,7 +2899,7 @@ http://89.223.45.5:8000/terra-160
 http://segenswelle.de:8000/russisch
 #EXTINF:-1 station-id="awb_24a53490727773f52d73" stream-id="aws_4759c92bdec8ace5dbc5" codec="mp3" bitrate="128",seva ru
 https://seva.ru/radio/stream
-#EXTINF:-1 station-id="awb_bf91879c0ab9956de736" stream-id="aws_881dec39722dabe3e4fe" codec="mp3" bitrate="128",Sevastopol FM
+#EXTINF:-1 station-id="awb_bf91879c0ab9956de736" stream-id="aws_881dec39722dabe3e4fe" codec="aac" bitrate="48",Sevastopol FM
 http://air6.amgradio.ru/SFM
 #EXTINF:-1 station-id="awb_9806a89521360d344fc0" stream-id="aws_22a02ab4e1e0d4f52d2b" codec="unknown" bitrate="996",Shanson TV / Шансон ТВ
 https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
@@ -2945,7 +2939,7 @@ http://79.111.14.76:8000/souljazz
 http://radio.soullive.ru:8000/soul128
 #EXTINF:-1 station-id="awb_6a7867920681c47c4cfc" stream-id="aws_dece7445f0e93159de21" codec="aac" bitrate="128",soundpark deep
 https://h.getradio.me/spdeep/hls.m3u8
-#EXTINF:-1 station-id="awb_3a03a3f2969d5fbeffea" stream-id="aws_983267ace1b174ea66ed" codec="aac,h.264" bitrate="2590",Soyuz TV
+#EXTINF:-1 station-id="awb_3a03a3f2969d5fbeffea" stream-id="aws_983267ace1b174ea66ed" codec="aac,h.264" bitrate="2480",Soyuz TV
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 station-id="awb_dc918e8f3f95d7edffc6" stream-id="aws_0c10ff55176c5b92ea37" codec="mp3" bitrate="192",SpaceSynth.Ru Online Radio
 https://myradio24.org/1987
@@ -3050,7 +3044,7 @@ https://versum.one/listen/versum/radio.mp3
 #EXTINF:-1 station-id="awb_e83f2d28efe726aa40fd" stream-id="aws_a4c89721d939b2a7c326" codec="mp3" bitrate="192",Vesti fm
 https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps
 #EXTINF:-1 station-id="awb_83569bbcfeab8d3638d9" stream-id="aws_31d0f693490ce48574f0" codec="mp3" bitrate="256",VFM
-http://player.vfmradio.ru/stream.ogg
+https://s.fmplay.ru/1620e629
 #EXTINF:-1 station-id="awb_7af44c2235ff51a0fb4e" stream-id="aws_655140f5a26b1c7c5a30" codec="mp3" bitrate="320",VIBE
 https://live.lofiradio.ru/vibe_mp3_320
 #EXTINF:-1 station-id="awb_3452be3e43bec183b45c" stream-id="aws_3e31b2f60ee370e4a453" codec="aac+" bitrate="320",Violin - Radio Caprice
@@ -3075,8 +3069,6 @@ https://air2.volna.top/VostokFM-MSK
 https://vtcradio.com:8005/stream
 #EXTINF:-1 station-id="awb_ead3f3fa1129f7b9fb7b" stream-id="aws_266f2bf3b5c6be551c2b" codec="aac" bitrate="128",Wave Anime Radio
 https://channel_1.waveani.fun/stream
-#EXTINF:-1 station-id="awb_ead3f3fa1129f7b9fb7b" stream-id="aws_eda4c67bf671eaf014a5" codec="aac" bitrate="320",Wave Anime Radio
-https://channel_3.waveani.fun/stream
 #EXTINF:-1 station-id="awb_1371ab857da2c3e7a9ee" stream-id="aws_a0579be91dbf45df4d88" codec="aac+" bitrate="320",Western Swing Music - Caprice Radio
 http://79.120.12.130:8000/westernswing
 #EXTINF:-1 station-id="awb_ce25a6b8a4c25b224279" stream-id="aws_fcb74c5f1fd45fb367f2" codec="aac" bitrate="192",Witch House on WaveRadio
@@ -3156,7 +3148,7 @@ https://stream.cassiopeia-station.ru:1285/stream
 #EXTINF:-1 station-id="awb_5528d3a07a5f7c0bb10a" stream-id="aws_fb4492031b67f5dd175d" codec="aac" bitrate="0",Ария радио
 https://stream03.pcradio.app/Aria-hi
 #EXTINF:-1 station-id="awb_a3d645e7e0bc4c68d040" stream-id="aws_12c0705d4492f7416e91" codec="aac" bitrate="0",Армейские песни (18+)
-https://stream03.pcradio.app/Armejskie_pesni-med
+https://stream.pcradio.ru/Armejskie_pesni-med
 #EXTINF:-1 station-id="awb_5328d3430697d3b6de5d" stream-id="aws_24652c0d936086e6f0e2" codec="mp3" bitrate="0",Арти
 https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=8393&type=s1
 #EXTINF:-1 station-id="awb_a3367f39cc76246a27af" stream-id="aws_e82afdc97c45880553b0" codec="mp3" bitrate="256",Асса
@@ -3166,7 +3158,7 @@ https://streamer01.1028.fm:8443/arstream
 #EXTINF:-1 station-id="awb_4ba809e16e50a6f105d9" stream-id="aws_1399f6965b31f6fd7fd0" codec="mp3" bitrate="128",Атаман ФМ
 https://listen5.myradio24.com/ataman
 #EXTINF:-1 station-id="awb_c723dbe3118f1bde4a3a" stream-id="aws_c7e257d59858db2e76c3" codec="aac" bitrate="0",АукцЫон
-https://stream03.pcradio.app/auktsyon-hi
+https://stream.pcradio.ru/auktsyon-hi
 #EXTINF:-1 station-id="awb_22b3e8f8f1437f1c5e94" stream-id="aws_40c9c03cfe99f0c5aceb" codec="mp3" bitrate="0",Ашкадар
 https://radio.mediacdn.ru/ashkadar.mp3
 #EXTINF:-1 station-id="awb_c5f7c1eccfdf53c4190d" stream-id="aws_bfe92a428bd61ed5bbed" codec="mp3" bitrate="0",Ашҡаҙар
@@ -3218,7 +3210,7 @@ http://176.65.38.3:8000/blagovest
 #EXTINF:-1 station-id="awb_18475151eb0625673a5b" stream-id="aws_e53324500fc571876520" codec="aac" bitrate="100",Болгар Радиосы
 https://online.bolgarradio.com/radio/stream/radio.m3u8
 #EXTINF:-1 station-id="awb_0ec66e60b148ca341c6e" stream-id="aws_cc879530714b5b66be32" codec="aac" bitrate="0",Браво
-https://stream03.pcradio.app/Bravo-hi
+https://stream.pcradio.ru/Bravo-hi
 #EXTINF:-1 station-id="awb_46ecdcc8438279cbd57d" stream-id="aws_f18f491b63632fe3fa6a" codec="mp3" bitrate="192",Брежнев FM
 http://185.20.226.222:8000/brezhnev
 #EXTINF:-1 station-id="awb_b743dca41743fa42eba0" stream-id="aws_1983e8b4e16eec305931" codec="mp3" bitrate="128",Бродяга On-Line
@@ -3228,7 +3220,7 @@ http://burlesquefm.ru:8000/radio
 #EXTINF:-1 station-id="awb_ad3e1ef5b4488bb3b0da" stream-id="aws_e85c516b1d37280bff6c" codec="mp3" bitrate="128",Буряад FM Улан-Удэ
 https://buryadfm.hostingradio.ru:8018/buryadfm128.mp3
 #EXTINF:-1 station-id="awb_93dcfcfcb70eba85e52a" stream-id="aws_93e71d937d09b9df6fde" codec="aac" bitrate="0",Бутырка
-https://stream03.pcradio.app/Butirka-hi
+https://stream.pcradio.ru/Butirka-hi
 #EXTINF:-1 station-id="awb_a830abfe9abaac29e511" stream-id="aws_d826b10151217f233b10" codec="mp3" bitrate="128",Быть Добру!
 https://misato.ru-hoster.com:8071/stream?e0ff
 #EXTINF:-1 station-id="awb_9c55eda402129ffb5214" stream-id="aws_141245a50fe8a6471b24" codec="mp3" bitrate="160",Валдай FM
@@ -3274,7 +3266,7 @@ https://myradio24.org/1054
 #EXTINF:-1 station-id="awb_63505b10dbdb8fae1060" stream-id="aws_04b92fcd5cc0fa0d4d55" codec="mp3" bitrate="128",Вечная молодость
 http://misato.ru-hoster.com:8037/stream
 #EXTINF:-1 station-id="awb_e96519e29dc6296ebd2b" stream-id="aws_3a0ff369a13db4937adf" codec="aac" bitrate="0",ВИА Синяя птица
-https://stream03.pcradio.app/via_sinyaya_ptica-hi
+https://stream.pcradio.ru/via_sinyaya_ptica-hi
 #EXTINF:-1 station-id="awb_7238a01c998fdc30183c" stream-id="aws_12b23238beb7948f645b" codec="aac+" bitrate="64",ВИА СССР
 https://pub0101.101.ru/stream/pro/aac/64/36
 #EXTINF:-1 station-id="awb_52267432922ff08af837" stream-id="aws_e2e627c878fc88e758ec" codec="aac" bitrate="0",Виктор Цой (Кино)
@@ -3310,11 +3302,11 @@ https://rr-vysockij.hostingradio.ru/vysockij96.aacp
 #EXTINF:-1 station-id="awb_4b3c7d0af483cdf10722" stream-id="aws_0b9595c8032559e0f532" codec="mp3" bitrate="128",Вышка
 https://stream.vyshka24.ru/256
 #EXTINF:-1 station-id="awb_a5c4e93e8c5e891c728d" stream-id="aws_accef51c3f238db0557d" codec="aac" bitrate="0",Вячеслав Добрынин
-https://stream03.pcradio.app/Dobrynin_Vjacheslav-hi
+https://stream.pcradio.ru/Dobrynin_Vjacheslav-hi
 #EXTINF:-1 station-id="awb_cb9a54e7b2adb88db77e" stream-id="aws_8fdb3f0b55816963a896" codec="mp3" bitrate="128",Гардарика
 https://stream.gardaricafm.ru:8443/stream.mp3
 #EXTINF:-1 station-id="awb_c605f6b16c501a718579" stream-id="aws_6b560257d3c3c419d561" codec="aac" bitrate="0",Гарик Сукачёв
-https://stream03.pcradio.app/Garik_Sukachov-hi
+https://stream.pcradio.ru/Garik_Sukachov-hi
 #EXTINF:-1 station-id="awb_2f769b72a89c7ab09c3f" stream-id="aws_a6ffd63677800f054c17" codec="mp3" bitrate="96",Гималаи
 https://radiohimalaya.s02.radio-tochka.com:4905/radio
 #EXTINF:-1 station-id="awb_bd6d76ce6ce02a715bf3" stream-id="aws_c4536fde46157cc0f716" codec="mp3" bitrate="0",Говорит Майкоп
@@ -3366,7 +3358,7 @@ https://stream3.radiogoose.ru/listen/dnb/play
 #EXTINF:-1 station-id="awb_1463520726cb0e06f587" stream-id="aws_8c8be16068ec0f7703e8" codec="aac" bitrate="128",ГУСЬ.Мидтемпо
 https://stream1.radiogoose.ru/listen/midtempo/play
 #EXTINF:-1 station-id="awb_a40615af1e0a500d80f6" stream-id="aws_0a7bd46774a2737ad5a2" codec="aac" bitrate="128",ГУСЬ.Олдскул
-https://stream1.radiogoose.ru/listen/oldschool/play
+https://stream.radiogoose.ru/listen/oldschool/play
 #EXTINF:-1 station-id="awb_adb5f66bb45c8cda817d" stream-id="aws_c181e197b7f8710af8db" codec="aac" bitrate="128",ГУСЬ.Рок
 https://stream.radiogoose.ru/listen/rock/play
 #EXTINF:-1 station-id="awb_128191c5c0e6c887d50d" stream-id="aws_89056c210c52fdd5560f" codec="aac" bitrate="128",ГУСЬ.Рус
@@ -3378,9 +3370,9 @@ https://stream3.radiogoose.ru/listen/phonk/play
 #EXTINF:-1 station-id="awb_b07c0c78de93bf77ef1e" stream-id="aws_fff69939cc6a38517ebd" codec="aac" bitrate="128",ГУСЬ.Хардденс
 https://stream1.radiogoose.ru/listen/harddance/play
 #EXTINF:-1 station-id="awb_d69ad4f60098caec6948" stream-id="aws_9eacfd643e49cd733e66" codec="aac" bitrate="128",ГУСЬ.Хардстайл
-https://stream3.radiogoose.ru/listen/hardstyle/play
+https://stream.radiogoose.ru/listen/hardstyle/play
 #EXTINF:-1 station-id="awb_2624375bffdfc39b7537" stream-id="aws_a679793d802cf725a07f" codec="aac" bitrate="128",ГУСЬ.Электро
-https://stream4.radiogoose.ru/listen/electro/play
+https://stream.radiogoose.ru/listen/electro/play
 #EXTINF:-1 station-id="awb_d80b0db76164aec2baa4" stream-id="aws_52e7807c44a94bdeba02" codec="mp3" bitrate="320",Дальнобой-2
 https://listen7.myradio24.com/4807
 #EXTINF:-1 station-id="awb_280829d0374d200121a8" stream-id="aws_f1d2ea4f0942bd65b7ce" codec="mp3" bitrate="128",Два Берега
@@ -3412,7 +3404,7 @@ https://online.dialogfm.ru/
 #EXTINF:-1 station-id="awb_ec83ac4b671c9137d8bd" stream-id="aws_ff2021fc25e8aad5ade0" codec="mp3" bitrate="0",Дигравиль ФМ
 https://jecarchive.ru/radio.mp3
 #EXTINF:-1 station-id="awb_0ffc897996a4c71c2423" stream-id="aws_eeab97e178bfcbacbb18" codec="mp3" bitrate="256",Динамит FM
-http://listen7.myradio24.com/76923
+https://s.fmplay.ru/abc3ba94
 #EXTINF:-1 station-id="awb_d6bf8b75e31c9590b71d" stream-id="aws_63cba9625bbda858554f" codec="mp3" bitrate="256",диполь
 https://icecast-sibinformburo.cdnvideo.ru/dipolfm
 #EXTINF:-1 station-id="awb_a915839c977dfa3b21d9" stream-id="aws_7540b25ee94f99fc0193" codec="mp3" bitrate="128",Дискач 90s Мегахит ДНР
@@ -3486,7 +3478,7 @@ http://emgregion.hostingradio.ru:8064/yaroslavl.dorognoe.mp3
 #EXTINF:-1 station-id="awb_9a41ce0d1cba2979cb0d" stream-id="aws_aca749efe91a14593ea7" codec="mp3" bitrate="192",Древо
 https://radio2.4m3.ru/listen/drevo/radio.mp3
 #EXTINF:-1 station-id="awb_1842b91a43ca76e6b463" stream-id="aws_e20bfb91341c3eeb2e2d" codec="mp3" bitrate="128",Душевный восторг
-https://listen9.myradio24.com/74127
+https://myradio24.org/74127
 #EXTINF:-1 station-id="awb_d5020f5c4703b71a40be" stream-id="aws_e8d45c8fd54ab1dd346a" codec="aac" bitrate="0",Дюна
 https://stream03.pcradio.app/Djuna-hi
 #EXTINF:-1 station-id="awb_024ce9504d6c3734837a" stream-id="aws_61eaf2561ecb70ce142a" codec="mp3" bitrate="192",Дядя Ваня на даче (18+)
@@ -3529,8 +3521,6 @@ http://online-2.gkvr.ru:8000/europa_rnd_64.aac
 http://emgregion.hostingradio.ru:8064/samara.europaplus.mp3
 #EXTINF:-1 station-id="awb_55dd4a5b1d90c94072fa" stream-id="aws_64d5409d200d41c59e0c" codec="mp3" bitrate="256",Европа Плюс Санкт-Петербург 100.5 FM
 http://emgregion.hostingradio.ru:8064/spb.europaplus.mp3
-#EXTINF:-1 station-id="awb_4c4fb37e929dbe72097e" stream-id="aws_e71fe12ba7cc389cb162" codec="mp3" bitrate="120",Европа Плюс Хабаровск 105.6 FM
-http://emgregion.hostingradio.ru:8064/habarovsk.europaplus.mp3
 #EXTINF:-1 station-id="awb_08c972e8e5452f42e22f" stream-id="aws_3fe04649022a8a5dd48c" codec="mp3" bitrate="0",Европа Плюс Ярославль 105.1 FM
 http://emgregion.hostingradio.ru:8064/yaroslavl.europaplus.mp3
 #EXTINF:-1 station-id="awb_06a84fc8e907f539f2af" stream-id="aws_5c20127c694123a1426d" codec="aac+" bitrate="64",Женский Stand Up
@@ -3540,7 +3530,7 @@ https://listen8.myradio24.com/8144
 #EXTINF:-1 station-id="awb_a0e67c4c09f1f8e27819" stream-id="aws_61d5e1655fe0fad8c27a" codec="mp3" bitrate="128",За облаками
 http://195.88.63.114:8000/zaoblakami?type=.pls
 #EXTINF:-1 station-id="awb_a6db92ca9e94c60fe291" stream-id="aws_792360441514c1da1225" codec="mp3" bitrate="128",За!Радио (Мелитополь)
-https://listen9.myradio24.com/86040
+https://myradio24.org/86040
 #EXTINF:-1 station-id="awb_8be68a9caa478ce2d671" stream-id="aws_c9b9949ca3589bbe903f" codec="mp3" bitrate="128",Забытая кассета
 https://casseta-disco.ru:6270/stream
 #EXTINF:-1 station-id="awb_68254c7325078c6b5ae6" stream-id="aws_bfb7e09dbe5fc21cd138" codec="mp3" bitrate="128",Забытая кассета
@@ -3556,7 +3546,7 @@ https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
 #EXTINF:-1 station-id="awb_930146e9d27cd4603f0f" stream-id="aws_b17fd8cde98fe90108c8" codec="aac+" bitrate="96",Звездатые Десятые
 https://rr-10.hostingradio.ru/rr1096.aacp
 #EXTINF:-1 station-id="awb_30cad3f8ce46437966d5" stream-id="aws_abf4b6922c8ac5fcff07" codec="aac" bitrate="0",Звери
-https://stream03.pcradio.app/Zveri-hi
+https://stream.pcradio.ru/Zveri-hi
 #EXTINF:-1 station-id="awb_a6122d0db1a469239476" stream-id="aws_a75e1fa92ae78ac10e70" codec="mp3" bitrate="128",Звуки Природы
 https://zvuki.amgradio.ru/Zvuki
 #EXTINF:-1 station-id="awb_5ed499375aa05d197390" stream-id="aws_3cd3e8f007319fa19578" codec="aac+" bitrate="96",Зимнее Любимое
@@ -3582,14 +3572,14 @@ http://vm2083793.42ssd.had.wf:8000/online
 #EXTINF:-1 station-id="awb_589065f38618051d04dd" stream-id="aws_70317c7f1071a9029ca8" codec="mp3" bitrate="320",Инфинити
 http://online.radioinfiniti.ru:8000/radio_stream.mp3
 #EXTINF:-1 station-id="awb_459496ed5c7e842c7430" stream-id="aws_cceeeec040efa4342597" codec="aac" bitrate="0",Ирина Аллегрова
-https://stream03.pcradio.app/irina_allegrova-hi
+https://stream.pcradio.ru/irina_allegrova-hi
 #EXTINF:-1 station-id="awb_6954bcb3463e153651b5" stream-id="aws_b562c25293ef95150c2b" codec="aac" bitrate="0",Ирина Круг
-https://stream03.pcradio.app/irina_krug-hi
+https://stream.pcradio.app/irina_krug-hi
 #EXTINF:-1 station-id="awb_618048d4882e00cd948f" stream-id="aws_f9dbae8b9c35b95bd2ae" codec="mp3" bitrate="128",Искатель
 http://iskatel.hostingradio.ru:8015/iskatel-128.mp3
 #EXTINF:-1 station-id="awb_813463c5ee94413ddd82" stream-id="aws_61d2ac1ec22a427c5ecd" codec="mp3" bitrate="128",Истина Сегодня
 https://c18.radioboss.fm:8475/stream
-#EXTINF:-1 station-id="awb_cf1408592f6ee876bbe8" stream-id="aws_c43151e99437e35fd62c" codec="mp3" bitrate="128",й
+#EXTINF:-1 station-id="awb_cf1408592f6ee876bbe8" stream-id="aws_c43151e99437e35fd62c" codec="aac" bitrate="48",й
 https://rufm.amgradio.ru/rufm
 #EXTINF:-1 station-id="awb_24a3732e738e5bf8b721" stream-id="aws_6dd9403599979f177a1d" codec="mp3" bitrate="160",Кавказ Радио Волна (Владикавказ, 90.8 FM)
 http://radio.alania.net:8000/kvk
@@ -3602,7 +3592,7 @@ http://icecast-studio21.cdnvideo.ru/KalynaK_1a
 #EXTINF:-1 station-id="awb_d8e2e744bc7d2658d81f" stream-id="aws_02b40cd03f477518206f" codec="mp3" bitrate="192",Калина Красная Владимир 106.9 FM
 http://vladregion.ru:8000/kalina
 #EXTINF:-1 station-id="awb_b72220333459b42d9d01" stream-id="aws_b22dd59519d4e7169e6a" codec="aac" bitrate="0",Калинов Мост
-https://stream03.pcradio.app/Kalinov_most-hi
+https://stream.pcradio.ru/Kalinov_most-hi
 #EXTINF:-1 station-id="awb_c689444cddc45c12f68d" stream-id="aws_cd2bff2780b3faa42776" codec="mp3" bitrate="128",Кальян FM
 https://a3.radioheart.ru:9002/RH7347
 #EXTINF:-1 station-id="awb_acf34b619329d1f9e022" stream-id="aws_c29ead62b889c71bf798" codec="aac+" bitrate="96",Кальян Рэп (DFM)
@@ -3666,7 +3656,7 @@ http://kpradio.hostingradio.ru:8000/habarovsk.radiokp64.mp3
 #EXTINF:-1 station-id="awb_13f2a7f51d25218ae1c5" stream-id="aws_0941d9902ad37c403fc3" codec="mp3" bitrate="128",Комсомольская правда Ярославль 96.2 FM
 http://kpradio.hostingradio.ru:8000/yaroslavl.radiokp128.mp3
 #EXTINF:-1 station-id="awb_4f4c83144c1346dabc9d" stream-id="aws_0dba2635cefb0f429bb0" codec="aac" bitrate="0",Король и шут радио
-https://stream03.pcradio.app/Korol_i_Shut-hi
+https://stream.pcradio.ru/Korol_i_Shut-hi
 #EXTINF:-1 station-id="awb_12fca59a6fe63a41556c" stream-id="aws_f1316e2eaaf279f0d3ff" codec="aac" bitrate="0",Коррозия металла
 https://stream03.pcradio.app/korrozia_metalla-hi
 #EXTINF:-1 station-id="awb_ec9d882470bf20709c4d" stream-id="aws_3292b5f71b6ab2310c1e" codec="mp3" bitrate="128",Кофемания ФМ
@@ -3680,7 +3670,7 @@ https://radiokrasota.ru:1035/stream
 #EXTINF:-1 station-id="awb_97fba492adb41bf75a06" stream-id="aws_2502fef12e9d8819abbe" codec="aac" bitrate="0",Крематорий
 https://stream03.pcradio.app/krematoriy-hi
 #EXTINF:-1 station-id="awb_212c34aa07e34077cb8d" stream-id="aws_0430afeef47536e177b5" codec="aac" bitrate="0",Кукрыниксы
-https://stream03.pcradio.app/Kukryniksy-hi
+https://stream.pcradio.ru/Kukryniksy-hi
 #EXTINF:-1 station-id="awb_45a63f471fe851fe8323" stream-id="aws_c5a35928b43852f420e1" codec="aac+" bitrate="64",Культура (AAC+)
 https://icecast-vgtrk.cdnvideo.ru/kulturafm_aac_64kbps
 #EXTINF:-1 station-id="awb_6a5c482cf97e9035625e" stream-id="aws_7b2a1bb1e05062b88f73" codec="mp3" bitrate="128",Күңел радиосы
@@ -3708,11 +3698,11 @@ https://listen1.myradio24.com/23737
 #EXTINF:-1 station-id="awb_d6a4b3d6964669101789" stream-id="aws_ff22b6095e97c5613b6d" codec="mp3" bitrate="64",Лисица
 https://a7.radioheart.ru:8005/RH24945
 #EXTINF:-1 station-id="awb_d92f26f671059d941cc4" stream-id="aws_bf6bde9857e14dfb41c5" codec="aac" bitrate="0",Лихие 90-е
-https://stream03.pcradio.app/lihie90epcradio-hi
+https://stream.pcradio.ru/lihie90epcradio-hi
 #EXTINF:-1 station-id="awb_c2720e5ad612f8742f76" stream-id="aws_da2916aff6d7e670a061" codec="mp3" bitrate="128",Луки ФМ
 https://s.fmplay.ru/e4becb3f
 #EXTINF:-1 station-id="awb_bb8c4b39b0668e8c53cf" stream-id="aws_3cc4baf15fc9713b9e23" codec="aac" bitrate="0",Любовь Успенская
-https://stream03.pcradio.app/Ljubov_Uspenskaja-hi
+https://stream.pcradio.ru/Ljubov_Uspenskaja-hi
 #EXTINF:-1 station-id="awb_ebc9874262e7c174e892" stream-id="aws_cacc7c0a5bff32fa4cd1" codec="aac" bitrate="0",Любэ
 https://stream03.pcradio.app/Lyube-hi
 #EXTINF:-1 station-id="awb_984f901c70c3eeba8ac4" stream-id="aws_27c7ef9f92e97793834f" codec="mp3" bitrate="0",Макс FM
@@ -3748,13 +3738,13 @@ http://radiomv.hostingradio.ru/radiomv128.mp3
 #EXTINF:-1 station-id="awb_dc9ad746316b30e059df" stream-id="aws_99c24f3df0451769f6c6" codec="mp3" bitrate="0",Милицейская волна НН
 https://radiomv.hostingradio.ru:80/radiomv128.mp3
 #EXTINF:-1 station-id="awb_f5aae72f2b7d93b2fb9b" stream-id="aws_61d3376171c14f5ccb85" codec="aac" bitrate="0",Мираж
-https://stream03.pcradio.app/Mirazh-hi
+https://stream.pcradio.ru/Mirazh-hi
 #EXTINF:-1 station-id="awb_3ef658625ab11632ed3e" stream-id="aws_bf76f52e83e077c44c73" codec="mp3" bitrate="128",МИРГАРД
 https://listen9.myradio24.com/bopoh
 #EXTINF:-1 station-id="awb_4550b3d7d7633dbe76ac" stream-id="aws_3a5476cd43cd02b720ab" codec="aac" bitrate="0",Михаил Круг Радио
-https://stream03.pcradio.app/Michail_Krug-hi
+https://stream.pcradio.ru/Michail_Krug-hi
 #EXTINF:-1 station-id="awb_1effd37391c9ae5c0c63" stream-id="aws_7985a9e63d183e8e0244" codec="mp3" bitrate="128",Мои музыкальные острова
-https://listen9.myradio24.com/nodar503
+https://myradio24.org/nodar503
 #EXTINF:-1 station-id="awb_7a327af492bfffa02399" stream-id="aws_2aee40fb40d7cda703d7" codec="mp3" bitrate="128",МОЙГИДтв — аудиоэкскурсии (moygid.online)
 https://moygid.online/radio.mp3
 #EXTINF:-1 station-id="awb_88d12bf5d85330f71937" stream-id="aws_8aa2ff66627054232870" codec="aac+" bitrate="96",Монте Карло Winter Cup
@@ -3772,11 +3762,11 @@ https://geshou.s02.radio-tochka.com:5005/stream
 #EXTINF:-1 station-id="awb_99677acfa953526891c0" stream-id="aws_26ab5d813207acaaac4f" codec="unknown" bitrate="0",Музыка2 International
 http://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 station-id="awb_156253e8eef1a2e6992a" stream-id="aws_639820021a355adef809" codec="aac" bitrate="0",Мумий Тролль
-https://stream03.pcradio.app/Mumyi_Trol-hi
+https://stream.pcradio.ru/Mumyi_Trol-hi
 #EXTINF:-1 station-id="awb_6dd5e6b065a536beab10" stream-id="aws_fa3d9542c21e8fe4b469" codec="aac" bitrate="0",Муслим Магомаев
-https://stream03.pcradio.app/Muslim_Magomaev-hi
+https://stream.pcradio.ru/Muslim_Magomaev-hi
 #EXTINF:-1 station-id="awb_620aaf03a5f65c357c41" stream-id="aws_b4b70a10a0ab0643b48e" codec="mp3" bitrate="128",Мята Gold
-https://drh-node-01.dline-media.com/gold
+https://drh-connect.dline-media.com/gold
 #EXTINF:-1 station-id="awb_fedc6da4e785249a7ecf" stream-id="aws_9274ded77582946b1708" codec="mp3" bitrate="0",Н-Радио
 https://s.fmplay.ru/fc6fcf8a
 #EXTINF:-1 station-id="awb_c492fae12557f79a8132" stream-id="aws_64e9e642ac31d74f63ad" codec="aac" bitrate="113",На шашлыки!
@@ -3824,7 +3814,7 @@ http://aska.ru-hoster.com:8006/stream
 #EXTINF:-1 station-id="awb_8782e7ba632706dc160f" stream-id="aws_9cdfd70ec91935597b58" codec="aac" bitrate="64",Нестандарт (aac • 64)
 https://listen.radionestandart.ru:8200/64.aac
 #EXTINF:-1 station-id="awb_ff94a0f2818a21927968" stream-id="aws_928a1bf2305294a02ce3" codec="mp3" bitrate="320",Несуществующая Радиостанция
-https://admin.87bpm.com:8000/radio320.mp3
+https://s.fmplay.ru/90f6f4b4
 #EXTINF:-1 station-id="awb_de1b4fa1eea35f179a1c" stream-id="aws_77553725f0e109908604" codec="mp3" bitrate="128",Новая Волна - Для Души
 https://stream.radionv.ru:4265/stream?x=1722773785710
 #EXTINF:-1 station-id="awb_d62131baebb461768b3e" stream-id="aws_770ec52f055bf93ceff5" codec="mp3" bitrate="128",Новогоднее радио
@@ -3861,8 +3851,6 @@ https://radio.4m3.ru/listen/nha/radio.mp3
 https://misato.ru-hoster.com:8037/stream
 #EXTINF:-1 station-id="awb_a1e73a19f3595e5fe0e8" stream-id="aws_66d72b395d267a7a0b05" codec="aac" bitrate="0",Олег Газманов
 https://stream03.pcradio.app/oleg_gazmanov-hi
-#EXTINF:-1 station-id="awb_0a6278722ae4743b274c" stream-id="aws_3abd8e2d518fe88100bb" codec="mp3" bitrate="192",Олегатор ФМ / OlegatorFM
-https://radio.spec-host.ru:8000/live.mp3
 #EXTINF:-1 station-id="awb_b551241768dcf9fc37de" stream-id="aws_068355361325e0f9da86" codec="mp3" bitrate="64",Омский Благгвестник
 http://segenswelle.de:8000/BG-Omsk
 #EXTINF:-1 station-id="awb_4fe18dac064267e8c3bc" stream-id="aws_2b67c26f4033cadbf089" codec="mp3" bitrate="256",Орфей - Музыка кино
@@ -4014,7 +4002,7 @@ http://146.158.96.114:8000/radio
 #EXTINF:-1 station-id="awb_f25eb35eb54438c23b85" stream-id="aws_3410d5caeb7707fe566f" codec="mp3" bitrate="0",радио АЛЬФА
 https://online.alfafm.ru/alfa_mp3
 #EXTINF:-1 station-id="awb_a05dd6e7a9db643b0f54" stream-id="aws_4fc2a4cb3e0d81c30f4d" codec="aac" bitrate="65",Радио Ангелов
-https://listen6.myradio24.com/angels_low.aac
+https://myradio24.org/angels_low.aac
 #EXTINF:-1 station-id="awb_b26123e2c741e5e12309" stream-id="aws_9009e9eaf22330fae6f9" codec="mp3" bitrate="0",Радио АСТВ
 https://stream.astv.ru/stream.mp3
 #EXTINF:-1 station-id="awb_52a5cbc30247aae3aa47" stream-id="aws_b6fb7fb34641e02184f7" codec="mp3" bitrate="0",Радио Балтийский Берег Сосновый Бор 103.0 FM
@@ -4094,7 +4082,7 @@ https://radio2.4m3.ru/listen/zavod/radio.mp3
 #EXTINF:-1 station-id="awb_c81c708b2b6f525ad150" stream-id="aws_5009296f7065fa9bd9b5" codec="mp3" bitrate="128",Радио ЗВЕЗДА - Центральная Россия
 https://zvezda-radio128.mediacdn.ru/radio/zvezda/zvezda_128
 #EXTINF:-1 station-id="awb_baff9961f687c4cbbaae" stream-id="aws_e9e94a007baed0bfebc8" codec="aac+" bitrate="128",Радио Искра
-https://a1.radioheart.ru:9001/RH73001
+https://listen.myrh.ru/RadioIskra
 #EXTINF:-1 station-id="awb_cd5cd9462329221f72db" stream-id="aws_05e4b343f7e58a77b44a" codec="mp3" bitrate="160",Радио ИхНовости
 https://radio.themm.ru/live.mp3
 #EXTINF:-1 station-id="awb_9199476e0b04fdfed41f" stream-id="aws_939d3cfa42d6191cb72a" codec="mp3" bitrate="192",Радио Карл
@@ -4254,7 +4242,7 @@ http://orfeyfm.hostingradio.ru:8034/orfeyfm64.mp3
 #EXTINF:-1 station-id="awb_9af359ebca4fd60a24f5" stream-id="aws_8031d8699cee925a1d9a" codec="mp3" bitrate="0",Радио Орфей Санкт-Петербург 97.6 FM
 https://orfeyfm.hostingradio.ru:8034/orfeyfm192.mp3
 #EXTINF:-1 station-id="awb_df0d7ff04837afa97e2b" stream-id="aws_400f98ff0c5fd8d44578" codec="mp3" bitrate="128",Радио Панельных Домов
-https://listen7.myradio24.com/panelka
+https://myradio24.org/panelka
 #EXTINF:-1 station-id="awb_db41194f45e732aa8b68" stream-id="aws_25cd6168a814575d626d" codec="aac" bitrate="64",Радио Пассаж
 http://listen.radiopassazh.ru/aac-48
 #EXTINF:-1 station-id="awb_53007329ec4e674ee0a9" stream-id="aws_f2cf4ff916adbb2b4a69" codec="aac" bitrate="64",Радио Пассаж
@@ -4486,7 +4474,7 @@ https://radio.stihoved.ru/stream
 #EXTINF:-1 station-id="awb_4874f0abf61afa682503" stream-id="aws_781c9102030f2097be99" codec="aac+" bitrate="143",Радио ТВ Твоя Волна
 https://icecast-tvoyavolna.cdnvideo.ru/tvoyavolna
 #EXTINF:-1 station-id="awb_7d787de3fd86716eb50f" stream-id="aws_edeb44ea102fb96f75f6" codec="mp3" bitrate="128",Радио ТОРНАДО
-http://listen7.myradio24.com/torrnado
+http://myradio24.org/torrnado
 #EXTINF:-1 station-id="awb_f88ef4a67fb3ec3896f7" stream-id="aws_55ab02299b947a2c3344" codec="mp3" bitrate="256",Радио Точка Симферополь 98.7 FM
 https://fm.1tvcrimea.ru:19001/stream_provod.mp3
 #EXTINF:-1 station-id="awb_9368d7d7f01298b7824d" stream-id="aws_637e6c704eea2114e871" codec="mp3" bitrate="128",Радио Трансмит
@@ -4516,7 +4504,7 @@ https://stream03.pcradio.app/i_love_90_pcradio-hi
 #EXTINF:-1 station-id="awb_d15bcb33611636ec5018" stream-id="aws_b9fc3b8a7d67ed8ef573" codec="mp3" bitrate="128",Радио Центр
 http://stream.radiocenter.net:9960/
 #EXTINF:-1 station-id="awb_8c6d63b04da81180c90f" stream-id="aws_4ff98d1fefec584b6ae3" codec="mp3" bitrate="192",Радио Чепца
-https://listen9.myradio24.com/4926
+https://myradio24.org/4926
 #EXTINF:-1 station-id="awb_b477050d6a353169517d" stream-id="aws_48c8a6544522f04e188a" codec="mp3" bitrate="128",Радио ЧипльДук
 http://radio.4duk.ru/4duk128.mp3
 #EXTINF:-1 station-id="awb_f23b0f284f6f19ed1b6c" stream-id="aws_071d5bc55e31b1a06b22" codec="mp3" bitrate="128",Радио Шансон - Radio Shanson
@@ -4623,7 +4611,7 @@ http://87.244.47.90:8000/RetroFMTula
 http://emgregion.hostingradio.ru:8064/yaroslavl.retrofm.mp3
 #EXTINF:-1 station-id="awb_d3ba6b804dffbbd6e9d8" stream-id="aws_71fd0977097d683a4873" codec="mp3" bitrate="128",Ретро Хит
 http://air.volna.top/Retro
-#EXTINF:-1 station-id="awb_d3ba6b804dffbbd6e9d8" stream-id="aws_996509f86623417e4cf4" codec="mp3" bitrate="128",Ретро Хит
+#EXTINF:-1 station-id="awb_d3ba6b804dffbbd6e9d8" stream-id="aws_996509f86623417e4cf4" codec="aac" bitrate="48",Ретро Хит
 https://retro.volna.top/Retro
 #EXTINF:-1 station-id="awb_0f165b879fb2af9c6cca" stream-id="aws_4c657453fc9bed3714bf" codec="aac" bitrate="48",РЕТРО ХИТ - RETRO HIT
 http://retro.volna.top/Retro
@@ -4673,7 +4661,7 @@ https://radiorecord.hostingradio.ru/rus96.aacp
 https://rock.amgradio.ru/RusRock
 #EXTINF:-1 station-id="awb_0b3bf14b5e8b6dd36703" stream-id="aws_90afae9d81e8893fa752" codec="aac+" bitrate="96",Русский Рок
 https://rr-russkijrok.hostingradio.ru/russkijrok96.aacp
-#EXTINF:-1 station-id="awb_5452b5e070e9329eb00d" stream-id="aws_6c6bce90201a2f98365d" codec="mp3" bitrate="128",Русский Рок - Russian Rock
+#EXTINF:-1 station-id="awb_5452b5e070e9329eb00d" stream-id="aws_6c6bce90201a2f98365d" codec="aac" bitrate="48",Русский Рок - Russian Rock
 http://rock.volna.top/RusRock
 #EXTINF:-1 station-id="awb_4e8c1dea493e82206678" stream-id="aws_505fe50debccf59921e8" codec="mp3" bitrate="128",Русский Хит
 https://air2.volna.top/RusHit-MSK
@@ -4752,9 +4740,9 @@ https://streaming.nrjaudio.fm/ou8o8xgk7oiu?origine=fluxradios
 #EXTINF:-1 station-id="awb_86bc0bdcc46a7b99ffcc" stream-id="aws_84dc7ad956c82fb70b89" codec="aac" bitrate="0",Сектор Газовой Атаки
 https://stream03.pcradio.app/sector_gazovoy_ataki-hi
 #EXTINF:-1 station-id="awb_6e38e38943d29170d271" stream-id="aws_0cbc761ad062fc405c5a" codec="aac" bitrate="0",Сергей Наговицын
-https://stream03.pcradio.app/sergey_nagovicin-hi
+https://stream.pcradio.ru/sergey_nagovicin-hi
 #EXTINF:-1 station-id="awb_8eb092542bdaf213cbda" stream-id="aws_3f8a25c3c998e5c52242" codec="aac" bitrate="0",Сергей Трофимов
-https://stream03.pcradio.app/Sergej_trofimov-hi
+https://stream.pcradio.ru/Sergej_trofimov-hi
 #EXTINF:-1 station-id="awb_62b35e8817c1902c5c47" stream-id="aws_f0c454094feafe70ab2e" codec="mp3" bitrate="128",Серебряный дождь
 http://213.59.4.27:8000/silver128.mp3
 #EXTINF:-1 station-id="awb_44df96279b003380d703" stream-id="aws_fb07bf744c883a1e1ee0" codec="mp3" bitrate="128",Серебряный Дождь Ставрополь
@@ -4789,8 +4777,6 @@ http://soyuzfm.su:8100//soyuzfm-320.mp3?1702169748633
 https://stream03.pcradio.app/Splin-hi
 #EXTINF:-1 station-id="awb_01eb66fe9712fc858015" stream-id="aws_e538619907576fffdd9e" codec="mp3" bitrate="320",Спокойное радио
 https://listen1.myradio24.com/6262
-#EXTINF:-1 station-id="awb_01eb66fe9712fc858015" stream-id="aws_16b60bb2a897cfe89522" codec="mp3" bitrate="192",Спокойное радио
-https://listen9.myradio24.com/6262
 #EXTINF:-1 station-id="awb_6b651ad4a9e8a3b5f979" stream-id="aws_3264d160151f0fad9a86" codec="mp3" bitrate="192",Справедливое Радио
 https://spravedlivo.hostingradio.ru:8022/spravedlivo128.mp3
 #EXTINF:-1 station-id="awb_fb266c457a6e35330a05" stream-id="aws_73f35a293875b832de35" codec="mp3" bitrate="128",Спутник
@@ -4917,7 +4903,7 @@ http://nov.rlnk.ru:8000/radio.hitfmn
 https://online2.gkvr.ru:8000/hitfm_nno_64.aac
 #EXTINF:-1 station-id="awb_16afb3680fbd15e40e60" stream-id="aws_64a4c165b5fc25dcaa06" codec="mp3" bitrate="128",Хит ФМ Сыктывкар 102.7 FM
 https://cast.severmedia.ru:5443/HIT_11_01
-#EXTINF:-1 station-id="awb_081970e11c7d56108a15" stream-id="aws_d2052b21a2d8cf22704f" codec="mp3" bitrate="128",ХИТОВОЕ РАДИО
+#EXTINF:-1 station-id="awb_081970e11c7d56108a15" stream-id="aws_d2052b21a2d8cf22704f" codec="mp3" bitrate="192",ХИТОВОЕ РАДИО
 https://listen9.myradio24.com/8134
 #EXTINF:-1 station-id="awb_9ddb0513ca82645dc848" stream-id="aws_908f64ae71696f31fec0" codec="aac" bitrate="48",Хорошее радио
 https://hr.amgradio.ru/Horoshee
@@ -4982,12 +4968,12 @@ http://xn--80aibovgem6j.xn--p1ai:8000/live256
 #EXTINF:-1 station-id="awb_a81b38801af793d68217" stream-id="aws_28771adcd1d9f82af233" codec="aac" bitrate="0",Юрий Шатунов Радио
 https://stream.pcradio.ru/Jurij_Shatunov-hi
 #EXTINF:-1 station-id="awb_43f24fc834a5b9c4c830" stream-id="aws_8693f7b957f5d4d1b6cb" codec="mp3" bitrate="128",ЯН-ФМ Anime
-http://animklatu.stream.laut.fm/animklatu?uuid=1b8df106-a0eb-48ba-6aaf-30a46ae627b4&t302=2026-12-14_02-27-37
+http://stream.laut.fm/animklatu
 #EXTINF:-1 station-id="awb_16740bad5c7c0562df99" stream-id="aws_82ae0fb86710fe6f88c5" codec="mp3" bitrate="128",ЯН-ФМ Trance
-https://anilibria.stream.laut.fm/anilibria?uuid=7e97dec2-b4a9-5e2c-ee9c-e2d2b5af91c4&t302=2026-12-13_22-42-05
+https://stream.laut.fm/anilibria
 #EXTINF:-1 station-id="awb_d9db1e98d6aa436de060" stream-id="aws_6bb747bf7a074a2dde3f" codec="mp3" bitrate="128",ЯН.ФМ Диско 90х РФ
 https://radio90s.stream.laut.fm/radio90s?t302=2026-08-22_00-38-10&uuid=cf855143-ffb5-4ba6-8313-fa16af1f426f
 #EXTINF:-1 station-id="awb_d9db1e98d6aa436de060" stream-id="aws_d089b25eb05200dc0070" codec="mp3" bitrate="128",ЯН.ФМ Диско 90х РФ
-https://radio90s.stream.laut.fm/radio90s?uuid=fe319abd-a310-6425-a656-8fb11540e044&t302=2026-12-14_00-18-55
+https://stream.laut.fm/radio90s
 #EXTINF:-1 station-id="awb_c35d3c5378a782972326" stream-id="aws_20c6bcb28b94decf344f" codec="mp3" bitrate="192",Ярус
 https://radio3.4m3.ru/listen/yarus/radio.mp3

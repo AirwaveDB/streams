@@ -13,7 +13,7 @@ https://radios.solumedia.com:10815/stream
 https://sonic.host-live.com/8076/stream
 #EXTINF:-1 station-id="awb_bd5a05d072df706e3d82" stream-id="aws_beb92f376cfaa182b825" codec="aac" bitrate="32",88.9 FM Radio Light
 http://streamall.alsolnet.com/radiolightfm
-#EXTINF:-1 station-id="awb_1c5ad834639ffb26a752" stream-id="aws_71fa944b6ad8cf9aa626" codec="aac+" bitrate="128",89 Net Radio
+#EXTINF:-1 station-id="awb_1c5ad834639ffb26a752" stream-id="aws_71fa944b6ad8cf9aa626" codec="mp3" bitrate="96",89 Net Radio
 http://streaming.escuchanosonline.com:8062/stream;
 #EXTINF:-1 station-id="awb_48f57547f135af0273ce" stream-id="aws_67c6279db8395e4ff5a8" codec="mp3" bitrate="128",89.7 Fm Bandida
 https://stream.zeno.fm/86cu0da9hfhvv
@@ -51,7 +51,7 @@ http://radio.alterna.ar:8000/play
 https://streaming01.shockmedia.com.ar/8188/stream
 #EXTINF:-1 station-id="awb_4c5773ff64a11efffdcd" stream-id="aws_a02b02881893ccec36f0" codec="mp3" bitrate="128",Alternativa Radiorock 107.9 FM
 https://streaming01.shockmedia.com.ar:10977/stream
-#EXTINF:-1 station-id="awb_cd95ff54060fbeacb3dd" stream-id="aws_037320f127a7ec53c6fa" codec="mp3" bitrate="320",Always Hits Radio
+#EXTINF:-1 station-id="awb_cd95ff54060fbeacb3dd" stream-id="aws_037320f127a7ec53c6fa" codec="mp3" bitrate="128",Always Hits Radio
 https://stream.zeno.fm/yqb6aauhtv8uv
 #EXTINF:-1 station-id="awb_b7e722db14d8f45e97c0" stream-id="aws_f12f0aa35e1e6f51b052" codec="aac+" bitrate="32",AM 1010 Onda Latina
 https://streaming2.locucionar.com/proxy/ondalatina?mp=%2Fstream
@@ -97,7 +97,7 @@ https://radios.solumedia.com:10918/;
 https://radios.solumedia.com:10818/;
 #EXTINF:-1 station-id="awb_edc9c1ca2c45cfe56497" stream-id="aws_d39d338fcc8faea603c3" codec="mp3" bitrate="128",AquI CosquÍn Radio
 https://frontend.radiohdvivo.com/aquicosquin/live
-#EXTINF:-1 station-id="awb_f5744df26ce1c4ae640c" stream-id="aws_23c32ddd72f016b246db" codec="aac+" bitrate="32",Arco Iris FM 98.1
+#EXTINF:-1 station-id="awb_f5744df26ce1c4ae640c" stream-id="aws_23c32ddd72f016b246db" codec="aac+" bitrate="16",Arco Iris FM 98.1
 http://centova.questreaming.com:4058/;
 #EXTINF:-1 station-id="awb_42118b69c13d40576712" stream-id="aws_b07387a3537d9b65849b" codec="aac+" bitrate="48",Arena 98.3 FM
 https://streaming.radiosenlinea.com.ar/8854/stream
@@ -373,7 +373,7 @@ http://argentina.republicahosting.com:8261/stream
 https://chino.republicahosting.com:2282/live
 #EXTINF:-1 station-id="awb_7fb3809bfea5fa58cd67" stream-id="aws_ae2f42f2e53e6ca0a645" codec="mp3" bitrate="128",Espacial 93.3
 https://stream.zeno.fm/c10md5n4zf9uv
-#EXTINF:-1 station-id="awb_f16bb4ceea8e4df086b9" stream-id="aws_2322f152f43beb5fb5ed" codec="aac+" bitrate="72",Estacion 21 103.9 FM
+#EXTINF:-1 station-id="awb_f16bb4ceea8e4df086b9" stream-id="aws_2322f152f43beb5fb5ed" codec="aac+" bitrate="64",Estacion 21 103.9 FM
 https://streaming01.shockmedia.com.ar:10557/stream?icy=http
 #EXTINF:-1 station-id="awb_db4b0bb72e9744d2400a" stream-id="aws_cc28a21cdf27843b8295" codec="aac" bitrate="32",Estacion 95 91.5 FM
 https://streaming2.locucionar.com/proxy/estacion95?mp=/stream
@@ -405,7 +405,7 @@ https://01.solumedia.com.ar:9030/stream
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHPSFMAAC.aac
 #EXTINF:-1 station-id="awb_c8ed690b5c32705da241" stream-id="aws_08a546ec27bb071b3b95" codec="aac" bitrate="32",Exclusiva FM 97.7
 http://streaming2.locucionar.com:8269/stream
-#EXTINF:-1 station-id="awb_39ee29dcda4b6799afb0" stream-id="aws_0cfda03914a669a55b12" codec="aac+" bitrate="112",Exitos
+#EXTINF:-1 station-id="awb_39ee29dcda4b6799afb0" stream-id="aws_0cfda03914a669a55b12" codec="aac+" bitrate="104",Exitos
 https://server4.hostradios.com/8250/stream
 #EXTINF:-1 station-id="awb_291f3baa3f7aa18379c6" stream-id="aws_55758da90d98c9355855" codec="mp3" bitrate="0",Expo Radio FM 94.3
 https://radios.tecnosoul.com.ar:8001/exporadio
@@ -421,9 +421,9 @@ https://stream.zeno.fm/kbcd4sfzhm0uv
 https://01.solumedia.com.ar:9014/stream?icy=http
 #EXTINF:-1 station-id="awb_5ba06025204321e9460a" stream-id="aws_6272ff83d64ef2d7485d" codec="aac" bitrate="128",Feeling 91.7
 http://turadioenvivo.com:8430/stream
-#EXTINF:-1 station-id="awb_b4371ef8659dbbc38b16" stream-id="aws_530be4eb15a7f0b004c1" codec="aac" bitrate="112",Feeling FM 91.7
+#EXTINF:-1 station-id="awb_b4371ef8659dbbc38b16" stream-id="aws_530be4eb15a7f0b004c1" codec="aac" bitrate="96",Feeling FM 91.7
 https://node-28.zeno.fm/139hcxnnvtzuv.aac
-#EXTINF:-1 station-id="awb_bb6c904fdcc990c6fcc8" stream-id="aws_9fb02d651977eedef8a7" codec="aac" bitrate="96",Feeling FM 91.7
+#EXTINF:-1 station-id="awb_bb6c904fdcc990c6fcc8" stream-id="aws_9fb02d651977eedef8a7" codec="aac" bitrate="128",Feeling FM 91.7
 https://turadioenvivo.com/proxy/feelings/stream?t=1778252067321&r=0.8264044151127908&nocache=1
 #EXTINF:-1 station-id="awb_08a4f46238552fd53bf2" stream-id="aws_034c2196e1eab571552b" codec="mp3" bitrate="128",Fisherton
 http://23.111.184.195:8140/radio.mp3
@@ -555,7 +555,7 @@ https://streamingraddios.online/proxy/cozzi?mp=/stream
 https://radio.fmconcepto.com.ar/;
 #EXTINF:-1 station-id="awb_6ee22518e2d082f81e88" stream-id="aws_ff2a471c028c1077c611" codec="aac+" bitrate="32",FM CONDOR 98.7
 https://radio.solumedia.com.ar:8384/;
-#EXTINF:-1 station-id="awb_996bda10deb34d9a38e8" stream-id="aws_6ac2b4cb8703ea82234d" codec="aac+" bitrate="36",FM Constelación 98.1
+#EXTINF:-1 station-id="awb_996bda10deb34d9a38e8" stream-id="aws_6ac2b4cb8703ea82234d" codec="aac+" bitrate="32",FM Constelación 98.1
 http://streaming.radiosenlinea.com.ar:8412/;
 #EXTINF:-1 station-id="awb_4213aec7aab5720d73e0" stream-id="aws_11d9f9640b7f34c691fa" codec="mp3" bitrate="96",Fm Cordillerana JDA
 http://centova.radiosnethosting.com:9696/stream
@@ -635,7 +635,7 @@ https://radios.solumedia.com:8998/stream
 https://sslstream.online/8144/stream
 #EXTINF:-1 station-id="awb_93c8e22b42c7a1d34f56" stream-id="aws_eef714a705ba9622adcf" codec="aac+" bitrate="64",FM EXITO 99.1
 https://01.solumedia.com.ar:8178/;
-#EXTINF:-1 station-id="awb_7b80ee8a05c407df3785" stream-id="aws_adad6f4fd35f3772318c" codec="aac+" bitrate="2",FM Express 96.5
+#EXTINF:-1 station-id="awb_7b80ee8a05c407df3785" stream-id="aws_adad6f4fd35f3772318c" codec="aac+" bitrate="48",FM Express 96.5
 https://streaming.escuchanosonline.com:7381/stream
 #EXTINF:-1 station-id="awb_a92c7f8ac700ee3439c8" stream-id="aws_7566be039c3a06fb0f29" codec="mp3" bitrate="64",FM Fantastica
 https://stream.radioinfo.ar/5478/stream/
@@ -775,7 +775,7 @@ http://163.10.186.71:8001/broadwavehigh.mp3
 https://vps-2333016-x.dattaweb.com/listen/fm_universo_957/radio.mp3
 #EXTINF:-1 station-id="awb_5f98b15a3f9274568524" stream-id="aws_661be9a26cd4e4275013" codec="aac+" bitrate="80",FM UNO 102.9 Rufino
 https://streaming01.radiosenlinea.com.ar:9442/stream
-#EXTINF:-1 station-id="awb_c4aad60ea04dd703c889" stream-id="aws_fe72197b6adc062916dd" codec="mp3" bitrate="192",Fm Uno Corrientes
+#EXTINF:-1 station-id="awb_c4aad60ea04dd703c889" stream-id="aws_fe72197b6adc062916dd" codec="aac+" bitrate="96",Fm Uno Corrientes
 https://srv10.streamingradio.ar/8062/stream
 #EXTINF:-1 station-id="awb_af8a8b78abb3a4bf73d6" stream-id="aws_ee56a01e030048b81486" codec="aac" bitrate="32",Fm urbana
 http://streaming6.locucionar.com:24420/stream
@@ -811,7 +811,7 @@ https://radios.streamingdha.com.ar/8022/;
 http://centova2.veemesoft.com.ar:8507/live
 #EXTINF:-1 station-id="awb_5fa02a6d4fd83bca18e1" stream-id="aws_d80a199ab6a4e5a8b005" codec="mp3" bitrate="64",Frecuencia Patagonia FM 99.3
 http://server.laradio.online:9188/live
-#EXTINF:-1 station-id="awb_efdaba9cb6fd2a5beb04" stream-id="aws_a11f6d2060707620b2b2" codec="aac+" bitrate="32",Frecuencia Sundance 98.7
+#EXTINF:-1 station-id="awb_efdaba9cb6fd2a5beb04" stream-id="aws_a11f6d2060707620b2b2" codec="aac+" bitrate="36",Frecuencia Sundance 98.7
 https://streaming01.shockmedia.com.ar:10948/stream?icy=http
 #EXTINF:-1 station-id="awb_a61c50092e29c3096b60" stream-id="aws_a3a22ff4d28e614d7738" codec="aac+" bitrate="64",Frecuencia Z
 https://radios.streamingdha.com.ar:8102/
@@ -864,7 +864,7 @@ https://radio02.ferozo.com/proxy/ra02001328?mp=%2Fstream%3Fver%3D83100
 #EXTINF:-1 station-id="awb_4e3757f6d73e7c312ed8" stream-id="aws_69e29ef495dad5872e4f" codec="mp3" bitrate="128",Hollywood FM 101.3 Rosario
 https://radio02.ferozo.com/proxy/ra02001328?mp=/stream
 #EXTINF:-1 station-id="awb_02ab6d2d7cb4db2d25db" stream-id="aws_5b583d9dbe603f4b7d42" codec="aac+" bitrate="64",Horizonte Bs.as
-https://26313.live.streamtheworld.com/SAM06AAC243_SC
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAM06AAC243_SC
 #EXTINF:-1 station-id="awb_ba2687ead463cbfcb848" stream-id="aws_5aa90abbc1aa24ce37f1" codec="aac+" bitrate="104",Horizonte Radio 95.3
 https://streaming01.shockmedia.com.ar/8440/stream/;
 #EXTINF:-1 station-id="awb_d2d2aa94c84617c393f0" stream-id="aws_0df9b1a96aa412fe4e93" codec="aac" bitrate="128",Horizonte Radio Córdoba
@@ -1304,7 +1304,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/MUCHA_RADIO.mp
 #EXTINF:-1 station-id="awb_dbbb0bf103d626b49bc2" stream-id="aws_2dffdb4a511ee8c8b9cf" codec="mp3" bitrate="128",Musica Cristiana
 https://stream.zeno.fm/efy4auvgp9duv
 #EXTINF:-1 station-id="awb_23ec4d284426bba45bec" stream-id="aws_496c75972ce4599c74ec" codec="mp3" bitrate="128",Música para Mimos
-https://stream-286.surfernetwork.com/gayvacugrm1uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnYXl2YWN1Z3JtMXV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Il96QnlXX1BKUjZtSWtiZG5wZ1FLS2ciLCJpYXQiOjE3OTcyNTg0NTYsImV4cCI6MTc5NzI1ODUxNn0.v5gAgl3ZFhb6dq9_a8F1eVq6COCcy1lvsJbbGE7QtY0
+https://stream.zeno.fm/gayvacugrm1uv
 #EXTINF:-1 station-id="awb_35e645b4529be6f757dc" stream-id="aws_3228a3e77a67dbdcf225" codec="aac" bitrate="56",Muy Buena
 https://stream.zeno.fm/7wfhugwxrg0uv
 #EXTINF:-1 station-id="awb_de0de34fb7d3e067deb8" stream-id="aws_9f33def2b9d1ecec52e5" codec="mp3" bitrate="160",Nacional Clásica fm 96.7
@@ -1324,7 +1324,7 @@ https://server.laradio.online/proxy/marco_aravena02?mp=/stream
 #EXTINF:-1 station-id="awb_672ac2806e24265df098" stream-id="aws_a9755356e78f7c83ac97" codec="mp3" bitrate="128",neverland
 https://stream-166.zeno.fm/oaqigxpfjzqvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvYXFpZ3hwZmp6cXZ2IiwiaG9zdCI6InN0cmVhbS0xNjYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjFnRWVwSWpIUXJXVElZSU1pLVlrenciLCJpYXQiOjE3NDgxMzU4OTUsImV4cCI6MTc0ODEzNTk1NX0.b4Llu6iAJk1NPa2U9OhIjm_3CZQyLuRJZWiNecQWBdY
 #EXTINF:-1 station-id="awb_0c89b4e9c87f180a33a3" stream-id="aws_6833555bc7fef8478eaf" codec="mp3" bitrate="128",Nex Live Radio On line
-https://stream-176.surfernetwork.com/ldgvdewb5metv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJsZGd2ZGV3YjVtZXR2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkZMTHphcmp3VGcyMlBFTTl4Wl9SQnciLCJpYXQiOjE3OTcxOTM4NjMsImV4cCI6MTc5NzE5MzkyM30.9DvTZDcbWjDcusZZFcokiLrAjOn62YTzsXGWyEKGWwk
+https://stream.zeno.fm/ldgvdewb5metv
 #EXTINF:-1 station-id="awb_8ad1c951fb70448421e1" stream-id="aws_38b21db875f9bc4aa778" codec="mp3" bitrate="128",NJOY FM
 https://radio02.ferozo.com/proxy/ra02001598?mp=/stream
 #EXTINF:-1 station-id="awb_5df506e412433a0ac7d8" stream-id="aws_ea493b60efb11b692ea7" codec="mp3" bitrate="128",Nova Disco Radio
@@ -1442,7 +1442,7 @@ https://stream.zeno.fm/4r530f2a9f0uv
 #EXTINF:-1 station-id="awb_c5a17feef20df750699a" stream-id="aws_c19175babb43c952fc90" codec="aac+" bitrate="64",Radio 10 Resistencia FM 92.9
 https://01.solumedia.com.ar:9066/stream
 #EXTINF:-1 station-id="awb_596dede9e04052d6f4f5" stream-id="aws_5fcd38237cacf7c26f9f" codec="mp3" bitrate="128",Radio 100
-https://radio100.stream.laut.fm/radio100?uuid=1b2cc793-ac10-2943-623a-618fc1e1db59&t302=2026-12-14_01-27-35
+https://stream.laut.fm/radio100
 #EXTINF:-1 station-id="awb_445cd2892f485ca68fda" stream-id="aws_96f5083381203ee90604" codec="aac" bitrate="96",RADIO 103.7 FM Horizonte
 https://radio.arcast.cloud:1060/stream
 #EXTINF:-1 station-id="awb_c00bbd321d3bdf9d90b6" stream-id="aws_551936fe2e95ed2e3622" codec="mp3" bitrate="128",Radio 2
@@ -1696,7 +1696,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAA
 #EXTINF:-1 station-id="awb_f53c4984371709e9dccc" stream-id="aws_9164ef08b9c316bdc16a" codec="aac" bitrate="128",Radio Disney 94.3 - Buenos Aires, Argentina
 https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac
 #EXTINF:-1 station-id="awb_2fae2db973b0c868cef0" stream-id="aws_97ca2c0aae378587e8ba" codec="aac+" bitrate="128",Radio Disney Argentina 94.3
-http://24443.live.streamtheworld.com/DISNEY_ARG_BA_ADP_SC
+http://26523.live.streamtheworld.com/DISNEY_ARG_BA_ADP_SC
 #EXTINF:-1 station-id="awb_9c9f09a5445130876a36" stream-id="aws_00274b8af32caf4a71e7" codec="mp3" bitrate="128",Radio Disney Argentina 94.3. Ciudad de Buenos Aires
 https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA.mp3
 #EXTINF:-1 station-id="awb_6ad138eb08841cce8f93" stream-id="aws_222518678584b5f047cf" codec="aac+" bitrate="128",Radio Disney Costa Rica
@@ -1719,7 +1719,7 @@ https://radios.solumedia.com:10903/stream
 https://tolkien.republicahosting.net:2374/live
 #EXTINF:-1 station-id="awb_aad456b87b90941ed969" stream-id="aws_d6bcd52d3b7e12209231" codec="mp3" bitrate="128",Radio El Mesías
 https://streaming01.shockmedia.com.ar/8994/stream
-#EXTINF:-1 station-id="awb_fa7e589e01da9dc970ed" stream-id="aws_29377dc467a7a190baa9" codec="aac+" bitrate="32",Radio El Mundo
+#EXTINF:-1 station-id="awb_fa7e589e01da9dc970ed" stream-id="aws_29377dc467a7a190baa9" codec="mp3" bitrate="128",Radio El Mundo
 https://streaming.escuchanosonline.com:7118//stream
 #EXTINF:-1 station-id="awb_874514272333de48e5c9" stream-id="aws_e8ee9036534c0eddfd86" codec="aac+" bitrate="32",Radio El Mundo - AM 1070
 https://streaming.escuchanosonline.com:7118//stream?type=http&nocache=1
@@ -1739,7 +1739,7 @@ http://01.solumedia.com.ar:7802/;
 https://01.solumedia.com.ar:7802/stream
 #EXTINF:-1 station-id="awb_0a3b50e8270fc116f70f" stream-id="aws_28c7b3dcf6f52d536065" codec="aac+" bitrate="48",Radio Estación 102.5 FM
 https://server4.hostradios.com:7231/
-#EXTINF:-1 station-id="awb_468a8342d1a51ba48801" stream-id="aws_b6fc86eb1badd1bf4730" codec="mp3" bitrate="128",Radio Estacion FM
+#EXTINF:-1 station-id="awb_468a8342d1a51ba48801" stream-id="aws_b6fc86eb1badd1bf4730" codec="aac" bitrate="96",Radio Estacion FM
 https://stream.zeno.fm/0y34bwce508uv
 #EXTINF:-1 station-id="awb_6f2b5d04ca549ae60c64" stream-id="aws_ce1fb53ea067593a1247" codec="mp3" bitrate="128",Radio Estacion Mix
 https://listen.openstream.co/6502/audio
@@ -1856,13 +1856,13 @@ http://genexservicios.com:8134/;?1713795357814
 #EXTINF:-1 station-id="awb_a0a797121e5ddff4650e" stream-id="aws_70e0da9d98ca74637c97" codec="aac+" bitrate="32",Radio Ingenieria Online
 https://genexservicios.com:2000/stream/radioingenieria?1791143753645
 #EXTINF:-1 station-id="awb_acaf24d3d6a489dfccf1" stream-id="aws_a406ba7674dc2fcc7926" codec="aac" bitrate="64",Radio Intensa
-https://stream-179.surfernetwork.com/oyazo5oex4ytv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJveWF6bzVvZXg0eXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhORVZoTjg5VEtlVWwzZDItdDFMMGciLCJpYXQiOjE3OTcyMTQ4MjMsImV4cCI6MTc5NzIxNDg4M30.Mcv8KEOOZVn7eenLCi4d16XnPWdWgy2YI-sERpTV2A0
+https://stream.zeno.fm/oyazo5oex4ytv
 #EXTINF:-1 station-id="awb_aa8ffed8ad8be588bbe8" stream-id="aws_140ba285cc0e31298f24" codec="mp3" bitrate="192",Radio Invox
 https://stream.zeno.fm/b5q3dbe6zuquv
 #EXTINF:-1 station-id="awb_7667b1ac7f21cca41d52" stream-id="aws_cacbeb32a715873b940f" codec="unknown" bitrate="0",Radio Jai 96.3
 https://vivo.solumedia.com:19360/jaitv/jaitv.m3u8
 #EXTINF:-1 station-id="awb_bf640a049097dfeaffa6" stream-id="aws_f23e26692064afa22699" codec="aac" bitrate="192",Radio Jazz Cafè FM-Smooth & Jazzy
-https://stream-289.surfernetwork.com/qktzze7sb18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxa3R6emU3c2IxOHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjlwUnR6T0l1VG5XMlBqTVR0U3Y0d3ciLCJpYXQiOjE3OTcyMTE0NjYsImV4cCI6MTc5NzIxMTUyNn0.BKN7PYSd3nmIvr455jYabq_l7DFzcIyEaGutAPew2KI
+https://stream.zeno.fm/qktzze7sb18uv
 #EXTINF:-1 station-id="awb_5725b9467e60d0c49ece" stream-id="aws_953430b0457eee4616d9" codec="mp3" bitrate="128",Radio Joven Alvear
 https://sc.host-live.com/8222/stream
 #EXTINF:-1 station-id="awb_cb990b74df879deff047" stream-id="aws_c98620ef101cae38a7c0" codec="aac+" bitrate="64",Radio Joven Mendoza
@@ -1895,9 +1895,9 @@ https://stream.zeno.fm/1dcp6gte9yzuv
 https://stream.zeno.fm/7zb5ppzk0mruv.aac
 #EXTINF:-1 station-id="awb_710645adc2c8fd312906" stream-id="aws_d76c33e17c4e5d462a1f" codec="mp3" bitrate="128",Radio La Plata 90.9
 https://radios.solumedia.com/6348/stream
-#EXTINF:-1 station-id="awb_ec5d459073edce482f2e" stream-id="aws_09ca6d5e06f0e88341b8" codec="aac" bitrate="160",Radio La PLaza 94.7
+#EXTINF:-1 station-id="awb_ec5d459073edce482f2e" stream-id="aws_09ca6d5e06f0e88341b8" codec="mp3" bitrate="128",Radio La PLaza 94.7
 https://radio.arcast.net:1045/stream
-#EXTINF:-1 station-id="awb_40102db39d505e581edf" stream-id="aws_8dbf2895d53ffc1d3061" codec="aac" bitrate="128",Radio La Popu San Juan
+#EXTINF:-1 station-id="awb_40102db39d505e581edf" stream-id="aws_8dbf2895d53ffc1d3061" codec="aac" bitrate="129",Radio La Popu San Juan
 https://stream.arcast.tv:8443/popusanjuan/popusanjuan.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_1f7f6650c28a6f525f62" stream-id="aws_1669b7641ded60a7a91b" codec="mp3" bitrate="192",Radio La Quebrada Folclore
 https://radio.enlaotrapuerta.com.ar/listen/radiolaquebrada/quebrada
@@ -2022,7 +2022,7 @@ https://radios.solumedia.com:6324/stream
 #EXTINF:-1 station-id="awb_f91c127affa46a6f60a5" stream-id="aws_7e3f5cad5afc1c76b8e8" codec="aac+" bitrate="24",Radio Municipal Monte Cristo 87.9
 https://stm2.livecastradio.com:20150/?1754558230509=
 #EXTINF:-1 station-id="awb_c1548bf8ff54c8d547bc" stream-id="aws_2ee94fe8f26076248719" codec="mp3" bitrate="128",Radio Muuuy Rana Antiplanes
-https://radiomuuuyrana.stream.laut.fm/radiomuuuyrana?uuid=272ecdda-39dc-08fc-1117-21f1548de772&t302=2026-12-14_02-28-12
+https://stream.laut.fm/radiomuuuyrana
 #EXTINF:-1 station-id="awb_6bf71a0e66fb2eeabd10" stream-id="aws_ce7b210030f1754cfc35" codec="mp3" bitrate="75",Radio nacional AM 870
 http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad1
 #EXTINF:-1 station-id="awb_7e220faf85862227f082" stream-id="aws_bb6cd0089184de40e902" codec="mp3" bitrate="160",Radio Nacional Clásica 96.7 FM
@@ -2067,7 +2067,7 @@ http://01.solumedia.com.ar:7345/;
 http://149.202.235.235:8011/live
 #EXTINF:-1 station-id="awb_55c54e297992940f8f99" stream-id="aws_149a59ccaaa09a7c42c7" codec="mp3" bitrate="192",RADIO ORAN
 https://stream-175.surfernetwork.com/gfbaoc56onntv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnZmJhb2M1Nm9ubnR2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1XZ21GX09RVHFpN0VSMU1DenZMdWciLCJpYXQiOjE3OTcyNjMyNDUsImV4cCI6MTc5NzI2MzMwNX0.SdCK6vNcUJlDBwSkSV7kmxze7_xNZnXV6Px5asM73uE
-#EXTINF:-1 station-id="awb_bd2c39efed9fdfd5a317" stream-id="aws_252dc6ab7e7551e1a0f5" codec="unknown" bitrate="250",Radio Panorama
+#EXTINF:-1 station-id="awb_bd2c39efed9fdfd5a317" stream-id="aws_252dc6ab7e7551e1a0f5" codec="aac" bitrate="160",Radio Panorama
 https://stream.arcast.com.ar/radio/sgodelestero.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_afcdea1d8af3daa47b4b" stream-id="aws_10ed9c42eaa47581ccfb" codec="mp3" bitrate="0",Radio Parque
 https://ssl.radiosnethosting.com/index.php?port=8114
@@ -2161,7 +2161,7 @@ https://host.serviceinfinito.com.ar:7002/;stream
 https://g2.vxral-slo.transport.edge-access.net/nx-beta/nx.hor.livetx.01/60a2b24baf8c7e00145e64e1.m3u8
 #EXTINF:-1 station-id="awb_207292fe1317d5ca44e5" stream-id="aws_4219d34fe972900f30e6" codec="mp3" bitrate="24",Radio Saint Germain
 http://173.255.205.241:8200/
-#EXTINF:-1 station-id="awb_071209a6a31a28fa13c6" stream-id="aws_da41dba0060fac4ec24c" codec="aac" bitrate="112",Radio Saladas
+#EXTINF:-1 station-id="awb_071209a6a31a28fa13c6" stream-id="aws_da41dba0060fac4ec24c" codec="aac" bitrate="80",Radio Saladas
 https://stream.zeno.fm/emsaxdlcoayuv
 #EXTINF:-1 station-id="awb_4981606a29acf9107628" stream-id="aws_5b71df8e36ce4e90734c" codec="aac" bitrate="32",Radio Saladillo
 https://chino.republicahosting.com:2316/live
@@ -2243,7 +2243,7 @@ https://fm.uner.edu.ar/parana
 https://fm.uner.edu.ar/cedelu
 #EXTINF:-1 station-id="awb_3cd28233eab98a1b0549" stream-id="aws_d39639ff35cf2af35fad" codec="mp3" bitrate="192",Radio UNER FM 97.3 - Concordia
 https://fm.uner.edu.ar/concordia
-#EXTINF:-1 station-id="awb_47a6aff67337bc656013" stream-id="aws_e52f1723e6bcb1641870" codec="aac+" bitrate="96",Radio Universal 95.5 FM
+#EXTINF:-1 station-id="awb_47a6aff67337bc656013" stream-id="aws_e52f1723e6bcb1641870" codec="aac+" bitrate="80",Radio Universal 95.5 FM
 https://masservidor.net:7327//;type=mp3
 #EXTINF:-1 station-id="awb_d7b71e1beef64127c243" stream-id="aws_8b6196ed7dbce843a7bb" codec="aac" bitrate="128",Radio Universidad
 http://163.10.186.70:8002/stream
@@ -2345,6 +2345,8 @@ https://streaming.radiosenlinea.com.ar:10637/live?_=1
 http://radio13.servidorderadio.net:9648/
 #EXTINF:-1 station-id="awb_ce908fb3c40848711500" stream-id="aws_d032f890f97e262a92d9" codec="mp3" bitrate="64",RCA 101.7 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/C3RCATRESARROYOS.mp3
+#EXTINF:-1 station-id="awb_1e285e0b25968f729238" stream-id="aws_78dfeee95bc62f7dc596" codec="unknown" bitrate="0",RCK La Rocka 89.5
+https://live-ar1.cdnrad.com/hls/la-rocka-fm/live.m3u8
 #EXTINF:-1 station-id="awb_f2b751725f83cada0988" stream-id="aws_720cbd887b0e0f12657a" codec="mp3" bitrate="128",Reconquista
 https://sslstream.online/8340/stream
 #EXTINF:-1 station-id="awb_fd71b2aa323bb3e630f9" stream-id="aws_3d2e314bcd05ccdc6f0c" codec="mp3" bitrate="128",Red 92
@@ -2363,7 +2365,7 @@ https://server4.hostradios.com:8102/stream
 http://178.32.146.184:5938/;
 #EXTINF:-1 station-id="awb_5df9e0103efa1cc0a6e0" stream-id="aws_dad5bcbb774a3b30aea7" codec="aac+" bitrate="48",Rincón Gaucho
 https://dj91.hostingnuclear.com/9952/stream
-#EXTINF:-1 station-id="awb_e0b7f6454b0ab847d8fb" stream-id="aws_72b13cefa360b53f474c" codec="aac+" bitrate="36",Rio FM 104.3 General Belgrano
+#EXTINF:-1 station-id="awb_e0b7f6454b0ab847d8fb" stream-id="aws_72b13cefa360b53f474c" codec="aac+" bitrate="32",Rio FM 104.3 General Belgrano
 https://sonicpanel.hostradios.com/8032/stream
 #EXTINF:-1 station-id="awb_50ac657dac1c1e3e774d" stream-id="aws_4f4f622004f2bde8d110" codec="mp3" bitrate="128",Rio FM 96.9 Rosario
 https://streaming.redboing.com/radio/8070/radio.mp3
@@ -2463,7 +2465,7 @@ https://tmbradio.radioca.st/stream
 https://stm17.voxhd.com.br:9298/
 #EXTINF:-1 station-id="awb_84d80ec6823c6e479cbe" stream-id="aws_468808b12d718d743dc9" codec="mp3" bitrate="128",TOXICAS HR [EVE07]
 https://stream.zeno.fm/b29cslbyte1vv
-#EXTINF:-1 station-id="awb_9f2a4bd299fc752ca0b2" stream-id="aws_72beac10ea9e922ee7b1" codec="aac" bitrate="128",Tu Radio
+#EXTINF:-1 station-id="awb_9f2a4bd299fc752ca0b2" stream-id="aws_72beac10ea9e922ee7b1" codec="aac" bitrate="224",Tu Radio
 https://stream.zeno.fm/433hkvr6d3quv
 #EXTINF:-1 station-id="awb_9431286332f255811989" stream-id="aws_6af0217028af1d55ce50" codec="mp3" bitrate="192",Tu Radio Fm
 https://stream.zeno.fm/bchmuq4uwk8uv
@@ -2477,7 +2479,7 @@ https://cdn.instream.audio/:9339/stream?in_device_id=WPU32ffbfaa3cd8ebaaa8f64ec8
 https://stream-178.zeno.fm/sr9w97cgeg8uv
 #EXTINF:-1 station-id="awb_c04416894628c3127776" stream-id="aws_aa8e5fbf636e4f7e4752" codec="mp3" bitrate="0",Unlimited80s Argentina
 https://live.streamthe.world/unlimited80s-ar
-#EXTINF:-1 station-id="awb_bfa2d70f7f382c6aa8d6" stream-id="aws_17d7a9254636ad544f16" codec="aac+" bitrate="64",UNRC Radio
+#EXTINF:-1 station-id="awb_bfa2d70f7f382c6aa8d6" stream-id="aws_17d7a9254636ad544f16" codec="aac+" bitrate="72",UNRC Radio
 https://server6.hostradios.com:7280/stream
 #EXTINF:-1 station-id="awb_e0b8ee148aa4ce4b4a18" stream-id="aws_45e24129e3523bf0e2da" codec="aac" bitrate="32",URBAN 98.5 FM
 https://01.solumedia.com.ar:8012/stream
@@ -2523,8 +2525,6 @@ http://server.laradio.online:25492/stream
 https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8
 #EXTINF:-1 station-id="awb_8510acf0a6fe7789d133" stream-id="aws_5fc1ba578f869b840da8" codec="aac+" bitrate="64",X1 Radio 80s
 https://x1.xsminternet.com:58091/stream/2/
-#EXTINF:-1 station-id="awb_882e9ebb014a7cbc0478" stream-id="aws_18f302dd35377f0ca098" codec="aac+" bitrate="64",X1 Radio Cachengue
-https://x1.xsminternet.com:58091/stream/4/
 #EXTINF:-1 station-id="awb_1e11878575ab62013ab7" stream-id="aws_e84272d347447a71fa7c" codec="aac+" bitrate="64",X1 Radio Electro
 https://x1.xsminternet.com:58091/stream/3/
 #EXTINF:-1 station-id="awb_15338f5da0a4d41dd6b6" stream-id="aws_89ace97cf5bbc4b9618f" codec="aac+" bitrate="64",X1 Radio POP

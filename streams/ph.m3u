@@ -217,10 +217,10 @@ http://stream11.awr.live/listen/awrmanila/broadcast
 http://stream.zeno.fm/etwbrrdrf6cuv?1721286162242
 #EXTINF:-1 station-id="awb_bd3268e3bb1818096a0e" stream-id="aws_1a57446acc75e97389a6" codec="mp3" bitrate="192",AWR Zamboanga Peninsula
 https://awrzpm.radio.fm:8000/radio.mp3
-#EXTINF:-1 station-id="awb_9e7785f481831ad7f88f" stream-id="aws_bf221f78ef1a948cea3f" codec="mp3" bitrate="96",AXR Manila
-http://22253.live.streamtheworld.com/AXR_SC
 #EXTINF:-1 station-id="awb_9e7785f481831ad7f88f" stream-id="aws_8cc2db08b51de31963f2" codec="mp3" bitrate="96",AXR Manila
-http://22273.live.streamtheworld.com/AXR_MANILA_SC
+http://22243.live.streamtheworld.com/AXR_MANILA_SC
+#EXTINF:-1 station-id="awb_9e7785f481831ad7f88f" stream-id="aws_bf221f78ef1a948cea3f" codec="mp3" bitrate="96",AXR Manila
+http://22273.live.streamtheworld.com/AXR_SC
 #EXTINF:-1 station-id="awb_fdef8bc7c50dddb054d3" stream-id="aws_cfe296f07991fa64f5d4" codec="aac+" bitrate="64",B 107.9 FM Tacloban
 http://streamnavs.net:8147/stream
 #EXTINF:-1 station-id="awb_2ec444ee8cee2419932f" stream-id="aws_b1c75e8216b24220413f" codec="aac+" bitrate="64",B 107.9 FM Tacloban
@@ -355,7 +355,7 @@ https://kalibostream.brigadanews.ph/
 https://koronadalstream.brigadanews.ph/
 #EXTINF:-1 station-id="awb_77ef4bc2188cdd626afa" stream-id="aws_8a8ee93d5925750807c1" codec="mp3" bitrate="24",Brigada News FM Lucena
 https://lucenastream.brigadanews.ph/
-#EXTINF:-1 station-id="awb_d6a2a47a76e0e6b183fc" stream-id="aws_49011e02da7307a733df" codec="mp3" bitrate="128",Brigada News FM Mega Manila
+#EXTINF:-1 station-id="awb_d6a2a47a76e0e6b183fc" stream-id="aws_49011e02da7307a733df" codec="mp3" bitrate="64",Brigada News FM Mega Manila
 http://18.141.67.248:8068/stream/1/
 #EXTINF:-1 station-id="awb_dc539706d1749abc1247" stream-id="aws_9ed7def23ec07b045a0b" codec="mp3" bitrate="128",Brigada News FM Naga
 http://18.141.67.248:8052/stream/1/
@@ -441,9 +441,9 @@ http://n09.radiojar.com/yus0r2bghd3vv?rj-ttl=5&rj-tok=AAABlsS40MAAYw8ZM_Db37Hs-w
 https://d2lfa0y84k5bwn.cloudfront.net/out/v1/86dd4506a70c4d7fb35e2ab50296d9a3/index.m3u8?aws.manifestfilter=video_height:0-0
 #EXTINF:-1 station-id="awb_aec2da4739ab4ac98f9b" stream-id="aws_b3b2ab824e48f805dc3c" codec="mp3" bitrate="128",DWHQ 98.1 FM
 https://stream.zeno.fm/bcxtfmdce19uv
-#EXTINF:-1 station-id="awb_8ca6254abb7b4b6b654b" stream-id="aws_881a16aa0397ac38dea8" codec="aac+" bitrate="52",DWIZ 882
+#EXTINF:-1 station-id="awb_8ca6254abb7b4b6b654b" stream-id="aws_881a16aa0397ac38dea8" codec="aac+" bitrate="56",DWIZ 882
 http://dwizmanila.radioca.st:9079/stream
-#EXTINF:-1 station-id="awb_910c39e90e8099db96be" stream-id="aws_55b8b08e8968503dc075" codec="aac+" bitrate="52",DWIZ News 882
+#EXTINF:-1 station-id="awb_910c39e90e8099db96be" stream-id="aws_55b8b08e8968503dc075" codec="aac+" bitrate="56",DWIZ News 882
 http://142.44.212.114:9079/stream
 #EXTINF:-1 station-id="awb_74eeb7fe5915e4bba8c0" stream-id="aws_e52bebbaf0671ef637b0" codec="mp3" bitrate="96",DWIZ News FM Central Visayas (Cebu)
 http://142.44.212.114:9353/stream
@@ -957,8 +957,6 @@ https://soundtouch.tailb8e360.ts.net:8443/radio.aac
 https://stream3.hornhost.com:8136/stream
 #EXTINF:-1 station-id="awb_65a049f2645371e6f908" stream-id="aws_41a4a9419152bf7efa6e" codec="mp3" bitrate="128",R6 News FM
 https://stream.zeno.fm/adqlxubrtshvv
-#EXTINF:-1 station-id="awb_3b752618ae20b27ed8b3" stream-id="aws_ad3406f1d807f9c33f2d" codec="mp3" bitrate="0",Radio 143
-http://3.144.96.209:8000/radio143.mp3
 #EXTINF:-1 station-id="awb_c9d74a3ecdd5ec46c89f" stream-id="aws_6eea7612c359cf6ab97e" codec="aac" bitrate="64",Radio Boracay 106.1 fm
 https://s135.radiolize.com/radio/8020/radio.mp3
 #EXTINF:-1 station-id="awb_16c4ae4c731bc0287dfb" stream-id="aws_dcbda4480d8121613557" codec="mp3" bitrate="128",Radio Libertas Pampanga
