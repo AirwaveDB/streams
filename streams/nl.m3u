@@ -603,6 +603,8 @@ https://icecast.omroep.nl/funx-slowjamz-bb-mp3
 http://computerdokter.eu:8000/
 #EXTINF:-1 station-id="awb_7fc0162fd3fb4dbc6c8c" stream-id="aws_d42108702fcfca055ec1" codec="mp3" bitrate="320",GEN-X Radio
 http://computerdokter.eu:8000/;
+#EXTINF:-1 station-id="awb_e892eaeca23ed6780e0c" stream-id="aws_10280dccbcf7d50d3a97" codec="mp3" bitrate="320",GenX Radio
+http://genxradio.nl:8000/
 #EXTINF:-1 station-id="awb_54764846c2c76b370a54" stream-id="aws_6202641a38e65e48b629" codec="mp3" bitrate="192",Gewoon Radio
 https://cast1.torontocast.com:3445/stream
 #EXTINF:-1 station-id="awb_c6a1f61d5de7381089a0" stream-id="aws_0c29da23f98a44fa3dea" codec="mp3" bitrate="192",Gigant FM
@@ -1921,7 +1923,7 @@ http://stream.radionoordvaarder.nl:8050/
 https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR17.mp3
 #EXTINF:-1 station-id="awb_aea53d1d0f91936e0602" stream-id="aws_a717cd6cea14bab5c2c8" codec="mp3" bitrate="192",Radio Nostalgia
 http://cast1.torontocast.com:1630/stream
-#EXTINF:-1 station-id="awb_d4811c6501bd92814494" stream-id="aws_ebbd41cd5308bb091c74" codec="aac+" bitrate="128",Radio Nunspeet
+#EXTINF:-1 station-id="awb_d4811c6501bd92814494" stream-id="aws_ebbd41cd5308bb091c74" codec="mp3" bitrate="320",Radio Nunspeet
 https://mars.streamerr.co/8272/stream
 #EXTINF:-1 station-id="awb_48c709874106d55e63b3" stream-id="aws_8d35ba669573f12ce9c2" codec="mp3" bitrate="320",Radio Olympia - 100% Piratenhits en Nederlandstalige muziek
 https://streams.olympia-streams.nl/olympia
