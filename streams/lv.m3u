@@ -116,7 +116,7 @@ https://stream.zeno.fm/rw1qqkuoxidvv
 #EXTINF:-1 station-id="awb_0682ce0ea6e51475445b" stream-id="aws_1b3f1fd6eec8046ab79c" codec="mp3" bitrate="128",HMR In Motion
 https://stream.zeno.fm/gaqllg8gkftuv
 #EXTINF:-1 station-id="awb_dbe62469ea4c90bccf4f" stream-id="aws_849816b9a6bd16cb6bdf" codec="mp3" bitrate="0",IvoFm
-https://radio.ivofm.lv/listen/ivofm/radio.mp3
+https://ivofm.lv/radio
 #EXTINF:-1 station-id="awb_2f944796ce9579de75da" stream-id="aws_8674f0455c1ef29a4d85" codec="mp3" bitrate="192",KurmisLV
 http://www.kurmislv.info:8000/live-kurmislv-hq.mp3
 #EXTINF:-1 station-id="awb_9701f9d2cd6c314e9978" stream-id="aws_514e19a2323a376d45da" codec="mp3" bitrate="192",Kurzemes Radio
@@ -135,13 +135,13 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LATVIESU_HITI_
 https://radio.lkr.lv/
 #EXTINF:-1 station-id="awb_df94f17bd0df5de1eb6c" stream-id="aws_7a8da593a651f16f73f8" codec="aac+" bitrate="128",Latvijas Kristīgais Radio
 https://radio.lkr.lv/;?type=http&nocache=40
-#EXTINF:-1 station-id="awb_32f4fcf4068acb84f174" stream-id="aws_bc1011b4be6ec23ae8f2" codec="aac" bitrate="161",Latvijas Radio - LR2
+#EXTINF:-1 station-id="awb_32f4fcf4068acb84f174" stream-id="aws_bc1011b4be6ec23ae8f2" codec="aac" bitrate="160",Latvijas Radio - LR2
 https://5a44e5b800a41.streamlock.net/shoutcast/mp4:lr2a.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_2c48340a676f3cec9a8a" stream-id="aws_06087fe04971f445cf98" codec="aac" bitrate="129",Latvijas Radio - LR6 Naba
+#EXTINF:-1 station-id="awb_2c48340a676f3cec9a8a" stream-id="aws_06087fe04971f445cf98" codec="aac" bitrate="128",Latvijas Radio - LR6 Naba
 https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_04775124b64a2d0cc09d" stream-id="aws_ff4e706320d35e5fb494" codec="mp3" bitrate="128",Latvijas Radio 1
 http://lr1mp1.latvijasradio.lv:8012/;
-#EXTINF:-1 station-id="awb_724bf5b9d8f129958b47" stream-id="aws_7d02cae5311cdadf9feb" codec="aac" bitrate="128",Latvijas Radio 1
+#EXTINF:-1 station-id="awb_724bf5b9d8f129958b47" stream-id="aws_7d02cae5311cdadf9feb" codec="aac" bitrate="129",Latvijas Radio 1
 https://muste.latvijasradio.lv/shoutcast/mp4:lr1a.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_0a67b0e9718d0d5bd0af" stream-id="aws_bbc0b3728a3b8a730642" codec="mp3" bitrate="192",Latvijas Radio 2
 http://lr2mp1.latvijasradio.lv:8002/;
@@ -197,8 +197,6 @@ https://muste.latvijasradio.lv/pieci/smil:k3.smil/playlist.m3u8
 https://muste.latvijasradio.lv/pieci/smil:k5.smil/playlist.m3u8
 #EXTINF:-1 station-id="awb_37e41931387cfc2e08b7" stream-id="aws_72170238178529e905a6" codec="aac" bitrate="64",Power FM
 https://radio.powerfm.lv:1095/stream
-#EXTINF:-1 station-id="awb_60b845934f634b96dc88" stream-id="aws_1c2e6074b6e39c62cfbf" codec="mp3" bitrate="128",Radio 7
-http://stream.radio7.lv:8024/Radio7
 #EXTINF:-1 station-id="awb_60b845934f634b96dc88" stream-id="aws_1836724f4a8d9194007b" codec="mp3" bitrate="320",Radio 7
 https://listen.radio7.lv:2053/Radio7
 #EXTINF:-1 station-id="awb_523c4d8f06e076032c7b" stream-id="aws_864ffa752bbf76071eef" codec="mp3" bitrate="192",Radio Energy - Hit Music Radio
@@ -209,7 +207,7 @@ http://radioenergy.lv:9000/;stream.mp3
 http://radio1.radioenergy.lv:8000/
 #EXTINF:-1 station-id="awb_0e74552febe95ab90b45" stream-id="aws_ac3b32efbc4d024fb8bf" codec="mp3" bitrate="192",Radio ENERGY.LV - Russian
 http://radio1.radioenergy.lv:8000/
-#EXTINF:-1 station-id="awb_68e1bdd83d844176bf86" stream-id="aws_49ecef382ef387e0d7a6" codec="mp4" bitrate="128000",Radio Liepāja
+#EXTINF:-1 station-id="awb_68e1bdd83d844176bf86" stream-id="aws_49ecef382ef387e0d7a6" codec="mp4" bitrate="128",Radio Liepāja
 https://stream.radioliepaja.lv/live/playlist.m3u8
 #EXTINF:-1 station-id="awb_b1c179477c195f6b3f9a" stream-id="aws_0dd816d221a65ac36c9f" codec="mp3" bitrate="192",RADIO MARIA LATVIA
 http://dreamsiteradiocp2.com:8046/stream
@@ -219,7 +217,7 @@ https://dreamsiteradiocp2.com/proxy/rmlatvia?mp=/stream
 https://live.relaxfm.lv/08
 #EXTINF:-1 station-id="awb_dd66090ae4a667c1e280" stream-id="aws_a2d978d545cbb4f6b509" codec="aac" bitrate="160",Radio NABA
 http://nabamp0.latvijasradio.lv:8016/;
-#EXTINF:-1 station-id="awb_d4771ad0cd4559840f16" stream-id="aws_7d1d428cfe051b400bde" codec="mp4" bitrate="128000",Radio Nemiers
+#EXTINF:-1 station-id="awb_d4771ad0cd4559840f16" stream-id="aws_7d1d428cfe051b400bde" codec="mp4" bitrate="128",Radio Nemiers
 https://stream.radionemiers.com/nmrs/playlist.m3u8
 #EXTINF:-1 station-id="awb_aa8f83436faecc4fb8db" stream-id="aws_587887503bb7070f3a10" codec="aac" bitrate="96",Radio Roks
 https://live.relaxfm.lv/06

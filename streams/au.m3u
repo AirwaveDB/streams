@@ -37,8 +37,6 @@ https://stream01.sigile.net/1079life-64-aac
 https://d11fwwlrb0wuhh.cloudfront.net/playlist.m3u8
 #EXTINF:-1 station-id="awb_a4064d46d5201cc6f67b" stream-id="aws_d42c281235280f18b9a4" codec="aac+" bitrate="128",1WAY FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/1WAYAAC_SC
-#EXTINF:-1 station-id="awb_39d9287d83a444c8ad50" stream-id="aws_a682c5b01638a1f7b273" codec="aac+" bitrate="128",2 Oceans FM Augusta
-https://s2.stationplaylist.com:7032/listen.aac
 #EXTINF:-1 station-id="awb_64e6d3d880556e58dbb4" stream-id="aws_159d1ac1fd84d371c3f1" codec="aac+" bitrate="128",2 Triple B - Bellingen - 107.3 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2BBBAAC.aac
 #EXTINF:-1 station-id="awb_27116b782ee0276a6051" stream-id="aws_334ed3d7b9a54c5bdbb7" codec="mp3" bitrate="128",2 Triple B - Bellingen - 107.3 FM (MP3)
@@ -413,10 +411,14 @@ https://stream.swifthosting.com.au/;
 http://stream.swifthosting.com.au/;
 #EXTINF:-1 station-id="awb_ed13d5f031e29c1fcff5" stream-id="aws_6cc4c03fa023956adffc" codec="aac+" bitrate="128",88.5 fm
 https://playerservices.streamtheworld.com/api/livestream-redirect/ELLENBROOK_RADIOAAC.aac
+#EXTINF:-1 station-id="awb_6c58e65e5f5db97c5c72" stream-id="aws_ce409c92f7562a2eea03" codec="ogg" bitrate="0",88.9 Richmond Valley Radio
+https://stream.radio889.org.au:9400/listen.ogg
 #EXTINF:-1 station-id="awb_5422a1f2506afceba168" stream-id="aws_ce652839997f66e64b6c" codec="aac" bitrate="64",89.3 Gulf FM
 https://stream.sigile.net/gulffm-64-aac
 #EXTINF:-1 station-id="awb_843a9e3e5c7afcce638e" stream-id="aws_539f5658d9ea4a4fd610" codec="aac" bitrate="48",89.7FM Perth
 https://ice8.securenetsystems.net/897FM
+#EXTINF:-1 station-id="awb_eda95c2a6b8a6071c544" stream-id="aws_bc706afe11ba818dfdcc" codec="aac+" bitrate="128",89.9 4DDD Dalby
+https://27263.live.streamtheworld.com/4DDDAAC.aac
 #EXTINF:-1 station-id="awb_f767edcd7605376431ff" stream-id="aws_de5c315d9caca686d732" codec="aac" bitrate="64",89.9 The Light
 https://stream.thelight.com.au:8130/;/;stream/1
 #EXTINF:-1 station-id="awb_6ac612327d65dba93bbc" stream-id="aws_12dd4e067678a83b9be5" codec="aac" bitrate="115",891 ABC Adelaide
@@ -494,7 +496,7 @@ https://stream1.cnmns.net/sfm
 #EXTINF:-1 station-id="awb_b35a63be5df5f8b54591" stream-id="aws_48f7f539642158858832" codec="mp3" bitrate="192",98.9 TYGA FM New Norfolk
 https://radio12.shoutcast.net.au:2020/stream/8012
 #EXTINF:-1 station-id="awb_52ea3648653a67b0541e" stream-id="aws_9f8ee15caf7a4ec0ac9a" codec="aac+" bitrate="128",99.7 Bridge FM
-http://23203.live.streamtheworld.com/997BRIDGEFMAAC_SC
+http://23163.live.streamtheworld.com/997BRIDGEFMAAC_SC
 #EXTINF:-1 station-id="awb_e3c6b27f9b0e0508ca75" stream-id="aws_703dd4aa2626c290477a" codec="aac+" bitrate="128",99.7 Bridge FM - Redcliffe - 99.7 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/997BRIDGEFMAAC.aac
 #EXTINF:-1 station-id="awb_1ccea3fbc62240890457" stream-id="aws_88ee817ab2cf474b4094" codec="mp3" bitrate="128",99.7 Bridge FM - Redcliffe - 99.7 FM (MP3)
@@ -503,8 +505,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/997BRIDGEFM.mp3
 https://radio12.shoutcast.net.au:8000/stream
 #EXTINF:-1 station-id="awb_ab0ef8dd2ca134833058" stream-id="aws_c8b65f47f4f1c96734f2" codec="mp3" bitrate="192",A.i.R Station
 https://listen.autismo.biz/radio.mp3
-#EXTINF:-1 station-id="awb_7d61d1522e5b1c4db2ca" stream-id="aws_0aece8af660c565ebc40" codec="mp3" bitrate="192",A.i.R Station - Hip Hop, Rap, Trap & Grime
-https://air.autismo.biz/listen/a.i.r/radio.mp3
 #EXTINF:-1 station-id="awb_f67353ea30104191c4b5" stream-id="aws_56afba55be4162ed3f26" codec="mp3" bitrate="192",ABA X Radio
 https://a3.asurahosting.com:7670/radio.mp3
 #EXTINF:-1 station-id="awb_048868cae731c2ae5254" stream-id="aws_8922bebdd2d11172136c" codec="aac" bitrate="115",ABC 106.5MHz FM Mount Isa QLD Northwest Queensland Local Radio
@@ -1657,6 +1657,8 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/7LTN.mp3
 https://stream.classic876.com:8000/sid=1
 #EXTINF:-1 station-id="awb_49f59cc0cf1c4d2c9989" stream-id="aws_72f425b6711333432da6" codec="mp3" bitrate="128",classic 87.6 carnarvon
 https://stream.classic876.com:8000/
+#EXTINF:-1 station-id="awb_f5265bb30db4922db0ed" stream-id="aws_33070210568b5a545736" codec="aac" bitrate="130",Classic Hits 4BH 1116
+https://sa46.scastream.com.au/live/4bh_128.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_51105d82a98bab035f4d" stream-id="aws_0e261aba1b2244747cb0" codec="mp3" bitrate="128",Classic Radio NSW
 http://stream.zeno.fm/gtevhb0m5f0uv
 #EXTINF:-1 station-id="awb_b7f011df084be2bf0682" stream-id="aws_83760f11b72dc24c52ec" codec="mp3" bitrate="128",Classic Radio NSW - 1900s to 1950s (MP3)
@@ -1747,8 +1749,6 @@ https://sa46.scastream.com.au/live/2dance_128.stream/playlist.m3u8?
 https://stream1.noxradio.com.au/listen/dance-radio/radio.mp3
 #EXTINF:-1 station-id="awb_f915d03d25eb43d29e2f" stream-id="aws_caea749be5f97bc06fa3" codec="mp3" bitrate="192",Darwin FM 91.5 FM
 http://stream.radiolarrakia.org:8000/darwinfm
-#EXTINF:-1 station-id="awb_515e6e32cf6122638255" stream-id="aws_0ec32c605abf553f3965" codec="aac+" bitrate="128",DBCR Donnybrook Balingup Community Radio 102.1
-https://28853.live.streamtheworld.com/DBCRAAC.aac
 #EXTINF:-1 station-id="awb_d50775e185f7b6cb5bad" stream-id="aws_3c3927dfef643ddd25fa" codec="aac+" bitrate="64",DCFM 88.9 - Dubbo - 88.9 FM (AAC)
 http://cast1.asurahosting.com/proxy/dcfmandr/stream
 #EXTINF:-1 station-id="awb_4d8b4683a84ccdfe2083" stream-id="aws_9d2a066c378ed3d13061" codec="aac+" bitrate="128",Denmark FM 99.7
@@ -1789,7 +1789,7 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/2BAR.mp3
 https://sa46.scastream.com.au/live/3nnn_128.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_0c99e755e55fe1e8125a" stream-id="aws_89ae2c9be08fa5fb2453" codec="aac" bitrate="64",Edge Radio 99.3
 https://streaming.alastair.tech/listen/edgeradio/live
-#EXTINF:-1 station-id="awb_6f952aad5ef545efdf9d" stream-id="aws_d4f3f898ef98f0ea9365" codec="aac+" bitrate="32",EMFM - Echuca Moama Community Radio - Echuca - 104.7 FM (AAC+)
+#EXTINF:-1 station-id="awb_6f952aad5ef545efdf9d" stream-id="aws_d4f3f898ef98f0ea9365" codec="aac" bitrate="32",EMFM - Echuca Moama Community Radio - Echuca - 104.7 FM (AAC+)
 https://emfm-https.rezuru.com:9300/;
 #EXTINF:-1 station-id="awb_3336883ea20969943da9" stream-id="aws_fa14b3c33a5e75516f8e" codec="mp3" bitrate="128",EMG World Radio
 https://icy.cloudrad.io/8e0ab081
@@ -1953,8 +1953,6 @@ http://stream.zeno.fm/tdbb2z39368uv
 https://hq3.yesstreaming.net/happyradio/stream
 #EXTINF:-1 station-id="awb_4c8218b54a13a5d4bc8a" stream-id="aws_4fe6cedc79ca59ae9bf8" codec="mp3" bitrate="48",Harman Radio Australia
 http://harmanradio.net:8000/main_48.mp3
-#EXTINF:-1 station-id="awb_4c8218b54a13a5d4bc8a" stream-id="aws_796ea848663a8b679eba" codec="aac+" bitrate="48",Harman Radio Australia
-https://radio.sanbroz.com/listen/harman_radio_australia/radio.mp3
 #EXTINF:-1 station-id="awb_c22f62c501ed91af5974" stream-id="aws_4590070ef8e71b467bf0" codec="mp3" bitrate="48",Harman Radio Australia HQ
 http://harmanradio.net:8000/channel1_HQ.mp3
 #EXTINF:-1 station-id="awb_2d87ded89fb2a5b16439" stream-id="aws_d08eab39e2f8b9bd4535" codec="mp3" bitrate="128",HarryOnCountryRadio - Brisbane (MP3)
@@ -2031,8 +2029,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT11AAC.a
 http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT11.mp3
 #EXTINF:-1 station-id="awb_8a80569041c06c710aec" stream-id="aws_b3539112f0084026b259" codec="mp3" bitrate="192",IMC Country Radio
 https://servidor36.brlogic.com:7050/live
-#EXTINF:-1 station-id="awb_80755011005eb407fd5c" stream-id="aws_3c9f6124641101433fa9" codec="mp3" bitrate="128",Indian link radio
-https://indianlink1.radioca.st/
 #EXTINF:-1 station-id="awb_32e699153e55aa97a5b7" stream-id="aws_e35366708fd48015c0bf" codec="aac" bitrate="130",Indie & Alt
 https://sa46.scastream.com.au/live/7indieandalternative_128.stream/playlist.m3u8?
 #EXTINF:-1 station-id="awb_4de126d02b8b84c540a2" stream-id="aws_03c7a385f6dc25cc07ee" codec="unknown" bitrate="0",Indie Pop
@@ -2179,19 +2175,19 @@ http://sa46.scastream.com.au/live/7almostacoustic_128.stream/playlist.m3u8
 http://sa47.scastream.com.au/live/aa-pop.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_053d6944cd7d1bf6cbfc" stream-id="aws_c62ef9f7470bf3e93854" codec="unknown" bitrate="0",LiSTNR - Aussie Dance
 https://wz0liw.scahw.com.au/live/aussiedance_128.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_6cc594ca09bb39b0d52d" stream-id="aws_8639345c4a8ead48a508" codec="aac+" bitrate="63",LiSTNR - Aussie Dance (HLS)
+#EXTINF:-1 station-id="awb_6cc594ca09bb39b0d52d" stream-id="aws_8639345c4a8ead48a508" codec="aac+" bitrate="64",LiSTNR - Aussie Dance (HLS)
 http://sa46.scastream.com.au/live/aussiedance.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_63591b02bc7d9555598b" stream-id="aws_20a4ca8faa90ef5d6888" codec="aac+" bitrate="63",LiSTNR - Aussie Hip Hop (HLS)
 http://sa46.scastream.com.au/live/aus-hiphop.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_decaeda86665adc0200a" stream-id="aws_2b57f147d3ae928fb251" codec="aac" bitrate="130",LiSTNR - Aussie Pub Rock (HLS)
 http://sa46.scastream.com.au/live/7mushroom50_128.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_6000897e9984abb3ff36" stream-id="aws_8bb7589df723de1ef5a4" codec="aac+" bitrate="64",LiSTNR - big sad (HLS)
+#EXTINF:-1 station-id="awb_6000897e9984abb3ff36" stream-id="aws_8bb7589df723de1ef5a4" codec="aac+" bitrate="63",LiSTNR - big sad (HLS)
 http://sa47.scastream.com.au/live/big-sad.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_4bbfc21a9ebc92f72acc" stream-id="aws_9c67076f685fd4c3867f" codec="unknown" bitrate="0",LiSTNR - Billion Streams Club
 http://wz0liw.scahw.com.au/live/billion-streams.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_0045c1dcff40c88b8ec8" stream-id="aws_bfdb81cee6d0255026dc" codec="aac+" bitrate="63",LiSTNR - Billion Streams Club (HLS)
+#EXTINF:-1 station-id="awb_0045c1dcff40c88b8ec8" stream-id="aws_bfdb81cee6d0255026dc" codec="aac+" bitrate="64",LiSTNR - Billion Streams Club (HLS)
 http://sa46.scastream.com.au/live/billion-streams.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_66a174b2b9ef856004f0" stream-id="aws_8716471b27c540774356" codec="aac+" bitrate="63",LiSTNR - Brit Rock Essentials (HLS)
+#EXTINF:-1 station-id="awb_66a174b2b9ef856004f0" stream-id="aws_8716471b27c540774356" codec="aac+" bitrate="64",LiSTNR - Brit Rock Essentials (HLS)
 http://sa47.scastream.com.au/live/intro-britpop.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_9ae847202faca1a7978d" stream-id="aws_1a9a495a86586d2483f9" codec="unknown" bitrate="0",LiSTNR - Broadway Bound (HLS)
 http://sa47.scastream.com.au/live/broadway-bound.stream/playlist.m3u8
@@ -2201,15 +2197,15 @@ http://sa46.scastream.com.au/live/2buddha_128.stream/playlist.m3u8
 http://wz0liw.scahw.com.au/live/cafe.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_76f1c2b45ad1782cea0d" stream-id="aws_7eb6c495c6a25fc7b9c5" codec="unknown" bitrate="0",LiSTNR - Chill Electronic
 http://wz0liw.scahw.com.au/live/chill-electronic.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_527d2ecdf9c7ed1860b2" stream-id="aws_f2ad91b22e434d99c477" codec="aac+" bitrate="64",LiSTNR - Chill Electronic (HLS)
+#EXTINF:-1 station-id="awb_527d2ecdf9c7ed1860b2" stream-id="aws_f2ad91b22e434d99c477" codec="aac+" bitrate="63",LiSTNR - Chill Electronic (HLS)
 http://sa46.scastream.com.au/live/chill-electronic.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_f1fcf84f8c8a10396bc8" stream-id="aws_df8184ecdd1673032406" codec="aac+" bitrate="63",LiSTNR - Chill House (HLS)
+#EXTINF:-1 station-id="awb_f1fcf84f8c8a10396bc8" stream-id="aws_df8184ecdd1673032406" codec="aac+" bitrate="64",LiSTNR - Chill House (HLS)
 http://sa46.scastream.com.au/live/chill-house.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_96623178e2b067f67fdd" stream-id="aws_972040f82fffd5b2773c" codec="unknown" bitrate="0",LiSTNR - Chill Jazz (HLS)
 http://wz0liw.scahw.com.au/live/chill-jazz.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_3ee7d9a0959bdbab918f" stream-id="aws_9b3d9c764ec6912c61bc" codec="aac" bitrate="130",LiSTNR - Chill Pop Hits (HLS)
 http://sa46.scastream.com.au/live/7chillpophits_128.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_299c3183e03b20e0b6ee" stream-id="aws_ea78ed32ee93e8bc93bd" codec="aac+" bitrate="64",LISTNR - Christmas Classics
+#EXTINF:-1 station-id="awb_299c3183e03b20e0b6ee" stream-id="aws_ea78ed32ee93e8bc93bd" codec="aac+" bitrate="63",LISTNR - Christmas Classics
 https://sa47.scastream.com.au/live/xmasclassics.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_f4fab41a01c39da40503" stream-id="aws_997139ac2baf4d2bc816" codec="aac+" bitrate="65",LiSTNR - Club Classics (HLS)
 http://sa47.scastream.com.au/live/club-classics.stream/playlist.m3u8
@@ -2225,33 +2221,33 @@ http://sa47.scastream.com.au/live/country-classics.stream/playlist.m3u8
 http://sa46.scastream.com.au/live/cowgirl-country.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_7b4f9eac31454986a45b" stream-id="aws_e709a525329325238206" codec="unknown" bitrate="0",LiSTNR - Crooners & Swooners (HLS)
 http://wz0liw.scahw.com.au/live/crooners-n-swooners.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_789f1403483010eec578" stream-id="aws_c24df83640e7752265e3" codec="aac+" bitrate="64",LISTNR - Dad Rock
+#EXTINF:-1 station-id="awb_789f1403483010eec578" stream-id="aws_c24df83640e7752265e3" codec="aac+" bitrate="63",LISTNR - Dad Rock
 https://sa46.scastream.com.au/live/dad-rock.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_fb56dcd704d8133355a0" stream-id="aws_225a4749be4fff98cfde" codec="aac+" bitrate="64",LiSTNR - Deep Calm (HLS)
 http://sa47.scastream.com.au/live/deep-calm.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_05db9bdc3d66d74e4089" stream-id="aws_11139beee251a0ea9a94" codec="aac+" bitrate="64",LiSTNR - Deep House (HLS)
+#EXTINF:-1 station-id="awb_05db9bdc3d66d74e4089" stream-id="aws_11139beee251a0ea9a94" codec="aac+" bitrate="63",LiSTNR - Deep House (HLS)
 http://sa47.scastream.com.au/live/deep-house.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_b29b2925724f76e8e269" stream-id="aws_ebf07100216f17504180" codec="unknown" bitrate="0",LiSTNR - Drum & Bass
 https://wz0liw.scahw.com.au/live/drumnbass_128.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_59ce27332c6d346f9e9e" stream-id="aws_c3b2ab72ae7684197e21" codec="aac+" bitrate="63",LiSTNR - Drum & Bass (HLS)
+#EXTINF:-1 station-id="awb_59ce27332c6d346f9e9e" stream-id="aws_c3b2ab72ae7684197e21" codec="aac+" bitrate="64",LiSTNR - Drum & Bass (HLS)
 http://sa46.scastream.com.au/live/drumnbass.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_d0cad603c30cd7ec0891" stream-id="aws_363e7ac1c8c2737d7da2" codec="unknown" bitrate="0",LiSTNR - Easy Office Vibes (HLS)
 http://wz0liw.scahw.com.au/live/easy-office-vibes.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_9bf29c9461189dd011f8" stream-id="aws_ba433ec7b35a1c3285d0" codec="unknown" bitrate="0",LiSTNR - Essential Emo
 http://wz0liw.scahw.com.au/live/essential-emo.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_9bb532a73c03f65532f3" stream-id="aws_e10eddb633cfe5fda0a7" codec="aac+" bitrate="63",LiSTNR - Essential Emo (HLS)
+#EXTINF:-1 station-id="awb_9bb532a73c03f65532f3" stream-id="aws_e10eddb633cfe5fda0a7" codec="aac+" bitrate="64",LiSTNR - Essential Emo (HLS)
 http://sa46.scastream.com.au/live/essential-emo.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_002cec42ac313460e0c1" stream-id="aws_5e230da46212f1c837bc" codec="aac+" bitrate="64",LiSTNR - Euro Summer (HLS)
 http://sa47.scastream.com.au/live/euro-summer.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_f23ca58f10e9d8f88999" stream-id="aws_6c91b55b33188c24e92e" codec="unknown" bitrate="0",LiSTNR - Fans of Ed Sheeran (HLS)
 http://wz0liw.scahw.com.au/live/fans-of-ed-sheeran.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_51721603e1baf874076f" stream-id="aws_33a28964e2da0f31f10b" codec="aac+" bitrate="64",LiSTNR - Fans of FISHER (HLS)
+#EXTINF:-1 station-id="awb_51721603e1baf874076f" stream-id="aws_33a28964e2da0f31f10b" codec="aac+" bitrate="63",LiSTNR - Fans of FISHER (HLS)
 http://sa47.scastream.com.au/live/fisher.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_6e7662158f1b3b229fb5" stream-id="aws_995a2b4ad17bfc63b8bc" codec="unknown" bitrate="0",LiSTNR - Fans of Lady Gaga (HLS)
 http://wz0liw.scahw.com.au/live/gaga.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_98ee79ee71f9ea6c77fe" stream-id="aws_ccba7375b790a5e92ab1" codec="unknown" bitrate="0",LiSTNR - Festival Bangers
 https://wz0liw.scahw.com.au/live/festivalbangers_128.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_ca207b239c03cf5432d3" stream-id="aws_56ee7cab9e82dd3e0a43" codec="aac+" bitrate="64",LiSTNR - Festival Bangers (HLS)
+#EXTINF:-1 station-id="awb_ca207b239c03cf5432d3" stream-id="aws_56ee7cab9e82dd3e0a43" codec="aac+" bitrate="63",LiSTNR - Festival Bangers (HLS)
 http://sa46.scastream.com.au/live/festivalbangers.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_b73f0ca44d4c29813778" stream-id="aws_c2f1abe2098258ba13b8" codec="aac" bitrate="130",LiSTNR - Fit Hits (HLS)
 http://sa46.scastream.com.au/live/7fithits_128.stream/playlist.m3u8
@@ -2259,9 +2255,9 @@ http://sa46.scastream.com.au/live/7fithits_128.stream/playlist.m3u8
 http://wz0liw.scahw.com.au/live/focus.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_42254d608fd030981c1f" stream-id="aws_d19f051444bf260c377d" codec="unknown" bitrate="0",LiSTNR - Fresh Folk Hits
 http://wz0liw.scahw.com.au/live/fresh-folk.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_4a787b694572c0a59255" stream-id="aws_42d404b2ff9cc83771c5" codec="aac+" bitrate="63",LiSTNR - Fresh Folk Hits (HLS)
+#EXTINF:-1 station-id="awb_4a787b694572c0a59255" stream-id="aws_42d404b2ff9cc83771c5" codec="aac+" bitrate="64",LiSTNR - Fresh Folk Hits (HLS)
 http://sa46.scastream.com.au/live/fresh-folk.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_7f22e27b049ebddf3fa6" stream-id="aws_0a070fe398939f461443" codec="aac+" bitrate="64",LiSTNR - Fuego Latino (HLS)
+#EXTINF:-1 station-id="awb_7f22e27b049ebddf3fa6" stream-id="aws_0a070fe398939f461443" codec="aac+" bitrate="63",LiSTNR - Fuego Latino (HLS)
 http://sa47.scastream.com.au/live/fuego-latino.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_56172710df6b97902b3b" stream-id="aws_d720eedc2ee470025f71" codec="unknown" bitrate="0",LiSTNR - Girl Power (HLS)
 http://sa46.scastream.com.au/live/7girlpower_128.stream/playlist.m3u8
@@ -2291,7 +2287,7 @@ http://sa46.scastream.com.au/live/7homegrown_128.stream/playlist.m3u8
 http://sa46.scastream.com.au/live/hot-country.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_8b5727b66dfc51ae7aa8" stream-id="aws_33a5f2834e48fcbb12dc" codec="unknown" bitrate="0",LiSTNR - Hot Girl Walk (HLS)
 http://wz0liw.scahw.com.au/live/hot-girl-walk.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_b4678f8641aef6dfc9b4" stream-id="aws_077305c304538cc0e753" codec="aac+" bitrate="64",LiSTNR - Hot Now (HLS)
+#EXTINF:-1 station-id="awb_b4678f8641aef6dfc9b4" stream-id="aws_077305c304538cc0e753" codec="aac+" bitrate="63",LiSTNR - Hot Now (HLS)
 http://sa47.scastream.com.au/live/hot-now.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_10a146e3feeb96ed7b23" stream-id="aws_37caad7bf629c50386ba" codec="aac+" bitrate="64",LiSTNR - Hype Yourself (HLS)
 http://sa47.scastream.com.au/live/hype-yourself.stream/playlist.m3u8
@@ -2303,7 +2299,7 @@ http://wz0liw.scahw.com.au/live/indie-pop.stream/playlist.m3u8
 http://sa46.scastream.com.au/live/7firstnations_128.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_5c57ce75ff08ed191986" stream-id="aws_509942fe9c730aeec9b6" codec="unknown" bitrate="0",LiSTNR - K-Pop
 http://wz0liw.scahw.com.au/live/k-pop.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_10a7e8b7a071c9a429d4" stream-id="aws_52e29f05989eae48a558" codec="aac+" bitrate="63",LiSTNR - K-Pop (HLS)
+#EXTINF:-1 station-id="awb_10a7e8b7a071c9a429d4" stream-id="aws_52e29f05989eae48a558" codec="aac+" bitrate="64",LiSTNR - K-Pop (HLS)
 http://sa46.scastream.com.au/live/k-pop.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_4b9fab714fa397c18b13" stream-id="aws_36f5e64883bdbaf7150e" codec="aac+" bitrate="64",LiSTNR - Key Ingredient (HLS)
 http://sa47.scastream.com.au/live/key-ingredient.stream/playlist.m3u8
@@ -2315,7 +2311,7 @@ http://wz0liw.scahw.com.au/live/lightrain_128.stream/playlist.m3u8
 http://sa46.scastream.com.au/live/lightrain_128.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_4d06a95a98af50f984e6" stream-id="aws_5219afdd56115fe32509" codec="unknown" bitrate="0",LiSTNR - Lofi Study Beats
 http://wz0liw.scahw.com.au/live/lo-fi.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_2313c7425103db82246e" stream-id="aws_e1b90f9ad2611bf21fb8" codec="aac+" bitrate="64",LiSTNR - Lofi Study Beats (HLS)
+#EXTINF:-1 station-id="awb_2313c7425103db82246e" stream-id="aws_e1b90f9ad2611bf21fb8" codec="aac+" bitrate="63",LiSTNR - Lofi Study Beats (HLS)
 http://sa46.scastream.com.au/live/lo-fi.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_4614b94ff334d6ade899" stream-id="aws_8683cd22193f37baf393" codec="unknown" bitrate="0",LiSTNR - Main Character Energy (HLS)
 http://wz0liw.scahw.com.au/live/main-character-energy.stream/playlist.m3u8
@@ -2339,7 +2335,7 @@ http://wz0liw.scahw.com.au/live/passenger-princess.stream/playlist.m3u8
 http://wz0liw.scahw.com.au/live/pool-party.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_016577e4f499bed9c7d4" stream-id="aws_9cccca29ddcbc594a15d" codec="unknown" bitrate="0",LiSTNR - Pop 101 (HLS)
 http://wz0liw.scahw.com.au/live/pop-101.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_20d214ee54c277c31ce9" stream-id="aws_2546063f5580b709c670" codec="aac+" bitrate="63",LiSTNR - Pop UK (HLS)
+#EXTINF:-1 station-id="awb_20d214ee54c277c31ce9" stream-id="aws_2546063f5580b709c670" codec="aac+" bitrate="64",LiSTNR - Pop UK (HLS)
 http://sa47.scastream.com.au/live/pop-uk.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_35fa22380df49a1de7ac" stream-id="aws_f72108951583b22f7e47" codec="unknown" bitrate="0",LiSTNR - Pride
 http://wz0liw.scahw.com.au/live/pride.stream/playlist.m3u8
@@ -2355,7 +2351,7 @@ http://wz0liw.scahw.com.au/live/rainforest_128.stream/playlist.m3u8
 http://sa47.scastream.com.au/live/rainforest_128.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_cdd16b1cd3b42578bb42" stream-id="aws_8fd6b3f9564848db678b" codec="unknown" bitrate="0",LiSTNR - Rap Revolution
 http://wz0liw.scahw.com.au/live/rap-revolution.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_2b22c79c17587857450a" stream-id="aws_41ea466456a3e7a24fa6" codec="aac+" bitrate="63",LiSTNR - Rap Revolution (HLS)
+#EXTINF:-1 station-id="awb_2b22c79c17587857450a" stream-id="aws_41ea466456a3e7a24fa6" codec="aac+" bitrate="64",LiSTNR - Rap Revolution (HLS)
 http://sa47.scastream.com.au/live/rap-revolution.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_97dd2723908953211e85" stream-id="aws_f493a40ce7aff0d69236" codec="aac+" bitrate="63",LiSTNR - Rap Royalty (HLS)
 http://sa46.scastream.com.au/live/rap-royalty.stream/playlist.m3u8
@@ -2373,7 +2369,7 @@ http://sa47.scastream.com.au/live/rock-101.stream/playlist.m3u8
 http://wz0liw.scahw.com.au/live/romcom.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_0a7dedd50de899a8d17a" stream-id="aws_b57c86045b84fc2d9397" codec="unknown" bitrate="0",LiSTNR - Run Club
 http://wz0liw.scahw.com.au/live/run-club.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_c1969a5cb0a086832d3a" stream-id="aws_cf5433b7485400816070" codec="aac+" bitrate="63",LiSTNR - Run Club (HLS)
+#EXTINF:-1 station-id="awb_c1969a5cb0a086832d3a" stream-id="aws_cf5433b7485400816070" codec="aac+" bitrate="64",LiSTNR - Run Club (HLS)
 http://sa47.scastream.com.au/live/run-club.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_46620264b233972665b0" stream-id="aws_d5f922807f90d5ad9377" codec="aac" bitrate="130",LISTNR - Santa Radio
 https://sa47.scastream.com.au/live/7santa_128.stream/playlist.m3u8
@@ -2381,7 +2377,7 @@ https://sa47.scastream.com.au/live/7santa_128.stream/playlist.m3u8
 http://wz0lic.scahw.com.au/live/sleep.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_5154b83ad5b3c0430ecc" stream-id="aws_078786817fef4af4f161" codec="unknown" bitrate="0",LiSTNR - Soft Rock (HLS)
 http://wz0liw.scahw.com.au/live/soft-rock.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_4908a746656f48ded47f" stream-id="aws_7e84ff156bd45698ffc3" codec="aac+" bitrate="64",LiSTNR - Soul Disco (HLS)
+#EXTINF:-1 station-id="awb_4908a746656f48ded47f" stream-id="aws_7e84ff156bd45698ffc3" codec="aac+" bitrate="63",LiSTNR - Soul Disco (HLS)
 http://sa46.scastream.com.au/live/soul-disco.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_8df41617186daa76be98" stream-id="aws_2aa396a496a97f4a5476" codec="aac" bitrate="130",LiSTNR - Stress Free (HLS)
 http://sa47.scastream.com.au/live/7stressfree_128.stream/playlist.m3u8
@@ -2401,7 +2397,7 @@ http://wz0liw.scahw.com.au/live/wind-down.stream/playlist.m3u8
 http://sa47.scastream.com.au/live/wfh-3pm.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_00ea6bfbcb9e7f693ccf" stream-id="aws_17b0c810500429dbbd35" codec="aac+" bitrate="64",LiSTNR - Work From Home: 9am Coffee (HLS)
 http://sa47.scastream.com.au/live/wfh-9am.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_c1e716897796e3fd8bb3" stream-id="aws_60e449fa10c2017e5832" codec="aac+" bitrate="63",LiSTNR - Y2K Party (HLS)
+#EXTINF:-1 station-id="awb_c1e716897796e3fd8bb3" stream-id="aws_60e449fa10c2017e5832" codec="aac+" bitrate="64",LiSTNR - Y2K Party (HLS)
 http://sa47.scastream.com.au/live/y2k-party.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_4e88cbc0cdac6b3dd95d" stream-id="aws_3fe816dc9b11204fa063" codec="aac" bitrate="130",LiSTNR - Yacht Rock (HLS)
 http://sa47.scastream.com.au/live/7yachtrock_128.stream/playlist.m3u8
@@ -2481,9 +2477,9 @@ https://streams.radiomast.io/d60da794-3bac-437f-8ffc-7a9f30c2a022?referer=online
 https://s88.radiolize.com:8040/radio.mp3
 #EXTINF:-1 station-id="awb_a12fe5b74c3712ba9acb" stream-id="aws_c03fd63033383d960d22" codec="mp3" bitrate="192",Nest Radio 3NOW 98.9
 https://stream1.noxradio.com.au/listen/nest-radio/radio.mp3
-#EXTINF:-1 station-id="awb_096fb3ab9dccb863812d" stream-id="aws_c50915f207d2d87cbf82" codec="mp3" bitrate="256",Net FM
+#EXTINF:-1 station-id="awb_096fb3ab9dccb863812d" stream-id="aws_c50915f207d2d87cbf82" codec="mp3" bitrate="128",Net FM
 https://stream.aiir.com/xao4bpifqzruv
-#EXTINF:-1 station-id="awb_985fbb0b158843aa09ba" stream-id="aws_2ebd36f9821ae5dffcb5" codec="mp3" bitrate="256",NetFM - Sydney (MP3)
+#EXTINF:-1 station-id="awb_985fbb0b158843aa09ba" stream-id="aws_2ebd36f9821ae5dffcb5" codec="mp3" bitrate="128",NetFM - Sydney (MP3)
 http://stream.aiir.com/xao4bpifqzruv
 #EXTINF:-1 station-id="awb_6fe38ab416cdd9d1294b" stream-id="aws_9a592b90a2c807521942" codec="mp3" bitrate="128",New Contemporary Music
 https://streaming.radio.co/sbbdfc8d3d/listen
@@ -2668,7 +2664,7 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/3PFM.mp3
 #EXTINF:-1 station-id="awb_6635571987fd64a89427" stream-id="aws_a4c93cbf27ab6f88afb2" codec="mp3" bitrate="192",Physical
 https://s3.radio.co/sd59eccabf/listen
 #EXTINF:-1 station-id="awb_72bdba2b198e50180cb7" stream-id="aws_2c2878331668fec39ae7" codec="mp3" bitrate="128",Plastic Age Radio
-http://192.99.83.154:8084/stream
+https://s3.nexuscast.com/listen/sgn81afwh1/stream
 #EXTINF:-1 station-id="awb_7d1c3795353c71d7950a" stream-id="aws_1ec1c7bc27704ebae797" codec="aac+" bitrate="128",Plenty Valley FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC_SC
 #EXTINF:-1 station-id="awb_bdf174bc4d3056aa956a" stream-id="aws_47dbb618e83d46e4e53a" codec="aac+" bitrate="128",Plenty Valley FM - Mill Park, Melbourne - 88.6 FM (AAC+)
@@ -2742,7 +2738,7 @@ https://play.radioking.io/radio432/849906
 #EXTINF:-1 station-id="awb_a2f1e16176ff03cf8e4f" stream-id="aws_b718fd358d5a92610aa0" codec="aac+" bitrate="64",Radio 4CC - AM 927 - Gladstone, QLD
 http://playerservices.streamtheworld.com/api/livestream-redirect/GLA_4CCAAC.aac
 #EXTINF:-1 station-id="awb_0b6eecb4266ae7ed88cf" stream-id="aws_cde20be3744270f84d16" codec="aac+" bitrate="128",Radio 4YOU 98.5 FM
-http://23193.live.streamtheworld.com/4YOUAAC_SC
+http://28793.live.streamtheworld.com/4YOUAAC_SC
 #EXTINF:-1 station-id="awb_79639814e4f53d9db5b0" stream-id="aws_9bd865cde792a58329ad" codec="aac+" bitrate="64",Radio 567 - XRN Australia
 https://us01.xrn.com.au/listen/r567/R567Sd
 #EXTINF:-1 station-id="awb_68744d1f4705544c4e30" stream-id="aws_25aa1c1892ff8be905a8" codec="aac+" bitrate="128",RADIO ADELAIDE
@@ -2775,8 +2771,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/3ECBAAC.aac
 https://c3.radioboss.fm:8238/320
 #EXTINF:-1 station-id="awb_76fff69906c17b3cdc55" stream-id="aws_d0f1fbbcb86f8b02b39e" codec="mp3" bitrate="192",Radio Ena XTRA
 https://c3.radioboss.fm:8044/stream
-#EXTINF:-1 station-id="awb_e31b37f9bb619f912acd" stream-id="aws_8a5010f5728ebd981ea8" codec="mp3" bitrate="32",Radio Five-O-Plus
-https://a1.asurahosting.com:8600/radio.mp3
 #EXTINF:-1 station-id="awb_80d8e2d7e0b5b8eb3820" stream-id="aws_ffd6e52de50b022b1793" codec="mp3" bitrate="0",Radio FM 88 Australia
 https://securestreams6.autopo.st:2460/broadwave.mp3?src=1&rate=1
 #EXTINF:-1 station-id="awb_a3aa8affc7ec15434a19" stream-id="aws_e2882b525c717265dfb7" codec="mp3" bitrate="128",Radio Freedom (MP3)
@@ -2794,7 +2788,7 @@ http://5rti.igateway.com.au:8000/stream
 #EXTINF:-1 station-id="awb_747a1795baa4a3f16cb6" stream-id="aws_d2a00dfea15bcd526788" codec="mp3" bitrate="64",Radio Italiana 531
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOITALIANA.mp3
 #EXTINF:-1 station-id="awb_fbbe8e2b1db4ca5b0922" stream-id="aws_ef10176510e6aac838f9" codec="mp3" bitrate="128",Rádio Kaff Country Australia
-https://stream-175.surfernetwork.com/ynr4rv9qanvuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bnI0cnY5cWFudnV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InI5UUpnSF93UUF1QjNKcjM5M3lVMXciLCJpYXQiOjE3OTczNjg2ODIsImV4cCI6MTc5NzM2ODc0Mn0.PxSu7GdrvrPGvtY765r9VsOi1tRwZaDG_875XwsAOOc
+https://stream.zeno.fm/ynr4rv9qanvuv
 #EXTINF:-1 station-id="awb_59b73bf6b1cbcec2096e" stream-id="aws_d36b8a503652229f0807" codec="mp3" bitrate="64",Radio KLFM
 http://streamer3.rightclickitservices.com:8006/stream.mp3/
 #EXTINF:-1 station-id="awb_a69672a8578f356fbda4" stream-id="aws_466c0458f5e3221da441" codec="mp3" bitrate="128",Radio MAMA
@@ -3160,7 +3154,7 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/SWRFM.mp3
 #EXTINF:-1 station-id="awb_75549adf986b60c021ad" stream-id="aws_42150afe43fd01d96ad3" codec="aac" bitrate="128",SYN FM
 https://14533.live.streamtheworld.com/3SYNAAC_SC
 #EXTINF:-1 station-id="awb_75549adf986b60c021ad" stream-id="aws_5bae4fe7b700d7afa9b1" codec="aac+" bitrate="128",SYN FM
-https://27263.live.streamtheworld.com/3SYNAAC_SC
+https://28853.live.streamtheworld.com/3SYNAAC_SC
 #EXTINF:-1 station-id="awb_93cd52138091fcef7644" stream-id="aws_c9a38fd20300dd7c5d8d" codec="mp3" bitrate="256",Systrum Sistum - SSR1
 https://systrum.net:8443/SSR1
 #EXTINF:-1 station-id="awb_13c606cc9be94072f902" stream-id="aws_dbd3cb77afd0cd4c3460" codec="mp3" bitrate="256",Systrum Sistum (SSR2)
@@ -3284,7 +3278,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/TOTALLY_RADIO_
 #EXTINF:-1 station-id="awb_530d11ecf179089023cf" stream-id="aws_0cb6e001c802a9dfdfbc" codec="mp3" bitrate="128",Totally Radio (MP3)
 http://stream.zeno.fm/76ehbdmxtzutv
 #EXTINF:-1 station-id="awb_0980bc341adf7a3a2116" stream-id="aws_52c452e962f8ecb76801" codec="aac+" bitrate="64",Totally Radio Christmas)
-http://14533.live.streamtheworld.com/TOTALLYXMAS_S01AAC_SC
+http://28793.live.streamtheworld.com/TOTALLYXMAS_S01AAC_SC
 #EXTINF:-1 station-id="awb_f5560561951440ba1c8d" stream-id="aws_96416830c6e4b74a2c54" codec="mp3" bitrate="0",Tradie Radio
 https://stream.dulcet.cloud/tradie
 #EXTINF:-1 station-id="awb_28d3dfc20fe7a623f40d" stream-id="aws_16d56a85dd2417159ec3" codec="aac" bitrate="64",Trax FM Port Pirie
@@ -3475,5 +3469,7 @@ https://usa19.fastcast4u.com:9170/
 https://platpub.com:8443/stream
 #EXTINF:-1 station-id="awb_036e0edeeecd5f5c07e1" stream-id="aws_c011458f28ea91fcb8b6" codec="aac+" bitrate="64",全澳华语广播华厦之声
 http://46.4.40.246:8059/stream
+#EXTINF:-1 station-id="awb_970a4190ca16f4622ec7" stream-id="aws_697c5b6cafd4701bf4ee" codec="mp3" bitrate="0",新西兰中文广播电台
+https://proxy.breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fs26.myradiostream.com%3A20274%2Flisten.mp3
 #EXTINF:-1 station-id="awb_b7145ca9ff3cbdf87cb7" stream-id="aws_bd271234e8f8767f0f26" codec="aac+" bitrate="33",澳大利亚SBS Radio 1
 https://sbs-ice.streamguys1.com/sbs1-sbs-web

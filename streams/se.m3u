@@ -133,7 +133,7 @@ https://mml2.prostream.se/listen/harmony_frequencies_radio/radio.mp3
 https://mml1.prostream.se/listen/hello_africa/radio.mp3
 #EXTINF:-1 station-id="awb_3fe14ffbb4bf2bd84c2b" stream-id="aws_3e1487cc74eacb01c7e6" codec="mp3" bitrate="140",Helsinborgs närradio
 http://deb.patrikmalmgrenrask.se:8010/
-#EXTINF:-1 station-id="awb_d192b8acf04baf2ffba0" stream-id="aws_ea96a45b68ba2114bcd9" codec="aac" bitrate="3183",Himlen TV7
+#EXTINF:-1 station-id="awb_d192b8acf04baf2ffba0" stream-id="aws_ea96a45b68ba2114bcd9" codec="aac" bitrate="3273",Himlen TV7
 http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
 #EXTINF:-1 station-id="awb_437dfe09343bc24cb572" stream-id="aws_6999e82edbe4b5b59254" codec="unknown" bitrate="0",HITCITY
 https://stream.hitcity.se/live
@@ -219,7 +219,7 @@ https://broadcast.sonologic.net/numberstations.mp3
 https://stream3.themediasite.co.uk:8030/
 #EXTINF:-1 station-id="awb_68580aebda8e83e43f87" stream-id="aws_ea45a2701ec013891be9" codec="mp3" bitrate="320",Oldies FM Gävle
 https://stream3.themediasite.co.uk:8030/stream
-#EXTINF:-1 station-id="awb_26136abc034b1e060453" stream-id="aws_00b5d46705a176e84383" codec="aac" bitrate="336",P4 Jämtland
+#EXTINF:-1 station-id="awb_26136abc034b1e060453" stream-id="aws_00b5d46705a176e84383" codec="aac" bitrate="312",P4 Jämtland
 https://live1.sr.se/p4jmtl-aac-320
 #EXTINF:-1 station-id="awb_19b81fe2a8a79d223315" stream-id="aws_2b4b9f8b2aa3920fb8f5" codec="mp3" bitrate="148",P4 Kalmar
 https://live1.sr.se/p4kalm-mp3-96
@@ -227,7 +227,7 @@ https://live1.sr.se/p4kalm-mp3-96
 https://live1.sr.se/p4plus-mp3-96
 #EXTINF:-1 station-id="awb_c535338f7ac3d59dde0b" stream-id="aws_263f0a4e04bb23a4a8ac" codec="aac" bitrate="352",P4 Värmland
 https://live1.sr.se/p4vrml-aac-320
-#EXTINF:-1 station-id="awb_50839cf3c20b515680a5" stream-id="aws_0789fab4ca39ea87276b" codec="mp3" bitrate="172",P4 Västerbotten
+#EXTINF:-1 station-id="awb_50839cf3c20b515680a5" stream-id="aws_0789fab4ca39ea87276b" codec="mp3" bitrate="128",P4 Västerbotten
 https://live1.sr.se/p4vbtn-mp3-96
 #EXTINF:-1 station-id="awb_51d6a26c92a04ee1ac7c" stream-id="aws_33de6b13145c4ae0a903" codec="mp3" bitrate="148",P4 Västernorrland
 https://live1.sr.se/p4vnrl-mp3-96
@@ -289,12 +289,14 @@ http://stream.nsp.se:8000/radioactive48
 https://abtvlive-lh.akamaized.net/hls/live/msl5/20001068/ab/radio/master.m3u8
 #EXTINF:-1 station-id="awb_f2f429302cc3c74edfa3" stream-id="aws_86c0111d1aaa31c588a5" codec="mp3" bitrate="192",Radio Amerigano
 https://radio-amerigano.fablesh.com/radio.mp3
-#EXTINF:-1 station-id="awb_8f71f9acef07b3b459de" stream-id="aws_e374f04cb1b38181172d" codec="mp3" bitrate="128",Radio Båstad
-https://audio-edge-5r6yd.cdg.o.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
 #EXTINF:-1 station-id="awb_8f71f9acef07b3b459de" stream-id="aws_1b6b1d0be0bf2503d2c8" codec="mp3" bitrate="128",Radio Båstad
 https://audio-edge-hy4wy.blr.d.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
+#EXTINF:-1 station-id="awb_8f71f9acef07b3b459de" stream-id="aws_e374f04cb1b38181172d" codec="mp3" bitrate="128",Radio Båstad
+https://streams.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
 #EXTINF:-1 station-id="awb_1eb57915336e214dfa85" stream-id="aws_13485d0b7a58dff97a13" codec="mp3" bitrate="192",Radio Bohuslan
 https://rb.enson.se/rb1
+#EXTINF:-1 station-id="awb_4d8582b9baf4d7977df4" stream-id="aws_c751e65405a55b3feec3" codec="mp3" bitrate="0",Radio bubb.la
+http://live.radio.bubb.la/stream.mp3
 #EXTINF:-1 station-id="awb_4d8582b9baf4d7977df4" stream-id="aws_1293b1545bce533eab69" codec="mp3" bitrate="0",Radio bubb.la
 https://live.radio.bubb.la/stream.mp3
 #EXTINF:-1 station-id="awb_73bf33869271983299f8" stream-id="aws_3deb4bbc1fbde09d080f" codec="mp3" bitrate="192",Radio Euvropa
@@ -469,11 +471,11 @@ https://ljud2-cdn.sr.se/lc/p2/p2_128.pls
 https://live1.sr.se/p4jkpg-aac-320
 #EXTINF:-1 station-id="awb_b4e2e9733728ac0d1c54" stream-id="aws_4ad53c4a3b1ce21efe4e" codec="mp3" bitrate="152",SR P4 Malmöhus
 https://live1.sr.se/p4malm-mp3-96
-#EXTINF:-1 station-id="awb_abe907dac1ecdb6f9c50" stream-id="aws_a2ce6bdff801df09f55b" codec="mp3" bitrate="88",SR P4 Radio Malmöhus
+#EXTINF:-1 station-id="awb_abe907dac1ecdb6f9c50" stream-id="aws_a2ce6bdff801df09f55b" codec="mp3" bitrate="130",SR P4 Radio Malmöhus
 https://live1.sr.se/p4malm-mp3-96
 #EXTINF:-1 station-id="awb_abe907dac1ecdb6f9c50" stream-id="aws_538a218955544f4fd0d0" codec="aac" bitrate="37",SR P4 Radio Malmöhus
 https://ljud1-cdn.sr.se/lc/p4malm.m3u8
-#EXTINF:-1 station-id="awb_8a70ae2670dc17aab34f" stream-id="aws_8b35c02f04487b64d6b3" codec="aac" bitrate="128",SR4- Sthlm
+#EXTINF:-1 station-id="awb_8a70ae2670dc17aab34f" stream-id="aws_8b35c02f04487b64d6b3" codec="aac" bitrate="32",SR4- Sthlm
 https://live1.sr.se/p4sth-aac-32
 #EXTINF:-1 station-id="awb_f8384fd705d62158d4e5" stream-id="aws_88efdb63a8cb98395627" codec="mp3" bitrate="128",Star 70's
 http://wr10-ice.stream.khz.se/wr10_mp3

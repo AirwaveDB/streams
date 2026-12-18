@@ -151,7 +151,7 @@ https://uk7.internet-radio.com/proxy/242radio?mp=/stream&1705137844878
 https://uk7.internet-radio.com/proxy/242radio?mp=/stream&1740815149872
 #EXTINF:-1 station-id="awb_be6e7c66e675f3e13dd2" stream-id="aws_b436d9ed77eb793b8ccd" codec="mp3" bitrate="128",242Radio
 http://eu1.reliastream.com:8021/stream
-#EXTINF:-1 station-id="awb_751ce899b980e3e62aa2" stream-id="aws_ff54cf45f9c4b06791d1" codec="mp3" bitrate="192",246 Bajan Vibes Radio
+#EXTINF:-1 station-id="awb_751ce899b980e3e62aa2" stream-id="aws_ff54cf45f9c4b06791d1" codec="mp3" bitrate="320",246 Bajan Vibes Radio
 http://s32.myradiostream.com:6006/live
 #EXTINF:-1 station-id="awb_07d86bacd27454b06770" stream-id="aws_4e073ca7928570179650" codec="aac" bitrate="128",24K UK Radio
 http://cupcake.citrus3.com:8228/stream
@@ -217,25 +217,29 @@ http://streaming04.liveboxstream.uk:8051/;
 https://streaming.live365.com/b05055_128mp3
 #EXTINF:-1 station-id="awb_c83bea688f3b28ca38a0" stream-id="aws_9a0bd581b40a7f48d021" codec="aac+" bitrate="48",Absolute Classic Rock
 https://stream-ar.hellorayo.co.uk/absoluteclassicrock.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1 station-id="awb_c83bea688f3b28ca38a0" stream-id="aws_87db513f16bd264c8573" codec="aac" bitrate="128",Absolute Classic Rock
+https://stream-ar.hellorayo.co.uk/absoluteclassicrockhigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_6e93ca9e31dc66823c9c" stream-id="aws_c5f371fd51c52326c442" codec="aac" bitrate="128",Absolute Radio
 http://stream-ar.planetradio.co.uk/absoluteradiohigh.aac??direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true%20#EXTINF:0,Absolute%2080s
-#EXTINF:-1 station-id="awb_6e93ca9e31dc66823c9c" stream-id="aws_03dad402ef4176f48f67" codec="aac+" bitrate="48",Absolute Radio
+#EXTINF:-1 station-id="awb_6e93ca9e31dc66823c9c" stream-id="aws_03dad402ef4176f48f67" codec="aac+" bitrate="47",Absolute Radio
 https://stream-ar.hellorayo.co.uk/absoluteradio.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
-#EXTINF:-1 station-id="awb_eb998569ff147ab2f89b" stream-id="aws_6d32ae09fe87fa46dc81" codec="aac" bitrate="128",Absolute Radio 00s
+#EXTINF:-1 station-id="awb_eb998569ff147ab2f89b" stream-id="aws_6d32ae09fe87fa46dc81" codec="aac" bitrate="127",Absolute Radio 00s
 https://stream-ar.hellorayo.co.uk/absolute00shigh.aac
-#EXTINF:-1 station-id="awb_08383f279b79bb579001" stream-id="aws_1e1526a5665f3f39382a" codec="aac+" bitrate="47",Absolute Radio 10s
+#EXTINF:-1 station-id="awb_08383f279b79bb579001" stream-id="aws_1e1526a5665f3f39382a" codec="aac+" bitrate="48",Absolute Radio 10s
 https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=850509090209086
+#EXTINF:-1 station-id="awb_77ded113ce9aa5c10480" stream-id="aws_f0b5c3ba71dc808a1186" codec="aac" bitrate="128",Absolute Radio 10s
+https://stream-ar.hellorayo.co.uk/absolute10shigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_f02739cbe72ab5826094" stream-id="aws_905580db8a065c86df98" codec="aac" bitrate="128",Absolute Radio 70s
 https://stream-ar.hellorayo.co.uk/absolute70shigh.aac?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 station-id="awb_b7d98e34a0051616b399" stream-id="aws_7c221813b6a46b155779" codec="aac" bitrate="128",Absolute Radio 80s
+#EXTINF:-1 station-id="awb_b7d98e34a0051616b399" stream-id="aws_7c221813b6a46b155779" codec="aac" bitrate="127",Absolute Radio 80s
 http://stream-ar.planetradio.co.uk/absolute80shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
 #EXTINF:-1 station-id="awb_b7d98e34a0051616b399" stream-id="aws_f28be79fbdaf1658c80f" codec="aac" bitrate="127",Absolute Radio 80s
 https://stream-ar.hellorayo.co.uk/absolute80shigh.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
-#EXTINF:-1 station-id="awb_2e51e1039ce6c384a786" stream-id="aws_81e76135d62d751559bc" codec="aac" bitrate="128",Absolute Radio 90s
+#EXTINF:-1 station-id="awb_2e51e1039ce6c384a786" stream-id="aws_81e76135d62d751559bc" codec="aac" bitrate="127",Absolute Radio 90s
 http://stream-ar.planetradio.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
-#EXTINF:-1 station-id="awb_2e51e1039ce6c384a786" stream-id="aws_122631f7f213724f1ebc" codec="aac" bitrate="128",Absolute Radio 90s
+#EXTINF:-1 station-id="awb_2e51e1039ce6c384a786" stream-id="aws_122631f7f213724f1ebc" codec="aac" bitrate="127",Absolute Radio 90s
 https://stream-ar.hellorayo.co.uk/absolute90shigh.aac?aw_0_1st.skey=1602676850
-#EXTINF:-1 station-id="awb_fcf6362aa15b16854a86" stream-id="aws_3f2ac6fc96f833f88323" codec="aac" bitrate="127",Absolute Radio Country
+#EXTINF:-1 station-id="awb_fcf6362aa15b16854a86" stream-id="aws_3f2ac6fc96f833f88323" codec="aac" bitrate="128",Absolute Radio Country
 https://stream-ar.hellorayo.co.uk/absolutecountryhigh.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=708024612780866
 #EXTINF:-1 station-id="awb_8da6a9b272a3ffcf1ac2" stream-id="aws_5c350ef09dedb6d2a015" codec="aac+" bitrate="48",Academy FM Folkestone
 https://s2.xrad.io:9480/;stream/1
@@ -339,7 +343,7 @@ https://live.argyllfm.com/stream
 https://acrlive.radioca.st/stream?type=http&nocache=1702573713796
 #EXTINF:-1 station-id="awb_298278a8879a2d67ad94" stream-id="aws_771140c2aca661ce8cb0" codec="mp3" bitrate="320",ARP Radio
 https://arpradio.com:8443/listen/arp_radio/arp.mp3
-#EXTINF:-1 station-id="awb_5a125050fc6cba033424" stream-id="aws_005dfde5a7a240f49070" codec="mp3" bitrate="192",Arrowe Sound
+#EXTINF:-1 station-id="awb_5a125050fc6cba033424" stream-id="aws_005dfde5a7a240f49070" codec="mp3" bitrate="128",Arrowe Sound
 http://proxima.shoutca.st:8897/;
 #EXTINF:-1 station-id="awb_bc4e2a54fc63f773497d" stream-id="aws_d771413a1147898b194b" codec="mp3" bitrate="128",Ashdown Radio
 https://streaming.broadcast.radio/uckfieldfmmp3?_=365639
@@ -391,6 +395,8 @@ https://ssl-1.radiohost.pl:9454/stream192
 https://a6.asurahosting.com:7740/radio.mp3
 #EXTINF:-1 station-id="awb_b8dadc9f3058a45a2227" stream-id="aws_9af88a2b3b9c8d702787" codec="mp3" bitrate="320",Bar Latina Radio
 https://s2.citrus3.com:2000/stream/barlatinaradio
+#EXTINF:-1 station-id="awb_8087d4d264b0474da889" stream-id="aws_a2a4cf46f515b63a05e0" codec="mp3" bitrate="128",Bass Rock Radio
+http://solid2.streamupsolutions.com:10046/stream
 #EXTINF:-1 station-id="awb_f673d574f9c0101781a2" stream-id="aws_d78173888fb082d8ad83" codec="mp3" bitrate="0",Bath Sound
 https://uksoutha.streaming.broadcast.radio/bathhr
 #EXTINF:-1 station-id="awb_f673d574f9c0101781a2" stream-id="aws_e25da010930c7616e9a2" codec="mp3" bitrate="0",Bath Sound
@@ -421,12 +427,20 @@ https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8
 #EXTINF:-1 station-id="awb_85f0f07569dbfe6000be" stream-id="aws_0736b657d64f13e91b8c" codec="unknown" bitrate="0",BBC Asian Network (128k)
 http://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_7a1b2efc8b2331f53a11" stream-id="aws_5da82a1f2c713542edc5" codec="unknown" bitrate="0",BBC Asian Network (320k)
+https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_b96176c855fe2ed826b8" stream-id="aws_27c3e36a48a6b56d4fc7" codec="unknown" bitrate="0",BBC CWR
 https://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_89e98ae156db87e043dc" stream-id="aws_413e7e6b7cdecfa3509d" codec="unknown" bitrate="0",BBC CWR (320k)
+https://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_7828cc697d2434e59c6b" stream-id="aws_26789cd1bb6b55c56a20" codec="unknown" bitrate="0",BBC Essex
 https://as-hls-ww-live.akamaized.net/pool_23657270/live/ww/bbc_radio_essex/bbc_radio_essex.isml/bbc_radio_essex-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_66a08c121a0772c142e7" stream-id="aws_ad8bd3afd82dc5a83597" codec="unknown" bitrate="0",BBC Essex (320k)
+https://as-hls-ww-live.akamaized.net/pool_23657270/live/ww/bbc_radio_essex/bbc_radio_essex.isml/bbc_radio_essex-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_4db25f6a89c3b256266b" stream-id="aws_09b82e0e2979cf9fd267" codec="mp3" bitrate="56",BBC for Australasia
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_australasia
+#EXTINF:-1 station-id="awb_fc6ba63b2e392873b36b" stream-id="aws_d2b9e7bbed222ae738ee" codec="unknown" bitrate="0",BBC Hereford & Worcester (320k)
+https://as-hls-ww-live.akamaized.net/pool_80112859/live/ww/bbc_radio_hereford_worcester/bbc_radio_hereford_worcester.isml/bbc_radio_hereford_worcester-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_c888ccbf33cf9d20a0d5" stream-id="aws_faa2347b7b475da98b68" codec="unknown" bitrate="0",BBC Live News (128k)
 http://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio%3d128000.norewind.m3u8
 #EXTINF:-1 station-id="awb_6e9bb92f30c9aa4322b6" stream-id="aws_6dbfd1b0e63645c806fc" codec="unknown" bitrate="0",BBC Live News (48k)
@@ -443,6 +457,8 @@ http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radi
 http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_1a9a40768ecfff0419b5" stream-id="aws_6c305f535c755ed9bd01" codec="unknown" bitrate="0",BBC Radio 1 Anthems (128k)
 http://as-hls-ww-live.akamaized.net/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_5a2271d21594b4f549f9" stream-id="aws_75d7fccca14d0474e84e" codec="unknown" bitrate="0",BBC Radio 1 Anthems (320k)
+https://as-hls-ww-live.akamaized.net/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_e0bdf1dc7c28930a98c9" stream-id="aws_b5cb2fa73f35586a54cd" codec="unknown" bitrate="0",BBC RADIO 1 ANTHEMS: All-day anthems from the 00s to now
 https://as-hls-ww.live.cf.md.bbci.co.uk/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_9f60c05811bd40fc28f1" stream-id="aws_b33b46ae2d90145d1cf5" codec="aac" bitrate="0",BBC Radio 1 Dance
@@ -477,6 +493,8 @@ http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_ra
 http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_14abd723ba1c0627c972" stream-id="aws_524e6e805e69d05be7d4" codec="unknown" bitrate="0",BBC Radio 3 Unwind (128k)
 http://as-hls-ww-live.akamaized.net/pool_30624046/live/ww/bbc_radio_three_unwind/bbc_radio_three_unwind.isml/bbc_radio_three_unwind-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_c6469e8341f602b0a7ac" stream-id="aws_bb78a6ec598aefb48e1c" codec="unknown" bitrate="0",BBC Radio 3 Unwind (320k)
+https://as-hls-ww-live.akamaized.net/pool_30624046/live/ww/bbc_radio_three_unwind/bbc_radio_three_unwind.isml/bbc_radio_three_unwind-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_49df5b022639da01a13d" stream-id="aws_ea53cb92f7a3f2e77b19" codec="unknown" bitrate="0",BBC Radio 4
 http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8
 #EXTINF:-1 station-id="awb_49df5b022639da01a13d" stream-id="aws_c3f3f323a052ff3940cd" codec="unknown" bitrate="0",BBC Radio 4
@@ -495,14 +513,22 @@ http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/b
 http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_0bae176bd2e0398fd734" stream-id="aws_77b0bd6d24f2a731e7c6" codec="unknown" bitrate="0",BBC Radio 5 Live (128k)
 http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_2f7313d054f72fe7c505" stream-id="aws_9902c514816487495e8a" codec="unknown" bitrate="0",BBC Radio 5 Live (320k)
+https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_95b83e2f9ceb5e233853" stream-id="aws_a5738467127ef28cf934" codec="aac" bitrate="339",BBC Radio 5 Live (UK-HLS-Akamai)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_high_sbr_v1/ak/bbc_radio_five_live.m3u8
 #EXTINF:-1 station-id="awb_4b312b344c426aaf65f8" stream-id="aws_db3e7989f70904bec806" codec="aac" bitrate="135",BBC Radio 5 Live (UK)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live.m3u8
+#EXTINF:-1 station-id="awb_a372148e06a36c517094" stream-id="aws_ae2bf3ffe89e3f690f01" codec="aac" bitrate="339",BBC Radio 5 Sports Extra (UK only, 320k)
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/pc_hd_abr_v2/aks/bbc_radio_five_live_sports_extra.m3u8
 #EXTINF:-1 station-id="awb_963a01033105c28f45fc" stream-id="aws_9d69fcd43f7af44d774f" codec="aac" bitrate="135",BBC Radio 5 Sports Extra (UK only)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8
+#EXTINF:-1 station-id="awb_04bc1e8eeeaa8043de5b" stream-id="aws_39654a384ca0ab5e1a59" codec="aac" bitrate="339",BBC Radio 5 Sports Extra 2 (UK only, 320k)
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/pc_hd_abr_v2/aks/bbc_radio_five_sports_extra_2.m3u8
 #EXTINF:-1 station-id="awb_d7848c3eeca8b2c67603" stream-id="aws_84e28859cf4d9fd34d2d" codec="aac" bitrate="135",BBC Radio 5 Sports Extra 2 (UK only)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_sports_extra_2.m3u8
+#EXTINF:-1 station-id="awb_c2f52d3c1229dd49254f" stream-id="aws_9816b634757eb48269d7" codec="aac" bitrate="339",BBC Radio 5 Sports Extra 3 (UK only, 320k)
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/pc_hd_abr_v2/aks/bbc_radio_five_sports_extra_3.m3u8
 #EXTINF:-1 station-id="awb_4a2d6934df1aca9d9e85" stream-id="aws_af34160fc5420a92db18" codec="aac" bitrate="135",BBC Radio 5 Sports Extra 3 (UK only)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_sports_extra_3.m3u8
 #EXTINF:-1 station-id="awb_cb343dce128107335463" stream-id="aws_63c7117c249511e8ef2c" codec="unknown" bitrate="0",BBC Radio 6 Music
@@ -513,72 +539,120 @@ http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.
 http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8
 #EXTINF:-1 station-id="awb_ee7af2e84b2a0c1afdad" stream-id="aws_8cbdc8a09b526aed6e35" codec="unknown" bitrate="0",BBC Radio Berkshire
 https://as-hls-ww-live.akamaized.net/pool_64162474/live/ww/bbc_radio_berkshire/bbc_radio_berkshire.isml/dash/bbc_radio_berkshire-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_0046ab6002100cb96fdd" stream-id="aws_d9b725c7391f99e82c75" codec="unknown" bitrate="0",BBC Radio Berkshire (320k)
+https://as-hls-ww-live.akamaized.net/pool_64162474/live/ww/bbc_radio_berkshire/bbc_radio_berkshire.isml/bbc_radio_berkshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_0174459e305aca97a5c9" stream-id="aws_bfeacb12dae16fe8f35f" codec="unknown" bitrate="0",BBC Radio Bristol
 http://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/bbc_radio_bristol-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_0174459e305aca97a5c9" stream-id="aws_231f8e3cf2f1c816c62f" codec="unknown" bitrate="0",BBC Radio Bristol
 https://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/dash/bbc_radio_bristol-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_b14e2d10362d26de2f72" stream-id="aws_f40e88816920bfbb02c0" codec="unknown" bitrate="0",BBC Radio Bristol (320k)
+https://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/bbc_radio_bristol-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_6f4c7ac4c45f04450515" stream-id="aws_73e87fe5c34af6f1b345" codec="unknown" bitrate="0",BBC Radio Cambridge
 https://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/dash/bbc_radio_cambridge-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_65d52c91db07e3239e97" stream-id="aws_3c698e4e79c3c3514aab" codec="unknown" bitrate="0",BBC Radio Cambridgeshire
 http://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/bbc_radio_cambridge-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_7da6d4928b27ffa7172f" stream-id="aws_7300c154371d52b20b5f" codec="unknown" bitrate="0",BBC Radio Cambridgeshire (320k)
+https://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/bbc_radio_cambridge-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_dfacf7049b1ed2e471be" stream-id="aws_4a26d1438061a1c62509" codec="unknown" bitrate="0",BBC Radio Cornwall
 http://as-hls-ww-live.akamaized.net/pool_72477894/live/ww/bbc_radio_cornwall/bbc_radio_cornwall.isml/bbc_radio_cornwall-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_8422963138001280ab6b" stream-id="aws_994771c5ef1e5313c73e" codec="unknown" bitrate="0",BBC Radio Cornwall (320k)
+https://as-hls-ww-live.akamaized.net/pool_72477894/live/ww/bbc_radio_cornwall/bbc_radio_cornwall.isml/bbc_radio_cornwall-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_5f7ae5ec2b5a72a79a3d" stream-id="aws_7037f6b9ffe892668f16" codec="unknown" bitrate="0",BBC Radio Coventry and Warwickshire
 http://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_30a90b4f3cda8379da84" stream-id="aws_3ca65418fa2f2281ceb9" codec="unknown" bitrate="0",BBC Radio Cumbria
 http://as-hls-ww-live.akamaized.net/pool_85294020/live/ww/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_e0daca47f16cb0d90fe3" stream-id="aws_2323c7c681bf6923a252" codec="unknown" bitrate="0",BBC Radio Cumbria (320k)
+https://as-hls-ww-live.akamaized.net/pool_85294020/live/ww/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_3ec05301012968dc07df" stream-id="aws_eb91a996c6d7dd05e129" codec="unknown" bitrate="0",BBC Radio Cymru
 http://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_51d329181de9faebf9cf" stream-id="aws_5bbb1600e67d633939be" codec="unknown" bitrate="0",BBC Radio Cymru (128k)
 http://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_0f39bd2908a9814409cb" stream-id="aws_15605a4f0568470b64ec" codec="unknown" bitrate="0",BBC Radio Cymru (320k)
+https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_6bda69222755f1ebb9b2" stream-id="aws_26a31250bbc1f4903243" codec="unknown" bitrate="0",BBC Radio Cymru 2
 http://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_5af3bd6f2ebf2ac0b0b8" stream-id="aws_9c6d403df6a5cbedb3f2" codec="unknown" bitrate="0",BBC Radio Cymru 2 (128k)
 http://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_647d28829e9ff494cd97" stream-id="aws_34561c35e59363568ed4" codec="unknown" bitrate="0",BBC Radio Cymru 2 (320k)
+https://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_13ec022dcaf5e7f61734" stream-id="aws_5efd7f80c615b19adee3" codec="unknown" bitrate="0",BBC Radio Derby
 http://as-hls-ww-live.akamaized.net/pool_63732303/live/ww/bbc_radio_derby/bbc_radio_derby.isml/bbc_radio_derby-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_0538b29135547c5013bb" stream-id="aws_8dccdd07d675a9f0cda7" codec="unknown" bitrate="0",BBC Radio Derby (320k)
+https://as-hls-ww-live.akamaized.net/pool_63732303/live/ww/bbc_radio_derby/bbc_radio_derby.isml/bbc_radio_derby-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_b6ad8ba108cecb500c03" stream-id="aws_1fd427687630412679c8" codec="unknown" bitrate="0",BBC Radio Devon
 http://as-hls-ww-live.akamaized.net/pool_08856933/live/ww/bbc_radio_devon/bbc_radio_devon.isml/bbc_radio_devon-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_b351e064c6b2fd6dbb5e" stream-id="aws_5198451fd7f90ac192d4" codec="unknown" bitrate="0",BBC Radio Devon (320k)
+https://as-hls-ww-live.akamaized.net/pool_08856933/live/ww/bbc_radio_devon/bbc_radio_devon.isml/bbc_radio_devon-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_8ab6995918b8e6e0daf9" stream-id="aws_a08ab07bb8553f6c7567" codec="unknown" bitrate="0",BBC Radio Foyle (128k)
 http://as-hls-ww-live.akamaized.net/pool_43178797/live/ww/bbc_radio_foyle/bbc_radio_foyle.isml/bbc_radio_foyle-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_996464222109f33ca806" stream-id="aws_8d2e8288ed279f6951a3" codec="unknown" bitrate="0",BBC Radio Foyle (320k)
+https://as-hls-ww-live.akamaized.net/pool_43178797/live/ww/bbc_radio_foyle/bbc_radio_foyle.isml/bbc_radio_foyle-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_b6683c0ac1dc31bec73e" stream-id="aws_69c005dbdd54b52772b5" codec="unknown" bitrate="0",BBC Radio Gloucestershire
 http://as-hls-ww-live.akamaized.net/pool_74607547/live/ww/bbc_radio_gloucestershire/bbc_radio_gloucestershire.isml/bbc_radio_gloucestershire-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_6767b9d5ac0fe26f18e0" stream-id="aws_6fec8fc9043e14cdfbd4" codec="unknown" bitrate="0",BBC Radio Gloucestershire (320k)
+https://as-hls-ww-live.akamaized.net/pool_74607547/live/ww/bbc_radio_gloucestershire/bbc_radio_gloucestershire.isml/bbc_radio_gloucestershire-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_decfef2e07439443c8aa" stream-id="aws_e5a99c11c10f3a2574a2" codec="unknown" bitrate="0",BBC Radio Guernsey
 http://as-hls-ww-live.akamaized.net/pool_65313722/live/ww/bbc_radio_guernsey/bbc_radio_guernsey.isml/bbc_radio_guernsey-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_f084404e2b8400e88556" stream-id="aws_4f73d5eb60a9ac647ddf" codec="unknown" bitrate="0",BBC Radio Hereford and Worcester
 https://as-hls-ww-live.akamaized.net/pool_80112859/live/ww/bbc_radio_hereford_worcester/bbc_radio_hereford_worcester.isml/bbc_radio_hereford_worcester-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_051863d27949530769c9" stream-id="aws_81e69d6bc41dce3237b5" codec="unknown" bitrate="0",BBC Radio Humberside
 http://as-hls-ww-live.akamaized.net/pool_43379345/live/ww/bbc_radio_humberside/bbc_radio_humberside.isml/bbc_radio_humberside-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_7a3edced4a526ea52d07" stream-id="aws_ef1138cc60686beb5a64" codec="unknown" bitrate="0",BBC Radio Humberside (320k)
+https://as-hls-ww-live.akamaized.net/pool_43379345/live/ww/bbc_radio_humberside/bbc_radio_humberside.isml/bbc_radio_humberside-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_cd88a94c3bb1f9571df2" stream-id="aws_8d3f0624878db8dac225" codec="unknown" bitrate="0",BBC Radio Jersey
 http://as-hls-ww-live.akamaized.net/pool_14000630/live/ww/bbc_radio_jersey/bbc_radio_jersey.isml/bbc_radio_jersey-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_fde8a12c41e5e97c39cd" stream-id="aws_dadfbed8ef9d2a4c7e72" codec="unknown" bitrate="0",BBC Radio Kent
 http://as-hls-ww-live.akamaized.net/pool_17754185/live/ww/bbc_radio_kent/bbc_radio_kent.isml/bbc_radio_kent-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_12af2c8add7fa44fd587" stream-id="aws_f6de09df51f9503dd544" codec="unknown" bitrate="0",BBC Radio Kent (320k)
+https://as-hls-ww-live.akamaized.net/pool_17754185/live/ww/bbc_radio_kent/bbc_radio_kent.isml/bbc_radio_kent-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_2a575d4ab97b3d5f6df6" stream-id="aws_99ab70ae0215e92202e1" codec="unknown" bitrate="0",BBC Radio Lancashire
 http://as-hls-ww-live.akamaized.net/pool_98146551/live/ww/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_965afb888a93a27dd621" stream-id="aws_706fea47e34a9d7039af" codec="unknown" bitrate="0",BBC Radio Lancashire (320k)
+https://as-hls-ww-live.akamaized.net/pool_98146551/live/ww/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_87bfedbf47d792210fe1" stream-id="aws_85838af89ae6b1f0244e" codec="unknown" bitrate="0",BBC Radio Leeds
 https://as-hls-ww-live.akamaized.net/pool_50115440/live/ww/bbc_radio_leeds/bbc_radio_leeds.isml/bbc_radio_leeds-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_e10ae08ab60f8ffde907" stream-id="aws_376083ae20763e0ef524" codec="unknown" bitrate="0",BBC Radio Leeds (320k)
+https://as-hls-ww-live.akamaized.net/pool_50115440/live/ww/bbc_radio_leeds/bbc_radio_leeds.isml/bbc_radio_leeds-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_409276359996def13c81" stream-id="aws_753a1e83f58690f2ba3e" codec="unknown" bitrate="0",BBC Radio Leicester
 http://as-hls-ww-live.akamaized.net/pool_04542919/live/ww/bbc_radio_leicester/bbc_radio_leicester.isml/bbc_radio_leicester-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_71dfd15b00280750cb07" stream-id="aws_f75457b5be1f6e874ea7" codec="unknown" bitrate="0",BBC Radio Leicester (320k)
+https://as-hls-ww-live.akamaized.net/pool_04542919/live/ww/bbc_radio_leicester/bbc_radio_leicester.isml/bbc_radio_leicester-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_4f9176e5cb6ce85ec455" stream-id="aws_3e76eeb1a636c5d5b604" codec="unknown" bitrate="0",BBC Radio Lincolnshire
 http://as-hls-ww-live.akamaized.net/pool_77667780/live/ww/bbc_radio_lincolnshire/bbc_radio_lincolnshire.isml/bbc_radio_lincolnshire-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_bd9c2a1e0cd15217ac4b" stream-id="aws_afba174153c3660fef07" codec="unknown" bitrate="0",BBC Radio Lincolnshire (320k)
+https://as-hls-ww-live.akamaized.net/pool_77667780/live/ww/bbc_radio_lincolnshire/bbc_radio_lincolnshire.isml/bbc_radio_lincolnshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_a59cd83c24a567d505c1" stream-id="aws_1cda7367357a7c345f78" codec="unknown" bitrate="0",BBC Radio London
 http://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_e7bba7408fa358b3abb0" stream-id="aws_e3f6779bce26185cf492" codec="unknown" bitrate="0",BBC Radio London (128k)
 http://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_ce3a647d9a3e15bafad4" stream-id="aws_066d04493326882b3b8a" codec="unknown" bitrate="0",BBC Radio London (320k)
+https://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_89f326ba2b061fdf44d4" stream-id="aws_bc31c2efb1decdd573ba" codec="aac+" bitrate="101",BBC Radio London (96k nonuk)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/ak/bbc_london.m3u8
 #EXTINF:-1 station-id="awb_1b5e742f1d371ea0b5b4" stream-id="aws_53606eb15bceb61d14ec" codec="unknown" bitrate="0",BBC Radio Manchester
 http://as-hls-ww-live.akamaized.net/pool_25317916/live/ww/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_bd5ebfa0e26ea3e508d8" stream-id="aws_49a815a54bed4acd95c9" codec="unknown" bitrate="0",BBC Radio Manchester (320k)
+https://as-hls-ww-live.akamaized.net/pool_25317916/live/ww/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_289981494448e3c70098" stream-id="aws_985eda225aa7d03ef389" codec="unknown" bitrate="0",BBC Radio Merseyside
 http://as-hls-ww-live.akamaized.net/pool_46699767/live/ww/bbc_radio_merseyside/bbc_radio_merseyside.isml/bbc_radio_merseyside-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_a897c0f4fb9890006c5f" stream-id="aws_852ab1242e90c13dc65a" codec="unknown" bitrate="0",BBC Radio Merseyside (320k)
+https://as-hls-ww-live.akamaized.net/pool_46699767/live/ww/bbc_radio_merseyside/bbc_radio_merseyside.isml/bbc_radio_merseyside-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_2cfdd524684b98d2ed2a" stream-id="aws_e0e08f8c4b17d03e432f" codec="unknown" bitrate="0",BBC Radio nan Gàidheal (128k)
 http://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_741c2487853d42d5a8a1" stream-id="aws_4877430832a49aa4afec" codec="unknown" bitrate="0",BBC Radio nan Gàidheal (320k)
+https://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_a3a04bfa97172f58b8bf" stream-id="aws_c3e323905e760ad2780a" codec="unknown" bitrate="0",BBC Radio Newcastle
 http://as-hls-ww-live.akamaized.net/pool_46887953/live/ww/bbc_radio_newcastle/bbc_radio_newcastle.isml/bbc_radio_newcastle-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_a8c6571a26f69f639edd" stream-id="aws_99d3071647833711be26" codec="unknown" bitrate="0",BBC Radio Newcastle (320k)
+https://as-hls-ww-live.akamaized.net/pool_46887953/live/ww/bbc_radio_newcastle/bbc_radio_newcastle.isml/bbc_radio_newcastle-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_ea703f1801f79af15152" stream-id="aws_288d7cc2666fd028ef32" codec="unknown" bitrate="0",BBC Radio Norfolk
 http://as-hls-ww-live.akamaized.net/pool_61510571/live/ww/bbc_radio_norfolk/bbc_radio_norfolk.isml/bbc_radio_norfolk-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_db2fa9afe7f734c65ca3" stream-id="aws_9c270b450aabf090f60a" codec="unknown" bitrate="0",BBC Radio Norfolk (320k)
+https://as-hls-ww-live.akamaized.net/pool_61510571/live/ww/bbc_radio_norfolk/bbc_radio_norfolk.isml/bbc_radio_norfolk-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_05cb49d693b7049760c3" stream-id="aws_22f1e6c2c70ee6c1d1dc" codec="unknown" bitrate="0",BBC Radio Northampton
 http://as-hls-ww-live.akamaized.net/pool_73827654/live/ww/bbc_radio_northampton/bbc_radio_northampton.isml/bbc_radio_northampton-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_2336961dcb7966d5a056" stream-id="aws_f4a6bcb5be7e1e35afc4" codec="unknown" bitrate="0",BBC Radio Northampton (320k)
+https://as-hls-ww-live.akamaized.net/pool_73827654/live/ww/bbc_radio_northampton/bbc_radio_northampton.isml/bbc_radio_northampton-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_f30ac8f0a23301360c83" stream-id="aws_c2ee37c36dc0e95107d3" codec="aac+" bitrate="101",BBC Radio Northampton (Outside UK Only)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cfs/bbc_radio_northampton.m3u8
 #EXTINF:-1 station-id="awb_8fc555c7b9cb015bd591" stream-id="aws_7f712f652ee4c89e318e" codec="aac" bitrate="339",BBC Radio Northampton (UK Only)
@@ -587,32 +661,72 @@ http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/si
 http://as-hls-ww-live.akamaized.net/pool_96088503/live/ww/bbc_radio_nottingham/bbc_radio_nottingham.isml/bbc_radio_nottingham-audio%3d96000.norewind.m3u8
 #EXTINF:-1 station-id="awb_e24c326b7379fb24fd99" stream-id="aws_e810bac72672b30fd9c2" codec="aac+" bitrate="101",BBC Radio Nottingham
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_nottingham.m3u8
+#EXTINF:-1 station-id="awb_dfb51e1483cad5a5c42c" stream-id="aws_ef091dcf8034c3540744" codec="unknown" bitrate="0",BBC Radio Nottingham (320k)
+https://as-hls-ww-live.akamaized.net/pool_96088503/live/ww/bbc_radio_nottingham/bbc_radio_nottingham.isml/bbc_radio_nottingham-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_43d02aff2bfc8d39cded" stream-id="aws_8fd25e5c4d4612dee33e" codec="aac+" bitrate="101",BBC Radio One
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_one.m3u8
 #EXTINF:-1 station-id="awb_8107434bad1aed8c1b29" stream-id="aws_eb1312f1132a0e49c08f" codec="unknown" bitrate="0",BBC Radio One Dance
 http://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d128000.norewind.m3u8
 #EXTINF:-1 station-id="awb_24861c7a34ca422b30e9" stream-id="aws_9d762712a1bcd42aacbe" codec="unknown" bitrate="0",BBC Radio Orkney (128k)
 http://as-hls-ww-live.akamaized.net/pool_50082558/live/ww/bbc_radio_orkney/bbc_radio_orkney.isml/bbc_radio_orkney-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_6cded1754c009e6feabf" stream-id="aws_d14f3c9d7ac828f8bd64" codec="unknown" bitrate="0",BBC Radio Orkney (320k)
+https://as-hls-ww-live.akamaized.net/pool_50082558/live/ww/bbc_radio_orkney/bbc_radio_orkney.isml/bbc_radio_orkney-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_bec17d4814bd74af5ed2" stream-id="aws_82a061c74b303f2f310b" codec="aac+" bitrate="101",BBC Radio Orkney (96k)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_orkney.m3u8
 #EXTINF:-1 station-id="awb_9594272f0286668d6b70" stream-id="aws_ea3c54303d586e233562" codec="unknown" bitrate="0",BBC Radio Oxford
 http://as-hls-ww-live.akamaized.net/pool_19212690/live/ww/bbc_radio_oxford/bbc_radio_oxford.isml/bbc_radio_oxford-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_6ec4c7bac186d4bdc12b" stream-id="aws_cebb4250ed9e6a3ad2a0" codec="unknown" bitrate="0",BBC Radio Oxford (320k)
+https://as-hls-ww-live.akamaized.net/pool_19212690/live/ww/bbc_radio_oxford/bbc_radio_oxford.isml/bbc_radio_oxford-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_8de95e71b142921b9573" stream-id="aws_dd090c6830a585c6fd21" codec="unknown" bitrate="0",BBC Radio Scotland (128k)
 https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_2606db743509e564d42e" stream-id="aws_44dba7b927242e4f7721" codec="unknown" bitrate="0",BBC Radio Scotland (320k)
+https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_3a04a9f3f798bdadf63c" stream-id="aws_808d3bccec70347e8888" codec="unknown" bitrate="0",BBC Radio Scotland Extra (320k)
+https://as-hls-ww-live.akamaized.net/pool_59378121/live/ww/bbc_radio_scotland_mw/bbc_radio_scotland_mw.isml/bbc_radio_scotland_mw-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_b66788b03668a25085a0" stream-id="aws_289ac5c2bbbbe85683a0" codec="aac+" bitrate="101",BBC Radio Scotland Extra (96k)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_scotland_mw.m3u8
+#EXTINF:-1 station-id="awb_a52348ace97232c5be2c" stream-id="aws_576c90ad80d0fa1dd745" codec="unknown" bitrate="0",BBC Radio Sheffield
+https://as-hls-ww-live.akamaized.net/pool_19967704/live/ww/bbc_radio_sheffield/bbc_radio_sheffield.isml/bbc_radio_sheffield-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_4fcc7c5fc705844a9eec" stream-id="aws_bc6e50197e664e8ce826" codec="unknown" bitrate="0",BBC Radio Shetland (320k)
+https://as-hls-ww-live.akamaized.net/pool_23386112/live/ww/bbc_radio_shetland/bbc_radio_shetland.isml/bbc_radio_shetland-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_89093b8239de8dc01a08" stream-id="aws_65dc3c9b1d0b64de14fe" codec="aac+" bitrate="101",BBC Radio Shetland (96k)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_shetland.m3u8
+#EXTINF:-1 station-id="awb_8e93d15c18bfa6623b78" stream-id="aws_1de821576e15a4964ba2" codec="unknown" bitrate="0",BBC Radio Shropshire
+https://as-hls-ww-live.akamaized.net/pool_83478576/live/ww/bbc_radio_shropshire/bbc_radio_shropshire.isml/bbc_radio_shropshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_4d29aacad93e62a4e8ea" stream-id="aws_79b4102374facb431643" codec="unknown" bitrate="0",BBC Radio Solent
 http://as-hls-ww-live.akamaized.net/pool_11685351/live/ww/bbc_radio_solent/bbc_radio_solent.isml/bbc_radio_solent-audio%3D96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_5d11b0fc80fe84a67051" stream-id="aws_8b3adb860194e3f3f99a" codec="unknown" bitrate="0",BBC Radio Solent (320k)
+https://as-hls-ww-live.akamaized.net/pool_11685351/live/ww/bbc_radio_solent/bbc_radio_solent.isml/bbc_radio_solent-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_ceaeb8f2f0e7e6dc260b" stream-id="aws_3a8498e937bcc7468df2" codec="unknown" bitrate="0",BBC Radio Solent Dorset
+https://as-hls-ww-live.akamaized.net/pool_48517520/live/ww/bbc_radio_solent_west_dorset/bbc_radio_solent_west_dorset.isml/bbc_radio_solent_west_dorset-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_b6ec7aaf9a08311edff7" stream-id="aws_b8d213063ea5dd967627" codec="unknown" bitrate="0",BBC Radio Somerset
+https://as-hls-ww-live.akamaized.net/pool_00727706/live/ww/bbc_radio_somerset_sound/bbc_radio_somerset_sound.isml/bbc_radio_somerset_sound-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_079c6ccaeb21d0f89e91" stream-id="aws_4eec69e9cd30597c530f" codec="unknown" bitrate="0",BBC Radio Stoke
+https://as-hls-ww-live.akamaized.net/pool_34849862/live/ww/bbc_radio_stoke/bbc_radio_stoke.isml/bbc_radio_stoke-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_cf69fed2842e27102d3e" stream-id="aws_2e3df27f9ffe6c3427ee" codec="unknown" bitrate="0",BBC Radio Suffolk
+https://as-hls-ww-live.akamaized.net/pool_18067288/live/ww/bbc_radio_suffolk/bbc_radio_suffolk.isml/bbc_radio_suffolk-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_13bba02f6ccceacaea86" stream-id="aws_b47a181265f11c750fc0" codec="unknown" bitrate="0",BBC Radio Surrey
+https://as-hls-ww-live.akamaized.net/pool_27374427/live/ww/bbc_radio_surrey/bbc_radio_surrey.isml/bbc_radio_surrey-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_f760a1971077dfeb3738" stream-id="aws_d136677334ee1b991d4f" codec="unknown" bitrate="0",BBC Radio Sussex
+https://as-hls-ww-live.akamaized.net/pool_76643803/live/ww/bbc_radio_sussex/bbc_radio_sussex.isml/bbc_radio_sussex-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_87490635f356801a8989" stream-id="aws_de16c9ce791021b60964" codec="aac+" bitrate="101",BBC Radio Tees
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/aks/bbc_tees.m3u8
+#EXTINF:-1 station-id="awb_162a242298a27722d8dd" stream-id="aws_86bdfc84a42c78ea1009" codec="unknown" bitrate="0",BBC Radio Tees (320k)
+https://as-hls-ww-live.akamaized.net/pool_08918172/live/ww/bbc_tees/bbc_tees.isml/bbc_tees-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_09f4a7d466aa63e26cb4" stream-id="aws_4479bc84221d78115a62" codec="aac+" bitrate="101",BBC Radio Ulster
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_ulster.m3u8
 #EXTINF:-1 station-id="awb_034a788029de3380ab49" stream-id="aws_278c6bc3a3e564d8651c" codec="unknown" bitrate="0",BBC Radio Ulster (128k)
 http://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_c2badd4fb3aaea4bf82a" stream-id="aws_6c694ec00929e05a90a3" codec="unknown" bitrate="0",BBC Radio Ulster (320k)
+https://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_6ee20a93411a642eeaee" stream-id="aws_601d670a34c2b8e00df8" codec="unknown" bitrate="0",BBC Radio Wales (128k)
 https://as-hls-ww-live.akamaized.net/pool_97517794/live/ww/bbc_radio_wales_fm/bbc_radio_wales_fm.isml/bbc_radio_wales_fm-audio%3d128000.norewind.m3u8
+#EXTINF:-1 station-id="awb_0ee1a4aae972aadf4906" stream-id="aws_5ea5048ab55d4fbb8d65" codec="unknown" bitrate="0",BBC Radio Wiltshire
+https://as-hls-ww-live.akamaized.net/pool_44240917/live/ww/bbc_radio_wiltshire/bbc_radio_wiltshire.isml/bbc_radio_wiltshire-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_3595462371da165fb588" stream-id="aws_bfb9d697556cfef7817d" codec="unknown" bitrate="0",BBC Radio WM (320k)
+https://as-hls-ww-live.akamaized.net/pool_05353924/live/ww/bbc_wm/bbc_wm.isml/bbc_wm-audio%3d320000.norewind.m3u8
+#EXTINF:-1 station-id="awb_7766dcf943d5dbcdca3b" stream-id="aws_34bd3106cdf2da2a6aae" codec="unknown" bitrate="0",BBC Radio York
+https://as-hls-ww-live.akamaized.net/pool_90848428/live/ww/bbc_radio_york/bbc_radio_york.isml/bbc_radio_york-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_37f3e10aa58a95c48e59" stream-id="aws_449870f21ca36f16ff54" codec="unknown" bitrate="0",bbc Scotland
 http://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8
 #EXTINF:-1 station-id="awb_4de376fa14837176e84e" stream-id="aws_252897f2d1d579105923" codec="aac+" bitrate="101",BBC Somali Radio
@@ -621,6 +735,8 @@ http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_sounds_news.m3u8
 #EXTINF:-1 station-id="awb_ba5f87deb79fb72ee4c8" stream-id="aws_cdeeef0b7a0f8297e9a1" codec="unknown" bitrate="0",BBC Three Counties Radio
 http://as-hls-ww-live.akamaized.net/pool_69997923/live/ww/bbc_three_counties_radio/bbc_three_counties_radio.isml/bbc_three_counties_radio-audio%3d96000.norewind.m3u8
+#EXTINF:-1 station-id="awb_fb651c693310a898a340" stream-id="aws_76d77380270d1ffd0558" codec="unknown" bitrate="0",BBC Three Counties Radio (320k)
+https://as-hls-ww-live.akamaized.net/pool_69997923/live/ww/bbc_three_counties_radio/bbc_three_counties_radio.isml/bbc_three_counties_radio-audio%3d320000.norewind.m3u8
 #EXTINF:-1 station-id="awb_dbd7f722b7964d413cf1" stream-id="aws_3b8b0e7ee58ce86feb2b" codec="mp3" bitrate="56",Bbc tv
 http://stream.live.vc.bbcmedia.co.uk/bbc_world_service?s=1619733260&e=1619747660&h=f8bc47f18c4b24de16cf2efa7951f91d
 #EXTINF:-1 station-id="awb_c48841f92cc98e22522d" stream-id="aws_fa801de53d4b3df6f8bf" codec="unknown" bitrate="0",bbc Wales
@@ -692,7 +808,7 @@ https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs13.aac
 #EXTINF:-1 station-id="awb_e3d94b348d1037f86f8a" stream-id="aws_68eb56099a47500dfab6" codec="aac+" bitrate="64",BFBS Beats
 https://edge-audio-01-cr.sharp-stream.com/ssvcbfbs20.aac?device=bfbs_beats
 #EXTINF:-1 station-id="awb_d426552c2058bae73131" stream-id="aws_4f8b62fc0669c552be00" codec="mp3" bitrate="128",BFBS Edge
-http://edge-audio-w1-02.sharp-stream.com/ssvcbfbs22.mp3
+http://edge-audio-w2-04.sharp-stream.com/ssvcbfbs22.mp3
 #EXTINF:-1 station-id="awb_185b72a003550c54289e" stream-id="aws_b98fa95210d1afca2b92" codec="aac+" bitrate="64",BFBS UK
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs1.aac
 #EXTINF:-1 station-id="awb_9ab9ad4b52a2a0282b73" stream-id="aws_5da041a0028fec3b76b8" codec="aac" bitrate="32",BGfm
@@ -757,13 +873,13 @@ https://radio.canstream.co.uk:8083/live.mp3
 https://s8.ssl-stream.com:1175/stream
 #EXTINF:-1 station-id="awb_cd46799a7fb5ae876646" stream-id="aws_d2ef10755d91999bd9f2" codec="mp3" bitrate="192",Boogaloo Radio
 https://streams.radio.co/sb88c742f0/listen
-#EXTINF:-1 station-id="awb_d4cc10356536b3daa495" stream-id="aws_24be92c5d78197ebb907" codec="aac" bitrate="127",Boom Light
+#EXTINF:-1 station-id="awb_d4cc10356536b3daa495" stream-id="aws_24be92c5d78197ebb907" codec="aac" bitrate="128",Boom Light
 https://listen-boomradio.sharp-stream.com/65_boom_light_128_aac
 #EXTINF:-1 station-id="awb_2141748dd4864b88351d" stream-id="aws_d2fce14e9d9240ffe3d4" codec="mp3" bitrate="128",Boom Radio
 https://listen-boomradio.sharp-stream.com/65_boom_radio_live_128
 #EXTINF:-1 station-id="awb_68942f02eb758c41a7b6" stream-id="aws_7660a9ddfb8296628e7c" codec="mp3" bitrate="128",Boom Radio Light
 https://listen-boomradio.sharp-stream.com/65_boom_light_128_mp3
-#EXTINF:-1 station-id="awb_1f968e8e076b6823703f" stream-id="aws_863fbcd01ff860484316" codec="aac" bitrate="256",Boom Radio UK
+#EXTINF:-1 station-id="awb_1f968e8e076b6823703f" stream-id="aws_863fbcd01ff860484316" codec="aac" bitrate="255",Boom Radio UK
 https://listen-boomradio.sharp-stream.com/65_boom_radio_live_192
 #EXTINF:-1 station-id="awb_2b7639f9043a2fb3a80a" stream-id="aws_21f90290f73ded56b2dc" codec="mp3" bitrate="128",Boom Rock
 http://listen-boomradio.sharp-stream.com/65_boom_rock_128_mp3?ref=RF
@@ -993,7 +1109,7 @@ https://c36.radioboss.fm:8114/stream
 https://streaming.broadcast.radio/castledownfm
 #EXTINF:-1 station-id="awb_a3684b4a7db4d5891702" stream-id="aws_2a9a56e7100ba058ff18" codec="mp3" bitrate="192",Catamaran Radio
 https://c2.radioboss.fm:9271/stream
-#EXTINF:-1 station-id="awb_22bb3a5151ac737cb9ad" stream-id="aws_f1b27b328471ac63a6cd" codec="aac,h.264" bitrate="2023",CBN-Television
+#EXTINF:-1 station-id="awb_22bb3a5151ac737cb9ad" stream-id="aws_f1b27b328471ac63a6cd" codec="aac,h.264" bitrate="459",CBN-Television
 https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
 #EXTINF:-1 station-id="awb_01a4307b94e92feef942" stream-id="aws_178d79a22a522efd54ef" codec="mp3" bitrate="128",CCR 104.4 FM
 https://cast3.asurahosting.com/proxy/chelmsfo/stream
@@ -1017,8 +1133,6 @@ http://onj2.andrelouis.com:8000/channel5
 http://stream1.hippynet.co.uk/stream/channelradio
 #EXTINF:-1 station-id="awb_ecbae4bdbde4ebe3e0d1" stream-id="aws_69a9df1821627b31c6b6" codec="mp3" bitrate="192",Chant With Namasphere 108
 https://a4.asurahosting.com:8940/radio.mp3
-#EXTINF:-1 station-id="awb_5eb7ccb13d583c03c141" stream-id="aws_16feb1bec1b7cc77327a" codec="ogg" bitrate="192",Chaos FM
-https://chaosfm.com:8443/stream
 #EXTINF:-1 station-id="awb_535279a6680da5b3d64f" stream-id="aws_4582aaebc766be818e33" codec="mp3" bitrate="320",Charlie Mason Radio
 https://s9.reliastream.com/proxy/charlie1/stream
 #EXTINF:-1 station-id="awb_2c6f180241fed4d2bbb6" stream-id="aws_43471533089135d7d0ed" codec="aac" bitrate="160",CHBN Radio
@@ -1113,6 +1227,8 @@ https://stream.zeno.fm/qozynl4jkmivv
 https://s2.radio.co/sf1cecf191/listen
 #EXTINF:-1 station-id="awb_85d3483886ee5c9f55ba" stream-id="aws_b54d5f36133308a85848" codec="mp3" bitrate="112",Clyde 1
 http://stream-al.hellorayo.co.uk/clyde1.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933
+#EXTINF:-1 station-id="awb_7cc0b1f73ec455a8c1a6" stream-id="aws_7a9d2235bb158f83e31e" codec="mp3" bitrate="112",Clyde 1 (Ayrshire)
+https://stream-mz.hellorayo.co.uk/westfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_72da72eb9e7f7b89dcf2" stream-id="aws_c5e707e41fca7c83e1c3" codec="mp3" bitrate="128",Clyde Built Radio
 https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a
 #EXTINF:-1 station-id="awb_fae9ec5cdffc94d16d09" stream-id="aws_34a838bae4ded883b45f" codec="mp3" bitrate="128",Clyde Coast Radio
@@ -1143,6 +1259,8 @@ https://radiocp.co.uk/8026/stream
 https://stream.cotswoldgrp.com:8018/corby-main
 #EXTINF:-1 station-id="awb_4b5a50605cc3d684edd4" stream-id="aws_43ca59b5f0861f291a43" codec="mp3" bitrate="0",Cornwall's Rewind Radio
 https://stream.rcs.revma.com/zknvxxetem3vv
+#EXTINF:-1 station-id="awb_bea96d89b4f5d6147b99" stream-id="aws_c31797c2f1e7c2a60fa2" codec="aac+" bitrate="320",COSMIC FUZZ FM
+https://24293.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1 station-id="awb_bea96d89b4f5d6147b99" stream-id="aws_0f4923de34ec1020d9d5" codec="mp3" bitrate="320",COSMIC FUZZ FM
 https://26343.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1 station-id="awb_562a9dbb0ac72937460e" stream-id="aws_197af2de7840698202d1" codec="aac" bitrate="64",Cosoro Afrobeats
@@ -1359,6 +1477,10 @@ https://stream1.themediasite.co.uk:8008/stream
 https://stream1.themediasite.co.uk:8008/stream?rp_source=1&=&&___cb=299841482450308
 #EXTINF:-1 station-id="awb_d8106f88b377b63dd2d6" stream-id="aws_3361723b9a96e6273e9d" codec="mp3" bitrate="192",Dork Radio
 https://s2.radio.co/s3e57f0675/listen
+#EXTINF:-1 station-id="awb_451ae5c37e1479fb5eaf" stream-id="aws_8794d5446370b2f91e5a" codec="mp3" bitrate="112",Downtown Country
+https://stream-al.hellorayo.co.uk/downtowncountry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_f7edfad1e9d477769435" stream-id="aws_676aa32b77cbf8c7c49b" codec="mp3" bitrate="112",Downtown Radio
+https://stream-al.hellorayo.co.uk/downtown.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_a3baa5449983d8327673" stream-id="aws_158195ffb1aeacbef445" codec="mp3" bitrate="128",Dragon 470 Radio
 https://s4.radio.co/sf48c236db/listen
 #EXTINF:-1 station-id="awb_a2ec10aa478aaeae62e7" stream-id="aws_ac35c94d9138c76ea8c0" codec="mp3" bitrate="128",Dragon Radio
@@ -1477,7 +1599,7 @@ http://us4.internet-radio.com:8073/stream
 https://stream3.themediasite.co.uk:8440/stream?t=1785940649582
 #EXTINF:-1 station-id="awb_281f97f2eeabd4aa5091" stream-id="aws_df9a143b8e882164d866" codec="mp3" bitrate="192",Evolvian Radio
 https://radio.evolvianradio.co.uk/listen/evolvianradio/radio.mp3
-#EXTINF:-1 station-id="awb_016101d2e1771c7e2f01" stream-id="aws_21800ccf412be2e96e68" codec="aac" bitrate="0",EWTN Great Britain & Ireland
+#EXTINF:-1 station-id="awb_016101d2e1771c7e2f01" stream-id="aws_21800ccf412be2e96e68" codec="aac+" bitrate="0",EWTN Great Britain & Ireland
 https://ewtn-ice.streamguys1.com/sky-aac
 #EXTINF:-1 station-id="awb_edffe7af9246de812668" stream-id="aws_3131103771d086283bb5" codec="mp3" bitrate="128",Exclusively AC/DC
 https://streaming.exclusive.radio/er/acdc/icecast.audio
@@ -1737,16 +1859,134 @@ https://stream1.superstreaming.co.uk/proxy/greatdriffield/stream?rp_source=1&=&&
 https://stream1.superstreaming.co.uk/proxy/greatyorkshire/stream
 #EXTINF:-1 station-id="awb_00d4beb6528916f6f1c1" stream-id="aws_48be6bb5bf8c6707154f" codec="mp3" bitrate="160",Greatest Hits Non-Stop
 https://s8.myradiostream.com/58238//listen.mp3
-#EXTINF:-1 station-id="awb_ea8f76306abd36593635" stream-id="aws_a457a23c07fbda7290e8" codec="aac+" bitrate="47",Greatest Hits Radio
+#EXTINF:-1 station-id="awb_ea8f76306abd36593635" stream-id="aws_5dee8e08e6116477f957" codec="mp3" bitrate="112",Greatest Hits Radio
+https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_ea8f76306abd36593635" stream-id="aws_a457a23c07fbda7290e8" codec="aac+" bitrate="48",Greatest Hits Radio
 https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1 station-id="awb_f9bc6421713f9ac3b865" stream-id="aws_da70c238ee1c1dd667bf" codec="mp3" bitrate="112",Greatest Hits Radio (Ayrshire)
+https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_dca30567ed9deb24ddc3" stream-id="aws_d21a85a281a2b1463e04" codec="mp3" bitrate="112",Greatest Hits Radio (Berkshire & North Hampshire)
+https://stream-mz.hellorayo.co.uk/net2berkshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_878d212563e7f040992c" stream-id="aws_77ab0f133cd8bc93d7be" codec="mp3" bitrate="112",Greatest Hits Radio (Birmingham & the West Midlands)
+https://stream-mz.hellorayo.co.uk/net2westmidlands.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_f979b5674aa0100e427c" stream-id="aws_69d08ee82c7aa0664512" codec="mp3" bitrate="112",Greatest Hits Radio (Black Country & Shropshire)
+https://stream-mz.hellorayo.co.uk/net2wolverhampton.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_02aea3df309c8a7e4df4" stream-id="aws_882df5118cd9b564dc99" codec="mp3" bitrate="112",Greatest Hits Radio (Bristol & The South West)
+https://stream-mz.hellorayo.co.uk/net2bristol.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_c313814cca78bbf8cd42" stream-id="aws_2afb066ef823737f1435" codec="mp3" bitrate="112",Greatest Hits Radio (Bucks, Beds & Herts)
+https://stream-mz.hellorayo.co.uk/net2aylesbury.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_37b7e112c34225e49f7d" stream-id="aws_cae51eb3bc83c375e559" codec="mp3" bitrate="112",Greatest Hits Radio (Cambridge)
+https://stream-mz.hellorayo.co.uk/net2cambridge.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_63d45c7cde86cedf377a" stream-id="aws_bb640a3a372b0dabfa74" codec="mp3" bitrate="112",Greatest Hits Radio (Cornwall)
+https://stream-mz.hellorayo.co.uk/net2cornwall.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_1276965add3d23ef33b6" stream-id="aws_b0157f09f7bb583839f3" codec="mp3" bitrate="112",Greatest Hits Radio (Coventry & Warwickshire)
+https://stream-mz.hellorayo.co.uk/net2coventry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_0cc99a4d80760adc44ed" stream-id="aws_6e9aed1287172286c758" codec="mp3" bitrate="112",Greatest Hits Radio (Cumbria & South West Scotland)
+https://stream-al.hellorayo.co.uk/cfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_59d765fcbad8b2085760" stream-id="aws_22d4e0157b07b44ed93e" codec="mp3" bitrate="112",Greatest Hits Radio (Devon)
 https://stream-mz.hellorayo.co.uk/net2devon.mp3?aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_2f6a4f7863be439e1df5" stream-id="aws_6b65b45d53260b97ff22" codec="mp3" bitrate="112",Greatest Hits Radio (Dumfries & Galloway)
+https://stream-mz.hellorayo.co.uk/westsoundfm.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_9ee1dcd03d962bb428b0" stream-id="aws_4dba67f278ab9097d1a6" codec="mp3" bitrate="112",Greatest Hits Radio (East Dorset)
+https://stream-mz.hellorayo.co.uk/net2bournemouth.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_e0889f4c606570398d06" stream-id="aws_184ba30d50e1d533c356" codec="mp3" bitrate="112",Greatest Hits Radio (East Midlands)
+https://stream-mz.hellorayo.co.uk/net2eastmidlands.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_abed7196c501ebd1d50e" stream-id="aws_b60eeec2f08b9fe2b2f5" codec="mp3" bitrate="112",Greatest Hits Radio (East Yorkshire and Northern Lincolnshire)
+https://stream-mz.hellorayo.co.uk/net2hull.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_58725b0ff9486c6a0bde" stream-id="aws_248bcf9eb4df5f58915e" codec="mp3" bitrate="112",Greatest Hits Radio (Edinburgh, the Lothians, Fife & Falkirk)
+https://stream-al.hellorayo.co.uk/forth2.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_ce216f6793de31a7fb19" stream-id="aws_11307557ca86ef1d589c" codec="mp3" bitrate="112",Greatest Hits Radio (Essex)
+https://stream-mz.hellorayo.co.uk/net2essex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_4e4b11ba0e97e8b42a5a" stream-id="aws_6cc264f267d8b45e0284" codec="mp3" bitrate="112",Greatest Hits Radio (Glasgow & the West)
+https://stream-al.hellorayo.co.uk/clyde2.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_f01a76b65d58fbb816fa" stream-id="aws_8ecf51e6e66117d7de8f" codec="mp3" bitrate="112",Greatest Hits Radio (Gloucestershire)
+https://stream-mz.hellorayo.co.uk/net2gloucester.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_6c90d10596b14460fee8" stream-id="aws_9bc739e1d785f8b40961" codec="mp3" bitrate="112",Greatest Hits Radio (Harrogate & The Yorkshire Dales)
+https://stream-mz.hellorayo.co.uk/net2harrogate.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_144f3116b4ff02a08ab7" stream-id="aws_1e389080d4da7764bfa5" codec="mp3" bitrate="112",Greatest Hits Radio (Hereford & Worcester)
+https://stream-mz.hellorayo.co.uk/net2worcester.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_bef33768f358c93619e0" stream-id="aws_7e6b3a72e572b5907dd6" codec="mp3" bitrate="112",Greatest Hits Radio (Ipswich & Suffolk)
+https://stream-mz.hellorayo.co.uk/net2suffolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_7318440ab718a6565cc0" stream-id="aws_9d8ff82e75e280fdf806" codec="mp3" bitrate="112",Greatest Hits Radio (Kent)
+https://stream-mz.hellorayo.co.uk/net2kent.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_b88d3f4e0497f8655a4f" stream-id="aws_5164fad2120e23e97202" codec="mp3" bitrate="112",Greatest Hits Radio (Lancashire)
+https://stream-mz.hellorayo.co.uk/magic999.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_14bb3db88102cef4d856" stream-id="aws_06f59bce5bbf4bd57a02" codec="mp3" bitrate="112",Greatest Hits Radio (Lincolnshire)
+https://stream-mz.hellorayo.co.uk/net2lincoln.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_e82cd3e403a2d463ea4d" stream-id="aws_b407549afe0f4881e737" codec="mp3" bitrate="112",Greatest Hits Radio (Liverpool & the North West)
+https://stream-mz.hellorayo.co.uk/magic1548.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_788809e2b56ce990e86c" stream-id="aws_ce6c5c37c8d1489b5053" codec="mp3" bitrate="112",Greatest Hits Radio (London)
+https://stream-mz.hellorayo.co.uk/net2london.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_ffd5c540642edbbcf1cd" stream-id="aws_04879abb633e6bb00488" codec="mp3" bitrate="112",Greatest Hits Radio (Manchester and the North West)
+https://stream-mz.hellorayo.co.uk/magic1152m.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_56d0578c3408e734407a" stream-id="aws_b14cca8bee47d848a5bd" codec="mp3" bitrate="112",Greatest Hits Radio (Norfolk and North Suffolk)
+https://stream-mz.hellorayo.co.uk/net2norfolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_c80ffb35a7b1e2632e3c" stream-id="aws_66c13ac9b12dd2fec56b" codec="mp3" bitrate="112",Greatest Hits Radio (North Derbyshire)
+https://stream-mz.hellorayo.co.uk/net2chesterfield.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_5f018b9a4849c77774d9" stream-id="aws_f946cf443c59bb28662a" codec="mp3" bitrate="112",Greatest Hits Radio (North East Scotland)
+https://stream-mz.hellorayo.co.uk/northsound2.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_001cefaa2d336508d90b" stream-id="aws_e6eef107573121b25431" codec="mp3" bitrate="112",Greatest Hits Radio (North East)
+https://stream-mz.hellorayo.co.uk/magic1152n.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_443b645e1229a1ff064d" stream-id="aws_2bf2128ff0a1b8f91ba2" codec="mp3" bitrate="112",Greatest Hits Radio (North Wales)
+https://stream-mz.hellorayo.co.uk/net2northwestwales.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_98ba88ccdee05338bcc3" stream-id="aws_6d087fee6752763d41dc" codec="mp3" bitrate="112",Greatest Hits Radio (Northamptonshire)
+https://stream-mz.hellorayo.co.uk/net2northants.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_118d556a02ab9e8ce80e" stream-id="aws_b72158a0625d4b37eb71" codec="mp3" bitrate="112",Greatest Hits Radio (Northern Ireland)
+https://stream-mz.hellorayo.co.uk/net2ni.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_e7f7258bedc055552cfd" stream-id="aws_7b0da93f48d65514a21d" codec="mp3" bitrate="112",Greatest Hits Radio (Oxfordshire)
+https://stream-mz.hellorayo.co.uk/net2oxford.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_27b7ff2a56980b50f89d" stream-id="aws_13721b1e75fb74c75b00" codec="mp3" bitrate="112",Greatest Hits Radio (Peterborough, Stamford & Rutland)
+https://stream-mz.hellorayo.co.uk/net2rutland.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_9e3ff607884a762eca0e" stream-id="aws_bf2370fd0fcd5146c5ce" codec="mp3" bitrate="112",Greatest Hits Radio (Plymouth)
+https://stream-mz.hellorayo.co.uk/net2plymouth.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_0c06ed5649f64ba4a685" stream-id="aws_d2eb1b758b143da0320f" codec="mp3" bitrate="112",Greatest Hits Radio (Salisbury)
+https://stream-mz.hellorayo.co.uk/net2salisbury.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_0232bd121ea7bf51fe61" stream-id="aws_85197ac19d3e41c099f0" codec="mp3" bitrate="112",Greatest Hits Radio (Somerset)
+https://stream-mz.hellorayo.co.uk/net2somerset.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_92ce25d774e9437c5dfa" stream-id="aws_657dbcb5cfd9dc4d62e4" codec="mp3" bitrate="112",Greatest Hits Radio (South Coast)
+https://stream-mz.hellorayo.co.uk/wave105.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_47a01d48e623a5927c57" stream-id="aws_e2684f1f3704c6060ee6" codec="mp3" bitrate="112",Greatest Hits Radio (South Wales)
+https://stream-mz.hellorayo.co.uk/net2southwales.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_71d8d9a8bf6725f9c3fc" stream-id="aws_9f52873d134990907820" codec="mp3" bitrate="112",Greatest Hits Radio (South Yorkshire)
+https://stream-mz.hellorayo.co.uk/magicam.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_c1207ab85017de6dc3a7" stream-id="aws_9aaa55514e76fa9a6361" codec="mp3" bitrate="112",Greatest Hits Radio (Staffordshire & Cheshire)
+https://stream-mz.hellorayo.co.uk/net2stoke.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_dc012967414797e49c3b" stream-id="aws_8832203dd8e79c7a1f0a" codec="mp3" bitrate="112",Greatest Hits Radio (Surrey & East Hampshire)
+https://stream-mz.hellorayo.co.uk/net2surrey.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_a30eea385af493a7fb9e" stream-id="aws_e85dd4d3bb1e2835e11c" codec="mp3" bitrate="112",Greatest Hits Radio (Sussex)
+https://stream-mz.hellorayo.co.uk/net2sussex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_ea637ad63930c6ce466d" stream-id="aws_0e093cf13a7b47d29f97" codec="mp3" bitrate="112",Greatest Hits Radio (Swindon)
+https://stream-mz.hellorayo.co.uk/net2swindon.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_ef0f7a26c7774ff5e073" stream-id="aws_95e9572ad5c988b94c32" codec="mp3" bitrate="112",Greatest Hits Radio (Tayside & Fife)
+https://stream-mz.hellorayo.co.uk/tayam.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_1227e777410026dceb76" stream-id="aws_0b065e6f389ed6a8e316" codec="mp3" bitrate="112",Greatest Hits Radio (Teesside)
+https://stream-mz.hellorayo.co.uk/magic1170.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_1b3fbc5a4e665872c577" stream-id="aws_435752dee6d232b87e34" codec="mp3" bitrate="112",Greatest Hits Radio (The North of Scotland)
+https://stream-mz.hellorayo.co.uk/mfram.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_d33d8d500104ff211018" stream-id="aws_69a2d1a73a1037089e47" codec="mp3" bitrate="112",Greatest Hits Radio (The Scottish Borders & North Northumberland)
+https://stream-al.hellorayo.co.uk/borders.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_c3514e2a22bbf4125134" stream-id="aws_652d51d1ff72fc4c2a0c" codec="mp3" bitrate="112",Greatest Hits Radio (West Norfolk)
+https://stream-mz.hellorayo.co.uk/net2westnorfolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_1227f1f1982683115ddd" stream-id="aws_33e8c403a7fb474ec7e4" codec="mp3" bitrate="112",Greatest Hits Radio (West Yorkshire)
+https://stream-mz.hellorayo.co.uk/magic828.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_9cd93ae5825c0ee26e27" stream-id="aws_73a4af96ee6de437dbb1" codec="mp3" bitrate="112",Greatest Hits Radio (Wiltshire)
+https://stream-mz.hellorayo.co.uk/net2bath.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_8ef73add2dd317a42c9e" stream-id="aws_79feeb8d7d2efac7863f" codec="mp3" bitrate="112",Greatest Hits Radio (York and North Yorkshire)
+https://stream-mz.hellorayo.co.uk/net2york.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_f6bcd788e6864bc73bda" stream-id="aws_63335943372caeb187ce" codec="mp3" bitrate="112",Greatest Hits Radio (Yorkshire Coast)
+https://stream-mz.hellorayo.co.uk/net2yorkshirecoast.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_ba7d4b610d37ff3ae377" stream-id="aws_63ed7f001e499ca54fbc" codec="aac+" bitrate="47",Greatest Hits Radio 60s
 https://stream-al.hellorayo.co.uk/ghr60s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1 station-id="awb_ba7d4b610d37ff3ae377" stream-id="aws_017d094a4b9254a5c22e" codec="mp3" bitrate="112",Greatest Hits Radio 60s
+https://stream-al.hellorayo.co.uk/ghr60s.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_10c253e1366e17f6a00c" stream-id="aws_a4689cbfe2290d8cd78d" codec="aac+" bitrate="47",Greatest Hits Radio 70s
 https://stream-al.hellorayo.co.uk/ghr70s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1 station-id="awb_10c253e1366e17f6a00c" stream-id="aws_4d275944076622a460f9" codec="mp3" bitrate="112",Greatest Hits Radio 70s
+https://stream-al.hellorayo.co.uk/ghr70s.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_b6f9cb2b50802fee917b" stream-id="aws_da3d4c7f42dc958c6634" codec="aac+" bitrate="48",Greatest Hits Radio 80s
 https://stream-al.hellorayo.co.uk/ghr80s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1 station-id="awb_b6f9cb2b50802fee917b" stream-id="aws_b0c70ccb4416ead53c7d" codec="mp3" bitrate="112",Greatest Hits Radio 80s
+https://stream-al.hellorayo.co.uk/ghr80s.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_2ba3457b07b7dcb9cdd1" stream-id="aws_4b8660b873fe49428f79" codec="mp3" bitrate="128",GreekBeat Radio
 http://s2.voscast.com:9576/1/stream
 #EXTINF:-1 station-id="awb_1a17a4d66b7fab3170a1" stream-id="aws_9aecc46c95f7d7870f61" codec="mp3" bitrate="256",Green Radio
@@ -1822,9 +2062,11 @@ https://radio.hearme.fm:8242/stream
 #EXTINF:-1 station-id="awb_abcad61c831af2406eae" stream-id="aws_9ec34ecadd1a99021adc" codec="mp3" bitrate="0",HearMe 2010s pop music
 https://radio.hearme.fm:8030/stream
 #EXTINF:-1 station-id="awb_cd59af854b02c0721e14" stream-id="aws_d96e8e00e260f17e1b64" codec="mp3" bitrate="0",Hearme Baroque
-https://radio.hearme.fm:9040/stream
+http://hearme.fm:10001/stream
 #EXTINF:-1 station-id="awb_8bbac9c854bd67d3240b" stream-id="aws_52a7bedcd7d71e473568" codec="mp3" bitrate="0",Hearme Movie Soundtracks Radio
 https://radio.hearme.fm:8074/stream
+#EXTINF:-1 station-id="awb_0c143db4c1c027f9e98e" stream-id="aws_7df027418b83f22ad3d9" codec="mp3" bitrate="0",HearMe-Beethoven
+http://hearme.fm:10003/stream
 #EXTINF:-1 station-id="awb_0c143db4c1c027f9e98e" stream-id="aws_c8c5d5802a5e354a5605" codec="mp3" bitrate="0",HearMe-Beethoven
 https://radio.hearme.fm:9050/stream
 #EXTINF:-1 station-id="awb_f0649d15c30ed59fe179" stream-id="aws_5a149d19041be3512c5b" codec="mp3" bitrate="0",Hearme.fm Renaissance
@@ -2009,6 +2251,8 @@ http://media-sov.musicradio.com/HeartYorkshire
 https://media-ssl.musicradio.com/HeartYorkshireMP3
 #EXTINF:-1 station-id="awb_059f771638e96f7d7341" stream-id="aws_01ce682c0cc9b6a07c48" codec="mp3" bitrate="192",HeartSong Live
 http://streamer.radio.co/sa0f1967d5/listen
+#EXTINF:-1 station-id="awb_44f833de2a56437aa6fa" stream-id="aws_79bc94fe240142bce6d8" codec="mp3" bitrate="112",heat Radio
+https://stream-al.hellorayo.co.uk/heat.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_251ce2346a11b0a60800" stream-id="aws_4ab1b4932772ea424c7e" codec="mp3" bitrate="128",Heaven and Heaven radio
 https://eu10.fastcast4u.com:1500/
 #EXTINF:-1 station-id="awb_6c7e20ce398554514a61" stream-id="aws_2fbb0988c19993387f96" codec="mp3" bitrate="128",Heckington Living Community Radio
@@ -2037,12 +2281,108 @@ https://stream3.themediasite.co.uk:8260/stream
 https://radio.canstream.co.uk:8156/live.mp3
 #EXTINF:-1 station-id="awb_35fb95f541edfe895273" stream-id="aws_c6f156c326d6bc030c41" codec="mp3" bitrate="128",Hits hull & East York
 https://listen-nation.sharp-stream.com/hull.mp3?aw_0_1st.playerid=BMUK_html5
+#EXTINF:-1 station-id="awb_7ebc49a56da3add9f334" stream-id="aws_8c2fe81145cb6758e931" codec="mp3" bitrate="112",Hits Radio (Ayrshire)
+https://stream-mz.hellorayo.co.uk/net1ayrshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_47b4ba3659819c7dd839" stream-id="aws_7e4a487ecbbbba6374aa" codec="mp3" bitrate="112",Hits Radio (Berkshire & North Hampshire)
+https://stream-mz.hellorayo.co.uk/net1berkshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_2843e480c304fbe0d52c" stream-id="aws_775eef89d2edd45a0e91" codec="mp3" bitrate="112",Hits Radio (Birmingham)
+https://stream-al.hellorayo.co.uk/freebirmingham.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_7a09c6faa75f0b7a2726" stream-id="aws_1571dc910af11be40bcb" codec="mp3" bitrate="112",Hits Radio (Black Country & Shropshire)
+https://stream-al.hellorayo.co.uk/freeblackcountry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_099da872015d5e2640d3" stream-id="aws_8e25df860e3edfd1ddf2" codec="mp3" bitrate="112",Hits Radio (Bucks, Beds & Herts)
+https://stream-mz.hellorayo.co.uk/net1bbh.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_5a6079d89ab2695270d0" stream-id="aws_4570ba6bf2beee5e4b3d" codec="mp3" bitrate="112",Hits Radio (Cambridgeshire)
+https://stream-mz.hellorayo.co.uk/net1cambridgeshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_035172e3912bbc88017a" stream-id="aws_8861f031a26163ea0eab" codec="mp3" bitrate="112",Hits Radio (Cornwall)
+https://stream-mz.hellorayo.co.uk/net1cornwall.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_0ebbcaf7d8f3201f64c3" stream-id="aws_93bb3539e845c11bf544" codec="mp3" bitrate="112",Hits Radio (Coventry & Warwickshire)
+https://stream-al.hellorayo.co.uk/freecoventry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_41d25857d4801f57cb02" stream-id="aws_6e20f1441a92b1e409ad" codec="mp3" bitrate="112",Hits Radio (Cumbria)
+https://stream-mz.hellorayo.co.uk/net1carlisle.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_647be46090bd8f41f783" stream-id="aws_c1c4269384b3bcbd8ccf" codec="mp3" bitrate="112",Hits Radio (Devon)
+https://stream-mz.hellorayo.co.uk/net1devon.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_adc11d021f47705851ad" stream-id="aws_38908202488288198c1f" codec="mp3" bitrate="112",Hits Radio (Dorset)
+https://stream-mz.hellorayo.co.uk/net1bournemouth.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_c574273bb827a8d1cb0d" stream-id="aws_7b97c3c8a82fe32b0e94" codec="mp3" bitrate="112",Hits Radio (East Midlands)
+https://stream-al.hellorayo.co.uk/gem106.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_9fb473618153e20a763a" stream-id="aws_87b15cf80fcbbcc4f887" codec="mp3" bitrate="112",Hits Radio (East Yorkshire and Northern Lincolnshire)
+https://stream-mz.hellorayo.co.uk/viking.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_2fdc8f1c779e65c301a4" stream-id="aws_0092dcdd85b674e11b28" codec="mp3" bitrate="112",Hits Radio (Edinburgh)
+https://stream-mz.hellorayo.co.uk/net1edinburgh.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_d638fd3f86f892ee33f9" stream-id="aws_7334f5223ce4a222aa4c" codec="mp3" bitrate="112",Hits Radio (Essex)
+https://stream-mz.hellorayo.co.uk/net1essex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_4787206d0380c9d57f75" stream-id="aws_9abfedc916b3a92b9ed1" codec="mp3" bitrate="112",Hits Radio (Glasgow)
+https://stream-mz.hellorayo.co.uk/net1glasgow.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_a9e888d2fd8eddbeebfb" stream-id="aws_0c974771f25a93702b84" codec="mp3" bitrate="112",Hits Radio (Gloucestershire)
+https://stream-mz.hellorayo.co.uk/net1gloucestershire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_6b692ea101c1ced57f57" stream-id="aws_3e5c18631f3c69c2afdb" codec="mp3" bitrate="112",Hits Radio (Herefordshire and Worcestershire)
+https://stream-al.hellorayo.co.uk/freehereford.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_7b594ae10c43a39085b5" stream-id="aws_e6909f796ed803622fa6" codec="mp3" bitrate="112",Hits Radio (Kent)
+https://stream-mz.hellorayo.co.uk/net1kent.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_fddefae8c506f2114302" stream-id="aws_720dd7b57cc0099caaa8" codec="mp3" bitrate="112",Hits Radio (Lancashire)
+https://stream-mz.hellorayo.co.uk/rock.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_168d5a738bb4e08c9f53" stream-id="aws_3890cbc9de4aba9623bc" codec="mp3" bitrate="112",Hits Radio (Lincolnshire)
+https://stream-mz.hellorayo.co.uk/net1lincoln.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_ad7fa50c99c2b01f74f4" stream-id="aws_7f9a02a874d163d123f9" codec="mp3" bitrate="112",Hits Radio (Liverpool)
+https://stream-al.hellorayo.co.uk/city.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_97b38919a438a1435a26" stream-id="aws_863268abaf1d861925a4" codec="mp3" bitrate="112",Hits Radio (London)
+https://stream-mz.hellorayo.co.uk/net1london.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_ab8f23eda182d72b836f" stream-id="aws_4929e646d0933d305d5c" codec="mp3" bitrate="112",Hits Radio (Manchester)
+https://stream-al.hellorayo.co.uk/key.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_faf2d6cb4ab68bb872d7" stream-id="aws_4db02e6b089bed3b8275" codec="mp3" bitrate="112",Hits Radio (Norfolk)
+https://stream-mz.hellorayo.co.uk/net1norfolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_b3bf31ff14a681d17bea" stream-id="aws_9ebe31088dc2059fc433" codec="mp3" bitrate="112",Hits Radio (North East Scotland)
+https://stream-mz.hellorayo.co.uk/net1northeastscotland.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_7e9dbc0220d14966a735" stream-id="aws_3d2d17259479306b75e9" codec="mp3" bitrate="112",Hits Radio (North East)
+https://stream-mz.hellorayo.co.uk/metro.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_bbf22208248f06e5dbf5" stream-id="aws_4387d706a42b60ffd7c2" codec="mp3" bitrate="112",Hits Radio (North Scotland)
+https://stream-mz.hellorayo.co.uk/net1northofscotland.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_fd7060a382b39c8f00af" stream-id="aws_bc1169568340cd684279" codec="mp3" bitrate="112",Hits Radio (North Wales)
+https://stream-mz.hellorayo.co.uk/net1northwestwales.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_39c8b281a01bf7f617d9" stream-id="aws_76aa639ebc847ab7a3e0" codec="mp3" bitrate="112",Hits Radio (North Yorkshire)
+https://stream-mz.hellorayo.co.uk/net1northyorkshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_efc6f22f0b0063646a6c" stream-id="aws_406912808344d9affc01" codec="mp3" bitrate="112",Hits Radio (Northamptonshire)
+https://stream-mz.hellorayo.co.uk/net1northamptonshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_aadbf22bbac7f9886f09" stream-id="aws_9757f021701586eea35a" codec="mp3" bitrate="112",Hits Radio (Northern Ireland)
+https://stream-mz.hellorayo.co.uk/net1ni.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_9e07d75d21b03471bdb6" stream-id="aws_ac953b9b2a5ff66a128b" codec="mp3" bitrate="112",Hits Radio (Oxfordshire)
+https://stream-mz.hellorayo.co.uk/net1oxford.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_6a6b803d46a8c98684ca" stream-id="aws_0267073d1d02873fe820" codec="mp3" bitrate="112",Hits Radio (Peterborough, Stamford & Rutland)
+https://stream-mz.hellorayo.co.uk/net1peterborough.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_852863524b456459875b" stream-id="aws_24de48e37430b1ae0ea0" codec="mp3" bitrate="112",Hits Radio (South Coast)
+https://stream-mz.hellorayo.co.uk/net1southcoast.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_78ccda717f693ca24dff" stream-id="aws_01ca2efca3ac5054a388" codec="mp3" bitrate="112",Hits Radio (South Wales)
+https://stream-mz.hellorayo.co.uk/net1swansea.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_65036c84bc515728fe19" stream-id="aws_915187acf97f44de4372" codec="mp3" bitrate="112",Hits Radio (South Yorkshire)
+https://stream-al.hellorayo.co.uk/hallam.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_b7e03d9a5ab3c69d2084" stream-id="aws_390d581d0241f6710bb3" codec="mp3" bitrate="112",Hits Radio (Staffordshire & Cheshire)
+https://stream-mz.hellorayo.co.uk/net1stoke.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_0c69e01ee81e0aa9836a" stream-id="aws_3ec37deffb623de7e027" codec="mp3" bitrate="112",Hits Radio (Suffolk)
+https://stream-mz.hellorayo.co.uk/net1suffolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_17b913aa1fb4daff6cd2" stream-id="aws_69919679729498a5b3ae" codec="mp3" bitrate="112",Hits Radio (Surrey & East Hampshire)
+https://stream-mz.hellorayo.co.uk/net1surrey.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_687047ec40815877a4d9" stream-id="aws_3ab1f617ba3023aa3680" codec="mp3" bitrate="112",Hits Radio (Sussex)
+https://stream-mz.hellorayo.co.uk/net1sussex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_2490f0112fd779e2ca95" stream-id="aws_48574834abb6d240141e" codec="mp3" bitrate="112",Hits Radio (Swindon)
+https://stream-mz.hellorayo.co.uk/net1swindon.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_e8d8f2ddbf8184e4da87" stream-id="aws_f61d18047ab675548c01" codec="mp3" bitrate="112",Hits Radio (Tayside)
+https://stream-mz.hellorayo.co.uk/net1tayside.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_0465a432d00870715842" stream-id="aws_c9815f7521e51be7362a" codec="mp3" bitrate="112",Hits Radio (Teesside)
+https://stream-mz.hellorayo.co.uk/tfm.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_00d1ed7f73ab0fc99719" stream-id="aws_c7cd9ef573bf2076d05a" codec="mp3" bitrate="112",Hits Radio (West of England)
+https://stream-mz.hellorayo.co.uk/net1bristol.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_27e16bc1eb0cc9f74ce7" stream-id="aws_d98dc212b74126a10564" codec="mp3" bitrate="112",Hits Radio (West Yorkshire)
+https://stream-mz.hellorayo.co.uk/net1bradford.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_24758f9fa9f258f0e368" stream-id="aws_33ae7c08d3e755922fbb" codec="mp3" bitrate="112",Hits Radio 00s
 https://stream-al.hellorayo.co.uk/hitsradio00s.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_0539b8e52f594014d2cd" stream-id="aws_e424035252593118891c" codec="mp3" bitrate="112",Hits Radio 90s
 https://stream-al.hellorayo.co.uk/hitsradio90s.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 station-id="awb_97b38919a438a1435a26" stream-id="aws_ce0d300f29837e1d5175" codec="aac+" bitrate="48",Hits Radio London
+#EXTINF:-1 station-id="awb_863bd7fe26126624c536" stream-id="aws_4c0504b907e8e68e5058" codec="mp3" bitrate="112",Hits Radio Chilled
+https://stream-mz.hellorayo.co.uk/magicchilled.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 station-id="awb_97b38919a438a1435a26" stream-id="aws_ce0d300f29837e1d5175" codec="aac+" bitrate="47",Hits Radio London
 https://stream-mz.hellorayo.co.uk/net1london.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1 station-id="awb_b13155f638f8219f16b4" stream-id="aws_ec894e3eae2888e37603" codec="mp3" bitrate="112",Hits Radio Pride
+https://stream-al.hellorayo.co.uk/hitsradiopride.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_716e36d4ea5b19119cd4" stream-id="aws_6b364178834eb765ec07" codec="aac+" bitrate="48",Hits Radio UK
 https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 station-id="awb_d4e6dd8ea295ba3a88f6" stream-id="aws_9614c65b4a3e6f6230c5" codec="mp3" bitrate="128",Hive FM
@@ -2063,7 +2403,7 @@ https://solid55.streamupsolutions.com/proxy/mmbdfslu?mp=//stream
 https://streaming.broadcastradio.com:10905/hrcolchester
 #EXTINF:-1 station-id="awb_055f5be861f378709d21" stream-id="aws_fece51a3b6e6105a94be" codec="mp3" bitrate="128",Hospital Radio Exeter
 http://uk4-vn.mixstream.net:8130/listen.mp3
-#EXTINF:-1 station-id="awb_f5b6a904ca7fd4a331de" stream-id="aws_b44f8c579c665d56dd56" codec="mp3" bitrate="192",Hospital Radio Glamorgan
+#EXTINF:-1 station-id="awb_f5b6a904ca7fd4a331de" stream-id="aws_b44f8c579c665d56dd56" codec="mp3" bitrate="160",Hospital Radio Glamorgan
 http://mp3streaming.planetwideradio.com:8000/glamorg
 #EXTINF:-1 station-id="awb_f5b6a904ca7fd4a331de" stream-id="aws_59103cc5165cf7f59b97" codec="mp3" bitrate="160",Hospital Radio Glamorgan
 https://streaming.broadcastradio.com:8002/glamorg?1725024804656=
@@ -2110,7 +2450,7 @@ http://cloud.housepartyradio.net:8000/online.mp3
 #EXTINF:-1 station-id="awb_26d9ff88ddc59346a1dc" stream-id="aws_07226082a7c3d490c182" codec="mp3" bitrate="0",https://drumandbassuk.com/
 https://radio.drumandbassuk.com/listen/drum_and_bass_uk_radio/radio.mp3
 #EXTINF:-1 station-id="awb_72b3df4df82d365ace4a" stream-id="aws_64b289584eceaeed6088" codec="mp3" bitrate="128",https://lgrradio.com/
-https://gra17-eu-icy.clrd.net/78aaef67
+https://icy.cloudrad.io/78aaef67
 #EXTINF:-1 station-id="awb_b7269bacc1ee19509e7c" stream-id="aws_e6ab8c6dc26cac1f990a" codec="mp3" bitrate="192",https://www.differentdrumz.co.uk/
 https://differentdrumz.radioca.st/stream%20;
 #EXTINF:-1 station-id="awb_995548b5a7fd54a2092f" stream-id="aws_1e0bc06461a944b68347" codec="mp3" bitrate="0",Huddle Radio
@@ -2225,6 +2565,8 @@ https://stream.jamradio.uk/live
 https://stream3.themediasite.co.uk:8130/stream
 #EXTINF:-1 station-id="awb_8d5635a91168dff9e265" stream-id="aws_eeba34134e13a9d8ba6f" codec="mp3" bitrate="128",JAZZ & CHILL
 http://salalondon.ddns.net:8002/;.m3u
+#EXTINF:-1 station-id="awb_ff8249b0c60115cee776" stream-id="aws_cef03a4ca8e13f1545b3" codec="aac" bitrate="128",Jazz FM
+https://stream-al.hellorayo.co.uk/jazzhigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_c49a21c89af709269036" stream-id="aws_a9259fc3817f2fe27789" codec="mp3" bitrate="256",Jazz London Radio
 http://radio.canstream.co.uk:8075/live.mp3
 #EXTINF:-1 station-id="awb_c49a21c89af709269036" stream-id="aws_711fdc374899d2e927f0" codec="aac" bitrate="64",Jazz London radio
@@ -2289,6 +2631,8 @@ https://hello.citrus3.com:8022/stream
 https://stream.kennetradio.com/64.aac
 #EXTINF:-1 station-id="awb_39b908e31c76c5bbc635" stream-id="aws_e10abadaeac966164d3b" codec="aac+" bitrate="48",Kerrang! Radio
 https://stream-al.hellorayo.co.uk/kerrang.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~
+#EXTINF:-1 station-id="awb_39b908e31c76c5bbc635" stream-id="aws_d1297322f60334b025a9" codec="mp3" bitrate="112",Kerrang! Radio
+https://stream-al.hellorayo.co.uk/kerrang.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_5ddbf3f1afb7c94d0907" stream-id="aws_925df2420ab1894956e7" codec="mp3" bitrate="128",KIC Radio
 https://stream.aiir.com/nbgvn4hgyrxuv
 #EXTINF:-1 station-id="awb_2e3689718f362329bdfe" stream-id="aws_9be94499bb4398544c5d" codec="mp3" bitrate="128",KICK RADIO
@@ -2305,7 +2649,7 @@ https://kindred.radiocult.fm/stream
 https://live-bauerkiss.sharp-stream.com/kissnational.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858
 #EXTINF:-1 station-id="awb_85e5b8d8e88eb8af7673" stream-id="aws_9528e48bd1babc32eaf1" codec="mp3" bitrate="112",KISS (UK)
 https://live-bauerkiss.sharp-stream.com/kissnational.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 station-id="awb_8bf2921370417f6c2ebd" stream-id="aws_52cab167b8b0822ef8d2" codec="aac" bitrate="127",KISS DANCE (UK)
+#EXTINF:-1 station-id="awb_8bf2921370417f6c2ebd" stream-id="aws_52cab167b8b0822ef8d2" codec="aac" bitrate="128",KISS DANCE (UK)
 https://live-bauerkiss.sharp-stream.com/kissdance.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_47728ae69cf773a5b96e" stream-id="aws_4990706d08f5bcab4e3d" codec="aac" bitrate="127",KISS DANCE: The Biggest Dance Anthems 24/7
 https://stream-kiss.hellorayo.co.uk/kissdance.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858
@@ -2317,7 +2661,7 @@ https://live-bauerkiss.sharp-stream.com/kissfresh.mp3?direct=true&aw_0_1st.skey=
 http://stream-kiss.planetradio.co.uk/kisstory.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
 #EXTINF:-1 station-id="awb_1adeb6def9eead3708bb" stream-id="aws_8c3104689d9aee60b1da" codec="mp3" bitrate="112",KISSTORY (UK)
 https://live-bauerkiss.sharp-stream.com/kisstory.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 station-id="awb_fba51796d946fa1c099b" stream-id="aws_e2a0c98df77059d7c125" codec="aac" bitrate="128",KISSTORY R&B (UK)
+#EXTINF:-1 station-id="awb_fba51796d946fa1c099b" stream-id="aws_e2a0c98df77059d7c125" codec="aac" bitrate="127",KISSTORY R&B (UK)
 https://live-bauerkiss.sharp-stream.com/kisstoryrb.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_a8ccdfb302a48f5f8dcc" stream-id="aws_f6d5266e68695849746b" codec="mp3" bitrate="192",KizzFM UK 90.9
 https://azura.kizzfmuk90-9.com/listen/kizzfmuk/radio.mp3?1689855016244
@@ -2427,6 +2771,8 @@ https://likeradiostream.com/likeanthemsaac
 http://likeradiostream.com/likecountry
 #EXTINF:-1 station-id="awb_4d5893c4bb1644915926" stream-id="aws_98100bbd1654829d4996" codec="mp3" bitrate="128",Like Radio
 http://likeradiostream.com/likeoneuk?ref=RF
+#EXTINF:-1 station-id="awb_4d5893c4bb1644915926" stream-id="aws_87bbd42cd7171cfab35a" codec="mp3" bitrate="128",Like Radio
+https://likeradiostream.com/likeoneuk
 #EXTINF:-1 station-id="awb_8e6cbdf9a1cff5a2c178" stream-id="aws_09fd6429b5777734bf18" codec="aac+" bitrate="48",Like Radio - ALT (AAC+)
 http://likeradiostream.com/likealtaac
 #EXTINF:-1 station-id="awb_08b5d47fe073657c1ff6" stream-id="aws_aca797d50f9983c905dc" codec="mp3" bitrate="128",Like Radio - ALT (MP3)
@@ -2597,14 +2943,20 @@ https://streaming.radio.co/s8a8d7b49a/listen
 http://media-ice.nkpa.co.uk:8018/high
 #EXTINF:-1 station-id="awb_568b4ab5073cdb86e0af" stream-id="aws_f39c08db9ead22cebc52" codec="mp3" bitrate="112",Magic Christmas UK
 https://stream-mz.hellorayo.co.uk/magicchristmas.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
-#EXTINF:-1 station-id="awb_757393ec119488517a34" stream-id="aws_c8f0b7e97b1088353bef" codec="aac+" bitrate="47",Magic Classical
+#EXTINF:-1 station-id="awb_757393ec119488517a34" stream-id="aws_c8f0b7e97b1088353bef" codec="aac+" bitrate="48",Magic Classical
 https://stream-mz.hellorayo.co.uk/scala.aac
+#EXTINF:-1 station-id="awb_757393ec119488517a34" stream-id="aws_1d510c553f2c63b30709" codec="aac" bitrate="127",Magic Classical
+https://stream-mz.hellorayo.co.uk/scalahigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_7307d205d255981aad82" stream-id="aws_726280aa85c95eafd6be" codec="mp3" bitrate="112",Magic Musicals
 https://stream-mz.hellorayo.co.uk/magicmusicals.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
+#EXTINF:-1 station-id="awb_7307d205d255981aad82" stream-id="aws_5d05e241f6076e39a650" codec="aac" bitrate="127",Magic Musicals
+https://stream-mz.hellorayo.co.uk/magicmusicalshigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_5a2a2dcac04d8cc50234" stream-id="aws_a9bdffa0f7494c255bcd" codec="mp3" bitrate="112",Magic Radio UK
 https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
 #EXTINF:-1 station-id="awb_716778c5a02d72523da5" stream-id="aws_ea1500f4f44437a948ff" codec="aac+" bitrate="48",Magic Soul
 https://stream-mz.hellorayo.co.uk/magicsoul.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined
+#EXTINF:-1 station-id="awb_e73cefdb2f4c09ca9f30" stream-id="aws_2043b07029be1f1119dc" codec="mp3" bitrate="112",Magic Soul
+https://stream-mz.hellorayo.co.uk/magicsoul.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_afcb0b54d5e9700cc703" stream-id="aws_39aef2aa8d285531f90f" codec="mp3" bitrate="192",Magna Mix
 https://listen-magna-dmin.sharp-stream.com/magna_mix.mp3
 #EXTINF:-1 station-id="awb_e2b71df31348172a09cd" stream-id="aws_dace0497bd96ec3e97e0" codec="mp3" bitrate="192",Magna Radio
@@ -2647,6 +2999,8 @@ https://stream2.hippynet.co.uk/stream/8212
 https://stream2.hippynet.co.uk:8002/lowquality
 #EXTINF:-1 station-id="awb_e13551935f8848fa1b95" stream-id="aws_f906c253395345c87096" codec="mp3" bitrate="128",Mechanical Music Radio
 https://global.citrus3.com:2020/stream/mechanicalmusicradio
+#EXTINF:-1 station-id="awb_99dccdda1eedf691374a" stream-id="aws_c928a467c6909f01bd41" codec="mp3" bitrate="112",Mellow Magic
+https://stream-mz.hellorayo.co.uk/magicmellow.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_fe60fd17d5d624536545" stream-id="aws_ed140437f8081827f057" codec="aac,h.264" bitrate="1114",Mellow Mountain Radio
 https://owncast.mellowmountainradio.com/hls/stream.m3u8
 #EXTINF:-1 station-id="awb_592d07d82677cd2ecfdb" stream-id="aws_60c017a03ec3c7abf200" codec="mp3" bitrate="256",Memory Lane - Infinite Mixtapes | NTS
@@ -2663,8 +3017,8 @@ https://stream.shoutcastservices.com/proxy/merseyradio/stream
 http://centova2.whsh4u.com:9209/stream
 #EXTINF:-1 station-id="awb_48fc29a1330171c167e3" stream-id="aws_fae5c0063bbca00ff86a" codec="mp3" bitrate="320",Metal Radio UK
 https://metal-radio-uk-c12658c4.radiocult.fm/stream
-#EXTINF:-1 station-id="awb_01143636d65ce98feabd" stream-id="aws_95b57f97e113cf58fee0" codec="mp3" bitrate="192",Metro Sound
-https://stream.onlineaudience.co.uk:8050/radio.mp3
+#EXTINF:-1 station-id="awb_be122a08730e4857fcab" stream-id="aws_96c368ef1373aa4e406d" codec="mp3" bitrate="112",MFR
+https://stream-mz.hellorayo.co.uk/mfrfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_237d25b8cbbb9debc7b8" stream-id="aws_3f416f49e0553de9d81f" codec="aac+" bitrate="47",MFR - Moray Firth Radio
 http://stream-mz.hellorayo.co.uk/mfrfm.aac?aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_3486059131b6524f9e32" stream-id="aws_bf758dfa073e97ab7b69" codec="mp3" bitrate="128",Mi-Soul Music
@@ -2781,7 +3135,7 @@ https://narr-f63a1220.radiocult.fm/stream
 http://listen-nation.sharp-stream.com/nationradio00s.aac?ref=RF
 #EXTINF:-1 station-id="awb_5c09658c7edd76696bd3" stream-id="aws_654355c851bb7b109ae2" codec="mp3" bitrate="128",Nation 60s
 https://listen-nation.sharp-stream.com/nation60s.mp3
-#EXTINF:-1 station-id="awb_af3cc4973fd712574a84" stream-id="aws_068c5fabcae219bdca57" codec="aac+" bitrate="48",Nation 80s
+#EXTINF:-1 station-id="awb_af3cc4973fd712574a84" stream-id="aws_068c5fabcae219bdca57" codec="aac+" bitrate="47",Nation 80s
 http://listen-nation.sharp-stream.com/nationradio80s.aac
 #EXTINF:-1 station-id="awb_2f343a43cfe1cb0a6b60" stream-id="aws_0bb95c6504d6fe149abd" codec="aac+" bitrate="47",Nation 90s
 http://listen-nation.sharp-stream.com/nationradio90s.aac
@@ -2793,7 +3147,7 @@ https://listen-nation.sharp-stream.com/clubnation.mp3
 https://listen-nation.sharp-stream.com/nationeasysoton.mp3
 #EXTINF:-1 station-id="awb_af15cbca3867da192cfc" stream-id="aws_2723a701c904de4bec3e" codec="mp3" bitrate="128",Nation Easy Radio Dorset
 https://listen-nation.sharp-stream.com/833_easy_radio_dorset_128_mp3
-#EXTINF:-1 station-id="awb_ab982d1d76784566cf17" stream-id="aws_7fcdc21b5a28deafc9f5" codec="aac+" bitrate="48",Nation Hits
+#EXTINF:-1 station-id="awb_ab982d1d76784566cf17" stream-id="aws_7fcdc21b5a28deafc9f5" codec="aac+" bitrate="47",Nation Hits
 http://listen-nation.sharp-stream.com/nationhits.aac?ref=RF
 #EXTINF:-1 station-id="awb_4d094658d587dc13539a" stream-id="aws_572aeeb40c4d4e49424c" codec="aac+" bitrate="48",Nation Love
 http://listen-nation.sharp-stream.com/lovenation.aac?ref=RF
@@ -2803,6 +3157,8 @@ http://listen-nation.sharp-stream.com/lovenationdab.mp3?ref=RF
 http://listen-nation.sharp-stream.com/nationhulldab.mp3?ref=RF
 #EXTINF:-1 station-id="awb_e275f1e36d5aefd739ea" stream-id="aws_800b823c006dfa5531d7" codec="mp3" bitrate="128",Nation Radio 80s
 http://listen-nation.sharp-stream.com/nationradio80s.mp3
+#EXTINF:-1 station-id="awb_d9a9be7628fa282123b4" stream-id="aws_3464c7579ddfe1442bdc" codec="mp3" bitrate="128",Nation Radio Cornwall
+https://listen-nation.sharp-stream.com/1201_nation_radio_cornwall_128_mp3
 #EXTINF:-1 station-id="awb_8d266eeefe03250d31ed" stream-id="aws_59130faa93343cb24ecf" codec="mp3" bitrate="128",Nation Radio Devon
 https://listen-nation.sharp-stream.com/1202_nation_radio_devon_128_mp3
 #EXTINF:-1 station-id="awb_2a35e22a58bdbc4557e2" stream-id="aws_799b6ef698d9acffac84" codec="mp3" bitrate="128",Nation Radio Hampshire
@@ -2811,6 +3167,8 @@ https://listen-nation.sharp-stream.com/nationhampshire.mp3
 https://listen-nation.sharp-stream.com/thamesradio.mp3
 #EXTINF:-1 station-id="awb_11a66ef7a3cf0a073ce1" stream-id="aws_1cf025f855313fcbc12f" codec="mp3" bitrate="128",Nation Radio North East
 https://listen-nation.sharp-stream.com/sunfm.mp3
+#EXTINF:-1 station-id="awb_5707f8b90b5205d11434" stream-id="aws_4f7935d486838869ce86" codec="mp3" bitrate="128",Nation Radio North Wales
+https://listen-nation.sharp-stream.com/tcceredigion.mp3
 #EXTINF:-1 station-id="awb_41259bb800b26a0959bf" stream-id="aws_286e0b4cc9cf0f0903e3" codec="mp3" bitrate="128",Nation Radio Scotland
 https://listen-nation.sharp-stream.com/nationscotland.mp3
 #EXTINF:-1 station-id="awb_defdea706e9386aec8d8" stream-id="aws_efd492def59b784709a0" codec="mp3" bitrate="128",Nation Radio Somerset
@@ -2827,7 +3185,7 @@ https://listen-nation.sharp-stream.com/838_nation_radio_south_sussex_128_mp3
 https://listen-nation.sharp-stream.com/nationwest.mp3
 #EXTINF:-1 station-id="awb_49dd05e43208ec9fb53c" stream-id="aws_96de47873e46da9cf9e0" codec="mp3" bitrate="128",Nation Radio Yorkshire
 https://listen-nation.sharp-stream.com/hull.mp3?
-#EXTINF:-1 station-id="awb_c801eb9cc894ecabdc2c" stream-id="aws_f29d8f2e300f0cc69629" codec="aac+" bitrate="47",Nation Rocks
+#EXTINF:-1 station-id="awb_c801eb9cc894ecabdc2c" stream-id="aws_f29d8f2e300f0cc69629" codec="aac+" bitrate="48",Nation Rocks
 http://listen-nation.sharp-stream.com/nationrocks.aac?ref=RF
 #EXTINF:-1 station-id="awb_c801eb9cc894ecabdc2c" stream-id="aws_8182cfa5fcee951a59a2" codec="mp3" bitrate="320",Nation Rocks
 http://listen-nation.sharp-stream.com/nationrocksdab.mp3?ref=RFn
@@ -2845,7 +3203,7 @@ https://live.flashbackcentral.co.uk/radio/8050/radio.mp3
 https://live.flashbackcentral.co.uk/radio/8050/tunein.mp3
 #EXTINF:-1 station-id="awb_786332254863d3d8f74b" stream-id="aws_bfca77d01945bee7eb37" codec="aac" bitrate="0",Nerve Radio BU
 https://api.nervemedia.org.uk/v1/live/stream?t=1797250
-#EXTINF:-1 station-id="awb_8bf1ef73cb8ffe6eea9b" stream-id="aws_818bd29ff23fdd57d55d" codec="mp3" bitrate="256",NetFM
+#EXTINF:-1 station-id="awb_8bf1ef73cb8ffe6eea9b" stream-id="aws_818bd29ff23fdd57d55d" codec="mp3" bitrate="128",NetFM
 https://stream.aiir.com/xao4bpifqzruv?_=752938
 #EXTINF:-1 station-id="awb_222d4d56347f81ec04ec" stream-id="aws_3dc5edc884745049547d" codec="mp3" bitrate="128",Netil Radio
 https://netilradio.out.airtime.pro/netilradio_a
@@ -2883,6 +3241,8 @@ https://noods-radio.radiocult.fm/stream
 http://s5.themediasite.co.uk:8064/stream%22
 #EXTINF:-1 station-id="awb_af587c196c753e934530" stream-id="aws_770b82be2b078640f6ba" codec="mp3" bitrate="128",Northants 1
 https://solid41.streamupsolutions.com/proxy/svdkgaiq/stream?icecast
+#EXTINF:-1 station-id="awb_54a958705d5f65bcc292" stream-id="aws_943ac42fbc04b352200c" codec="mp3" bitrate="112",Northsound 1
+https://stream-mz.hellorayo.co.uk/northsound1.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_867b9e299223d24fb5ab" stream-id="aws_ac8d7a116ee9609c7136" codec="mp3" bitrate="192",Nostalgia Central
 https://s5.radio.co/s6211fbeed/listen
 #EXTINF:-1 station-id="awb_cd511836840c1876ed46" stream-id="aws_270a09bdad1a4dbe3f37" codec="mp3" bitrate="48",Nostalgia Lane
@@ -3053,6 +3413,8 @@ https://stream.pcradio.ru/Pink_Floyd-hi
 http://uk1.internet-radio.com:8004/
 #EXTINF:-1 station-id="awb_3d385b654d5ea23c4ff8" stream-id="aws_57bce183d664b3b870d7" codec="mp3" bitrate="64",Pink Noise Radio
 https://uk1.internet-radio.com/proxy/pinknoise?mp=/stream;?shoutcast
+#EXTINF:-1 station-id="awb_67b5f51e60dff1e3f9e9" stream-id="aws_80cff4ab6b4eed28d3de" codec="mp3" bitrate="112",Planet Rock
+https://stream-mz.hellorayo.co.uk/planetrock.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_e325a6fd315882518fbd" stream-id="aws_e297aad293e06fb8ef3b" codec="aac+" bitrate="48",PLANET ROCK: Where Rock Lives
 https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
 #EXTINF:-1 station-id="awb_9ccdcec291b370adb681" stream-id="aws_34c4039859f8e0386006" codec="mp3" bitrate="320",Platform B
@@ -3075,6 +3437,8 @@ http://pointblankradio.co.uk:9002/stream
 https://pointblankradio.co.uk/stream?latency=high
 #EXTINF:-1 station-id="awb_1b1848c1e4f2825a44be" stream-id="aws_db812c95dbcdf4fe81ec" codec="aac" bitrate="0",Polish Radio London
 https://n19a-eu.rcs.revma.com/prfmwmwy768uv?rj-ttl=5&rj-tok=AAABnQg2ZmsA5RX2yPMR7AlE5w
+#EXTINF:-1 station-id="awb_dacf08d3cf7d62ddcebb" stream-id="aws_43abd6aa01f767fb6431" codec="aac" bitrate="128",Polo Radio
+https://s2.radio.co/s55bc3aa25/listen
 #EXTINF:-1 station-id="awb_cd1d9f91d4bccc9b67db" stream-id="aws_65a135bb66aac7ce318f" codec="mp3" bitrate="128",POLYGLOT RADIO
 https://s3.radio.co/s431f811ec/listen
 #EXTINF:-1 station-id="awb_e879e94a2ec7ea76ea38" stream-id="aws_4c3c1081a4049bddb027" codec="mp3" bitrate="128",POP DAB
@@ -3111,8 +3475,6 @@ https://pcr.streamguys1.com/PremierTeaching
 https://stream.rcs.revma.com/vn72q8cvkg3vv?_=121520
 #EXTINF:-1 station-id="awb_b44d2fd3a62528e8b5cb" stream-id="aws_d4a3bf2dc2be35d0224b" codec="mp3" bitrate="320",Pride Radio 90s
 http://philae.shoutca.st:8807/stream
-#EXTINF:-1 station-id="awb_b2798aa3c7f4524116b0" stream-id="aws_1423f5244e58744b9b63" codec="mp3" bitrate="192",Pride Radio NRG
-https://stream.pridemedianetwork.co.uk:8010/radio.mp3
 #EXTINF:-1 station-id="awb_f21eef94ace37b3f9139" stream-id="aws_e936c02d8f88fea6b3fd" codec="mp3" bitrate="128",Prince Bishops Hospital Radio
 https://pbhr.radioca.st/stream
 #EXTINF:-1 station-id="awb_cd3d2d5761d87c6d9005" stream-id="aws_11edb26b26236085662d" codec="mp3" bitrate="320",Prodigies Radio
@@ -3236,12 +3598,12 @@ https://casper.radioca.st/;
 #EXTINF:-1 station-id="awb_c081828c28d3dfa01ece" stream-id="aws_6467be1de83a3417a308" codec="mp3" bitrate="128",Radio Cherwell
 https://uk6.internet-radio.com/proxy/cherwell?mp=/stream
 #EXTINF:-1 station-id="awb_8abf089316038b5464f4" stream-id="aws_5db6ca63b727b8b0ddcf" codec="mp3" bitrate="128",Radio Christmas
-https://live2.mystreaming.net/radiochristmas/radiochristmas/icecast.audio
+http://streaming.radiochristmas.co.uk/RadioChristmas
 #EXTINF:-1 station-id="awb_8abf089316038b5464f4" stream-id="aws_381718cd5f037f186ee8" codec="mp3" bitrate="128",Radio Christmas
 https://streaming.radiochristmas.co.uk/RadioChristmas
 #EXTINF:-1 station-id="awb_23340f0fca475d4d48ce" stream-id="aws_8d3740145345f1157e77" codec="aac" bitrate="52",Radio Damblagii
 https://radio.rodnuk.com/hls/radio_damblagii/Radio-Damblagii.m3u8
-#EXTINF:-1 station-id="awb_1901e2770fdfa52b976c" stream-id="aws_633c7e7dac4801d21005" codec="aac+" bitrate="320",RADIO DANCE 90s
+#EXTINF:-1 station-id="awb_1901e2770fdfa52b976c" stream-id="aws_633c7e7dac4801d21005" codec="aac+" bitrate="321",RADIO DANCE 90s
 https://radiodance.streamingmedia.it/uk.aac
 #EXTINF:-1 station-id="awb_0705a39024c523637742" stream-id="aws_232a72676e0829c80d87" codec="mp3" bitrate="128",Radio Dawn 107.6 FM
 https://radiodawn.radioca.st/stream
@@ -3262,7 +3624,7 @@ http://stream3.themediasite.co.uk:8032/stream
 #EXTINF:-1 station-id="awb_7c170e0dea6cb2fcf892" stream-id="aws_a384a3109954a4914453" codec="mp3" bitrate="256",Radio Essex
 https://stream.aiir.com/ujzy590c3stvv
 #EXTINF:-1 station-id="awb_5de4f297d6abe700f0af" stream-id="aws_2d796ccdb910c42ed18a" codec="mp3" bitrate="0",Radio Exe Devon
-http://n01-eu3.rcs.revma.com/rkefvzqakm3vv
+http://n05-eu2.rcs.revma.com/rkefvzqakm3vv
 #EXTINF:-1 station-id="awb_ee511f708445a3c50899" stream-id="aws_21ce460d6418ead86e29" codec="mp3" bitrate="160",Radio Eyesee
 https://icecast.bkwsu.eu/radio-eyesee.mp3
 #EXTINF:-1 station-id="awb_6002b7bd1e7677c1bc6e" stream-id="aws_a0b44bfe02ae6cc94fd0" codec="mp3" bitrate="128",Radio Frimley Park
@@ -3461,25 +3823,25 @@ https://n18a-eu.rcs.revma.com/nye22yatz42vv?rj-ttl=5&rj-tok=AAABm86No4cAj3cUwHek
 https://c30.radioboss.fm:8613/stream
 #EXTINF:-1 station-id="awb_b5de2e2a08aba2fed949" stream-id="aws_4aa3ec946cfd67963101" codec="mp3" bitrate="128",Radio2Funky
 https://s6.citrus3.com:8006/stream
-#EXTINF:-1 station-id="awb_1e2a5d23854d121842f8" stream-id="aws_e43638bce9be8d476307" codec="mp3" bitrate="128",radioalfa15 latin hits
+#EXTINF:-1 station-id="awb_1e2a5d23854d121842f8" stream-id="aws_e43638bce9be8d476307" codec="mp3" bitrate="64",radioalfa15 latin hits
 http://stream.zeno.fm/034v7pbzxwzuv
-#EXTINF:-1 station-id="awb_9408a08bef885c73defc" stream-id="aws_70d6feffc8e28c8c0db6" codec="mp3" bitrate="128",radioalfa16 latin hits
+#EXTINF:-1 station-id="awb_9408a08bef885c73defc" stream-id="aws_70d6feffc8e28c8c0db6" codec="mp3" bitrate="96",radioalfa16 latin hits
 http://stream.zeno.fm/zxh8nt5dtwzuv
-#EXTINF:-1 station-id="awb_25a95db0e22f2e53fb0c" stream-id="aws_c547d217db4e7590ade0" codec="mp3" bitrate="128",radioalfa17 latin hits
+#EXTINF:-1 station-id="awb_25a95db0e22f2e53fb0c" stream-id="aws_c547d217db4e7590ade0" codec="mp3" bitrate="96",radioalfa17 latin hits
 http://stream.zeno.fm/9cw9n1nm0d0uv
-#EXTINF:-1 station-id="awb_5fc7e6cc08bafe653241" stream-id="aws_68e201fb4385ad342f62" codec="mp3" bitrate="128",radioalfa18 latin hits
+#EXTINF:-1 station-id="awb_5fc7e6cc08bafe653241" stream-id="aws_68e201fb4385ad342f62" codec="mp3" bitrate="96",radioalfa18 latin hits
 http://stream.zeno.fm/d8gdu7nm0d0uv
-#EXTINF:-1 station-id="awb_fd35a1ff9b3825fbe622" stream-id="aws_2b6caae0f367dab2c54b" codec="mp3" bitrate="128",radioalfa19 latin hits
+#EXTINF:-1 station-id="awb_fd35a1ff9b3825fbe622" stream-id="aws_2b6caae0f367dab2c54b" codec="mp3" bitrate="96",radioalfa19 latin hits
 http://stream.zeno.fm/5ue6sepm0d0uv
-#EXTINF:-1 station-id="awb_b5afa4ae5849487e3385" stream-id="aws_08e01b585a8cce71dc5e" codec="mp3" bitrate="128",radioalfa20 latin hits
+#EXTINF:-1 station-id="awb_b5afa4ae5849487e3385" stream-id="aws_08e01b585a8cce71dc5e" codec="mp3" bitrate="64",radioalfa20 latin hits
 http://stream.zeno.fm/nh4m3mpm0d0uv
-#EXTINF:-1 station-id="awb_c316772443711b9e7f0b" stream-id="aws_87c4f0fd8b154bc028e2" codec="mp3" bitrate="128",radioalfa6 latin hits
+#EXTINF:-1 station-id="awb_c316772443711b9e7f0b" stream-id="aws_87c4f0fd8b154bc028e2" codec="mp3" bitrate="96",radioalfa6 latin hits
 http://stream.zeno.fm/t1q7vkkavqzuv
-#EXTINF:-1 station-id="awb_3ad03491fdb91ad1558c" stream-id="aws_5d2c003a8b4de0ef7b0b" codec="mp3" bitrate="128",radioalfa7 latin hits
+#EXTINF:-1 station-id="awb_3ad03491fdb91ad1558c" stream-id="aws_5d2c003a8b4de0ef7b0b" codec="mp3" bitrate="96",radioalfa7 latin hits
 http://stream.zeno.fm/gxpcf0kavqzuv
-#EXTINF:-1 station-id="awb_8c43ac999dddf18aba0c" stream-id="aws_06e5c9489243035dd5bc" codec="mp3" bitrate="128",radioalfa8 latin hits
+#EXTINF:-1 station-id="awb_8c43ac999dddf18aba0c" stream-id="aws_06e5c9489243035dd5bc" codec="mp3" bitrate="64",radioalfa8 latin hits
 http://stream.zeno.fm/51z3n54r1qzuv
-#EXTINF:-1 station-id="awb_4e65371b72454bc4396e" stream-id="aws_db93e4b3385993180da1" codec="mp3" bitrate="128",radioalfa9 latin hits
+#EXTINF:-1 station-id="awb_4e65371b72454bc4396e" stream-id="aws_db93e4b3385993180da1" codec="mp3" bitrate="96",radioalfa9 latin hits
 http://stream.zeno.fm/4px23a06qtzuv
 #EXTINF:-1 station-id="awb_3d7b272e1bcf87f80395" stream-id="aws_79ab0b0877b33d6501c0" codec="mp3" bitrate="96",RadioArt: Greek Art for Kids
 http://live.radioart.com/fGreek_art_for_kids.mp3
@@ -3703,7 +4065,7 @@ https://radio.canstream.co.uk:8005/live.mp3
 http://radio.canstream.co.uk:8154/live.mp3
 #EXTINF:-1 station-id="awb_98ddca2f96d5c26d1ecc" stream-id="aws_43db53f219ad50e66da8" codec="mp3" bitrate="128",Salisbury Radio
 https://securestreams6.autopo.st:2139/stream.mp3
-#EXTINF:-1 station-id="awb_fee3a392a426af2bd398" stream-id="aws_479096b05f252056573e" codec="aac+" bitrate="48",SAM FM Hampshire
+#EXTINF:-1 station-id="awb_fee3a392a426af2bd398" stream-id="aws_479096b05f252056573e" codec="aac+" bitrate="47",SAM FM Hampshire
 https://listen-nation.sharp-stream.com/samfmhampshire.aac
 #EXTINF:-1 station-id="awb_fee3a392a426af2bd398" stream-id="aws_584ca6f8e05caf01e854" codec="mp3" bitrate="128",SAM FM Hampshire
 https://listen-nation.sharp-stream.com/samfmhampshire.mp3
@@ -3755,8 +4117,6 @@ https://stream.shmu.org.uk/shmufm_high.mp3
 http://stream.aiir.com/iahhslxolv3uv
 #EXTINF:-1 station-id="awb_233e4e0812d76f170df6" stream-id="aws_e1a06b055ed38f1ce3ee" codec="mp3" bitrate="96",Shuffle 2
 http://radio.streemlion.com:1460/stream
-#EXTINF:-1 station-id="awb_7a9c118807bf4df41708" stream-id="aws_1fea46231fb46924e193" codec="mp3" bitrate="128",Sid Valley Radio
-http://live.sidvalleyradio.co.uk:8010/
 #EXTINF:-1 station-id="awb_16768c89f1adead40be9" stream-id="aws_4bb89c79f122b62031f9" codec="mp3" bitrate="128",Signature Radio
 http://centova87.shoutcastservices.com:8282/stream
 #EXTINF:-1 station-id="awb_97e9f208b7b36288781b" stream-id="aws_37ed66fdd4a23f283d10" codec="mp3" bitrate="128",Silk 106.9
@@ -4093,6 +4453,8 @@ https://talksport.live.stream.broadcasting.news/stream2
 https://stream.rcs.revma.com/ubxtfr0vqtuvv
 #EXTINF:-1 station-id="awb_38fcd490ac38e7b59f80" stream-id="aws_85e73a0ea40f4f1aa5ae" codec="mp3" bitrate="320",Tay Bridges Radio
 http://23.81.33.82:11142/stream
+#EXTINF:-1 station-id="awb_6d9bc003905389529789" stream-id="aws_06ab45a9c05937bd2292" codec="mp3" bitrate="112",Tay FM
+https://stream-mz.hellorayo.co.uk/tayfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_25b6f5882d8ce55e10dd" stream-id="aws_b1439bb61f1d1165dfa7" codec="mp3" bitrate="192",TCMR
 http://stream4.themediasite.co.uk:8236/stream
 #EXTINF:-1 station-id="awb_1d6c8703a9104132f1b0" stream-id="aws_c90725b811427dcf2fdc" codec="mp3" bitrate="192",TD1 Radio
@@ -4253,10 +4615,12 @@ https://totallyradionetwork.co.uk/listen/totally70sradio/radio.mp3
 https://ukstream.radiohost.co.uk/listen/totally_80s_radio/radio.mp3
 #EXTINF:-1 station-id="awb_0d25063e81aa6b98edbd" stream-id="aws_81b3fdfa78b01fdbe084" codec="mp3" bitrate="192",Totally Wired Radio
 https://totallywired.out.airtime.pro/totallywired_a
-#EXTINF:-1 station-id="awb_3779f0d52ea582cfa904" stream-id="aws_c4e5345d6a01b4665423" codec="aac,h.264" bitrate="4850",Totalmusic 2000s
+#EXTINF:-1 station-id="awb_3779f0d52ea582cfa904" stream-id="aws_c4e5345d6a01b4665423" codec="aac,h.264" bitrate="4830",Totalmusic 2000s
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 station-id="awb_1b8c2c9909a2c1604771" stream-id="aws_646f5a1ff9e2af45410f" codec="mp3" bitrate="128",TotalRock Radio
 https://s3.citrus3.com:8056/stream
+#EXTINF:-1 station-id="awb_c2d3c495d21a8dcd4b09" stream-id="aws_3b40e48e3be1ed0cbd64" codec="mp3" bitrate="320",Towerblock Radio
+https://a9.asurahosting.com/listen/towerblock_radio/radio.mp3
 #EXTINF:-1 station-id="awb_cf45195e59bc315e1ae3" stream-id="aws_bc8b888be274d1acec47" codec="aac" bitrate="128",Toxic Sickeness Radio
 https://s7.citrus3.com:8152/stream
 #EXTINF:-1 station-id="awb_ff55a298b6690cabb3d4" stream-id="aws_0cfa4c3d8ef2aa4ee14e" codec="mp3" bitrate="0",Track Radio
@@ -4289,6 +4653,8 @@ https://streaming.galaxywebsolutions.com:9034/stream
 https://radio.truth.fm:8000/uk
 #EXTINF:-1 station-id="awb_d750c79f06284e9095eb" stream-id="aws_7d9f82ce4b9e737a1cdc" codec="mp3" bitrate="192",TTNS
 https://listen.thethursdaynightshow.com/live
+#EXTINF:-1 station-id="awb_bc4b262233717b4ded97" stream-id="aws_2204d48443639ade81ca" codec="aac" bitrate="128",Tuffbong Reggae Radio
+https://s6.citrus3.com:11108/stream
 #EXTINF:-1 station-id="awb_572a831efbc740af54eb" stream-id="aws_c72cc8a72094327dd74f" codec="mp3" bitrate="128",Tuneskool Radio
 https://c18.radioboss.fm:8423/stream
 #EXTINF:-1 station-id="awb_b591b89d45d51626230f" stream-id="aws_e7b1cc4cb09b4b0ad1c8" codec="mp3" bitrate="128",TWR UK
@@ -4298,7 +4664,7 @@ https://arqiva-nation-live-a.edge.audiocdn.com/12392_crpcvf37wuj
 #EXTINF:-1 station-id="awb_b4fc9b0095d9ca2eaa33" stream-id="aws_8c02d3154e4980ecf4ef" codec="mp3" bitrate="128",UCB 1
 https://edge-audio-w1-04.sharp-stream.com:80/55_ucb_1_128_mp3
 #EXTINF:-1 station-id="awb_e25ccc7c438b367edc8d" stream-id="aws_537de7331c5998722efd" codec="mp3" bitrate="128",UCB 2
-https://edge-audio-w1-04.sharp-stream.com:80/55_ucb_2_128_mp3
+https://edge-audio-w1-03.sharp-stream.com:80/55_ucb_2_128_mp3
 #EXTINF:-1 station-id="awb_c9e77a4095d18478a2dd" stream-id="aws_a278b66eea5cf2dfcae5" codec="mp3" bitrate="128",Ujima Radio
 https://radio.canstream.co.uk:8037/live.mp3
 #EXTINF:-1 station-id="awb_757f8c0343b0da4cae49" stream-id="aws_c9bacfe825ce0f7ab8e5" codec="mp3" bitrate="128",UK 1940S Radio

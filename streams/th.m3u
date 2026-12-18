@@ -47,7 +47,7 @@ http://atlanticthai.primcast.com:5898/
 http://112.121.151.133:8124/live
 #EXTINF:-1 station-id="awb_0e18802da4ea1ea9f1bd" stream-id="aws_4cb959fa146adb1ef368" codec="mp3" bitrate="256",Chili Radio Thailand
 https://stream.chiliradio.app/chiliclassics
-#EXTINF:-1 station-id="awb_034f7a9793d378b08b06" stream-id="aws_48b64bfa1455466165eb" codec="aac" bitrate="912",Chula Radio Plus
+#EXTINF:-1 station-id="awb_034f7a9793d378b08b06" stream-id="aws_48b64bfa1455466165eb" codec="aac" bitrate="913",Chula Radio Plus
 https://media.curadio.chula.ac.th/live/liveradio128/playlist.m3u8
 #EXTINF:-1 station-id="awb_b5cfaf8a3134f7d80c7f" stream-id="aws_e9f248a07c045822be5f" codec="mp3" bitrate="320",City Radio Pattaya
 https://media.onair.one:8200/stream/1/?v=1769497160087
@@ -135,7 +135,7 @@ http://radio1.comgig.com:4096/stream.m4a
 https://lcdn.mcot.net/RadioLive/smil:fm1005_live.smil/playlist.m3u8
 #EXTINF:-1 station-id="awb_42705cb47695ab2c3667" stream-id="aws_f14f758462bef8bc3824" codec="aac" bitrate="128",MCOT Chumphon (Amphoe Lang Suan) FM 104.75
 https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8
-#EXTINF:-1 station-id="awb_841ea066528c6250da68" stream-id="aws_d32702cad8e691f7a5ec" codec="unknown" bitrate="250",MCOT Loei FM 100.00
+#EXTINF:-1 station-id="awb_841ea066528c6250da68" stream-id="aws_d32702cad8e691f7a5ec" codec="aac" bitrate="128",MCOT Loei FM 100.00
 https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_45209c55a33dc03eb23a" stream-id="aws_da252c5a7e70b779aa1c" codec="mp3" bitrate="185",Mcot Radio Buriram 92.0 FM
 http://rstream.mcot.net:9050/
@@ -229,8 +229,6 @@ https://radio9.plathong.net/7146/stream.mp3
 https://tv-live.tpchannel.org/live/tv.m3u8
 #EXTINF:-1 station-id="awb_ad130a17c998395109e2" stream-id="aws_55789d0ae01ad07dfe76" codec="mp3" bitrate="320",Traffic pro
 http://122.155.16.48:8955/stream.mp3
-#EXTINF:-1 station-id="awb_52af16a61e64aa1ff3ea" stream-id="aws_8ef5df712a6131c75765" codec="mp3" bitrate="128",Vipak radio
-http://103.22.182.105:7068/stream.mp3
 #EXTINF:-1 station-id="awb_2b4e82dba760160a58b4" stream-id="aws_2fb738cbe863f949aef8" codec="mp3" bitrate="128",Voice of Navy
 https://radio12.plathong.net/7346/stream.mp3
 #EXTINF:-1 station-id="awb_695fc41b1c3137311ee0" stream-id="aws_7017244650eb7ab77344" codec="mp3" bitrate="128",Voice of Navy FM 88.5 MHz.
@@ -261,8 +259,6 @@ https://radio10.plathong.net/7100/stream.mp3
 http://radio11.plathong.net:8896/;stream.mp3
 #EXTINF:-1 station-id="awb_e6ea41b7915c553004d3" stream-id="aws_5f0d201b2c0623cd06ad" codec="mp3" bitrate="32",ลูกทุ่งเน็ตเวิร์ค
 http://media.login.in.th:8200/;stream.mp3
-#EXTINF:-1 station-id="awb_7d2bec241e85e84cf9db" stream-id="aws_1e8de73eece411f60d78" codec="mp3" bitrate="320",ลูกทุ่งแม็กซาโก้https://thainetradio.com:8014
-https://thainetradio.com:8014/
 #EXTINF:-1 station-id="awb_7c5e4a0c72a3cd85872f" stream-id="aws_d801a0360e995f326a43" codec="mp3" bitrate="96",วพท. am 792KHZ กรุงเทพฯ
 https://radio9.plathong.net/7162/;
 #EXTINF:-1 station-id="awb_ee75ebabbfa3ee5c01d9" stream-id="aws_3eb7bbcd08f0670b268f" codec="mp3" bitrate="64",วัดปากบ่อ
