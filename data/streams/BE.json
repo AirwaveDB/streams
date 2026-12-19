@@ -1180,7 +1180,7 @@
       "e3ee9c41-ad93-4db3-867a-74f9879f1c13"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-16T19:23:19Z"
+    "lastCheckedAt": "2026-12-18T19:23:22Z"
   },
   {
     "id": "aws_e0bceb3e391bfa656616",
@@ -1627,7 +1627,7 @@
       "fc8ea797-b01e-4a4e-ac22-747a21ba6ece"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-16T17:56:47Z"
+    "lastCheckedAt": "2026-12-18T17:56:50Z"
   },
   {
     "id": "aws_013c7409733a7c19e61c",
@@ -10372,6 +10372,25 @@
     "lastCheckedAt": "2026-12-17T22:43:51Z"
   },
   {
+    "id": "aws_1fb7b71b84fbbc8fa7d7",
+    "stationId": "awb_11c5d69ed138fdeff48f",
+    "name": "Top Radio",
+    "country": "BE",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "03612af0-486c-4127-b082-ff24c66fbdd7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-18T15:38:20Z"
+  },
+  {
     "id": "aws_3e5e5f87e8ed7350c59c",
     "stationId": "awb_f88ebc5335a68a03d514",
     "name": "Top Radio Dance",
@@ -11465,6 +11484,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-18T02:12:07Z"
+  },
+  {
+    "id": "aws_59822395d0f971b76be5",
+    "stationId": "awb_da0e77258f5c98d249bf",
+    "name": "VRT Radio 2 West-Vlaanderen",
+    "country": "BE",
+    "url": "http://icecast.vrtcdn.be/ra2wvl.aac",
+    "codec": "aac",
+    "bitrate": 0,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "05054368-7b98-407b-a410-6c91c1b8c31d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-18T08:18:13Z"
   },
   {
     "id": "aws_1a191cf06d2d138bfc1e",
