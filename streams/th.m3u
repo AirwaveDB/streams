@@ -47,7 +47,7 @@ http://atlanticthai.primcast.com:5898/
 http://112.121.151.133:8124/live
 #EXTINF:-1 station-id="awb_0e18802da4ea1ea9f1bd" stream-id="aws_4cb959fa146adb1ef368" codec="mp3" bitrate="256",Chili Radio Thailand
 https://stream.chiliradio.app/chiliclassics
-#EXTINF:-1 station-id="awb_034f7a9793d378b08b06" stream-id="aws_48b64bfa1455466165eb" codec="aac" bitrate="913",Chula Radio Plus
+#EXTINF:-1 station-id="awb_034f7a9793d378b08b06" stream-id="aws_48b64bfa1455466165eb" codec="aac" bitrate="914",Chula Radio Plus
 https://media.curadio.chula.ac.th/live/liveradio128/playlist.m3u8
 #EXTINF:-1 station-id="awb_b5cfaf8a3134f7d80c7f" stream-id="aws_e9f248a07c045822be5f" codec="mp3" bitrate="320",City Radio Pattaya
 https://media.onair.one:8200/stream/1/?v=1769497160087
@@ -83,7 +83,7 @@ https://play-fm95.mcot.net/fm95/fm95.m3u8
 https://sapircast.caster.fm:17039/aRsGW
 #EXTINF:-1 station-id="awb_4e01f0415606b7bb9617" stream-id="aws_a80d67bf8a4a2efb0882" codec="unknown" bitrate="0",fm99 new
 https://play-fm99.mcot.net/fm99/fm99.m3u8
-#EXTINF:-1 station-id="awb_072782ecf80e1520f920" stream-id="aws_0cc9ae4e99e475d62214" codec="mp3" bitrate="256",Friends Bangkok
+#EXTINF:-1 station-id="awb_072782ecf80e1520f920" stream-id="aws_0cc9ae4e99e475d62214" codec="mp3" bitrate="192",Friends Bangkok
 https://c14.radioboss.fm:8369/stream
 #EXTINF:-1 station-id="awb_14f255f83ecd97163ace" stream-id="aws_0cedafcaf20fea31fef1" codec="aac" bitrate="800",GMM25: digital TV channel 25
 https://fastly.live.brightcove.com/6392745120112/ap-southeast-1/6415628290001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicWN6dGF6LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjQxNTYyODI5MDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1NjI4MjkwMDAxIl0sImp0aSI6IjYzOTI3NDUxMjAxMTIifQ.w9Q_oqsE_WFClGF5tLVDtHnz5zfHHgNpumxVYNx4yYw/playlist-hls.m3u8
@@ -151,7 +151,7 @@ https://hp2.hostpleng.cloud/9000/stream
 http://112.121.150.133:9386/autodj
 #EXTINF:-1 station-id="awb_549efdae381cea495cac" stream-id="aws_5f9d703a2627d1d79863" codec="mp3" bitrate="128",Mommaemradio
 https://radio.garden/api/ara/content/listen/JQQSk8M9/channel.mp3?r=1&1722272627481
-#EXTINF:-1 station-id="awb_d500023651419325f40f" stream-id="aws_81888c3e2890e5c4fb53" codec="aac+" bitrate="160",MUN Forward 103
+#EXTINF:-1 station-id="awb_d500023651419325f40f" stream-id="aws_81888c3e2890e5c4fb53" codec="mp3" bitrate="160",MUN Forward 103
 https://cdn-th2.livestreaming.in.th/shoutcast/8730
 #EXTINF:-1 station-id="awb_4c6cd85bb2b3ed63c9f0" stream-id="aws_53d3194269b402726c23" codec="mp3" bitrate="128",MUN Forward Xtra 88
 https://cdn-th2.livestreaming.in.th/shoutcast/8795
@@ -259,6 +259,8 @@ https://radio10.plathong.net/7100/stream.mp3
 http://radio11.plathong.net:8896/;stream.mp3
 #EXTINF:-1 station-id="awb_e6ea41b7915c553004d3" stream-id="aws_5f0d201b2c0623cd06ad" codec="mp3" bitrate="32",ลูกทุ่งเน็ตเวิร์ค
 http://media.login.in.th:8200/;stream.mp3
+#EXTINF:-1 station-id="awb_7d2bec241e85e84cf9db" stream-id="aws_1b5e81af6a34d9bd9158" codec="mp3" bitrate="320",ลูกทุ่งแม็กซาโก้https://thainetradio.com:8014
+https://thainetradio.com:8014/
 #EXTINF:-1 station-id="awb_7c5e4a0c72a3cd85872f" stream-id="aws_d801a0360e995f326a43" codec="mp3" bitrate="96",วพท. am 792KHZ กรุงเทพฯ
 https://radio9.plathong.net/7162/;
 #EXTINF:-1 station-id="awb_ee75ebabbfa3ee5c01d9" stream-id="aws_3eb7bbcd08f0670b268f" codec="mp3" bitrate="64",วัดปากบ่อ
