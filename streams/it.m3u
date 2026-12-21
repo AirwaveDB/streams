@@ -52,7 +52,7 @@ https://www.myipcast.com/radio/adriatic
 #EXTINF:-1 station-id="awb_d00d6c3ae3c378bae376" stream-id="aws_7646f9ffdf8d89469ae3" codec="mp3" bitrate="96",AFN 360 Aviano
 http://27823.live.streamtheworld.com/AFNE_AVN_SC
 #EXTINF:-1 station-id="awb_8a537e218919f1b293c3" stream-id="aws_090e1c3b98cbc78a20a9" codec="mp3" bitrate="96",AFN 360 Naples
-http://29103.live.streamtheworld.com/AFNE_NAP_SC
+http://20043.live.streamtheworld.com/AFNE_NAP_SC
 #EXTINF:-1 station-id="awb_1d5100011f3750722f24" stream-id="aws_771f5f3f4a0069507552" codec="mp3" bitrate="96",AFN 360 Sigonella
 http://25633.live.streamtheworld.com/AFNE_SIG_SC
 #EXTINF:-1 station-id="awb_7f4eb0ba4f83e55ef868" stream-id="aws_85444c094f5dd58e82b1" codec="mp3" bitrate="96",AFN 360 Vicenza
@@ -867,7 +867,7 @@ https://nr15.newradio.it:9132/stream
 http://stream.srg-ssr.ch/srgssr/rsj/aac/96
 #EXTINF:-1 station-id="awb_edff5e02429c2c09d30f" stream-id="aws_aa63ec66eeac89373fb1" codec="aac" bitrate="96",R101
 http://icy.unitedradio.it/R101_558.aac
-#EXTINF:-1 station-id="awb_ca5928d2a16e7fbbc819" stream-id="aws_414c6149495a01dfdf0d" codec="aac" bitrate="95",R101 '00
+#EXTINF:-1 station-id="awb_ca5928d2a16e7fbbc819" stream-id="aws_414c6149495a01dfdf0d" codec="aac" bitrate="96",R101 '00
 http://icy.unitedradio.it/R1012000.aac
 #EXTINF:-1 station-id="awb_09c41a5aea980d2a6396" stream-id="aws_f0dcda1f9b4bd7992a81" codec="aac" bitrate="95",R101 '70
 http://icy.unitedradio.it/R10170.aac
@@ -1323,6 +1323,8 @@ https://cast3.asurahosting.com/proxy/associaz/stream
 http://sr3.inmystream.info:8035/stream
 #EXTINF:-1 station-id="awb_687bbc7a929cadee90e7" stream-id="aws_9d0259122179b5194726" codec="mp3" bitrate="192",Radio Charlie
 https://a6.asurahosting.com:8620/radio.mp3
+#EXTINF:-1 station-id="awb_c69fd8c78bdd2c84a40e" stream-id="aws_aa961f9dc8c834842fda" codec="mp3" bitrate="192",Radio Cheri Italia
+http://65.108.67.98:8860/radio.mp3
 #EXTINF:-1 station-id="awb_fe321f00c0f63391806d" stream-id="aws_64594dab55e9aaad4e78" codec="mp3" bitrate="128",Radio Ciao
 http://onair11.xdevel.com:9988/;stream.mp3
 #EXTINF:-1 station-id="awb_18a250e209380e32ca88" stream-id="aws_1de66699698530df3200" codec="mp3" bitrate="0",Radio Ciccio Riccio
@@ -1645,7 +1647,7 @@ http://nr6.newradio.it:9209/stream
 https://nr6.newradio.it/proxy/radiofal?mp=/stream
 #EXTINF:-1 station-id="awb_399152b7aa5f3e30f281" stream-id="aws_7d5e915396bb2e929347" codec="mp3" bitrate="128",Radio FM Music
 http://nr9.newradio.it:9362/stream
-#EXTINF:-1 station-id="awb_45df75a8ce32f5c01af0" stream-id="aws_03f17f1e53b4fbf95fa1" codec="mp3" bitrate="128",Radio Forever 80
+#EXTINF:-1 station-id="awb_45df75a8ce32f5c01af0" stream-id="aws_03f17f1e53b4fbf95fa1" codec="mp3" bitrate="192",Radio Forever 80
 https://stream.laut.fm/forever80
 #EXTINF:-1 station-id="awb_5495b2e8991ffd5f3a97" stream-id="aws_04339fb4e91b2e56d1e3" codec="ogg" bitrate="0",Radio Forte Prenestino
 https://blimp.streampunk.cc/_stream/RadioForte.ogg
@@ -1791,6 +1793,8 @@ http://nr8.newradio.it:9093/;
 https://stream3.xdevel.com/audio0s975604-233/stream/icecast.audio
 #EXTINF:-1 station-id="awb_cad836caa5b2f43a038f" stream-id="aws_7993111963fe48f01ddc" codec="mp3" bitrate="192",Radio InBlu
 http://nr1.newradio.it:9030/stream
+#EXTINF:-1 station-id="awb_f0c4d12f4f77af4464df" stream-id="aws_b59649a57b537daf9b39" codec="unknown" bitrate="0",Radio InBlu2000
+https://hls.live2.meride.tv/hls/live/2028947/inblu2000/inblu_1_128/chunklist_ao.m3u8
 #EXTINF:-1 station-id="awb_f0c4d12f4f77af4464df" stream-id="aws_7bcc5d3a60bf9ee4b712" codec="aac" bitrate="128",Radio InBlu2000
 https://www.radioinblu.it/live-stream/inblu2000-playlist.m3u8
 #EXTINF:-1 station-id="awb_6bba750828071418d1ef" stream-id="aws_9af8fe85f221f34c5fef" codec="aac+" bitrate="96",Radio Incontro
@@ -1833,6 +1837,8 @@ https://ice16.fluidstream.net/ria60_pa.mp3
 https://ice12.fluidstream.net/ria60_tp.aac
 #EXTINF:-1 station-id="awb_d5b091134653776a55bd" stream-id="aws_578f1fed2795fb246eee" codec="aac" bitrate="128",Radio Italia Anni 60 Sardegna
 https://ice12.fluidstream.net/ria60_ca.aac
+#EXTINF:-1 station-id="awb_e84eb3e82900022b53fd" stream-id="aws_5a2b139bcac35896595a" codec="mp3" bitrate="128",Radio Italia Anni60 Campania
+https://ice04.fluidstream.net/ria60_na.mp3
 #EXTINF:-1 station-id="awb_531cf401e54b784ce82e" stream-id="aws_9877a18c0b5443358a81" codec="mp3" bitrate="128",Radio Italia Network - Network satellite
 http://sr2.inmystream.info:8123/
 #EXTINF:-1 station-id="awb_fe90e89e264e23855f6b" stream-id="aws_bda8ab82a584a5ed67b8" codec="aac+" bitrate="0",Radio Italia Sanremo
@@ -3217,6 +3223,8 @@ http://edge.radiomontecarlo.net/rmcweb020
 http://edge.radiomontecarlo.net/rmcweb022
 #EXTINF:-1 station-id="awb_bd1aa640e227678df755" stream-id="aws_3b90c617845a2eb89d35" codec="mp3" bitrate="192",RMR Radio
 https://stream.rmrlive.com/radio.mp3
+#EXTINF:-1 station-id="awb_9af5d9859021c6705452" stream-id="aws_553842cdd7837946942d" codec="aac" bitrate="128",RN 1575 Streaming
+https://usa21.fastcast4u.com:2920/stream
 #EXTINF:-1 station-id="awb_303fcbd712b7e74335f5" stream-id="aws_3d70a84fe238fca9ead6" codec="mp3" bitrate="128",Rock'n'Roll Radio
 https://nr14.newradio.it:8643/stream?ext=.mp3
 #EXTINF:-1 station-id="awb_f9173800c3b6f66daff1" stream-id="aws_ea6f3a87d4fa0e6e0ce9" codec="mp3" bitrate="0",Rocket Radio 1

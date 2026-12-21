@@ -353,7 +353,7 @@
       "168e0796-3b97-479c-949d-b1871ef07379"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-19T21:34:03Z"
+    "lastCheckedAt": "2026-12-21T10:11:57Z"
   },
   {
     "id": "aws_c92c856e4eee4b234b2b",
@@ -604,7 +604,7 @@
       "b8f2ef5c-eaac-499c-b006-6a2fd276efb1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T03:56:25Z"
+    "lastCheckedAt": "2026-12-21T10:27:18Z"
   },
   {
     "id": "aws_f049ed16bb82b8019516",
@@ -821,7 +821,7 @@
       "71f377fc-3c53-4881-a53d-2a3e25ff030f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-19T17:18:11Z"
+    "lastCheckedAt": "2026-12-21T10:38:35Z"
   },
   {
     "id": "aws_7a7ffe462c4ffd75b6b9",
@@ -916,7 +916,7 @@
       "ffe421ec-4f51-4313-8bd0-e90a575fba8e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T08:02:25Z"
+    "lastCheckedAt": "2026-12-21T10:24:11Z"
   },
   {
     "id": "aws_4139966c00bc3cc0d82c",
@@ -2038,7 +2038,7 @@
       "SE:northern-metal-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T07:50:12Z"
+    "lastCheckedAt": "2026-12-21T10:28:16Z"
   },
   {
     "id": "aws_76f870200001998373ad",
@@ -2217,7 +2217,7 @@
       "e3c2d110-90f6-41e7-a6b8-8f92d646a007"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T06:59:15Z"
+    "lastCheckedAt": "2026-12-21T10:46:11Z"
   },
   {
     "id": "aws_0789fab4ca39ea87276b",
@@ -2415,7 +2415,7 @@
       "SE:polushon"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-19T19:03:12Z"
+    "lastCheckedAt": "2026-12-21T10:27:07Z"
   },
   {
     "id": "aws_b10d8d00cfdcbad25481",
@@ -2862,7 +2862,7 @@
       "893636b3-4cd9-4df0-8487-9004f398e0b5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-19T20:53:09Z"
+    "lastCheckedAt": "2026-12-21T10:37:32Z"
   },
   {
     "id": "aws_13485d0b7a58dff97a13",
@@ -3228,6 +3228,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-20T03:39:33Z"
+  },
+  {
+    "id": "aws_5f50f8c5afa5c4b119c2",
+    "stationId": "awb_6df9f66c6d23cbb92587",
+    "name": "Radio Hope Classic",
+    "country": "SE",
+    "url": "https://s5.radio.co/sf8ef6db2b/listen",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "141a5e90-663f-4ee1-8a4c-2b6bc3e6f759"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-20T17:17:21Z"
   },
   {
     "id": "aws_db1ac046b393ecde7b0c",
@@ -3600,7 +3619,7 @@
       "962afe61-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T01:07:29Z"
+    "lastCheckedAt": "2026-12-21T09:56:47Z"
   },
   {
     "id": "aws_f3a33b813b64d8065a25",
@@ -4005,7 +4024,7 @@
       "9dfc95c8-c5f5-440f-b427-4599e601bc4f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T01:02:22Z"
+    "lastCheckedAt": "2026-12-20T17:01:44Z"
   },
   {
     "id": "aws_b1e9d8b1f7bdad01d9fa",
@@ -4900,7 +4919,7 @@
     "country": "SE",
     "url": "https://live1.sr.se/p4krist-mp3-96",
     "codec": "mp3",
-    "bitrate": 160,
+    "bitrate": 164,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -4912,7 +4931,7 @@
       "f075cd6b-dc5a-4268-bc81-dc873da77bee"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-19T20:53:09Z"
+    "lastCheckedAt": "2026-12-21T09:44:26Z"
   },
   {
     "id": "aws_13c9737bbdb00c293241",
@@ -5294,6 +5313,25 @@
     "lastCheckedAt": "2026-12-20T04:56:56Z"
   },
   {
+    "id": "aws_8cb70ff96f42bdd9c7d8",
+    "stationId": "awb_79742359c7e705219361",
+    "name": "Sveriges Radio P2 (320k AAC)",
+    "country": "SE",
+    "url": "https://live1.sr.se/p2-aac-320",
+    "codec": "aac",
+    "bitrate": 328,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cae2195c-81d3-44de-874d-2bc6fe51afd5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-20T10:40:50Z"
+  },
+  {
     "id": "aws_ac9288f4c69d92588da2",
     "stationId": "awb_48fa770fc10943b7b95c",
     "name": "Sveriges radio P2 flac",
@@ -5460,7 +5498,7 @@
     "country": "SE",
     "url": "https://live1.sr.se/p4jkpg-mp3-96",
     "codec": "mp3",
-    "bitrate": 184,
+    "bitrate": 110,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -5470,7 +5508,7 @@
       "a9ae5ea4-eb6b-48d9-bee2-1b5237bde6a6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-19T21:23:57Z"
+    "lastCheckedAt": "2026-12-20T12:23:22Z"
   },
   {
     "id": "aws_f22f321071c8bf8aec6a",
@@ -5550,7 +5588,26 @@
       "ac551e97-29fe-4eb2-979f-7438ad647d15"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T02:27:22Z"
+    "lastCheckedAt": "2026-12-21T10:34:57Z"
+  },
+  {
+    "id": "aws_5b700587d264785929aa",
+    "stationId": "awb_b537922029e148e41585",
+    "name": "Sveriges Radio P4 Stockholm (mp3)",
+    "country": "SE",
+    "url": "https://live1.sr.se/p4sth-mp3-96",
+    "codec": "mp3",
+    "bitrate": 172,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6053b56a-42dc-4b1c-a13d-386540feeaad"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-20T10:15:27Z"
   },
   {
     "id": "aws_63da344b04665480a290",
@@ -5786,7 +5843,7 @@
       "SE:tjenamors-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T03:51:14Z"
+    "lastCheckedAt": "2026-12-21T10:33:04Z"
   },
   {
     "id": "aws_1d509a70a541f46895e6",

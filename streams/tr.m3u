@@ -105,7 +105,7 @@ http://46.20.7.116/
 http://officialbabaradyo.radyotvonline.net/babaofficial
 #EXTINF:-1 station-id="awb_99dcb89e7e792b4e6d85" stream-id="aws_af13e04df889d6940931" codec="aac" bitrate="64",Baba Radyo
 https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_9d41aeddcf54cd04553d" stream-id="aws_841d9a20b04ddcae382f" codec="aac+" bitrate="128",BABYLAND TURKEY
+#EXTINF:-1 station-id="awb_9d41aeddcf54cd04553d" stream-id="aws_841d9a20b04ddcae382f" codec="unknown" bitrate="0",BABYLAND TURKEY
 https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
 #EXTINF:-1 station-id="awb_960311808b95f3028c64" stream-id="aws_414028cdfbaac1f714fb" codec="mp3" bitrate="128",BARIŞ FM
 https://sslyayin.netyayin.net:10990/
@@ -319,7 +319,7 @@ http://radyo.yayindakiler.com:3000/stream
 https://api-tv5.yayin.com.tr:8002/mp3
 #EXTINF:-1 station-id="awb_9ff3ac48a54427172ff5" stream-id="aws_dad14e559ab9549befa2" codec="mp3" bitrate="128",Erkam Radyo 2nd Stream
 https://yayin2.canliyayin.org:10910/stream?
-#EXTINF:-1 station-id="awb_06ddb74021b5c63050b5" stream-id="aws_f9b6720572b7244b16da" codec="aac" bitrate="126",ERT ELAZIĞ
+#EXTINF:-1 station-id="awb_06ddb74021b5c63050b5" stream-id="aws_f9b6720572b7244b16da" codec="aac" bitrate="127",ERT ELAZIĞ
 https://radyo.yayin.com.tr:8012/
 #EXTINF:-1 station-id="awb_3d4935993e98ece102f5" stream-id="aws_79728d18a10273eaf95d" codec="aac" bitrate="128",Erzincan Cem Radyo
 https://erzincan.80.yayin.com.tr/stream
@@ -753,7 +753,7 @@ https://ozelfm.80.yayin.com.tr/;stream/1
 https://stream.zeno.fm/okfptuc4fgmuv
 #EXTINF:-1 station-id="awb_81c199669802a819a08e" stream-id="aws_0ece6e0c013833d2ae61" codec="aac+" bitrate="96",Pal Doğa
 http://shoutcast.radyogrup.com:1040/;*.mp3
-#EXTINF:-1 station-id="awb_297fbc806460b1a51f3f" stream-id="aws_b6676214d727c4c648f2" codec="aac+" bitrate="96",Pal Doğa
+#EXTINF:-1 station-id="awb_297fbc806460b1a51f3f" stream-id="aws_b6676214d727c4c648f2" codec="aac+" bitrate="95",Pal Doğa
 https://moondigitaledge.radyotvonline.net/paldoga/playlist.m3u8
 #EXTINF:-1 station-id="awb_0d2f6f77fdc7c524f6f0" stream-id="aws_75df6e2ac410efea184f" codec="aac" bitrate="128",Pal FM
 https://ssl4.radyotvonline.com/radyohome/palfmhome.stream_aac/playlist.m3u
@@ -797,7 +797,7 @@ https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
 http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
 #EXTINF:-1 station-id="awb_523d171b58b752a74f34" stream-id="aws_9d9acc8a505f5f28c801" codec="mp3" bitrate="250",Power FM
 https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio
-#EXTINF:-1 station-id="awb_ed350dfa4505d1725014" stream-id="aws_92ca9fb513920f567d43" codec="aac" bitrate="278",Power Gold TR
+#EXTINF:-1 station-id="awb_ed350dfa4505d1725014" stream-id="aws_92ca9fb513920f567d43" codec="aac" bitrate="277",Power Gold TR
 https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
 #EXTINF:-1 station-id="awb_d8f453f71312a6303c1e" stream-id="aws_4c9ba59dfcbd2048883f" codec="aac,h.264" bitrate="2826",Power Love
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
@@ -1247,6 +1247,8 @@ https://radyopause.ozelip.com.tr:8040/
 https://25703.live.streamtheworld.com/POP90128AAC.aac?/;stream.mp3
 #EXTINF:-1 station-id="awb_22716f8b3cd76ca373ab" stream-id="aws_37b162f58de78419266c" codec="mp3" bitrate="128",Radyo Pop Mix
 https://anadolu.liderhost.com.tr:6010/
+#EXTINF:-1 station-id="awb_1da30baf28b80e9128aa" stream-id="aws_fdc405cd2492c0d2e578" codec="mp3" bitrate="128",Radyo RAP
+https://radyo1.radyo-dinle.tc:7123/stream
 #EXTINF:-1 station-id="awb_03e6ed5fee1708b77d84" stream-id="aws_d3335444bf087e4dd614" codec="aac+" bitrate="96",Radyo Ritim
 https://sslyayin.netyayin.net/erzurumritm
 #EXTINF:-1 station-id="awb_62950edec7abbb1907f9" stream-id="aws_ae9f35acd1a629167ef2" codec="aac+" bitrate="96",Radyo Ritm
@@ -1257,7 +1259,7 @@ http://radyo.yayin.com.tr:6042/
 http://icecast.netmedya.net/radyos
 #EXTINF:-1 station-id="awb_2b47429c10394fc97ef8" stream-id="aws_0e5dcdd6862a10b5a21a" codec="mp3" bitrate="160",RADYO SAHİL
 https://radyo1.radyo-dinle.tc/8056/stream
-#EXTINF:-1 station-id="awb_52b605419c448ffc06d2" stream-id="aws_8564adf26fa5f4aa470a" codec="aac" bitrate="125",RADYO ŞAMPİYON
+#EXTINF:-1 station-id="awb_52b605419c448ffc06d2" stream-id="aws_8564adf26fa5f4aa470a" codec="aac" bitrate="124",RADYO ŞAMPİYON
 https://radyo.yayin.com.tr:4106/stream
 #EXTINF:-1 station-id="awb_5550878ecd222219f548" stream-id="aws_79bb0a4e8c46316ec761" codec="mp3" bitrate="128",RADYO SARI TRAMVAY
 http://37.247.98.8/stream/27/
@@ -1445,6 +1447,8 @@ https://radyo.duhnet.tv/ak_dtvh_slowturk
 https://stream.radyotvonline.net/hls/play/slowturk.m3u8
 #EXTINF:-1 station-id="awb_01e5c26693d7384c47d1" stream-id="aws_ba3974270c3e199e135c" codec="mp3" bitrate="128",SOFT RADYO
 https://radyo.softradyo.com/1140/stream
+#EXTINF:-1 station-id="awb_3b991e536944ec8963f2" stream-id="aws_095cc01513009c80d7a8" codec="mp3" bitrate="256",Solfej FM
+https://solfejfm.netradyo.tr/stream
 #EXTINF:-1 station-id="awb_f0db3adb9fe555377aaf" stream-id="aws_7c1c2d5839fce24f9589" codec="mp3" bitrate="128",ST Endüstri Radyo
 https://endustriradyo.radyotvonline.net/endustriradyo
 #EXTINF:-1 station-id="awb_46a9ecfdc513963015c8" stream-id="aws_1d3e899cdeeac2c281b2" codec="aac+" bitrate="128",Standart.fm

@@ -1057,6 +1057,8 @@ https://stream.hamburg-zwei.de/live/mp3-192/linkhamburgzweide/w
 https://stream.laut.fm/80igermetalundmehr
 #EXTINF:-1 station-id="awb_c08898923637cb266fab" stream-id="aws_ee0263b7edc3e76fe752" codec="mp3" bitrate="0",80s 80s
 https://streams.80s80s.de/web/mp3-192/streams.80s80s.de/
+#EXTINF:-1 station-id="awb_569e19bd1d940415da4f" stream-id="aws_e104b8dfe339f679e712" codec="mp3" bitrate="0",80s 80s XMAS
+http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017?sABC=6o27n8rp%230%2309sq1n814r5159r6r332178sr7p7p028%23ibyhzvb&aw_0_1st.playerid=volumio&amsparams=playerid:volumio;skey:1797761260
 #EXTINF:-1 station-id="awb_22eea3c6c4c9b0bc7929" stream-id="aws_393c59b155d500f8d875" codec="mp3" bitrate="0",80s christmas
 https://streams.radiobob.de/bob-christmas/mp3-128
 #EXTINF:-1 station-id="awb_054d591873b8bc2ba231" stream-id="aws_b9f03dab64040a993ba2" codec="mp3" bitrate="128",80s Mix Radio
@@ -1177,6 +1179,8 @@ https://regiocast.streamabc.net/regc-80s80swave1065742-mp3-192-3582815?sABC=650s
 https://streams.80s80s.de/wave/aac-64
 #EXTINF:-1 station-id="awb_a2edc917b82ab74a6e74" stream-id="aws_953bfb5f9497374efa84" codec="mp3" bitrate="0",80s80s WGT
 https://regiocast.streamabc.net/regc-80s80swgt-mp3-192-2629808
+#EXTINF:-1 station-id="awb_e7eef53835af91077bf2" stream-id="aws_0a8bf1bf81e287012773" codec="mp3" bitrate="0",80s80s XMAS
+http://streams.80s80s.de/christmas/mp3-192/volumio
 #EXTINF:-1 station-id="awb_08bd22ec4d115d3ee8b1" stream-id="aws_410477f1022849e25cf6" codec="mp3" bitrate="0",80s80s Yacht Rock
 http://streams.80s80s.de/yachtrock/mp3-192/streams.80s80s.de/
 #EXTINF:-1 station-id="awb_b70cb3dee92c2f3eb1c2" stream-id="aws_72ba03be454086213092" codec="mp3" bitrate="128",80street
@@ -1562,7 +1566,7 @@ http://27753.live.streamtheworld.com/AFNE_SPG_SC
 #EXTINF:-1 station-id="awb_173ade16e66687c170d6" stream-id="aws_8d99c9ba149dd7635c78" codec="mp3" bitrate="96",AFN 360 Stuttgart
 http://22653.live.streamtheworld.com/AFNE_STU_SC
 #EXTINF:-1 station-id="awb_ed55496d051f0b45cc9c" stream-id="aws_4b757be4fc3aff0e9c35" codec="mp3" bitrate="96",AFN 360 Wiesbaden
-http://27753.live.streamtheworld.com/AFNE_WBN_SC
+http://27913.live.streamtheworld.com/AFNE_WBN_SC
 #EXTINF:-1 station-id="awb_3de355196f830cc12b86" stream-id="aws_ccbafc6eff0292cf11ff" codec="mp3" bitrate="96",AFN Stuttgart-The Eagle
 http://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_STU.mp3
 #EXTINF:-1 station-id="awb_1462a84b8a109d5e19ec" stream-id="aws_1a291b5ebb0419a2178c" codec="mp3" bitrate="128",Africa Goes Angeln
@@ -2631,6 +2635,8 @@ https://blackneon-oldie.stream.laut.fm/blackneon-oldie?t302=2024-04-10_12-08-53&
 http://stream.laut.fm/black-tapes-on-air
 #EXTINF:-1 station-id="awb_d96576d56674879de277" stream-id="aws_e8cf98b5210969bf054d" codec="mp3" bitrate="128",BLACKBEATS.FM
 http://stream3.blackbeats.fm/;
+#EXTINF:-1 station-id="awb_d96576d56674879de277" stream-id="aws_bbe667e08bf7dd2cbea1" codec="mp3" bitrate="128",BlackBeats.FM
+https://rautemusik.stream43.radiohost.de/blackbeats
 #EXTINF:-1 station-id="awb_d96576d56674879de277" stream-id="aws_efb2a383967842e0c25b" codec="mp3" bitrate="128",BlackBeats.FM
 https://stream.blackbeats.fm/
 #EXTINF:-1 station-id="awb_608660ba4a1b6d8f1fff" stream-id="aws_c364e4685eb84f0973ce" codec="mp3" bitrate="128",BlackMagicDwarf
@@ -5271,6 +5277,8 @@ https://edge65.streamonkey.net/handwerkerradio-live/stream/mp3?aggregator=hwr-we
 https://stream.laut.fm/happydaysradio
 #EXTINF:-1 station-id="awb_ea5cfd28f2e22b61133c" stream-id="aws_293ede27a0d004df5615" codec="mp3" bitrate="128",Happy FM EU
 https://stream.laut.fm/happyfm?ref=web-app&start_time=1692453240747
+#EXTINF:-1 station-id="awb_57eb4feadf2e2bed8d1e" stream-id="aws_cc35bb2e2181adaafb29" codec="mp3" bitrate="320",Happy Rave Radio
+https://happyrave-rex.radioca.st/stream
 #EXTINF:-1 station-id="awb_e6322817417260329d46" stream-id="aws_8dab4622b883ebc2f353" codec="mp3" bitrate="128",HappyRadio
 https://happyradio.stream.laut.fm/happyradio
 #EXTINF:-1 station-id="awb_fa281c5bdc249bd14824" stream-id="aws_96d20f8c86ec882505ab" codec="mp3" bitrate="128",HARD ROCK PALACE
@@ -6145,10 +6153,36 @@ https://kirmes-beatz.stream.laut.fm/kirmes-beatz
 https://stream.laut.fm/kirmesradio
 #EXTINF:-1 station-id="awb_a0ea1c4b703bc3c13d92" stream-id="aws_ea1a71fef1e0bd0654d2" codec="mp3" bitrate="192",KISS FM
 https://stream.kissfm.de/kissfm/mp3-192
+#EXTINF:-1 station-id="awb_0d876a60b23583291997" stream-id="aws_1d2f3d5781ae47270332" codec="mp3" bitrate="192",KISS FM Best Of Deutschrap (Hits)
+https://stream.kissfm.de/kissfm-deutschrap-hits/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_c66c69283d2fdb692c96" stream-id="aws_90a3008401cf46a6e9b2" codec="mp3" bitrate="192",KISS FM Classics
+https://stream.kissfm.de/kissfm-classics/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_9244225a84fa1a5170d7" stream-id="aws_265d5b1e7915bc506503" codec="mp3" bitrate="192",KISS FM Culture
+https://stream.kissfm.de/kissfm-culture/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_546215e7ac50e8d1c1ed" stream-id="aws_dda934e4627b1173e9f7" codec="mp3" bitrate="192",KISS FM Dance
+https://stream.kissfm.de/kissfm-dance/mp3-192/dir-xiph-org/
 #EXTINF:-1 station-id="awb_0b953394a3fdf612d86e" stream-id="aws_6ebb095091a739e8f911" codec="mp3" bitrate="192",Kiss FM DeutschRap
 https://stream.kissfm.de/kissfm-germanbeats/mp3-192/internetradio
+#EXTINF:-1 station-id="awb_14346e47c78fec73e0b7" stream-id="aws_010d7f6292b23cc748b8" codec="mp3" bitrate="192",KISS FM Hip Hop
+https://stream.kissfm.de/kissfm-hiphop/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_554dd25483483ad63460" stream-id="aws_5c47543a4cc35e470e98" codec="mp3" bitrate="192",KISS FM Home Of Deutschrap (Hart)
+https://stream.kissfm.de/kissfm-deutschrap-hart/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_03858f8e9cecc33ef59a" stream-id="aws_b0eeb9d46b85f5db1c79" codec="mp3" bitrate="192",KISS FM Kids
+https://stream.kissfm.de/kissfm-kids/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_d5471673f41b694f155a" stream-id="aws_eb399739c1b613dc5f8b" codec="mp3" bitrate="192",KISS FM Live
+https://stream.kissfm.de/kissfm/mp3-192/homepage/
+#EXTINF:-1 station-id="awb_713611be38f0bf9c3fb8" stream-id="aws_eff571e35f4b2cfa79b5" codec="mp3" bitrate="192",KISS FM New Beats
+https://stream.kissfm.de/kissfm-new-beats/mp3-192/dir-xiph-org/
 #EXTINF:-1 station-id="awb_9c642c930fc26dbf375e" stream-id="aws_b1e019464ca32d0b9435" codec="aac" bitrate="63",Kiss FM Oldschool Hiphop
 http://topradio-de-hz-fal-stream03-cluster01.radiohost.de/kissfm-hiphop_aac-64?
+#EXTINF:-1 station-id="awb_5ce95cfd2301fc11d313" stream-id="aws_41a5b8b3f0bce796ed9c" codec="mp3" bitrate="192",KISS FM RNB
+https://stream.kissfm.de/kissfm-rnb/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_0292629ebd41bb81abd0" stream-id="aws_a46ea432198ea0c3e5a3" codec="mp3" bitrate="192",KISS FM Sextime
+https://stream.kissfm.de/kissfm-sextime/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_b4ee8b2b6d8b7a159c7c" stream-id="aws_4301fa6fe050911d8f28" codec="mp3" bitrate="192",KISS FM Top 40
+https://stream.kissfm.de/kissfm-top40/mp3-192/dir-xiph-org/
+#EXTINF:-1 station-id="awb_523a592ef404cfb3839a" stream-id="aws_56a86eae249a80169b61" codec="mp3" bitrate="192",KISS FM UrbanBeats
+https://stream.kissfm.de/kissfm-urbanbeats/mp3-192/dir-xiph-org/
 #EXTINF:-1 station-id="awb_3f96122940282851ec32" stream-id="aws_fdab84df7a969e44a8d0" codec="mp3" bitrate="128",Klampfe
 http://stream.laut.fm/klampfe
 #EXTINF:-1 station-id="awb_6d88b7e406b8f5584b21" stream-id="aws_73dcf7fa53e8587d17b2" codec="mp3" bitrate="128",Klang Ruinen
@@ -7541,6 +7575,8 @@ https://workloom.de/radio/live.mp3
 http://mmv-mediathek.de:8000/live160
 #EXTINF:-1 station-id="awb_790da3a065199a366ff8" stream-id="aws_840c633613cd8638e051" codec="mp3" bitrate="64",NB-Radiotreff 88,0
 http://mmv-mediathek.de:8000/live64
+#EXTINF:-1 station-id="awb_c5ef53351bc1dc9da8e0" stream-id="aws_9e4726daea4b6eb73ab5" codec="mp3" bitrate="128",NCR RAW FM
+https://stream.laut.fm/oldschool-hiphop
 #EXTINF:-1 station-id="awb_0e6e54ccbd4a180a35b1" stream-id="aws_509cd9873bcc64139a7d" codec="mp3" bitrate="128",NDR 1 Niederesachsen (BS)
 http://icecast.ndr.de/ndr/ndr1niedersachsen/braunschweig/mp3/128/stream.mp3
 #EXTINF:-1 station-id="awb_f721613f7f1b065bf566" stream-id="aws_81875c4590f00b185ff7" codec="mp3" bitrate="128",NDR 1 Niedersachsen
@@ -8115,6 +8151,8 @@ http://philsrockstation.stream.laut.fm/philsrockstation
 http://stream.laut.fm/phoenix-club
 #EXTINF:-1 station-id="awb_e5a673e9466ee9e58ab4" stream-id="aws_788b7ae1190bbcb3db39" codec="mp3" bitrate="128",Phönix Power Radio
 http://84.247.177.67:8000/stream/1/listen.mp3
+#EXTINF:-1 station-id="awb_086d75abacce8451cf0e" stream-id="aws_380ad530e8bd284e5856" codec="mp3" bitrate="192",Photeo DACH & European Hits FM
+https://photeo.fm/api/stream/photeo-swiss.mp3
 #EXTINF:-1 station-id="awb_f0480bbe5e392b8d9774" stream-id="aws_f5679aac5577d1cf43ce" codec="mp3" bitrate="128",Pi2
 https://stream.laut.fm/pi2
 #EXTINF:-1 station-id="awb_f7ba40a08a91a2802074" stream-id="aws_2ac931e688c3ddd014ec" codec="mp3" bitrate="192",PIANO COVERHITS by Epic Piano
@@ -8354,7 +8392,7 @@ https://streams.radiobob.de/rockparty/mp3-192/homepage/?mode=preroll&aw_0_1st.sk
 #EXTINF:-1 station-id="awb_666f31d351240d6197a9" stream-id="aws_6e1b8ed0ba8ec4f5874b" codec="mp3" bitrate="0",R. BOB Symphonic Metal
 https://streams.radiobob.de/symphmetal/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671584174&cb=203190390&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
 #EXTINF:-1 station-id="awb_9be292fa95b423bd32c3" stream-id="aws_ce6308d22594ea8a725e" codec="aac" bitrate="0",R.SA
-http://rsa.streamabc.net/regc-rsalive-aacplus-64-7288763?sABC=6o278611%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797752337
+http://rsa.streamabc.net/regc-rsalive-aacplus-64-7288763?sABC=6o28sqn2%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797848482
 #EXTINF:-1 station-id="awb_9be292fa95b423bd32c3" stream-id="aws_7da968c8d1d4ddcaaa63" codec="mp3" bitrate="0",R.SA
 http://rsa.streamabc.net/regc-rsalive-mp3-128-4032278?sABC=6o2745pr%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797735886
 #EXTINF:-1 station-id="awb_9be292fa95b423bd32c3" stream-id="aws_7b66b50b023cef96a73d" codec="mp3" bitrate="0",R.SA
@@ -8372,7 +8410,7 @@ http://rsa.streamabc.net/regc-rsa1000neunziger-mp3-192-5678094?sABC=6o278532%230
 #EXTINF:-1 station-id="awb_1c3eaa93af31e90d5065" stream-id="aws_4409dd0320bcf3cddf12" codec="mp3" bitrate="0",R.SA 1.000 Achtziger
 http://rsa.streamabc.net/regc-rsasachsen80er10007201078-mp3-192-1213115?sABC=6o271n98%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797724824
 #EXTINF:-1 station-id="awb_a53dcf4922b80cc015c3" stream-id="aws_1159d89f58cc060b5146" codec="mp3" bitrate="0",R.SA 60er Oldies
-http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-128-6130055?sABC=6o278q8s%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797754255
+http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-128-6130055?sABC=6o2902n3%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797849763
 #EXTINF:-1 station-id="awb_a53dcf4922b80cc015c3" stream-id="aws_0abd018ed599cf75bc54" codec="mp3" bitrate="0",R.SA 60er Oldies
 http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o2750o9%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797738681
 #EXTINF:-1 station-id="awb_bc89c32dc65cbf5b4eb7" stream-id="aws_13ddebff9ad19666196a" codec="mp3" bitrate="0",R.SA 60ew Oldies
@@ -8380,7 +8418,7 @@ https://streams.rsa-sachsen.de/60er/mp3-192/homepage/?mode=preroll
 #EXTINF:-1 station-id="awb_eb7931b4b261b6be2ee2" stream-id="aws_c7e307ac496eb6b8c80d" codec="mp3" bitrate="0",R.SA 70er Oldies
 http://rsa.streamabc.net/regc-rsasachsen70erold9456468-mp3-128-2357955?sABC=6o26n95r%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797695838
 #EXTINF:-1 station-id="awb_eb7931b4b261b6be2ee2" stream-id="aws_49ae17e5e2124476ac19" codec="mp3" bitrate="0",R.SA 70er Oldies
-http://rsa.streamabc.net/regc-rsasachsen70erold9456468-mp3-192-1215651?sABC=6o26noq7%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797696471
+http://rsa.streamabc.net/regc-rsasachsen70erold9456468-mp3-192-1215651?sABC=6o28ss61%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797848929
 #EXTINF:-1 station-id="awb_eb7931b4b261b6be2ee2" stream-id="aws_9ed737023006d0825fc9" codec="mp3" bitrate="0",R.SA 70er Oldies
 http://streams.rsa-sachsen.de/70er/mp3-192
 #EXTINF:-1 station-id="awb_eb7931b4b261b6be2ee2" stream-id="aws_c1dc622c58bb78aaf184" codec="mp3" bitrate="0",R.SA 70er Oldies
@@ -8958,7 +8996,7 @@ https://streams.radiobob.de/kiss/mp3-192/
 #EXTINF:-1 station-id="awb_4e5a3fff943bad933105" stream-id="aws_344bbe27304be20b38de" codec="aac" bitrate="0",Radio BOB! Live
 http://streams.radiobob.de/bob-live/aac-64/mediaplayer
 #EXTINF:-1 station-id="awb_d9b0f05ec46ad0bd7cea" stream-id="aws_320e7801b29d32911635" codec="mp3" bitrate="0",Radio Bob! Livestream Hessen
-http://regiocast.streamabc.net/regc-boblivehessen-mp3-192-4115873?sABC=6o274738%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797736248
+http://regiocast.streamabc.net/regc-boblivehessen-mp3-192-4115873?sABC=6o28s976%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797847414
 #EXTINF:-1 station-id="awb_48ed4a569962b1b367ed" stream-id="aws_32bfe6daee41eb3028e8" codec="mp3" bitrate="0",Radio Bob! M. Sammet
 http://streams.radiobob.de/sammet/mp3-192/mediaplayer/
 #EXTINF:-1 station-id="awb_19d8b216cb8facfab010" stream-id="aws_87ec150dd3a5261beb42" codec="mp3" bitrate="0",Radio BOB! Metal (192kbps)
@@ -12283,6 +12321,8 @@ https://stream.laut.fm/stelle-fm
 https://listen.myrh.ru/id017328
 #EXTINF:-1 station-id="awb_9354ac6b29c7214acf4b" stream-id="aws_133a8e7560985b1b92ab" codec="mp3" bitrate="128",Stern Radio Sonneberg
 http://stream.laut.fm/sternradio
+#EXTINF:-1 station-id="awb_9a53ef685a6bf9b3d3da" stream-id="aws_041c874bc28a5f6efa29" codec="mp3" bitrate="128",Steve's Game Kitchen Radio Ansbach
+https://stream.laut.fm/steve-s-game-kitchen-radio-ansbach
 #EXTINF:-1 station-id="awb_8348a9db8dead36633ed" stream-id="aws_2e14a9c9da968157a5c9" codec="mp3" bitrate="128",STG FM
 https://stream.laut.fm/stg_fm
 #EXTINF:-1 station-id="awb_d3e2b8ddd7d25806e316" stream-id="aws_25eca4058a5d53ff6a47" codec="mp3" bitrate="128",Stone Prog
@@ -12673,6 +12713,8 @@ http://stream.laut.fm/synthpop
 https://listen.atomic.radio/synthwave.m3u8
 #EXTINF:-1 station-id="awb_61f7ddbf6eb613bdc318" stream-id="aws_a9199d618271baeb6bc7" codec="mp3" bitrate="128",Synthwave Neon City laut.fm
 https://stream.laut.fm/synthwave
+#EXTINF:-1 station-id="awb_8114bc32922ce8fa37c0" stream-id="aws_58e4b3ddd2a2e582f748" codec="mp3" bitrate="0",SYSTEM CORRUPT 23
+https://stream.syco23.org/radio.mp3
 #EXTINF:-1 station-id="awb_f5d947229e642baaa507" stream-id="aws_ec6af59220e10abb9f02" codec="aac" bitrate="1672",tagesschau24 HD
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 station-id="awb_6b786153702dbcedc42a" stream-id="aws_c53e173e8024f5650ad5" codec="mp3" bitrate="128",TAKE A DJ - RADIO
