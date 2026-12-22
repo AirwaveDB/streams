@@ -105,9 +105,9 @@ https://sonicssl.namehost.ro/8520/stream
 https://blackrhinoradio.out.airtime.pro/blackrhinoradio_a
 #EXTINF:-1 station-id="awb_4294b5b708362a3e13bb" stream-id="aws_897bce7879d382a7e355" codec="mp3" bitrate="128",Blaj Radio
 https://ssl.asculta.live:8016/
-#EXTINF:-1 station-id="awb_5f57caa4cbb75c3267f3" stream-id="aws_46a63bf74cc0151d4338" codec="mp3" bitrate="128",BlueFM Romania
+#EXTINF:-1 station-id="awb_5f57caa4cbb75c3267f3" stream-id="aws_46a63bf74cc0151d4338" codec="mp3" bitrate="320",BlueFM Romania
 https://stream.zeno.fm/b6q4dy0h6ehvv
-#EXTINF:-1 station-id="awb_0df2a19ea20b3ddb29d9" stream-id="aws_b0629131aeec69c05f72" codec="mp3" bitrate="128",Blues Radio
+#EXTINF:-1 station-id="awb_0df2a19ea20b3ddb29d9" stream-id="aws_b0629131aeec69c05f72" codec="mp3" bitrate="320",Blues Radio
 http://stream.zeno.fm/bpn1hy0h6ehvv
 #EXTINF:-1 station-id="awb_2c7adc440e5c229c301f" stream-id="aws_618a44767f58fbecf78a" codec="mp3" bitrate="320",BOOM Rock-Less Talk & More Rock!
 https://stream.radioboom.ro/listen/boom_rock/radio.mp3
@@ -333,7 +333,7 @@ https://astreaming.edi.ro:8443/EuropaFM_aac
 https://astreaming.edi.ro:8443/EuropaFM_aac
 #EXTINF:-1 station-id="awb_fbac30609585d69ec183" stream-id="aws_37bab764dc610ddd49ef" codec="aac" bitrate="64",Europa FM-AAC
 http://astreaming.virginradio.ro:8000/EuropaFM_aac
-#EXTINF:-1 station-id="awb_b2673f2381829676c9de" stream-id="aws_c072a773ec1706229003" codec="aac" bitrate="40",EuropaFM
+#EXTINF:-1 station-id="awb_b2673f2381829676c9de" stream-id="aws_c072a773ec1706229003" codec="aac" bitrate="64",EuropaFM
 http://astreaming.edi.ro:8000/EuropaFM_aac
 #EXTINF:-1 station-id="awb_e2152bf0d49e5104f200" stream-id="aws_a74c6e2a8edcf1d49aa7" codec="mp3" bitrate="128",Eveniment FM Sibiu 103.2
 https://live.gofm.ro:2000/stream/eveniment
@@ -397,7 +397,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SAM05AAC080_SC
 https://stream.zeno.fm/0qbqaobm4b9vv
 #EXTINF:-1 station-id="awb_ba86f5eabfa7bb8aae73" stream-id="aws_69f582cb1b29a31dda89" codec="aac" bitrate="64",Getarum Radio
 https://stream.clever-host.ro/8010/stream
-#EXTINF:-1 station-id="awb_fb43cdb814437c495df4" stream-id="aws_3bd835574debebd9bb58" codec="aac" bitrate="128",GFM ROMANIA -Bacău 90,1 FM
+#EXTINF:-1 station-id="awb_fb43cdb814437c495df4" stream-id="aws_3bd835574debebd9bb58" codec="aac" bitrate="160",GFM ROMANIA -Bacău 90,1 FM
 https://stream.zeno.fm/hlxwppx3fj4vv
 #EXTINF:-1 station-id="awb_8cc5024ec2932824b12e" stream-id="aws_d2f0c098bb08832f54c1" codec="mp3" bitrate="320",Gherla FM
 http://89.39.189.52:8000/;
@@ -545,7 +545,7 @@ https://live.magicfm.ro/magic.party.mix
 https://dc.digi.live.kissfm.ro/slagare
 #EXTINF:-1 station-id="awb_ebc954aebb22820da609" stream-id="aws_1ad95dc3c33639b3fc73" codec="aac" bitrate="80",Magic Sunset
 https://live.magicfm.ro/magic.lite
-#EXTINF:-1 station-id="awb_9ca10dc28137ee1382ca" stream-id="aws_07663d01c024c9d919d5" codec="aac,h.264" bitrate="1408",Magic tv
+#EXTINF:-1 station-id="awb_9ca10dc28137ee1382ca" stream-id="aws_07663d01c024c9d919d5" codec="unknown" bitrate="143",Magic tv
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 station-id="awb_bcd68f53ae481271c88e" stream-id="aws_1b20b83d358c0a4a5e28" codec="aac" bitrate="128",Magic Viva Italia
 https://dc.digi.live.kissfm.ro/magic-viva-italia
@@ -567,7 +567,7 @@ http://s33.myradiostream.com:16150/
 https://s33.myradiostream.com/16150/listen.mp3
 #EXTINF:-1 station-id="awb_8ad2b9ab67b27b48fea8" stream-id="aws_761ef573b649c7b2d043" codec="aac+" bitrate="72",Mega-HIT Romania
 https://sonicpanel.streaming10.net:10974/
-#EXTINF:-1 station-id="awb_88671e2f6fcd5ef4ea24" stream-id="aws_f8cad5a28a61f3f9ff9a" codec="aac" bitrate="127",MegaHit
+#EXTINF:-1 station-id="awb_88671e2f6fcd5ef4ea24" stream-id="aws_f8cad5a28a61f3f9ff9a" codec="aac" bitrate="128",MegaHit
 https://air.broadcastinggroup.ro:5443/MegaHit
 #EXTINF:-1 station-id="awb_cfd41be98dfb495507c2" stream-id="aws_2e82063b6e0096f87128" codec="ogg" bitrate="192",METRONOM FM
 http://metronom-fm.ro:8000/stream.ogg
@@ -601,7 +601,7 @@ https://nfm-s1.bit-ns.cloud/stream1
 http://live2.nationalfm.ro:8001/
 #EXTINF:-1 station-id="awb_296220fc30691dc99c9c" stream-id="aws_6b7080eabb831437ee56" codec="aac+" bitrate="64",Național FM
 http://live2.nationalfm.ro:8001/;
-#EXTINF:-1 station-id="awb_f0bc7d08509b55dd4ceb" stream-id="aws_22fde27444cbbfaeb08c" codec="mp3" bitrate="0",News FM 89,1 MHz Pașcani
+#EXTINF:-1 station-id="awb_f0bc7d08509b55dd4ceb" stream-id="aws_22fde27444cbbfaeb08c" codec="mp3" bitrate="128",News FM 89,1 MHz Pașcani
 https://live.newspascani.com/newsfm
 #EXTINF:-1 station-id="awb_7f731f28650bd5cb1717" stream-id="aws_48ac2c70cfe734feaccb" codec="aac+" bitrate="64",News Radio Botoșani
 https://servidor22-2.brlogic.com:7250/live
@@ -1877,7 +1877,7 @@ https://stream.zeno.fm/0mcewk7n5a0uv
 https://live1.radiovip.ro:8969/stream
 #EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_59e0ac514501c3114c34" codec="aac" bitrate="64",Virgin Radio Romania
 http://astreaming.virginradio.ro:8000/virgin_aacp_64k
-#EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_67908bf7e96e10427c72" codec="aac" bitrate="64",Virgin Radio Romania
+#EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_67908bf7e96e10427c72" codec="aac" bitrate="128",Virgin Radio Romania
 https://astreaming.edi.ro:8443/VirginRadio_aac
 #EXTINF:-1 station-id="awb_34401456642f0db92ff5" stream-id="aws_4c949acbb0ad0e492180" codec="aac" bitrate="64",Virgin Radio România -București 100,2 FM
 http://astreaming.virginradio.ro:8000/virgin_aacp_64k
