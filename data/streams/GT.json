@@ -678,8 +678,8 @@
     "name": "Fm Perla Patzun 107.9",
     "country": "GT",
     "url": "https://stream.zeno.fm/y7fk1ond2citv",
-    "codec": "mp3",
-    "bitrate": 128,
+    "codec": "aac",
+    "bitrate": 32,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -689,7 +689,7 @@
       "e9971860-0ce8-4a55-8e2d-83bd8bbee102"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T16:05:59Z"
+    "lastCheckedAt": "2026-12-22T16:07:47Z"
   },
   {
     "id": "aws_eef6e8a99991147c9ad2",
@@ -959,7 +959,7 @@
       "9f9f270f-4338-42f9-9e39-fb41ffba9c8a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:19:00Z"
+    "lastCheckedAt": "2026-12-23T09:50:54Z"
   },
   {
     "id": "aws_811ba3db77595a75526f",
@@ -1054,7 +1054,7 @@
       "37a4c4ba-8eb4-4937-8fbc-934a32fc40c2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:37:40Z"
+    "lastCheckedAt": "2026-12-23T06:13:21Z"
   },
   {
     "id": "aws_2b3e363e19c4a739c28f",
@@ -1732,6 +1732,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-22T03:36:39Z"
+  },
+  {
+    "id": "aws_17a607b4f80844c02056",
+    "stationId": "awb_b3926461809efe0e8155",
+    "name": "Viva Radio Guatemala",
+    "country": "GT",
+    "url": "https://helpinghandsguatemala.org/api/radio/hls-v248/live.m3u8",
+    "codec": "unknown",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ed814f71-a01b-4e01-be2a-f64fd59284e2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-22T23:46:24Z"
   },
   {
     "id": "aws_7213cf28d564fd769a4f",

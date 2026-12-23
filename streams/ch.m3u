@@ -587,6 +587,8 @@ https://photeo.fm/api/stream/photeo-focus.mp3
 https://photeo.fm/api/broadcast/photeo-main/playlist.m3u8
 #EXTINF:-1 station-id="awb_348d62057039fc531f7f" stream-id="aws_d43b46bda49f87382852" codec="unknown" bitrate="0",Photeo Global Beats FM
 https://photeo.fm/api/broadcast/photeo-global/playlist.m3u8
+#EXTINF:-1 station-id="awb_48d6166e5929d505a682" stream-id="aws_551fb5b42209f3dc2818" codec="mp3" bitrate="192",Photeo Select Masterpieces FM
+https://photeo.fm/api/stream/photeo-select.mp3
 #EXTINF:-1 station-id="awb_0d129362af5874b6c905" stream-id="aws_e3114194ba64991c4cb8" codec="mp3" bitrate="192",Photeo Ski, Powder & Apres FM
 https://photeo.fm/api/stream/photeo-ski.mp3
 #EXTINF:-1 station-id="awb_418fe1985f8d37716bd4" stream-id="aws_f5eae79a028d85a924e3" codec="unknown" bitrate="0",Photeo Swiss & Alpine FM
@@ -653,6 +655,8 @@ http://stream.radio1.ch/128k.m3u
 https://stream.radio1.ch/128k
 #EXTINF:-1 station-id="awb_fca7021606cff323d86f" stream-id="aws_b5b925cd7f6c29920884" codec="mp3" bitrate="128",Radio 1 Zürich
 https://stream.radio1.ch/128k?utm_source=chatgpt.com
+#EXTINF:-1 station-id="awb_21e879ba20d8ab6ba88b" stream-id="aws_1f0736cec7b2a4082f5e" codec="mp3" bitrate="0",Radio 24
+https://stream.streambase.ch/radio24/mp3-128/direct/
 #EXTINF:-1 station-id="awb_21e879ba20d8ab6ba88b" stream-id="aws_ab1b702daa85c6b2cd00" codec="mp3" bitrate="0",Radio 24
 https://stream.streambase.ch/radio24/mp3-192/direct/
 #EXTINF:-1 station-id="awb_88b9d71b1a1b90047a3c" stream-id="aws_3405726bb1fded784098" codec="mp3" bitrate="0",Radio 24 2000er Hits
@@ -1001,7 +1005,7 @@ https://stream.srg-ssr.ch/m/drs3/aacp_96
 https://stream.srg-ssr.ch/srgssr/srf3/aac/192
 #EXTINF:-1 station-id="awb_348c0b7d95f124147b40" stream-id="aws_1397f3b5b0714f0b5288" codec="aac" bitrate="104",Radio SRF 4 News
 http://stream.srg-ssr.ch/srgssr/srf3/aac/96
-#EXTINF:-1 station-id="awb_348c0b7d95f124147b40" stream-id="aws_42a5dc5ec0213eb1c8e5" codec="aac" bitrate="88",Radio SRF 4 News
+#EXTINF:-1 station-id="awb_348c0b7d95f124147b40" stream-id="aws_42a5dc5ec0213eb1c8e5" codec="aac" bitrate="128",Radio SRF 4 News
 http://stream.srg-ssr.ch/srgssr/srf4news/aac/96
 #EXTINF:-1 station-id="awb_348c0b7d95f124147b40" stream-id="aws_266ac3cdcc8a8dd659b3" codec="aac" bitrate="88",Radio SRF 4 News
 https://stream.srg-ssr.ch/m/drs4news/aacp_32
@@ -1347,7 +1351,7 @@ http://relay2.swissgroove.ch/
 https://symphoniyawave.ice.infomaniak.ch/symphoniyawave-128.aac
 #EXTINF:-1 station-id="awb_ef873570891a8cc2369e" stream-id="aws_4bf076450c4a5ec5dc99" codec="aac" bitrate="128",Ta Radio
 https://stream.taradio.ch/dab
-#EXTINF:-1 station-id="awb_fbcd6d813d1d8c993245" stream-id="aws_f366f59d132f0be21e46" codec="aac+" bitrate="48",The Stage
+#EXTINF:-1 station-id="awb_fbcd6d813d1d8c993245" stream-id="aws_f366f59d132f0be21e46" codec="mp3" bitrate="192",The Stage
 https://stream.teak.media/thestage/mp3_192
 #EXTINF:-1 station-id="awb_e546f63ab14fc9539ba4" stream-id="aws_f55b8e244dff94ddf1d2" codec="mp3" bitrate="128",Thrash or Die
 https://stream.laut.fm/thrashordie

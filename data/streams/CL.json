@@ -75,7 +75,7 @@
       "5235fa7f-8762-4f81-8397-947d43252e85"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:11:10Z"
+    "lastCheckedAt": "2026-12-23T09:49:39Z"
   },
   {
     "id": "aws_19d3fc7d7ba4264ab1dd",
@@ -2285,7 +2285,7 @@
       "636d7d9f-5aa9-4145-9a3a-0852c5cc49fb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:41:18Z"
+    "lastCheckedAt": "2026-12-23T09:45:18Z"
   },
   {
     "id": "aws_9fd748aabcbb748aec79",
@@ -4472,7 +4472,7 @@
       "cb994ca6-fe33-4c48-8dcb-dda7f821a274"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:25:43Z"
+    "lastCheckedAt": "2026-12-23T06:13:22Z"
   },
   {
     "id": "aws_0177672f3dd8a07b5a62",
@@ -5103,7 +5103,7 @@
       "960c10e1-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T15:58:52Z"
+    "lastCheckedAt": "2026-12-23T10:07:52Z"
   },
   {
     "id": "aws_6dab79c0fa8d732ee2f8",
@@ -5428,7 +5428,7 @@
       "0a6c39fd-b5a7-44c5-87b7-4beb33641278"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:50:05Z"
+    "lastCheckedAt": "2026-12-23T04:28:23Z"
   },
   {
     "id": "aws_f1e740c030b23547ca63",
@@ -5755,7 +5755,7 @@
       "ab5793d9-f08c-45a8-bfc8-c3a115b3f13c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:32:40Z"
+    "lastCheckedAt": "2026-12-23T10:18:50Z"
   },
   {
     "id": "aws_2f8905922cb6cd9b35a6",
@@ -6002,7 +6002,7 @@
       "69403c13-4b50-4b68-9d2a-3190dbed0ee8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:17:31Z"
+    "lastCheckedAt": "2026-12-23T09:58:22Z"
   },
   {
     "id": "aws_59e4eca7101c065165af",
@@ -6542,7 +6542,7 @@
       "442f4174-b3b4-40f8-96f8-bc7166f00d5c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:52:58Z"
+    "lastCheckedAt": "2026-12-23T10:12:22Z"
   },
   {
     "id": "aws_9c38f4fe9c6e0adc918d",
@@ -6599,7 +6599,26 @@
       "b5694bc1-41d6-4e6a-bd7b-e6f19fc2a27d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-20T22:16:43Z"
+    "lastCheckedAt": "2026-12-22T22:18:14Z"
+  },
+  {
+    "id": "aws_c610162380135778ff5a",
+    "stationId": "awb_984eff41241f05ff11d7",
+    "name": "Radio Carabineros de Chile",
+    "country": "CL",
+    "url": "https://streaming.prositel.cl/8374/stream",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4cb3f835-bd31-4d17-a60b-fac50c6450b5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-22T14:46:48Z"
   },
   {
     "id": "aws_3344703464b8cc17ec10",
@@ -7520,7 +7539,7 @@
       "c5102905-1175-43ec-8095-187c5dd556f0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:04:35Z"
+    "lastCheckedAt": "2026-12-23T04:24:24Z"
   },
   {
     "id": "aws_f243e7032cc6c9691060",
@@ -9229,7 +9248,7 @@
       "84f87797-a82e-4b9c-b4ae-548ef25fe2fa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:22:24Z"
+    "lastCheckedAt": "2026-12-23T09:45:46Z"
   },
   {
     "id": "aws_537c0a7930de2361f0b2",
@@ -9367,6 +9386,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-21T23:17:31Z"
+  },
+  {
+    "id": "aws_78f6822d07d96f3420e6",
+    "stationId": "awb_ffcfcde144bbac8c864b",
+    "name": "Radio Isla Negra - Slowbeat (192k AAC)",
+    "country": "CL",
+    "url": "https://radioislanegra.org/listen/slow/stream",
+    "codec": "aac",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "44f10e39-944d-45c1-873c-1ea37a216d1f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-22T15:27:24Z"
+  },
+  {
+    "id": "aws_d5052786a916163719be",
+    "stationId": "awb_800757f55e20d0a52b71",
+    "name": "Radio Isla Negra (256k AAC)",
+    "country": "CL",
+    "url": "https://radioislanegra.org/listen/rin/stream",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "232819b6-e29d-4e8e-ba54-f9cdcd50ca85"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-22T15:27:24Z"
   },
   {
     "id": "aws_ecb3a54902a3e9a3d28b",
@@ -10946,7 +11003,7 @@
       "d1f55b10-9e79-46e0-b7d9-818b84acaff3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:42:53Z"
+    "lastCheckedAt": "2026-12-23T10:00:57Z"
   },
   {
     "id": "aws_a17b70f377c39667ed9f",
@@ -11678,7 +11735,7 @@
       "82859cc1-6703-454f-8355-0df271ba3dc4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T04:01:38Z"
+    "lastCheckedAt": "2026-12-23T04:01:40Z"
   },
   {
     "id": "aws_5d9f818407767477fc9e",
@@ -11912,7 +11969,7 @@
       "f0a7eb3a-f27f-4462-b451-e00b6d15f838"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:55:24Z"
+    "lastCheckedAt": "2026-12-23T10:09:50Z"
   },
   {
     "id": "aws_ae631ec1fb9803d549c4",
@@ -11970,6 +12027,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-22T07:51:51Z"
+  },
+  {
+    "id": "aws_d6ff543c8aa60aa339d6",
+    "stationId": "awb_2bcfed82d2f1d8ac1bb2",
+    "name": "Radio San Bartolomé",
+    "country": "CL",
+    "url": "https://sonicpanel.chileservidores.cl:8030/stream/1/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "535988e2-606f-4ea4-af02-40f74c606dea"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T01:53:19Z"
   },
   {
     "id": "aws_ebb79f9342debc6d63a6",
@@ -12696,7 +12772,7 @@
       "f3bb885b-6596-483d-aa8f-008cc6fa310a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:12:02Z"
+    "lastCheckedAt": "2026-12-23T09:53:58Z"
   },
   {
     "id": "aws_8fe1833cb439188eb26d",
@@ -13719,7 +13795,7 @@
       "0e909691-4274-4601-ab13-b58ea7c6db45"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:12:09Z"
+    "lastCheckedAt": "2026-12-22T13:07:02Z"
   },
   {
     "id": "aws_60220c21ff99c12f74f8",
@@ -14322,7 +14398,7 @@
       "8e8d3459-3585-4ca7-ab9b-a461acc99fcf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:53:40Z"
+    "lastCheckedAt": "2026-12-22T15:18:35Z"
   },
   {
     "id": "aws_27d36292df6dbf943d73",
@@ -14875,6 +14951,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-21T21:07:13Z"
+  },
+  {
+    "id": "aws_b365bc9be29e9a456733",
+    "stationId": "awb_f8614de016a264d438ce",
+    "name": "Zachee Lagrandeur",
+    "country": "CL",
+    "url": "https://radioedr.ice.infomaniak.ch/radioedr-128.aac",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "aef5d1ab-c813-4f59-ad28-acd41256a667"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-22T19:51:23Z"
   },
   {
     "id": "aws_cfd9b4fee5cab6b1faac",
