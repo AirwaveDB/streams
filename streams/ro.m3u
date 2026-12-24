@@ -38,7 +38,7 @@ http://radio.club-fantasy-hub.ro:8000/;
 #EXTINF:-1 station-id="awb_cdc4d2bca56e59501e57" stream-id="aws_d093ccacfe13fda03a81" codec="mp3" bitrate="128",Alpimur
 https://ssl.asculta.live/8444/stream
 #EXTINF:-1 station-id="awb_47d9336a3cec001f34a4" stream-id="aws_ae91116669dab174e900" codec="mp3" bitrate="320",Altfel FM
-https://azuralive.streams.ovh/listen/radioaltfel/320.mp3
+http://live.altfelfm.ro/listen/radioaltfel/320.mp3
 #EXTINF:-1 station-id="awb_39079b639f00160f70ca" stream-id="aws_a06094f6b1e735f3172c" codec="mp3" bitrate="128",Ambiento
 https://ambiento-adradio.radioca.st/128
 #EXTINF:-1 station-id="awb_cdb588993025c6b22c7d" stream-id="aws_7733f8b8e49af0ac1949" codec="mp3" bitrate="256",Andreea VIP Radio
@@ -345,7 +345,7 @@ https://s3.radio.co/s1492c0564/listen
 http://91.250.252.251:8001/;
 #EXTINF:-1 station-id="awb_a4f0ab7c411ea71df484" stream-id="aws_015db36bfb89a4ba3bbc" codec="aac+" bitrate="56",Favorit FM -Oradea 92,6 FM
 http://91.250.252.251:8001/
-#EXTINF:-1 station-id="awb_1da64ac784a7c6b7627a" stream-id="aws_fe4773bc43c08fed075e" codec="aac" bitrate="127",FavoriteFM
+#EXTINF:-1 station-id="awb_1da64ac784a7c6b7627a" stream-id="aws_fe4773bc43c08fed075e" codec="aac" bitrate="126",FavoriteFM
 https://media.xseu.net/FavoriteFM
 #EXTINF:-1 station-id="awb_cfe377e77cbd0d563b96" stream-id="aws_309b70abdc9e518a6d2d" codec="mp3" bitrate="320",Five FM Romania
 https://c22.radioboss.fm:8700/stream
@@ -547,7 +547,7 @@ https://live.magicfm.ro/magic.party.mix
 https://dc.digi.live.kissfm.ro/slagare
 #EXTINF:-1 station-id="awb_ebc954aebb22820da609" stream-id="aws_1ad95dc3c33639b3fc73" codec="aac" bitrate="80",Magic Sunset
 https://live.magicfm.ro/magic.lite
-#EXTINF:-1 station-id="awb_9ca10dc28137ee1382ca" stream-id="aws_07663d01c024c9d919d5" codec="unknown" bitrate="143",Magic tv
+#EXTINF:-1 station-id="awb_9ca10dc28137ee1382ca" stream-id="aws_07663d01c024c9d919d5" codec="unknown" bitrate="142",Magic tv
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 station-id="awb_bcd68f53ae481271c88e" stream-id="aws_1b20b83d358c0a4a5e28" codec="aac" bitrate="128",Magic Viva Italia
 https://dc.digi.live.kissfm.ro/magic-viva-italia
@@ -569,7 +569,7 @@ http://s33.myradiostream.com:16150/
 https://s33.myradiostream.com/16150/listen.mp3
 #EXTINF:-1 station-id="awb_8ad2b9ab67b27b48fea8" stream-id="aws_761ef573b649c7b2d043" codec="aac+" bitrate="72",Mega-HIT Romania
 https://sonicpanel.streaming10.net:10974/
-#EXTINF:-1 station-id="awb_88671e2f6fcd5ef4ea24" stream-id="aws_f8cad5a28a61f3f9ff9a" codec="aac" bitrate="128",MegaHit
+#EXTINF:-1 station-id="awb_88671e2f6fcd5ef4ea24" stream-id="aws_f8cad5a28a61f3f9ff9a" codec="aac" bitrate="127",MegaHit
 https://air.broadcastinggroup.ro:5443/MegaHit
 #EXTINF:-1 station-id="awb_cfd41be98dfb495507c2" stream-id="aws_2e82063b6e0096f87128" codec="ogg" bitrate="192",METRONOM FM
 http://metronom-fm.ro:8000/stream.ogg
@@ -689,7 +689,7 @@ https://stream2.radiotransilvania.ro/Margitta
 https://stream2.radiotransilvania.ro/Nagyvarad
 #EXTINF:-1 station-id="awb_983acc4227b6966ee34b" stream-id="aws_41a3f689b8b3f3cc24e1" codec="mp3" bitrate="192",PluszFM
 http://stream2.radiotransilvania.ro:8000/Nagyvarad
-#EXTINF:-1 station-id="awb_c1b3d807080158ca9200" stream-id="aws_bfe4785de1a070f47955" codec="mp3" bitrate="256",Power FM Romania
+#EXTINF:-1 station-id="awb_c1b3d807080158ca9200" stream-id="aws_bfe4785de1a070f47955" codec="mp3" bitrate="320",Power FM Romania
 https://powerfm.radioca.st/stream
 #EXTINF:-1 station-id="awb_170ce1b639628c46410f" stream-id="aws_737d46bccd9324c91cf8" codec="mp3" bitrate="128",Predic Radio
 https://s16.myradiostream.com/:15576/listen.mp3
@@ -811,9 +811,9 @@ https://live.radiobrasov.ro/stream.mp3?nocache=${Math.random()}
 http://live.radiobucovina.ro:8000/
 #EXTINF:-1 station-id="awb_16808ecd2aa3a60ecddb" stream-id="aws_3ff645777d2186b4e90e" codec="mp3" bitrate="256",Radio Bucuresti FM
 http://89.238.227.6:8032/;stream/1
-#EXTINF:-1 station-id="awb_f329176491b5a92afd5a" stream-id="aws_8ff44ec59694c2432895" codec="aac+" bitrate="56",Radio Cafe RO
+#EXTINF:-1 station-id="awb_f329176491b5a92afd5a" stream-id="aws_8ff44ec59694c2432895" codec="aac+" bitrate="64",Radio Cafe RO
 http://live.radiocafe.ro:8048/live.aac
-#EXTINF:-1 station-id="awb_78c9eb0cac191174cfe3" stream-id="aws_db44384ecfc2a60dc8d2" codec="aac+" bitrate="56",Radio Cafe Romania
+#EXTINF:-1 station-id="awb_78c9eb0cac191174cfe3" stream-id="aws_db44384ecfc2a60dc8d2" codec="aac+" bitrate="64",Radio Cafe Romania
 https://live.radiocafe.ro/live.aac
 #EXTINF:-1 station-id="awb_2273283e401909c95c85" stream-id="aws_41f81fd3ef68ed9256c2" codec="mp3" bitrate="128",Radio Călărași
 https://server1.intermediacolombia.com/romaniacalarasi/
@@ -925,7 +925,7 @@ https://stream.zeno.fm/cezx5b1nw98uv
 https://ssl.asculta.live/8108/stream
 #EXTINF:-1 station-id="awb_cabc03bfd4ba596cafbe" stream-id="aws_6c6a3dd0675965c0ce5c" codec="mp3" bitrate="0",Radio Eco Natura
 https://n0a.radiojar.com/fp5c3fgbyzzuv
-#EXTINF:-1 station-id="awb_7d120882c0d2ef0236e2" stream-id="aws_04ea61c3f0bdd6f62378" codec="aac+" bitrate="48",Radio Ekklesia
+#EXTINF:-1 station-id="awb_7d120882c0d2ef0236e2" stream-id="aws_04ea61c3f0bdd6f62378" codec="mp3" bitrate="128",Radio Ekklesia
 https://sonicssl.namehost.ro/8005/stream
 #EXTINF:-1 station-id="awb_febcbb5d363894284a67" stream-id="aws_1a172c2bb9edf9a85a65" codec="mp3" bitrate="320",Radio Elim Air
 http://91.213.11.102:8011/stream_high
@@ -1879,7 +1879,7 @@ https://stream.zeno.fm/0mcewk7n5a0uv
 https://live1.radiovip.ro:8969/stream
 #EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_59e0ac514501c3114c34" codec="aac" bitrate="64",Virgin Radio Romania
 http://astreaming.virginradio.ro:8000/virgin_aacp_64k
-#EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_67908bf7e96e10427c72" codec="aac" bitrate="128",Virgin Radio Romania
+#EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_67908bf7e96e10427c72" codec="aac" bitrate="64",Virgin Radio Romania
 https://astreaming.edi.ro:8443/VirginRadio_aac
 #EXTINF:-1 station-id="awb_34401456642f0db92ff5" stream-id="aws_4c949acbb0ad0e492180" codec="aac" bitrate="64",Virgin Radio România -București 100,2 FM
 http://astreaming.virginradio.ro:8000/virgin_aacp_64k

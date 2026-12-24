@@ -35,7 +35,7 @@
       "0fa696cd-7b09-43c1-bd36-f01bde4f6190"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:32:02Z"
+    "lastCheckedAt": "2026-12-24T08:43:35Z"
   },
   {
     "id": "aws_a916b85ae444372d2734",
@@ -56,7 +56,7 @@
       "RS:021-caffe"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:47:25Z"
+    "lastCheckedAt": "2026-12-24T09:57:32Z"
   },
   {
     "id": "aws_bcbe32976961143ed0a5",
@@ -75,7 +75,7 @@
       "964b4d51-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:16:14Z"
+    "lastCheckedAt": "2026-12-24T06:26:15Z"
   },
   {
     "id": "aws_ce544450061348cbd484",
@@ -94,7 +94,7 @@
       "964441c4-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:07:10Z"
+    "lastCheckedAt": "2026-12-24T10:08:57Z"
   },
   {
     "id": "aws_64671a1ba9037bd5b30d",
@@ -113,7 +113,7 @@
       "ce8d5af4-8bbc-4571-994c-86edb1905cc8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:27:58Z"
+    "lastCheckedAt": "2026-12-24T03:47:20Z"
   },
   {
     "id": "aws_1bd73e4858540da74fc7",
@@ -132,7 +132,26 @@
       "b087798d-8bce-4651-90a4-3d6ced1db095"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:11:21Z"
+    "lastCheckedAt": "2026-12-24T08:35:40Z"
+  },
+  {
+    "id": "aws_cb537e882009af43ccb2",
+    "stationId": "awb_d52352abf9cccc9a0908",
+    "name": "Antena Radio Novi Sad",
+    "country": "RS",
+    "url": "https://srv.mediastriming.com:8034/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6f2952fb-1b9c-41b8-9004-eaf6c27f5183"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_9b239b7ecc7ec588da77",
@@ -151,7 +170,7 @@
       "f41ddd3c-338a-4dfe-8f03-736e4c060d83"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:06:37Z"
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_94b38a881f816811d44d",
@@ -170,7 +189,7 @@
       "6612853a-7691-4c66-822e-052e28b9cdfa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:28:38Z"
+    "lastCheckedAt": "2026-12-23T22:35:09Z"
   },
   {
     "id": "aws_de30bad1cd69121503e9",
@@ -189,7 +208,7 @@
       "d93e5d84-f73a-4e3b-a07f-aaeff3080663"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:47:49Z"
+    "lastCheckedAt": "2026-12-24T05:20:56Z"
   },
   {
     "id": "aws_605894c61afe8afbf135",
@@ -208,7 +227,7 @@
       "417b17ce-8714-40ce-ac23-85a233d104b2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:06:41Z"
+    "lastCheckedAt": "2026-12-24T09:18:13Z"
   },
   {
     "id": "aws_5c06c1c5bbc2c9dcfff5",
@@ -227,7 +246,45 @@
       "5ce5459d-c5bc-11e9-8502-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:12:35Z"
+    "lastCheckedAt": "2026-12-24T08:03:19Z"
+  },
+  {
+    "id": "aws_4d2ce64a49630a418fc5",
+    "stationId": "awb_ad8b89e3ec395a95b2b6",
+    "name": "BANKER Cafe Radio",
+    "country": "RS",
+    "url": "https://bankercafe-naxinacional.streaming.rs:8617/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9dc39ebe-54be-4cc3-9248-bc1043a36c37"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_9529868eb26d3068755f",
+    "stationId": "awb_077387e0c04c208b9e50",
+    "name": "Bat Radio Batočina",
+    "country": "RS",
+    "url": "https://mojaudio.stream/proxy/radiobatocina/stream",
+    "codec": "mp3",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7923252d-d0e4-432b-9b1a-5e1c5640a159"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_80f20258ee3b540be160",
@@ -248,7 +305,7 @@
       "c99a96bd-2ebe-4b52-a3b6-3dd9f40202ee"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:23:30Z"
+    "lastCheckedAt": "2026-12-24T07:38:27Z"
   },
   {
     "id": "aws_1c0fb01b20a8f6da3435",
@@ -267,7 +324,7 @@
       "89862860-5981-4708-9c06-733c61f61dd5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:55:39Z"
+    "lastCheckedAt": "2026-12-24T05:36:31Z"
   },
   {
     "id": "aws_35084a156f54b8e898bc",
@@ -286,7 +343,7 @@
       "fbc02a04-c600-46d5-b51f-afd851bfbb24"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:04:07Z"
+    "lastCheckedAt": "2026-12-24T05:10:26Z"
   },
   {
     "id": "aws_396b13e3a024f671ccda",
@@ -305,7 +362,7 @@
       "7d093e09-bc6f-4fbf-ab98-85dbab7903d1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:12:13Z"
+    "lastCheckedAt": "2026-12-23T21:16:24Z"
   },
   {
     "id": "aws_06d25d816b8fc04868f2",
@@ -324,7 +381,7 @@
       "568e7719-083f-4cb1-9788-0a305a22677a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:45:28Z"
+    "lastCheckedAt": "2026-12-24T08:24:42Z"
   },
   {
     "id": "aws_57e387b4ca5e58d6b9ef",
@@ -345,7 +402,7 @@
       "RS:bum-bum-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-23T10:17:26Z"
+    "lastCheckedAt": "2026-12-23T22:30:01Z"
   },
   {
     "id": "aws_6273c39195323a1028dd",
@@ -364,7 +421,7 @@
       "0afd3630-3c2a-4c08-ac6d-d1095467de5d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:01:11Z"
+    "lastCheckedAt": "2026-12-24T09:08:21Z"
   },
   {
     "id": "aws_c26cf94744b29843f6b5",
@@ -383,7 +440,7 @@
       "5c77f39f-e621-49c8-9163-1459ef3356cf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:35:21Z"
+    "lastCheckedAt": "2026-12-23T22:46:44Z"
   },
   {
     "id": "aws_0d7feadb205367ebd8a7",
@@ -402,7 +459,7 @@
       "512caa5f-e994-4db8-b17d-9a865aa583e1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:42:47Z"
+    "lastCheckedAt": "2026-12-23T22:05:21Z"
   },
   {
     "id": "aws_c59e3b9baa1a53e89454",
@@ -421,7 +478,26 @@
       "d030d9eb-1d16-4185-826a-459871605a6e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:28:18Z"
+    "lastCheckedAt": "2026-12-23T20:46:36Z"
+  },
+  {
+    "id": "aws_a75b748641eaa666fc88",
+    "stationId": "awb_ef17c383a6255062f121",
+    "name": "Cool Radio Opovo 107.7",
+    "country": "RS",
+    "url": "http://cast5.my-control-panel.com:7267/live",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4b28ceaa-0aed-4f32-bced-f08821304709"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_a002163c608ad907f8e7",
@@ -440,7 +516,7 @@
       "80c4904f-d482-4714-b61f-b724abe82f2e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:52:58Z"
+    "lastCheckedAt": "2026-12-23T22:46:44Z"
   },
   {
     "id": "aws_f783fd74f5700bd5b936",
@@ -459,7 +535,7 @@
       "f8dcd7f2-74dc-48a2-a3e4-527e9566d801"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:57:30Z"
+    "lastCheckedAt": "2026-12-24T05:15:31Z"
   },
   {
     "id": "aws_452e128cb7a4bc8a3aad",
@@ -478,7 +554,7 @@
       "cc8839fc-fdf5-4aac-bb9c-7caa2d5ee4ea"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:01:38Z"
+    "lastCheckedAt": "2026-12-24T00:06:46Z"
   },
   {
     "id": "aws_501c448c88fd9ed6d183",
@@ -497,7 +573,7 @@
       "9e41291a-591a-4d77-a46e-7f2c41530087"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:26:51Z"
+    "lastCheckedAt": "2026-12-24T09:56:25Z"
   },
   {
     "id": "aws_52f3db0ea7fb084a0355",
@@ -516,7 +592,7 @@
       "5284b844-b4ea-4b37-9d15-3af9f33ad7ed"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:22:08Z"
+    "lastCheckedAt": "2026-12-23T19:44:48Z"
   },
   {
     "id": "aws_4f3557327bc76c261136",
@@ -537,7 +613,7 @@
       "ef10a866-78d9-4b7b-9e37-faec81cd4026"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:49:28Z"
+    "lastCheckedAt": "2026-12-24T04:15:20Z"
   },
   {
     "id": "aws_34edde89d848dbe0d098",
@@ -556,7 +632,7 @@
       "fc07fdd6-f9a2-473b-bc9f-357fd0c18053"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:38:26Z"
+    "lastCheckedAt": "2026-12-24T08:41:21Z"
   },
   {
     "id": "aws_bcb070bc39ae2e5356b0",
@@ -575,7 +651,26 @@
       "36948a23-9766-4678-8c73-01eed2fb3010"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:49:06Z"
+    "lastCheckedAt": "2026-12-24T08:58:49Z"
+  },
+  {
+    "id": "aws_28f8530c4383a0d502d4",
+    "stationId": "awb_bf92d3e502b7fc62d3c4",
+    "name": "Discoteca+ Radio",
+    "country": "RS",
+    "url": "https://discotecaplus.infotechna.net/radio/8000/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "46b3ef51-3898-464d-a06e-4eedbd0a54eb"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_b210dbf01466d91b4b96",
@@ -594,7 +689,7 @@
       "14421bd3-adfd-4306-bce2-2a2d4bebb094"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:08:33Z"
+    "lastCheckedAt": "2026-12-24T03:47:20Z"
   },
   {
     "id": "aws_50608478f676a94dbbe9",
@@ -615,7 +710,7 @@
       "RS:domus-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:09:43Z"
+    "lastCheckedAt": "2026-12-24T01:21:05Z"
   },
   {
     "id": "aws_b303a8de2b787bca76f2",
@@ -634,7 +729,7 @@
       "9d522f0a-cf5e-4c23-ba4d-5def16088377"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:56:39Z"
+    "lastCheckedAt": "2026-12-24T07:05:15Z"
   },
   {
     "id": "aws_18f7cfe2214131d65f6b",
@@ -653,7 +748,7 @@
       "b6b2cb6f-e04a-469b-bf75-7d5214315a9c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:07:30Z"
+    "lastCheckedAt": "2026-12-24T09:08:06Z"
   },
   {
     "id": "aws_5eefd5ae5a32c5824318",
@@ -672,7 +767,26 @@
       "46e87ca3-f1f0-4319-aba9-0abb69cf97e6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:54:55Z"
+    "lastCheckedAt": "2026-12-24T03:12:11Z"
+  },
+  {
+    "id": "aws_1967a3289e669d847884",
+    "stationId": "awb_ac6c36e923d0bf01df07",
+    "name": "Egeta Radio 3 (Dens Muzika)",
+    "country": "RS",
+    "url": "https://stream.zeno.fm/tigpz0vh48pvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a40ad5a9-d328-4866-9648-90de4964e564"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_020e21326a111b399e24",
@@ -691,7 +805,7 @@
       "ee06a4a3-5a6e-45d1-8c15-0905309c587d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:01:15Z"
+    "lastCheckedAt": "2026-12-24T02:02:14Z"
   },
   {
     "id": "aws_5d6aee3c020d8ba037b2",
@@ -710,7 +824,7 @@
       "16f83466-c0ae-48b2-84b6-803b9450ef76"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:16:14Z"
+    "lastCheckedAt": "2026-12-24T05:44:32Z"
   },
   {
     "id": "aws_cbf2d564aa6c6a02b71f",
@@ -731,7 +845,7 @@
       "d3e6447f-a999-4469-bbb2-f001d7c1dc6c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:05:13Z"
+    "lastCheckedAt": "2026-12-24T07:21:40Z"
   },
   {
     "id": "aws_abdcb353c435d16a7c6c",
@@ -750,7 +864,7 @@
       "1494c164-34e7-4614-a126-16d2c112b78d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:49:25Z"
+    "lastCheckedAt": "2026-12-24T10:33:16Z"
   },
   {
     "id": "aws_803e8c32b6566cf25388",
@@ -769,7 +883,7 @@
       "251a1923-2c28-4dea-83ef-ec6cf9fa462c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:12:15Z"
+    "lastCheckedAt": "2026-12-24T04:50:29Z"
   },
   {
     "id": "aws_4d833498fbf8e05ff468",
@@ -788,7 +902,7 @@
       "06b980a0-16ad-42d4-bfaf-88679f040344"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:05:56Z"
+    "lastCheckedAt": "2026-12-24T09:21:45Z"
   },
   {
     "id": "aws_41d5176345bb2a07c4d3",
@@ -807,7 +921,7 @@
       "5170ce0e-c35d-48ad-9c09-43a66612c501"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:38:42Z"
+    "lastCheckedAt": "2026-12-23T22:48:19Z"
   },
   {
     "id": "aws_86dd38426eca257476dd",
@@ -826,7 +940,7 @@
       "f2bbf247-35d2-4ae1-86ad-62093720af45"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:21:11Z"
+    "lastCheckedAt": "2026-12-24T04:27:02Z"
   },
   {
     "id": "aws_c1df55c3e246e9132c9b",
@@ -845,7 +959,7 @@
       "6f3f2f3b-ff1f-4010-bdf9-2f93cc0a69ae"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:24:00Z"
+    "lastCheckedAt": "2026-12-24T06:14:53Z"
   },
   {
     "id": "aws_d8eee6eb19fd14643d25",
@@ -864,7 +978,7 @@
       "38ff6706-919c-4f68-a013-46b2d32846a6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:36:34Z"
+    "lastCheckedAt": "2026-12-24T03:38:18Z"
   },
   {
     "id": "aws_8e2c19efc438da306092",
@@ -883,7 +997,7 @@
       "44623d34-cbe5-44ec-a73c-c280fd968d9d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:22:03Z"
+    "lastCheckedAt": "2026-12-24T04:50:28Z"
   },
   {
     "id": "aws_8fa5d919b1282af8902b",
@@ -902,7 +1016,7 @@
       "5b8c104e-7873-40eb-8d6b-1296a290ab4e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:22:03Z"
+    "lastCheckedAt": "2026-12-24T04:27:02Z"
   },
   {
     "id": "aws_12d80cef965c3c277840",
@@ -921,7 +1035,7 @@
       "06ce87dc-6360-4120-a0ba-fc3e59c29577"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:27:38Z"
+    "lastCheckedAt": "2026-12-24T04:00:49Z"
   },
   {
     "id": "aws_fa8bc3cf5dc269467761",
@@ -940,7 +1054,7 @@
       "82db0eca-d8c3-425d-926e-d00a6d7fa27f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:22:08Z"
+    "lastCheckedAt": "2026-12-23T19:23:01Z"
   },
   {
     "id": "aws_f175ac55a8c56c3ed420",
@@ -959,7 +1073,7 @@
       "ec344ab6-fe5b-4c17-8a98-bee12d5ba987"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:47:24Z"
+    "lastCheckedAt": "2026-12-24T04:03:57Z"
   },
   {
     "id": "aws_1ebb321852655fa30047",
@@ -978,7 +1092,7 @@
       "6405d134-44b9-4c66-b64a-4ebea779f1d1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:40:41Z"
+    "lastCheckedAt": "2026-12-24T10:15:38Z"
   },
   {
     "id": "aws_6af851ef50aa5c2342c2",
@@ -999,7 +1113,7 @@
       "fa3da2d8-1d62-43cc-a84f-bedd97d35212"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:56:02Z"
+    "lastCheckedAt": "2026-12-24T06:07:32Z"
   },
   {
     "id": "aws_3f17a8a0391468d8918c",
@@ -1018,7 +1132,7 @@
       "961973c2-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:22:43Z"
+    "lastCheckedAt": "2026-12-24T03:42:21Z"
   },
   {
     "id": "aws_9864e62dfa26255ad702",
@@ -1037,7 +1151,7 @@
       "f446f8a3-592f-4ca3-8875-8a3fbbeb1b2e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-23T10:10:53Z"
+    "lastCheckedAt": "2026-12-23T22:30:01Z"
   },
   {
     "id": "aws_b43f865db050567bc4fe",
@@ -1058,7 +1172,7 @@
       "RS:kiss-fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:08:41Z"
+    "lastCheckedAt": "2026-12-24T08:42:06Z"
   },
   {
     "id": "aws_da1601b0fba393e847c3",
@@ -1077,7 +1191,7 @@
       "2f92571d-1f22-473c-af9a-58bf71d22637"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:48:40Z"
+    "lastCheckedAt": "2026-12-23T17:57:37Z"
   },
   {
     "id": "aws_e01faa7ccf70ddeee6b2",
@@ -1096,7 +1210,7 @@
       "c70d7f36-9776-40f3-ba11-be63d3fb9b8b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:30:36Z"
+    "lastCheckedAt": "2026-12-24T07:24:11Z"
   },
   {
     "id": "aws_99bd70e663cf55e590d7",
@@ -1115,7 +1229,7 @@
       "44f1b286-8b30-4d93-ae86-ebb71f833d33"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:00:46Z"
+    "lastCheckedAt": "2026-12-23T17:31:31Z"
   },
   {
     "id": "aws_e4dbba065ec8a45e9138",
@@ -1134,7 +1248,7 @@
       "7145963f-fbc4-4e3c-b271-7afdc7cc8139"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:48:07Z"
+    "lastCheckedAt": "2026-12-23T18:33:33Z"
   },
   {
     "id": "aws_f2424a3794e1be52362f",
@@ -1153,7 +1267,7 @@
       "1262ce65-aafd-4097-b508-fb3cf4e75a97"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:04:00Z"
+    "lastCheckedAt": "2026-12-24T06:23:52Z"
   },
   {
     "id": "aws_f5c2207881925ba03dbc",
@@ -1172,7 +1286,7 @@
       "ba632530-3c8e-4a0c-93ed-33d1f112a687"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:48:40Z"
+    "lastCheckedAt": "2026-12-23T18:02:38Z"
   },
   {
     "id": "aws_8c2a3e9b86b8de725189",
@@ -1191,7 +1305,7 @@
       "e3842e0a-79fd-4b1f-a529-e407af0a8ead"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:04:59Z"
+    "lastCheckedAt": "2026-12-24T07:24:59Z"
   },
   {
     "id": "aws_825b470ad9b6d6600386",
@@ -1212,7 +1326,45 @@
       "RS:laguna"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:53:53Z"
+    "lastCheckedAt": "2026-12-24T08:17:03Z"
+  },
+  {
+    "id": "aws_0b931e2b48dd99b1847a",
+    "stationId": "awb_27e7e3cd14ed9ff5a858",
+    "name": "Lipa kraj Morave",
+    "country": "RS",
+    "url": "https://radio.dukahosting.com/8077/stream",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0ac50b5c-a870-4a5c-b839-ff871f86f17e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_278e545b3e308661df37",
+    "stationId": "awb_537e550ee062c1773c95",
+    "name": "Ljubavni Ritam 2",
+    "country": "RS",
+    "url": "https://stream.zeno.fm/rhrfhqapbs6tv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0aaeaccb-411b-4eb6-b48a-30a50ddde52a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_3ab64d25acfa8c2401ca",
@@ -1231,7 +1383,7 @@
       "fae2038c-83ca-44a3-88cc-bfb14238b136"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:47:08Z"
+    "lastCheckedAt": "2026-12-23T19:50:38Z"
   },
   {
     "id": "aws_b407972e8558a0e34310",
@@ -1252,7 +1404,7 @@
       "a52b9a10-200b-4a83-90d6-0d61a3f9d241"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:49:35Z"
+    "lastCheckedAt": "2026-12-24T01:22:31Z"
   },
   {
     "id": "aws_3f1748cdc6dfe5b4c545",
@@ -1271,7 +1423,7 @@
       "fff863bd-b111-4bed-8bd8-2c06ae70bdaa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:20:19Z"
+    "lastCheckedAt": "2026-12-24T10:28:14Z"
   },
   {
     "id": "aws_4d32165cdbee22b6b305",
@@ -1292,7 +1444,7 @@
       "d22da93e-9960-4c4b-a257-96edad99cc0b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:55:12Z"
+    "lastCheckedAt": "2026-12-23T20:04:42Z"
   },
   {
     "id": "aws_810b27f05fa914588235",
@@ -1311,7 +1463,7 @@
       "5ae3e252-0e37-46b0-9b0a-dac917f74cee"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:51:45Z"
+    "lastCheckedAt": "2026-12-24T07:00:43Z"
   },
   {
     "id": "aws_4482c392d89cd32f1234",
@@ -1332,7 +1484,7 @@
       "bb377119-ba94-4cfb-809f-f1bccad1dfc2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:36:55Z"
+    "lastCheckedAt": "2026-12-24T01:00:09Z"
   },
   {
     "id": "aws_6cdb00a25d93bf6add07",
@@ -1351,7 +1503,7 @@
       "c1cbeac7-46a3-4a9f-abad-b14c9dfd1e79"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:12:54Z"
+    "lastCheckedAt": "2026-12-23T20:44:14Z"
   },
   {
     "id": "aws_c2af06e047356247f9c3",
@@ -1372,7 +1524,7 @@
       "RS:mansionnet-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:17:27Z"
+    "lastCheckedAt": "2026-12-23T19:26:04Z"
   },
   {
     "id": "aws_f2e8d0dbcb974986b07b",
@@ -1391,7 +1543,7 @@
       "9624a88f-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:37:44Z"
+    "lastCheckedAt": "2026-12-24T04:27:02Z"
   },
   {
     "id": "aws_c23ba491c7cdfc3d7798",
@@ -1410,7 +1562,7 @@
       "c66e0ed5-7825-4868-a0e6-b1cc52f3d96b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:48:30Z"
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_a824a44712f152917d52",
@@ -1429,7 +1581,7 @@
       "01641824-4f96-495d-87af-64883cfa8a7e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:51:51Z"
+    "lastCheckedAt": "2026-12-24T08:24:42Z"
   },
   {
     "id": "aws_1f5a3686a268b94c1b1c",
@@ -1450,7 +1602,7 @@
       "RS:moj-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:51:44Z"
+    "lastCheckedAt": "2026-12-24T02:29:14Z"
   },
   {
     "id": "aws_4a54f37f0855d3d7dc49",
@@ -1471,7 +1623,7 @@
       "RS:mr-chem-fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:51:51Z"
+    "lastCheckedAt": "2026-12-24T08:24:42Z"
   },
   {
     "id": "aws_6bce4b14af5b17949ab2",
@@ -1492,7 +1644,7 @@
       "RS:mugadavanje"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:21:11Z"
+    "lastCheckedAt": "2026-12-24T04:50:29Z"
   },
   {
     "id": "aws_832526b34e29300621d4",
@@ -1513,7 +1665,7 @@
       "RS:muzicki-radio-101"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:58:03Z"
+    "lastCheckedAt": "2026-12-23T21:23:08Z"
   },
   {
     "id": "aws_8a99e5b1122c8f7f571a",
@@ -1532,7 +1684,7 @@
       "7e9d5f5f-1440-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:47:54Z"
+    "lastCheckedAt": "2026-12-24T00:24:38Z"
   },
   {
     "id": "aws_64969b70a5798c2958ee",
@@ -1553,7 +1705,7 @@
       "RS:nas-mm-radio-97-8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:02:04Z"
+    "lastCheckedAt": "2026-12-24T03:29:39Z"
   },
   {
     "id": "aws_f0e7aaf5fdec1be189c0",
@@ -1572,7 +1724,7 @@
       "bf3946c0-5a9d-4b8a-b73c-e2f86fe2c55b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:23:21Z"
+    "lastCheckedAt": "2026-12-24T06:31:53Z"
   },
   {
     "id": "aws_a8f5457e74c1bd5c3ec4",
@@ -1593,7 +1745,7 @@
       "RS:nas-radio-107-80-zabalj"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:19:12Z"
+    "lastCheckedAt": "2026-12-23T20:29:12Z"
   },
   {
     "id": "aws_c40e7cd761e4dd1efcd9",
@@ -1612,7 +1764,7 @@
       "594054dc-e72b-453a-bee4-c1ff9939682f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:49:27Z"
+    "lastCheckedAt": "2026-12-24T04:00:51Z"
   },
   {
     "id": "aws_5df13f6459a1b96f1c9d",
@@ -1633,7 +1785,7 @@
       "acf240e4-c1af-4ea3-b882-7cf29968c17b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:57:05Z"
+    "lastCheckedAt": "2026-12-24T09:50:58Z"
   },
   {
     "id": "aws_0a885766d2bb06515936",
@@ -1654,7 +1806,7 @@
       "d474ec07-fa0b-4f7e-a48e-da2a4ad68b93"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:30:36Z"
+    "lastCheckedAt": "2026-12-24T06:50:53Z"
   },
   {
     "id": "aws_fcbcae595329c13e055f",
@@ -1675,7 +1827,7 @@
       "RS:naxi-70e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:44:37Z"
+    "lastCheckedAt": "2026-12-24T01:12:21Z"
   },
   {
     "id": "aws_01fce83ef797d57fa90a",
@@ -1713,7 +1865,7 @@
       "eb67a2ec-5adf-45b1-b00c-7a37b8a8c7e3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:31:03Z"
+    "lastCheckedAt": "2026-12-24T03:52:26Z"
   },
   {
     "id": "aws_74479af75b9d311b9728",
@@ -1734,7 +1886,7 @@
       "RS:naxi-90s"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:44:28Z"
+    "lastCheckedAt": "2026-12-23T22:51:10Z"
   },
   {
     "id": "aws_b665856fa533312a5869",
@@ -1753,7 +1905,7 @@
       "25c1e82c-7fd6-4153-86c3-b2ba8a4c4f2d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:39:11Z"
+    "lastCheckedAt": "2026-12-24T08:48:43Z"
   },
   {
     "id": "aws_db3cd7e34aca97a5ffb9",
@@ -1772,7 +1924,7 @@
       "dac8be38-09d0-49d2-b009-7e2cce77ad60"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:37:44Z"
+    "lastCheckedAt": "2026-12-24T03:36:13Z"
   },
   {
     "id": "aws_e49c84a2b44521b218c5",
@@ -1794,6 +1946,44 @@
     "lastCheckedAt": "2026-08-24"
   },
   {
+    "id": "aws_a2a72b93929aaca36e90",
+    "stationId": "awb_679062c89bd5bac57b39",
+    "name": "Naxi Ami Radio Zrenjanin",
+    "country": "RS",
+    "url": "https://amizrenjanin-naxinacional.streaming.rs:8657/;",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2fb41d8f-508c-4f36-afac-4c1b0e548105"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_a7224fce95b9e8b5f4fe",
+    "stationId": "awb_5b975fb5cca08bd16dc9",
+    "name": "Naxi Art Radio",
+    "country": "RS",
+    "url": "https://naxiartradio-naxinacional.streaming.rs:8627/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f159c130-4179-4f2d-bdc6-2838815e3d51"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
     "id": "aws_c352538a33b55e2e5e1f",
     "stationId": "awb_1600708e954a82ba386a",
     "name": "Naxi Blues",
@@ -1812,7 +2002,7 @@
       "RS:naxi-blues"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:08:47Z"
+    "lastCheckedAt": "2026-12-24T05:22:37Z"
   },
   {
     "id": "aws_ca4d99e22e386d3ba384",
@@ -1833,7 +2023,26 @@
       "RS:naxi-boem-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:22:08Z"
+    "lastCheckedAt": "2026-12-23T19:28:18Z"
+  },
+  {
+    "id": "aws_5e9eb6f0429cfd92073d",
+    "stationId": "awb_bcbe24566076060ffd6e",
+    "name": "Naxi Bossa Radio",
+    "country": "RS",
+    "url": "https://naxidigital-bossa128.streaming.rs:8442/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ff3307c8-02bc-4033-b26f-e59b3b8f3110"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_19294cf3369878c5ee24",
@@ -1854,7 +2063,26 @@
       "RS:naxi-cafe-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:05:48Z"
+    "lastCheckedAt": "2026-12-23T23:07:32Z"
+  },
+  {
+    "id": "aws_a68db4712050fbbc65b2",
+    "stationId": "awb_0f967bdfb7bfaf3148ac",
+    "name": "Naxi Chill Radio",
+    "country": "RS",
+    "url": "https://naxidigital-chill128ssl.streaming.rs:8412/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "929c04e5-443d-4398-b411-224a8cd8c427"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_a9543dd0576d2e7c9eed",
@@ -1875,7 +2103,26 @@
       "f584deac-5bfa-4941-a41f-4939a4b5f0ac"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:18:06Z"
+    "lastCheckedAt": "2026-12-23T19:11:27Z"
+  },
+  {
+    "id": "aws_dc5e0ebea18a7e6d7526",
+    "stationId": "awb_f3bf303e5e9561b0a519",
+    "name": "Naxi City Radio Subotica 88.3",
+    "country": "RS",
+    "url": "http://109.206.96.34:8560/;",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7593e4ec-12d2-434f-a1eb-b6eaeed53214"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:54:00Z"
   },
   {
     "id": "aws_003114a220910290f397",
@@ -1896,7 +2143,7 @@
       "RS:naxi-classic-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:34:34Z"
+    "lastCheckedAt": "2026-12-24T01:02:45Z"
   },
   {
     "id": "aws_2ea1d205127cb94006cb",
@@ -1917,7 +2164,7 @@
       "e406c9b0-0643-4e13-8420-097568e18fae"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:42:53Z"
+    "lastCheckedAt": "2026-12-23T18:02:38Z"
   },
   {
     "id": "aws_ba7251cf1aec27037d48",
@@ -1938,7 +2185,26 @@
       "a0c7ab56-9a99-4e6f-89f9-fd78b317915b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:54:20Z"
+    "lastCheckedAt": "2026-12-23T16:57:32Z"
+  },
+  {
+    "id": "aws_5e17fa914d6bbbd0e35d",
+    "stationId": "awb_0052f00de1c4a019e2cf",
+    "name": "Naxi Disco Radio",
+    "country": "RS",
+    "url": "https://naxidigital-disco128ssl.streaming.rs:8352/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4635e49d-1e42-444b-be22-423997eb17f7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_8baaf011fbc8268d0783",
@@ -1959,7 +2225,7 @@
       "RS:naxi-evergreen-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:06:32Z"
+    "lastCheckedAt": "2026-12-24T02:47:15Z"
   },
   {
     "id": "aws_326799a0b57509aa6556",
@@ -1978,7 +2244,7 @@
       "d24a5ee7-4e67-4670-bc7b-957ebb39705b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:14:02Z"
+    "lastCheckedAt": "2026-12-24T10:33:16Z"
   },
   {
     "id": "aws_c3256150833eeb569516",
@@ -1997,7 +2263,7 @@
       "22c79af4-cdc8-445e-910d-4327b56aa0c3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:17:06Z"
+    "lastCheckedAt": "2026-12-23T19:17:18Z"
   },
   {
     "id": "aws_a33e9e90ebe8a8da3336",
@@ -2018,7 +2284,7 @@
       "a8dabf9f-2b7f-4bad-bc80-f54cbe8d52ca"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:34:39Z"
+    "lastCheckedAt": "2026-12-24T08:48:43Z"
   },
   {
     "id": "aws_eea3efc12ce2c56a0e07",
@@ -2037,7 +2303,7 @@
       "b5e520ca-95b7-43bc-8997-67066fcf7442"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:05:31Z"
+    "lastCheckedAt": "2026-12-24T09:14:13Z"
   },
   {
     "id": "aws_a05b1a6cb5b4c63fc8f3",
@@ -2056,7 +2322,7 @@
       "05cdcfaa-2593-4efa-9c00-8a7a57847819"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:41:17Z"
+    "lastCheckedAt": "2026-12-24T05:20:56Z"
   },
   {
     "id": "aws_4bb1e62f6bbfad35957f",
@@ -2077,7 +2343,7 @@
       "RS:naxi-fitness"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:04:19Z"
+    "lastCheckedAt": "2026-12-24T08:27:16Z"
   },
   {
     "id": "aws_f04baeb737018e083988",
@@ -2098,7 +2364,26 @@
       "f80267c3-0910-4c71-89e0-1d6ab355ce3a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:48:59Z"
+    "lastCheckedAt": "2026-12-24T08:17:55Z"
+  },
+  {
+    "id": "aws_32340e1b8b4c1852e797",
+    "stationId": "awb_2e391a33beb3085e572e",
+    "name": "Naxi Funk Radio",
+    "country": "RS",
+    "url": "https://naxidigital-funk128ssl.streaming.rs:8362/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c0fcb922-cea3-4651-a81b-38bf5421d643"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_2c133825a6557da56415",
@@ -2119,7 +2404,7 @@
       "ca4f9d92-a5a7-4be3-b1e0-15020cfc7231"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:18:30Z"
+    "lastCheckedAt": "2026-12-24T02:40:12Z"
   },
   {
     "id": "aws_5bbd504880567a3a4b3b",
@@ -2140,7 +2425,7 @@
       "RS:naxi-house-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:44:19Z"
+    "lastCheckedAt": "2026-12-24T02:07:14Z"
   },
   {
     "id": "aws_4a77a845896bd2480784",
@@ -2161,7 +2446,26 @@
       "b3655c0c-035a-49bf-9335-0b6f8bad8d7f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:07:39Z"
+    "lastCheckedAt": "2026-12-24T01:12:21Z"
+  },
+  {
+    "id": "aws_ab7d0524b2eca6005196",
+    "stationId": "awb_84a3f8e6b787987bf709",
+    "name": "Naxi Instrumental Radio",
+    "country": "RS",
+    "url": "https://naxidigital-instrumental128.streaming.rs:8432/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ea574c4e-650d-4bd3-ad73-83e082d67061"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_d8336a4d3481215fdbb7",
@@ -2182,7 +2486,7 @@
       "d3b1ca87-5f29-4f94-8b5e-a16dc94f7f95"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:31:57Z"
+    "lastCheckedAt": "2026-12-24T01:43:46Z"
   },
   {
     "id": "aws_cc2082319df8ca1b5e4e",
@@ -2201,7 +2505,7 @@
       "5524256f-339a-41fc-9a8f-092390bca776"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:40:00Z"
+    "lastCheckedAt": "2026-12-24T05:57:51Z"
   },
   {
     "id": "aws_67b3945c49ab8c535774",
@@ -2220,7 +2524,7 @@
       "02d57c4d-b7c9-4b3d-a3e8-2cdcc3b66b51"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:55:24Z"
+    "lastCheckedAt": "2026-12-24T04:38:51Z"
   },
   {
     "id": "aws_8f57b6917345417c163d",
@@ -2258,7 +2562,7 @@
       "851ddbbc-71f3-4ec0-b6bb-62c18363518b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:31:55Z"
+    "lastCheckedAt": "2026-12-24T06:58:47Z"
   },
   {
     "id": "aws_4309621dfc29bb061fca",
@@ -2277,7 +2581,7 @@
       "c6bc5a58-1cad-40ab-a8ce-b274dad9f043"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:10:41Z"
+    "lastCheckedAt": "2026-12-24T06:20:09Z"
   },
   {
     "id": "aws_1c379e91a6f62f6678ba",
@@ -2317,7 +2621,7 @@
       "RS:naxi-lounge-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:10:45Z"
+    "lastCheckedAt": "2026-12-23T22:18:04Z"
   },
   {
     "id": "aws_5ac64cc90d823344250a",
@@ -2338,7 +2642,7 @@
       "RS:naxi-love-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:42:17Z"
+    "lastCheckedAt": "2026-12-24T07:05:15Z"
   },
   {
     "id": "aws_ad4ec3c7d494f514c409",
@@ -2357,7 +2661,7 @@
       "0ad24432-27b0-4241-95bb-74e2b518d525"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:17:31Z"
+    "lastCheckedAt": "2026-12-24T01:36:16Z"
   },
   {
     "id": "aws_0cb3e3e334cc113cc396",
@@ -2376,7 +2680,7 @@
       "00588c5a-dc5f-4af1-a442-bdd8efc4a898"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:02:46Z"
+    "lastCheckedAt": "2026-12-24T09:50:58Z"
   },
   {
     "id": "aws_74a76f2173f32878608c",
@@ -2397,7 +2701,7 @@
       "f12a0e36-985e-4130-acce-2bcc2f63e8a7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:44:10Z"
+    "lastCheckedAt": "2026-12-24T09:50:58Z"
   },
   {
     "id": "aws_552aa01cc842cc917451",
@@ -2418,7 +2722,26 @@
       "RS:naxi-mix-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:55:38Z"
+    "lastCheckedAt": "2026-12-24T00:59:41Z"
+  },
+  {
+    "id": "aws_770d73c3db963fd914fc",
+    "stationId": "awb_1c71d2e2b24819bb94cd",
+    "name": "Naxi OK Radio Vranje",
+    "country": "RS",
+    "url": "https://naxiradiookvranje-naxinacional.streaming.rs:8647/;",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "731fef82-abd6-40d9-8aa5-5b11384957c6"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_e687056e0746f58c5daf",
@@ -2437,7 +2760,26 @@
       "baca15ac-ddd8-4a62-a7ab-72fec83a773c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:49:04Z"
+    "lastCheckedAt": "2026-12-24T07:00:30Z"
+  },
+  {
+    "id": "aws_b3595094956fd0bd2c13",
+    "stationId": "awb_aeb8503f96ed2d2aaa21",
+    "name": "Naxi Plus Radio Pirot",
+    "country": "RS",
+    "url": "https://naxipluspirot-naxinacional.streaming.rs:8632/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e8b2a500-052d-4235-9b7d-3aef94f9e268"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
   },
   {
     "id": "aws_0e1b1a0bbfffc3c8f696",
@@ -2458,7 +2800,7 @@
       "RS:naxi-r-n-b-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:06:27Z"
+    "lastCheckedAt": "2026-12-24T06:47:53Z"
   },
   {
     "id": "aws_f55d0a950be49edb9d49",
@@ -2477,7 +2819,7 @@
       "9609e6dc-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:13:18Z"
+    "lastCheckedAt": "2026-12-24T00:29:53Z"
   },
   {
     "id": "aws_e60a73bb36a0fdf0fb80",
@@ -2496,7 +2838,7 @@
       "695183bd-3a60-11e8-b74d-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:08:33Z"
+    "lastCheckedAt": "2026-12-24T03:12:11Z"
   },
   {
     "id": "aws_7c26746f212292f0b126",
@@ -2515,7 +2857,7 @@
       "a20bf418-2673-11e8-91bf-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:53:09Z"
+    "lastCheckedAt": "2026-12-23T23:07:32Z"
   },
   {
     "id": "aws_97460ba6a9d8786c62de",
@@ -2534,7 +2876,7 @@
       "58794792-c15b-4c44-8b93-1a6fd8cf8227"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:14:02Z"
+    "lastCheckedAt": "2026-12-24T08:42:06Z"
   },
   {
     "id": "aws_e1a5cec50c80fbdab776",
@@ -2553,7 +2895,7 @@
       "21fd4f6b-2673-11e8-91bf-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:21:23Z"
+    "lastCheckedAt": "2026-12-24T04:03:37Z"
   },
   {
     "id": "aws_33ba2986ea79fbc7218f",
@@ -2574,7 +2916,7 @@
       "RS:naxi-radio-016"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:53:40Z"
+    "lastCheckedAt": "2026-12-24T06:31:53Z"
   },
   {
     "id": "aws_82fc9dfa34fcaa7a345b",
@@ -2593,7 +2935,7 @@
       "38c7d79c-d0a9-4042-9802-a0e3e8ca994f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:51:17Z"
+    "lastCheckedAt": "2026-12-24T01:53:24Z"
   },
   {
     "id": "aws_febee1a23189b4413bf6",
@@ -2612,7 +2954,26 @@
       "365b3039-a72c-4770-99c5-1d0185553ba3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:04:28Z"
+    "lastCheckedAt": "2026-12-24T08:24:43Z"
+  },
+  {
+    "id": "aws_5ed42cd2027f7d8f5477",
+    "stationId": "awb_ae57eac04d4aa4635163",
+    "name": "Naxi Reggae Radio",
+    "country": "RS",
+    "url": "https://naxidigital-reggae128.streaming.rs:8422/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a49e8bd3-c11e-4138-8d74-bb6af39389ac"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_bb5aa893d991821490c8",
@@ -2634,6 +2995,63 @@
     "lastCheckedAt": "2026-08-24"
   },
   {
+    "id": "aws_a526531d79b741ef131b",
+    "stationId": "awb_3d02c88ee21069d28853",
+    "name": "Naxi Šlager Radio",
+    "country": "RS",
+    "url": "https://naxidigital-slager128ssl.streaming.rs:8372/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "91f210bf-f972-40e4-a0ed-2173c60dcd9a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
+  },
+  {
+    "id": "aws_e501ce48d8ce6fb9ef94",
+    "stationId": "awb_98ea521ddb5417b30fb6",
+    "name": "Naxi Sundance Radio",
+    "country": "RS",
+    "url": "https://naxidigital-sundance128.streaming.rs:8452/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c412e07e-b2dd-4e86-b6ef-537fe5159c0a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
+  },
+  {
+    "id": "aws_a595bed31306a5b98226",
+    "stationId": "awb_4c45f9edb515c7f83e31",
+    "name": "Naxi Xmas Radio",
+    "country": "RS",
+    "url": "https://naxidigital-xmas128.streaming.rs:8392/;stream.nsv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "79e1384f-2d35-4ee7-8f1c-86405db5355b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
+  },
+  {
     "id": "aws_4c67deba6448d997e1f8",
     "stationId": "awb_8fdcccc1be1ef0ea6336",
     "name": "net-Radio Kacerac /Arandjelovac",
@@ -2650,7 +3068,7 @@
       "655ee00a-1ec0-448a-8c61-98e04dc90bf4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:56:39Z"
+    "lastCheckedAt": "2026-12-24T07:30:21Z"
   },
   {
     "id": "aws_4eacc7c1eec25ad8ea67",
@@ -2669,7 +3087,7 @@
       "eacadb70-087e-498c-90a0-cf29ba13dba4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:19:20Z"
+    "lastCheckedAt": "2026-12-24T01:30:30Z"
   },
   {
     "id": "aws_f4ac82662b697854e894",
@@ -2690,7 +3108,7 @@
       "becac46e-edad-44a8-9bf2-bac91a2259f9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:36:36Z"
+    "lastCheckedAt": "2026-12-23T16:45:01Z"
   },
   {
     "id": "aws_229fa2b55ad570e0eb97",
@@ -2709,7 +3127,7 @@
       "d4937383-0193-4a11-b12a-4159693b5818"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:41:18Z"
+    "lastCheckedAt": "2026-12-24T00:24:38Z"
   },
   {
     "id": "aws_1036141c8e6bafbdd099",
@@ -2730,7 +3148,7 @@
       "RS:nostalgie-radio-belgrade-105-2-mhz"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:46:43Z"
+    "lastCheckedAt": "2026-12-24T05:57:51Z"
   },
   {
     "id": "aws_6034710f0ab8db4601c3",
@@ -2749,7 +3167,7 @@
       "8739d41d-e161-43f5-90c8-a370777d8720"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:14:27Z"
+    "lastCheckedAt": "2026-12-24T00:23:46Z"
   },
   {
     "id": "aws_5f6e6e73013d31d49233",
@@ -2770,7 +3188,7 @@
       "RS:ok-plus-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:57:54Z"
+    "lastCheckedAt": "2026-12-23T21:27:39Z"
   },
   {
     "id": "aws_774f0d26842366b0a5a5",
@@ -2791,7 +3209,7 @@
       "ad1d7368-ad74-4ee5-bb93-030ce81409d5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:31:31Z"
+    "lastCheckedAt": "2026-12-24T08:24:42Z"
   },
   {
     "id": "aws_3c3e643bdf957a4f5b7d",
@@ -2812,7 +3230,7 @@
       "c97e2821-9f9e-4ee3-b043-25823e459832"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:23:36Z"
+    "lastCheckedAt": "2026-12-23T23:28:10Z"
   },
   {
     "id": "aws_abcef19ee5ebf691fb2d",
@@ -2831,7 +3249,7 @@
       "4f9ba177-c271-434f-92e1-954f345aca20"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:13:40Z"
+    "lastCheckedAt": "2026-12-24T10:00:08Z"
   },
   {
     "id": "aws_7efca498fb5e4915b96d",
@@ -2850,7 +3268,7 @@
       "fdd72176-a374-4119-ad34-f1fda65bbc1f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:09:10Z"
+    "lastCheckedAt": "2026-12-24T02:12:42Z"
   },
   {
     "id": "aws_1c829aa42781088704b7",
@@ -2869,7 +3287,7 @@
       "88d6361f-c3f7-45bd-a8ae-b7d0e90a9733"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:51:51Z"
+    "lastCheckedAt": "2026-12-24T08:07:26Z"
   },
   {
     "id": "aws_21497c6c468f73089539",
@@ -2888,7 +3306,7 @@
       "f36735b3-4a2c-499c-9f92-6f0887eb3be0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:33:29Z"
+    "lastCheckedAt": "2026-12-23T19:39:42Z"
   },
   {
     "id": "aws_3ec42912625d239820d4",
@@ -2907,7 +3325,7 @@
       "3b62528e-545f-4a89-921a-67763554e78c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:19:43Z"
+    "lastCheckedAt": "2026-12-24T07:48:18Z"
   },
   {
     "id": "aws_8e5ae2cfb28c27a83c61",
@@ -2928,7 +3346,7 @@
       "RS:original-fast-radio-2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:54:59Z"
+    "lastCheckedAt": "2026-12-24T09:04:33Z"
   },
   {
     "id": "aws_9700377d44cab1cf95fb",
@@ -2949,7 +3367,7 @@
       "RS:original-fast-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:27:58Z"
+    "lastCheckedAt": "2026-12-24T03:29:39Z"
   },
   {
     "id": "aws_366ba4b1134686db4172",
@@ -2968,7 +3386,7 @@
       "6604d002-5091-4bd6-ab4d-152552c91d17"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:35:21Z"
+    "lastCheckedAt": "2026-12-23T23:30:17Z"
   },
   {
     "id": "aws_e587d6197adc6f5dcc61",
@@ -2987,7 +3405,7 @@
       "b6ff9489-f364-4636-8b3e-31aaed404760"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:19:39Z"
+    "lastCheckedAt": "2026-12-24T09:33:31Z"
   },
   {
     "id": "aws_cc2f95651219aaca2ee2",
@@ -3025,7 +3443,7 @@
       "ec9fe9b9-7d77-4c23-a743-c8eca765af87"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:04:07Z"
+    "lastCheckedAt": "2026-12-24T08:07:26Z"
   },
   {
     "id": "aws_148a1310127a30ed9483",
@@ -3044,7 +3462,7 @@
       "9618dc3c-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:55:01Z"
+    "lastCheckedAt": "2026-12-24T01:05:34Z"
   },
   {
     "id": "aws_22c11616eec515bf69c0",
@@ -3063,7 +3481,7 @@
       "29748ff1-77b8-4de2-bf6a-d27c5fad4600"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:29:24Z"
+    "lastCheckedAt": "2026-12-24T00:45:27Z"
   },
   {
     "id": "aws_f5770affd15f79704dbb",
@@ -3084,7 +3502,7 @@
       "c1537fe3-3c44-4d4e-8849-f8cbca817ff0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:55:24Z"
+    "lastCheckedAt": "2026-12-24T06:31:53Z"
   },
   {
     "id": "aws_8224f1618a51bf047c52",
@@ -3105,7 +3523,7 @@
       "RS:play-radio-party"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:33:22Z"
+    "lastCheckedAt": "2026-12-24T06:37:49Z"
   },
   {
     "id": "aws_1c7f3e1721a7158b1968",
@@ -3126,7 +3544,7 @@
       "RS:play-radio-rock"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:55:24Z"
+    "lastCheckedAt": "2026-12-24T02:13:10Z"
   },
   {
     "id": "aws_c81585ab987d1ed814ed",
@@ -3164,7 +3582,7 @@
       "d1e2524f-5011-47b6-9bf6-54b3abc98e80"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:05:54Z"
+    "lastCheckedAt": "2026-12-23T20:35:08Z"
   },
   {
     "id": "aws_176c1604fc545315210f",
@@ -3185,7 +3603,7 @@
       "RS:play-radio-urban"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:05:36Z"
+    "lastCheckedAt": "2026-12-24T03:51:35Z"
   },
   {
     "id": "aws_9ffe02160ff71dc8023b",
@@ -3204,7 +3622,7 @@
       "b3a15bf9-e2ee-4cd6-8259-b3a35c83eead"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:02:32Z"
+    "lastCheckedAt": "2026-12-24T01:18:19Z"
   },
   {
     "id": "aws_daad339ca6b7f4bea95e",
@@ -3223,7 +3641,7 @@
       "7852e178-0d8d-4d18-839f-8b1614ea855c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:43:13Z"
+    "lastCheckedAt": "2026-12-24T04:47:54Z"
   },
   {
     "id": "aws_281174f9dfbed88993f2",
@@ -3242,7 +3660,7 @@
       "016e4a66-3c72-419e-ae74-1b0231ec5b16"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:02:30Z"
+    "lastCheckedAt": "2026-12-24T07:44:25Z"
   },
   {
     "id": "aws_9bb55ee23e34c1b215a4",
@@ -3261,7 +3679,7 @@
       "c9079907-eb48-443e-b284-2030d15c4d2a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:58:00Z"
+    "lastCheckedAt": "2026-12-24T03:12:52Z"
   },
   {
     "id": "aws_adf39ced74150df5acf0",
@@ -3280,7 +3698,7 @@
       "393a0c36-02cd-41fb-be21-a5e620a46fcf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:43:55Z"
+    "lastCheckedAt": "2026-12-23T20:11:26Z"
   },
   {
     "id": "aws_deb6c78435490a5a3d06",
@@ -3301,7 +3719,7 @@
       "a5caf186-4062-45e9-b4df-6822d7b26aee"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:33:03Z"
+    "lastCheckedAt": "2026-12-23T16:35:49Z"
   },
   {
     "id": "aws_b17fbc0bbcd827b2a6ae",
@@ -3320,7 +3738,7 @@
       "7f88ecf4-b3b2-4af0-9e58-28a800537243"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:17:35Z"
+    "lastCheckedAt": "2026-12-24T04:35:43Z"
   },
   {
     "id": "aws_cd32daa26827058b0d29",
@@ -3339,7 +3757,7 @@
       "7bfed392-e763-4f16-9aa5-0016dbec901c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:31:16Z"
+    "lastCheckedAt": "2026-12-24T09:41:09Z"
   },
   {
     "id": "aws_c13452cc08d64fcda242",
@@ -3358,7 +3776,7 @@
       "3444ed9e-31ff-4b2d-9590-f88bb5c480ac"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:38:24Z"
+    "lastCheckedAt": "2026-12-24T04:52:29Z"
   },
   {
     "id": "aws_f88196dbcb61aacd6727",
@@ -3377,7 +3795,7 @@
       "9fae598c-f59d-4526-8c15-fc0c63a3717a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:51:17Z"
+    "lastCheckedAt": "2026-12-23T20:58:23Z"
   },
   {
     "id": "aws_1bd4cd5f2f84c631ee16",
@@ -3398,7 +3816,7 @@
       "RS:radio-021"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:13:53Z"
+    "lastCheckedAt": "2026-12-24T10:15:55Z"
   },
   {
     "id": "aws_ec6e1a3b23ee600af6ca",
@@ -3419,7 +3837,26 @@
       "RS:radio-021-100-domace"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:26:05Z"
+    "lastCheckedAt": "2026-12-24T09:37:06Z"
+  },
+  {
+    "id": "aws_d4c197f62f4a7d2acca9",
+    "stationId": "awb_08301492b100b0f86c5d",
+    "name": "Radio 021 Best Of",
+    "country": "RS",
+    "url": "https://stream.dukahosting.com:7012/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b7bb083f-a22a-4817-a50a-9703c1de7551"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_e82b6452b13229beedfc",
@@ -3440,7 +3877,7 @@
       "RS:radio-021-disco-funk"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:28:12Z"
+    "lastCheckedAt": "2026-12-24T09:14:56Z"
   },
   {
     "id": "aws_34752bc45602e3d07c37",
@@ -3461,7 +3898,45 @@
       "RS:radio-021-rock"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:51:49Z"
+    "lastCheckedAt": "2026-12-24T05:26:41Z"
+  },
+  {
+    "id": "aws_cab0ce8ce892e23d27b0",
+    "stationId": "awb_c1cb98af5a5afc7482ad",
+    "name": "Radio 035 - Trideset Petica",
+    "country": "RS",
+    "url": "https://stream.astrasv.net/listen/radio035/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "499f72c1-093f-4315-bffe-23f498941432"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_ce9d1bfb5cbc13f76bf0",
+    "stationId": "awb_af9c42fc3f01b3e7ab85",
+    "name": "Radio 12 Kruševac",
+    "country": "RS",
+    "url": "https://stream1.srvnetplus.com/proxy/radio12/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7aecc762-e9a5-484c-b888-2548015c5f79"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_13f25733c1d24fa87e28",
@@ -3480,7 +3955,7 @@
       "961a6ec0-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:21:16Z"
+    "lastCheckedAt": "2026-12-23T16:19:24Z"
   },
   {
     "id": "aws_2e9293a9f62341e89597",
@@ -3501,7 +3976,7 @@
       "RS:radio-3-live"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:40:17Z"
+    "lastCheckedAt": "2026-12-23T21:32:57Z"
   },
   {
     "id": "aws_511788c904c34602e15e",
@@ -3520,7 +3995,7 @@
       "1ab18918-96f9-4d86-ab5e-3f6a027dd628"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:58:45Z"
+    "lastCheckedAt": "2026-12-23T19:11:27Z"
   },
   {
     "id": "aws_847dba8a69cdd6c46d05",
@@ -3539,7 +4014,7 @@
       "3b59568e-95e8-49b5-8c1b-7eba89faa117"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:40:00Z"
+    "lastCheckedAt": "2026-12-24T07:24:11Z"
   },
   {
     "id": "aws_85649a18884103bd6274",
@@ -3560,7 +4035,26 @@
       "ffebc4cf-1cd8-4611-8c7d-0a2ba7e8823b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:04:44Z"
+    "lastCheckedAt": "2026-12-24T04:20:23Z"
+  },
+  {
+    "id": "aws_be0129bc814990c2e3f0",
+    "stationId": "awb_714f48b2d3fe1cce4f8e",
+    "name": "Radio Abe-dabe",
+    "country": "RS",
+    "url": "https://stream.zeno.fm/gabnrscr2uhvv/;",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f64d937a-2579-44be-ba9d-d0bd5fdebc09"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_f184b31ed8f07cccc864",
@@ -3579,7 +4073,64 @@
       "bc775c15-c58d-4a9e-a52c-e0f9756e910e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:37:43Z"
+    "lastCheckedAt": "2026-12-23T21:53:19Z"
+  },
+  {
+    "id": "aws_a263cecf44c8faad1d31",
+    "stationId": "awb_fa7a39e4f0797e23630d",
+    "name": "Radio Ada - Adai Rádió",
+    "country": "RS",
+    "url": "https://acp.adiswitch.com/proxy/radioada/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2991ea79-0aa2-4cf1-8ef8-9eb9ddf4b2d4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_edea3ade633d4974e43a",
+    "stationId": "awb_89c98acc9ec3823653ac",
+    "name": "Radio Anđeo Mira",
+    "country": "RS",
+    "url": "https://stream.zeno.fm/rfd7rbnn2dtvv/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "db1458e9-8a7c-44aa-bd32-bde7793e5897"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
+  },
+  {
+    "id": "aws_188005563bbad4501193",
+    "stationId": "awb_baba18e4fd98ae564fca",
+    "name": "Radio Antena Bor",
+    "country": "RS",
+    "url": "https://mhpanel.mediahosting025.com/listen/radio_antena_bor/;",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ce4a704b-c87f-4b70-b153-c33f2d741d6a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_a690c3ee94f0e581f78a",
@@ -3600,7 +4151,7 @@
       "RS:radio-aparat"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:51:06Z"
+    "lastCheckedAt": "2026-12-24T07:20:54Z"
   },
   {
     "id": "aws_8a1f3525037e2a3d032b",
@@ -3619,7 +4170,7 @@
       "448cbff6-0ab7-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:50:05Z"
+    "lastCheckedAt": "2026-12-24T02:13:11Z"
   },
   {
     "id": "aws_c7b065f369aeb8016a40",
@@ -3638,7 +4189,7 @@
       "b37a25ba-7d03-404b-8f7b-8fcc9ae93734"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:34:39Z"
+    "lastCheckedAt": "2026-12-24T09:50:58Z"
   },
   {
     "id": "aws_2e7ce21a35001e887a9e",
@@ -3657,12 +4208,12 @@
       "35ab4a0d-ba36-4fc1-93f6-e2e00e43b9eb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:34:54Z"
+    "lastCheckedAt": "2026-12-24T01:37:43Z"
   },
   {
     "id": "aws_283bb8a67aa598e1dd00",
     "stationId": "awb_28f28e985e03b5728fa1",
-    "name": "RADIO AS FM",
+    "name": "Radio AS FM",
     "country": "RS",
     "url": "https://asfmonair-masterasfm.radioca.st/stream",
     "codec": "mp3",
@@ -3670,13 +4221,53 @@
     "protocol": "https",
     "hls": false,
     "sources": [
+      "radio-browser",
       "verified-radio-streams"
     ],
     "sourceIds": [
-      "RS:radio-as-fm"
+      "RS:radio-as-fm",
+      "d290973c-5577-42d4-bdd6-00a9c75e1d2a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-08-24"
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_2ea1bddac6e0647e285f",
+    "stationId": "awb_7e02b357a7952838111b",
+    "name": "Radio AS FM Beograd",
+    "country": "RS",
+    "url": "https://asfmbeograd-masterasfm.radioca.st/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "77e32c72-0938-4afa-bf43-c091b2f59dea"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_c3a90f9e48eb9b2e8d49",
+    "stationId": "awb_fcf32dc80fe337604a6e",
+    "name": "Radio AS FM Novi Sad",
+    "country": "RS",
+    "url": "https://asfmnovisad-masterasfm.radioca.st/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "91b6f573-4fa0-49a6-bbe3-b480d725c93d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
   },
   {
     "id": "aws_9344d3cac12c831bfb49",
@@ -3695,7 +4286,7 @@
       "59bf9653-7115-4011-ac6d-24bf54383c93"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:19:58Z"
+    "lastCheckedAt": "2026-12-24T07:42:02Z"
   },
   {
     "id": "aws_8fd674b4ac4a982f99d6",
@@ -3714,7 +4305,7 @@
       "bb52074e-a3e5-4e85-9a40-f66d02eecd28"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:27:32Z"
+    "lastCheckedAt": "2026-12-23T21:38:06Z"
   },
   {
     "id": "aws_f489f53f11819e115fef",
@@ -3735,7 +4326,7 @@
       "RS:radio-balkan-narodna"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:40:00Z"
+    "lastCheckedAt": "2026-12-24T05:44:32Z"
   },
   {
     "id": "aws_19f09e69185fe8905aad",
@@ -3756,7 +4347,7 @@
       "RS:radio-balkan-trending"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:18:33Z"
+    "lastCheckedAt": "2026-12-24T03:23:48Z"
   },
   {
     "id": "aws_f91ffbfbe743ca7acd1f",
@@ -3777,7 +4368,26 @@
       "RS:radio-balkan-zabavna"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:58:58Z"
+    "lastCheckedAt": "2026-12-24T08:24:42Z"
+  },
+  {
+    "id": "aws_29607757a99faebbf482",
+    "stationId": "awb_b43b7607bb0f7d2fd102",
+    "name": "Radio BalkanFox",
+    "country": "RS",
+    "url": "https://stream.iradio.pro/proxy/balkanfox?mp=/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e2c33467-bbc3-43e7-b2dd-625d1b3244ec"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_50dc383bb7edacab16d1",
@@ -3798,7 +4408,7 @@
       "RS:radio-banja-2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:41:17Z"
+    "lastCheckedAt": "2026-12-24T05:39:16Z"
   },
   {
     "id": "aws_5666c5a99f1799c16219",
@@ -3817,7 +4427,7 @@
       "abb89034-b9bc-4f6a-8fcf-4acdfd2d6bd3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:26:16Z"
+    "lastCheckedAt": "2026-12-24T00:35:22Z"
   },
   {
     "id": "aws_f971d983ac952c044466",
@@ -3836,7 +4446,7 @@
       "484e20b7-b2f9-443d-b9a9-6a554efccff8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:41:08Z"
+    "lastCheckedAt": "2026-12-24T05:12:16Z"
   },
   {
     "id": "aws_bfa0bc1fa70e3df7bf40",
@@ -3855,7 +4465,7 @@
       "4d174278-4e5a-412d-90c6-226ec2bda11d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:56:39Z"
+    "lastCheckedAt": "2026-12-24T08:48:43Z"
   },
   {
     "id": "aws_bccdae6f190a97c12434",
@@ -3874,7 +4484,7 @@
       "d89cbacd-b432-4906-98e5-fdce948f6dc2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:31:44Z"
+    "lastCheckedAt": "2026-12-24T06:48:27Z"
   },
   {
     "id": "aws_6d6083f0564aae7b6b46",
@@ -3893,7 +4503,7 @@
       "6449e4b7-7dce-4c31-b98e-08644354a896"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:44:23Z"
+    "lastCheckedAt": "2026-12-24T09:47:15Z"
   },
   {
     "id": "aws_79d2f794b2183ccb967d",
@@ -3913,7 +4523,7 @@
       "89f177f1-dee6-4d96-9d8f-f50caa4f7935"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:02:47Z"
+    "lastCheckedAt": "2026-12-24T08:12:40Z"
   },
   {
     "id": "aws_76cc3ffd65774bca37af",
@@ -3932,7 +4542,26 @@
       "51bb8b14-b8d6-4789-bb66-ef3032f6093e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:39:20Z"
+    "lastCheckedAt": "2026-12-24T04:58:07Z"
+  },
+  {
+    "id": "aws_8b5e17c5e95d7cebdc92",
+    "stationId": "awb_2b281730df690f352a99",
+    "name": "Radio Bor 103.1 FM",
+    "country": "RS",
+    "url": "https://mojaudio.stream/proxy/radiobor/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "55c53c9d-1d1f-4c0f-abd3-d8a62c1a912e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_66b9fa9dc3f1c46d77bf",
@@ -3951,7 +4580,26 @@
       "af0d2a6c-e278-4633-b5e6-da883b7f2978"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:27:58Z"
+    "lastCheckedAt": "2026-12-24T04:27:02Z"
+  },
+  {
+    "id": "aws_c5ae525dccade14b58c1",
+    "stationId": "awb_9bba246e3b7c550f7c93",
+    "name": "Radio Buca",
+    "country": "RS",
+    "url": "https://mpc2.mediacp.eu:8282/bucaradio",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4fb738f3-05fd-4528-a5ae-139dc0c1a448"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_a9243354a32fb60b4c26",
@@ -3970,7 +4618,7 @@
       "2f34e4f4-81fd-4fdb-9c43-7833bb7896c7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:17:29Z"
+    "lastCheckedAt": "2026-12-24T04:21:40Z"
   },
   {
     "id": "aws_56e58abebab9f2a0a13b",
@@ -3989,7 +4637,7 @@
       "3d101bab-1445-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:17:31Z"
+    "lastCheckedAt": "2026-12-23T23:35:57Z"
   },
   {
     "id": "aws_3a35b6c83fd21d9c26b2",
@@ -4008,7 +4656,7 @@
       "b6288011-144a-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:37:51Z"
+    "lastCheckedAt": "2026-12-24T09:37:37Z"
   },
   {
     "id": "aws_6690d150a0c6dc77b09f",
@@ -4027,7 +4675,26 @@
       "207bf9e8-414e-44e7-8274-df71ab221477"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:40:36Z"
+    "lastCheckedAt": "2026-12-24T06:25:53Z"
+  },
+  {
+    "id": "aws_e90804783e0564ab3941",
+    "stationId": "awb_87d825686b8dcef05c7c",
+    "name": "Radio DAK",
+    "country": "RS",
+    "url": "https://stream.radiodak.rs/radiodak?mp=/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "20ebaf38-c991-45d5-bf17-ea0fb86ccf26"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_f9fba13678793464cfc2",
@@ -4048,7 +4715,7 @@
       "RS:radio-delta-31"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:26:52Z"
+    "lastCheckedAt": "2026-12-24T07:21:36Z"
   },
   {
     "id": "aws_19b33c505da62595c889",
@@ -4067,7 +4734,26 @@
       "95c75fa5-f7fe-45b0-99dd-acb6be4482af"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:42:17Z"
+    "lastCheckedAt": "2026-12-24T07:18:43Z"
+  },
+  {
+    "id": "aws_47ad600eda10a1cca559",
+    "stationId": "awb_0c22f63a6f483269428d",
+    "name": "Radio Duki BG",
+    "country": "RS",
+    "url": "https://stream1.srvnetplus.com:18009/stream",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "70f4aa0a-d8a7-4cdb-a070-6a07a4548b17"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_642eea6286f48effbd80",
@@ -4086,7 +4772,7 @@
       "1a47370a-420e-4138-9c3a-e59ede00c261"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:42:17Z"
+    "lastCheckedAt": "2026-12-24T07:05:15Z"
   },
   {
     "id": "aws_5dafdec80a20480521a2",
@@ -4105,7 +4791,7 @@
       "712477ab-15eb-43e0-a707-5e9e3279cb5f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:17:31Z"
+    "lastCheckedAt": "2026-12-23T23:48:31Z"
   },
   {
     "id": "aws_921e1ac10728434d106f",
@@ -4124,7 +4810,7 @@
       "67cfafdf-2b31-4419-a7d3-57177cdc1c98"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:27:58Z"
+    "lastCheckedAt": "2026-12-24T08:12:40Z"
   },
   {
     "id": "aws_62138bf9a0e8914fb353",
@@ -4145,7 +4831,7 @@
       "RS:radio-fruska-gora"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:52:23Z"
+    "lastCheckedAt": "2026-12-23T17:56:24Z"
   },
   {
     "id": "aws_836a39482ebc2a170b99",
@@ -4164,7 +4850,7 @@
       "9b016d3e-73f7-4dcc-882d-6717d9b2112f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:21:11Z"
+    "lastCheckedAt": "2026-12-24T04:58:07Z"
   },
   {
     "id": "aws_828499f1faf6e98526f7",
@@ -4185,7 +4871,7 @@
       "RS:radio-futog-krajina"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:01:15Z"
+    "lastCheckedAt": "2026-12-24T02:20:24Z"
   },
   {
     "id": "aws_e4034a736223d89c3905",
@@ -4204,7 +4890,45 @@
       "49568b87-4597-42de-9ce6-f2ba9e1697d6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:14:05Z"
+    "lastCheckedAt": "2026-12-24T01:18:05Z"
+  },
+  {
+    "id": "aws_550cd4b01741efd60211",
+    "stationId": "awb_46302d1786de2af921f6",
+    "name": "Radio Glas Eparhije Niške 92 MHz",
+    "country": "RS",
+    "url": "https://securestreams.autopo.st:2495/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cb5c237d-8328-46b1-ae77-f7d3ce2dd875"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
+  },
+  {
+    "id": "aws_69a0d25e9ed7ef91ab7b",
+    "stationId": "awb_b811ae3d3cec27ba2ae9",
+    "name": "Radio Glas Nade",
+    "country": "RS",
+    "url": "https://radio.jeftino.org/rgn1",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bcb667d7-a8fb-46b5-8f38-c95fb3c5e86d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_93f97c149c7e45d50497",
@@ -4223,7 +4947,7 @@
       "4129ce42-d167-4fe6-b64b-6da34b9f05f4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:01:11Z"
+    "lastCheckedAt": "2026-12-24T09:08:21Z"
   },
   {
     "id": "aws_e43e0d1d9bdd42083b30",
@@ -4242,7 +4966,7 @@
       "4845fa56-ea42-4da5-b7c4-0c619ae0f6bf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:34:41Z"
+    "lastCheckedAt": "2026-12-24T05:46:39Z"
   },
   {
     "id": "aws_da3ee319463842b77c72",
@@ -4263,7 +4987,7 @@
       "b6be2b26-b788-453a-ab4a-0e8f68712daf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:40:46Z"
+    "lastCheckedAt": "2026-12-24T04:12:42Z"
   },
   {
     "id": "aws_fa818d0280057410dd65",
@@ -4282,7 +5006,7 @@
       "f5069fee-bb26-49e6-b7f6-b32c4529475b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:17:28Z"
+    "lastCheckedAt": "2026-12-24T08:48:43Z"
   },
   {
     "id": "aws_17367e3cbae2711b7f4f",
@@ -4303,7 +5027,7 @@
       "RS:radio-in-beograd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:23:22Z"
+    "lastCheckedAt": "2026-12-23T20:35:44Z"
   },
   {
     "id": "aws_2bf789eb85dccd8c144b",
@@ -4322,7 +5046,7 @@
       "d8ef4efe-e2f0-483e-8984-199198308c6f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:22:21Z"
+    "lastCheckedAt": "2026-12-23T23:42:48Z"
   },
   {
     "id": "aws_97a9a633eca973031ae3",
@@ -4341,7 +5065,7 @@
       "02287fc6-245a-4260-9593-005a31352b81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:07:04Z"
+    "lastCheckedAt": "2026-12-24T00:09:17Z"
   },
   {
     "id": "aws_c3d490d26e1a9006da3a",
@@ -4360,7 +5084,26 @@
       "97d7a506-df32-4a88-94d5-5f4e3c687443"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:10:06Z"
+    "lastCheckedAt": "2026-12-24T07:16:03Z"
+  },
+  {
+    "id": "aws_4fed06d48411ece1ee8a",
+    "stationId": "awb_df752226f1bfb9ded4d0",
+    "name": "Radio Kanal 6",
+    "country": "RS",
+    "url": "https://stream.zeno.fm/br2hu02cashvv/;",
+    "codec": "aac",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bb2dbd1c-9d69-4bae-9be8-a24ce609decc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_c10538f24b4b9e0de3a8",
@@ -4381,7 +5124,7 @@
       "RS:radio-karolina"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:28:12Z"
+    "lastCheckedAt": "2026-12-24T01:12:21Z"
   },
   {
     "id": "aws_c31d8179faa6a89c2881",
@@ -4400,7 +5143,7 @@
       "5bc816d9-4d79-4f35-b7c0-ebe3318b750a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:47:49Z"
+    "lastCheckedAt": "2026-12-24T05:39:16Z"
   },
   {
     "id": "aws_025a7b41427983b17efc",
@@ -4421,7 +5164,7 @@
       "cdcba305-125a-41cd-9235-445cfa9a25b6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:11:57Z"
+    "lastCheckedAt": "2026-12-24T07:27:07Z"
   },
   {
     "id": "aws_b5cdf3edd452350f6683",
@@ -4440,7 +5183,7 @@
       "a20d48e4-325b-4580-aae2-9de16a4bbdce"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:55:20Z"
+    "lastCheckedAt": "2026-12-24T05:26:28Z"
   },
   {
     "id": "aws_21beb3308e5c03676586",
@@ -4459,7 +5202,7 @@
       "f63eac94-aa0e-421d-9a28-09c95bf08848"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:22:57Z"
+    "lastCheckedAt": "2026-12-23T20:35:18Z"
   },
   {
     "id": "aws_05cd49f3f02e3e08986a",
@@ -4480,7 +5223,26 @@
       "RS:radio-kolo"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:48:19Z"
+    "lastCheckedAt": "2026-12-23T19:53:42Z"
+  },
+  {
+    "id": "aws_af315942a07950fa821b",
+    "stationId": "awb_555053cda5d5d897d1ba",
+    "name": "Radio Kragujevac - RTK",
+    "country": "RS",
+    "url": "https://radio.dukahosting.com/8154/stream",
+    "codec": "aac+",
+    "bitrate": 48,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "80cd0882-bc44-4826-9019-7b0f66689d09"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_ff5c0446a03ef8dda90c",
@@ -4518,7 +5280,7 @@
       "4ac9e68a-8659-4d4f-8386-98792b44d9d0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:46:46Z"
+    "lastCheckedAt": "2026-12-24T08:49:35Z"
   },
   {
     "id": "aws_5b38e313d827ea8938ad",
@@ -4537,7 +5299,7 @@
       "1dcf1aba-ad6f-4bcd-9c41-bf1118c16a24"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:22:03Z"
+    "lastCheckedAt": "2026-12-24T04:58:07Z"
   },
   {
     "id": "aws_d601e7c75a83a0c3727b",
@@ -4556,7 +5318,7 @@
       "b70051c1-ed3b-4cdb-820a-226cb9ea965f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:08:41Z"
+    "lastCheckedAt": "2026-12-24T08:07:26Z"
   },
   {
     "id": "aws_cf6636d0f337070d2eb8",
@@ -4575,7 +5337,7 @@
       "912bb1ff-5b4d-11ea-be63-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:07:39Z"
+    "lastCheckedAt": "2026-12-24T03:24:18Z"
   },
   {
     "id": "aws_ea079967490c9d460c29",
@@ -4594,7 +5356,7 @@
       "ea2dbd9e-8ea5-4b69-9c51-db9feab3d36f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:58:20Z"
+    "lastCheckedAt": "2026-12-24T07:54:55Z"
   },
   {
     "id": "aws_2e979c97bfd7df046d36",
@@ -4613,7 +5375,7 @@
       "b392ef90-8455-4ea0-bbc8-b95a106a197f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:04:46Z"
+    "lastCheckedAt": "2026-12-24T07:20:44Z"
   },
   {
     "id": "aws_be84301998d70b0530f7",
@@ -4632,7 +5394,7 @@
       "50583679-2432-4778-8364-6b205e8b5ecf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:41:18Z"
+    "lastCheckedAt": "2026-12-24T00:42:59Z"
   },
   {
     "id": "aws_60a721b1ef535fb9eda8",
@@ -4651,7 +5413,7 @@
       "545f009c-e998-4ba9-aa8b-1df929b7d691"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:23:21Z"
+    "lastCheckedAt": "2026-12-24T08:07:26Z"
   },
   {
     "id": "aws_afcfb45acd008dd5f04e",
@@ -4670,7 +5432,7 @@
       "04315ab7-d06c-4ba0-b65b-c3a355027f27"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:57:27Z"
+    "lastCheckedAt": "2026-12-23T21:57:57Z"
   },
   {
     "id": "aws_941e968ed87fe3a1309d",
@@ -4708,7 +5470,7 @@
       "ad49ef17-560e-4c29-acc1-053271df4e64"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:02:46Z"
+    "lastCheckedAt": "2026-12-24T09:26:29Z"
   },
   {
     "id": "aws_04e692de367d57b1b256",
@@ -4727,7 +5489,7 @@
       "8b0cc20b-42e8-49ce-8c23-e1f8576279e2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:31:47Z"
+    "lastCheckedAt": "2026-12-24T10:28:14Z"
   },
   {
     "id": "aws_e9b8e9803712b077180f",
@@ -4746,7 +5508,7 @@
       "2a491fff-327b-4a67-bcc2-b812de471ed1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:17:31Z"
+    "lastCheckedAt": "2026-12-23T23:42:48Z"
   },
   {
     "id": "aws_aecdfd83f6c4ec721f33",
@@ -4765,7 +5527,7 @@
       "db813445-6093-4fa6-ad76-12bd4d68ba0f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:31:57Z"
+    "lastCheckedAt": "2026-12-24T01:50:50Z"
   },
   {
     "id": "aws_6ddf75ac5f4b6fc347a7",
@@ -4786,7 +5548,26 @@
       "RS:radio-maestro"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:13:13Z"
+    "lastCheckedAt": "2026-12-24T01:43:46Z"
+  },
+  {
+    "id": "aws_9cd7d94ee530e9ef7ee0",
+    "stationId": "awb_6e8bda7cee5e46c77f79",
+    "name": "Radio MAG Obrenovac",
+    "country": "RS",
+    "url": "https://mojaudio.stream/proxy/studiomag/stream",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d36a9fbe-bbe4-4a6b-a884-75766b08601d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_08895aac370a346fab24",
@@ -4805,7 +5586,7 @@
       "bbbcf668-7274-4a61-87da-c3cfff29c8ae"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:59:48Z"
+    "lastCheckedAt": "2026-12-23T23:42:48Z"
   },
   {
     "id": "aws_1488c643283710d28ecb",
@@ -4824,7 +5605,7 @@
       "5bc5eeb8-5a80-11e9-a622-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:41:17Z"
+    "lastCheckedAt": "2026-12-24T04:27:02Z"
   },
   {
     "id": "aws_56d6be8c074551fea6d2",
@@ -4843,7 +5624,7 @@
       "430e9ddb-5a84-11e9-a622-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:07:52Z"
+    "lastCheckedAt": "2026-12-24T00:17:53Z"
   },
   {
     "id": "aws_0d7e8881a10efdd180c0",
@@ -4862,7 +5643,7 @@
       "6c2ccadf-7bda-11e9-aa30-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:49:25Z"
+    "lastCheckedAt": "2026-12-24T09:56:25Z"
   },
   {
     "id": "aws_c2dba6bddcda88d65b25",
@@ -4881,7 +5662,7 @@
       "6176b78b-8297-434e-a64c-595944b736c6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:53:09Z"
+    "lastCheckedAt": "2026-12-23T23:12:44Z"
   },
   {
     "id": "aws_490a9338e11b2a9bfc3a",
@@ -4902,7 +5683,7 @@
       "RS:radio-morava"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:26:15Z"
+    "lastCheckedAt": "2026-12-23T23:24:48Z"
   },
   {
     "id": "aws_07aacb7169fb792ae5b2",
@@ -4921,7 +5702,7 @@
       "a5f1df7f-51d3-4281-9ee3-7a7fe62393c5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:21:11Z"
+    "lastCheckedAt": "2026-12-24T04:50:29Z"
   },
   {
     "id": "aws_76e2f4f80d3d78902d88",
@@ -4940,7 +5721,7 @@
       "f9daee92-36ef-48bb-a18e-c34a03ae46cb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:12:08Z"
+    "lastCheckedAt": "2026-12-24T03:13:12Z"
   },
   {
     "id": "aws_18c90534949d9967a77c",
@@ -4959,7 +5740,7 @@
       "9619de3d-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:23:01Z"
+    "lastCheckedAt": "2026-12-24T07:35:48Z"
   },
   {
     "id": "aws_4d7952a8aa1749ed9e0f",
@@ -4978,7 +5759,121 @@
       "b597fce8-11cd-11e9-a80b-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:22:03Z"
+    "lastCheckedAt": "2026-12-24T04:38:51Z"
+  },
+  {
+    "id": "aws_629785f874297903eb53",
+    "stationId": "awb_8b682e4b93b3f86fecdb",
+    "name": "Radio Novi Svet",
+    "country": "RS",
+    "url": "https://radio.dukahosting.com/8118/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "129b0d7e-4ce2-47f2-9f9f-1ca7068ce231"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_d2e6992a874302cd4685",
+    "stationId": "awb_6d62ac9f5f5639afaba6",
+    "name": "Radio Novosti",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti_1",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7af86c9d-fef7-4a90-874b-744cde414ce2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_d969bbad367332f6db72",
+    "stationId": "awb_3096054ee06b54aabb29",
+    "name": "Radio Novosti 100% Rock",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti3",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "97b7bc63-d732-4484-b033-227f4797eea3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_deba7ab89103c4654dc1",
+    "stationId": "awb_afd8c713b5f30e48cb31",
+    "name": "Radio Novosti 80's",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti9",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bdaf72c4-7556-463f-9f64-eab8c909c799"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_21c1127dac17c0fee9dc",
+    "stationId": "awb_805e2fb7937a01b93d59",
+    "name": "Radio Novosti Cafe",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti7",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "04290c1d-66f0-4142-8dd3-f2f1cb17cb12"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_45308857976f1cd9ac83",
+    "stationId": "awb_1396e5186c8b3e3e503d",
+    "name": "Radio Novosti Cosmopolitan",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti13",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dc246bfd-ef6a-4f80-94c2-43f2549aa0f2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
   },
   {
     "id": "aws_588df0ba0ef94fe0a13f",
@@ -4997,7 +5892,102 @@
       "a78afc16-e7d5-4a42-9513-2e2fb4fd0721"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:23:21Z"
+    "lastCheckedAt": "2026-12-24T06:31:53Z"
+  },
+  {
+    "id": "aws_44519b6851df08a09dc5",
+    "stationId": "awb_fe35aa2cc690f2af31fd",
+    "name": "Radio Novosti Extra",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti5",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c0d2d8bf-d3fd-460d-b804-03d1e9dc8563"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_8f479d6999e989c569df",
+    "stationId": "awb_72390f2d0af6c8a5df09",
+    "name": "Radio Novosti Folk",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti4",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "aadbf336-0a5e-4f01-ac64-ad239d2008e3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_eb5a671b3bcf449d73d9",
+    "stationId": "awb_9f3ef5467c436f42d97c",
+    "name": "Radio Novosti Fresh",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti8",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b5758b4c-6b9d-4e6d-ba40-656649f893d8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_52a7b6c5093d8f2dadca",
+    "stationId": "awb_fa5e0db1ee91a5ca745f",
+    "name": "Radio Novosti Retro",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti6",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6eff88ad-18ca-4e69-ab40-c73a1d04f772"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
+  },
+  {
+    "id": "aws_50d04a438c4fcc14107e",
+    "stationId": "awb_6a556a66c85d3901b01e",
+    "name": "Radio Novosti Symphony",
+    "country": "RS",
+    "url": "https://novosti.radiostreaming.rs/novosti10",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a51ef482-bb2a-4d17-a0a6-d9fe62f39324"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:19:43Z"
   },
   {
     "id": "aws_37f9273e29a4f3dfd96d",
@@ -5016,7 +6006,26 @@
       "ebe45927-da2e-4546-94f0-fd168bb0e192"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:55:27Z"
+    "lastCheckedAt": "2026-12-24T10:12:33Z"
+  },
+  {
+    "id": "aws_ccaaa377a0052c8aeaeb",
+    "stationId": "awb_4a4f919b3bc1f8748c32",
+    "name": "Radio Odavde do Večnosti",
+    "country": "RS",
+    "url": "https://stream1.unlimited.rs:7034/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1d11616f-c2e6-4600-be44-090cb34793a5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_ff68e758e04c110ba35d",
@@ -5035,7 +6044,7 @@
       "38300fe2-749f-413a-b0e8-37ed94627c97"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:52:54Z"
+    "lastCheckedAt": "2026-12-24T07:00:51Z"
   },
   {
     "id": "aws_093252559703dc93e7ed",
@@ -5054,7 +6063,7 @@
       "26a8d0e2-7bf6-41a0-9f6e-63d101cb978b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T15:58:52Z"
+    "lastCheckedAt": "2026-12-23T16:01:21Z"
   },
   {
     "id": "aws_1f8d189e3c59fa8a2492",
@@ -5075,7 +6084,26 @@
       "RS:radio-patrola-021"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:34:10Z"
+    "lastCheckedAt": "2026-12-24T03:57:46Z"
+  },
+  {
+    "id": "aws_ab411824d0ba465bd1ee",
+    "stationId": "awb_6240045a95328a1358fa",
+    "name": "Radio Pikolo",
+    "country": "RS",
+    "url": "https://mhpanel2.mediahosting025.com/listen/radio_pikolo/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b4cadfb4-afcb-4502-afd5-8984ac84234c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_2be3c01563fdce12f05b",
@@ -5094,7 +6122,7 @@
       "13f6579f-f2a4-11e9-a96c-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:10:22Z"
+    "lastCheckedAt": "2026-12-24T07:44:06Z"
   },
   {
     "id": "aws_8fa0987424e8158f89cb",
@@ -5115,7 +6143,7 @@
       "e3451b3c-7492-46e8-b5b3-5211dee58815"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:35:52Z"
+    "lastCheckedAt": "2026-12-24T08:48:19Z"
   },
   {
     "id": "aws_e73721001cbca6c75e7e",
@@ -5134,7 +6162,7 @@
       "bff5aa01-8526-401d-973b-412beb8f43e2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:54:55Z"
+    "lastCheckedAt": "2026-12-24T03:47:20Z"
   },
   {
     "id": "aws_2c999b1841e3ec9e71e5",
@@ -5153,7 +6181,7 @@
       "cf573473-31d9-4d06-9caa-188a7f8eff10"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:15:44Z"
+    "lastCheckedAt": "2026-12-24T07:11:38Z"
   },
   {
     "id": "aws_d34f13087a42922a3176",
@@ -5172,7 +6200,7 @@
       "da729dbd-de95-4a59-b039-17756b0df6fc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:17:28Z"
+    "lastCheckedAt": "2026-12-24T09:37:37Z"
   },
   {
     "id": "aws_f43ad4950e933b441f51",
@@ -5191,7 +6219,7 @@
       "bfb8db72-5359-44fe-92e8-7727cb78e42e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:34:38Z"
+    "lastCheckedAt": "2026-12-24T06:31:34Z"
   },
   {
     "id": "aws_238856473f7e34c397ee",
@@ -5210,7 +6238,7 @@
       "c3cf26a1-f5ed-47b7-9fdd-aa23284cb801"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:55:01Z"
+    "lastCheckedAt": "2026-12-24T00:54:38Z"
   },
   {
     "id": "aws_ce9845490719615b951f",
@@ -5231,7 +6259,45 @@
       "a971e67f-fa4f-479c-b4b9-989b540f5f77"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:22:49Z"
+    "lastCheckedAt": "2026-12-24T08:24:43Z"
+  },
+  {
+    "id": "aws_b198636810ed2065929d",
+    "stationId": "awb_012defd7396611eb3433",
+    "name": "Radio Ritam Srca Rock & Pop",
+    "country": "RS",
+    "url": "https://s2.radio.co/s80eb57671/listen",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "05bec23c-478f-4f79-b66d-365fd98861e0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
+  },
+  {
+    "id": "aws_8ac82628cfef354f4a15",
+    "stationId": "awb_a5c4614e82f480f9269a",
+    "name": "Radio Rodna Gruda",
+    "country": "RS",
+    "url": "http://live.radiorodnagruda.net:9203/;stream.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c9e02cc6-2d2a-4d2b-aabb-889ce49042c5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_c420cc8a397501f0f94a",
@@ -5250,7 +6316,7 @@
       "ddcaf5ef-78f4-4ac9-94db-64a1946815d1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-23T09:59:49Z"
+    "lastCheckedAt": "2026-12-24T01:36:16Z"
   },
   {
     "id": "aws_9674bad7fb2bc51181d4",
@@ -5269,7 +6335,7 @@
       "1ed9bf56-b78e-11e9-acb2-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:41:28Z"
+    "lastCheckedAt": "2026-12-24T05:30:04Z"
   },
   {
     "id": "aws_188677e8f5687d24742f",
@@ -5290,7 +6356,7 @@
       "RS:radio-s-2000-e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:34:39Z"
+    "lastCheckedAt": "2026-12-24T09:56:25Z"
   },
   {
     "id": "aws_acdc585de39b99cdf151",
@@ -5311,7 +6377,7 @@
       "b9a14f65-9e0e-45bb-9556-7b635e93f01f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:02:32Z"
+    "lastCheckedAt": "2026-12-24T02:32:41Z"
   },
   {
     "id": "aws_dc3be26ad4f73b9ed8e7",
@@ -5332,7 +6398,7 @@
       "RS:radio-s-80e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:13:57Z"
+    "lastCheckedAt": "2026-12-24T00:20:16Z"
   },
   {
     "id": "aws_1ab126f3f98be4a8613a",
@@ -5351,7 +6417,7 @@
       "fd490f13-4a55-40af-ab91-ab4accfb9b42"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:10:02Z"
+    "lastCheckedAt": "2026-12-24T05:00:35Z"
   },
   {
     "id": "aws_90c6edc31e937570d0a4",
@@ -5370,7 +6436,7 @@
       "8e448432-0e90-462c-bb2d-adf87f0193e2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:21:48Z"
+    "lastCheckedAt": "2026-12-24T04:32:19Z"
   },
   {
     "id": "aws_42f303faa4edb3191022",
@@ -5391,7 +6457,7 @@
       "c8702546-4543-4b52-93a4-54264f6272a5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:02:04Z"
+    "lastCheckedAt": "2026-12-24T04:27:02Z"
   },
   {
     "id": "aws_ee2196db04ae86217aa0",
@@ -5410,7 +6476,7 @@
       "38b35eae-6c1f-4d2c-92f6-3a63af18a573"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:47:36Z"
+    "lastCheckedAt": "2026-12-23T20:49:25Z"
   },
   {
     "id": "aws_b5accb52cadc68e11a7e",
@@ -5431,7 +6497,7 @@
       "RS:radio-s-classic"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:39:11Z"
+    "lastCheckedAt": "2026-12-24T08:24:42Z"
   },
   {
     "id": "aws_2248b1b54ebd4da188c3",
@@ -5452,7 +6518,7 @@
       "RS:radio-s-dance"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:28:04Z"
+    "lastCheckedAt": "2026-12-24T10:23:08Z"
   },
   {
     "id": "aws_8513cdd791c13ee0f510",
@@ -5471,7 +6537,7 @@
       "0dffe4b6-e72f-4ce7-b8b1-d08d743fda9f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:57:30Z"
+    "lastCheckedAt": "2026-12-24T09:14:56Z"
   },
   {
     "id": "aws_2e74270ef47c87357a81",
@@ -5511,7 +6577,7 @@
       "RS:radio-s-ex-yu"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:47:57Z"
+    "lastCheckedAt": "2026-12-23T23:42:48Z"
   },
   {
     "id": "aws_c843601c1520be66ff2e",
@@ -5532,7 +6598,7 @@
       "RS:radio-s-folk-stars"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:08:17Z"
+    "lastCheckedAt": "2026-12-24T06:34:59Z"
   },
   {
     "id": "aws_962d0637da278fc40c94",
@@ -5553,7 +6619,7 @@
       "RS:radio-s-gold"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:45:28Z"
+    "lastCheckedAt": "2026-12-24T08:48:43Z"
   },
   {
     "id": "aws_ea39c377bf7d83808368",
@@ -5574,7 +6640,7 @@
       "af433211-fb06-43a3-b6de-a5dc1577633b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:47:57Z"
+    "lastCheckedAt": "2026-12-23T22:11:09Z"
   },
   {
     "id": "aws_350d0e4d33ea06c2b5e3",
@@ -5593,7 +6659,7 @@
       "ce295dce-334b-40c4-a88a-c8fdd59800ee"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:01:37Z"
+    "lastCheckedAt": "2026-12-24T01:30:30Z"
   },
   {
     "id": "aws_8ffec18acfca8fe1bf05",
@@ -5614,7 +6680,7 @@
       "d3defb76-6718-4aad-ac58-67869efc9aaa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:01:14Z"
+    "lastCheckedAt": "2026-12-24T02:27:19Z"
   },
   {
     "id": "aws_a3c0af0d1341d12ed1e1",
@@ -5635,7 +6701,7 @@
       "RS:radio-s-juzni"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:11:02Z"
+    "lastCheckedAt": "2026-12-23T19:28:18Z"
   },
   {
     "id": "aws_acf42f82eb8d8435b810",
@@ -5654,7 +6720,7 @@
       "7fe1ef78-9624-42f1-add0-d3b7cd93cd84"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:27:39Z"
+    "lastCheckedAt": "2026-12-24T07:50:52Z"
   },
   {
     "id": "aws_6135f2ab69b3ce185587",
@@ -5675,7 +6741,7 @@
       "b7f23bfb-9a8e-41b4-8934-025dd895b1f6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:25:52Z"
+    "lastCheckedAt": "2026-12-24T02:32:41Z"
   },
   {
     "id": "aws_4de6a680bb5d794b6415",
@@ -5696,7 +6762,7 @@
       "RS:radio-s-latino"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:46:44Z"
+    "lastCheckedAt": "2026-12-24T08:10:28Z"
   },
   {
     "id": "aws_27ef1918bfd55740e565",
@@ -5717,7 +6783,7 @@
       "RS:radio-s-lounge"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:40:38Z"
+    "lastCheckedAt": "2026-12-24T08:37:26Z"
   },
   {
     "id": "aws_04bbd74f4286faac4bf7",
@@ -5738,7 +6804,7 @@
       "RS:radio-s-mix"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:28:12Z"
+    "lastCheckedAt": "2026-12-24T06:44:38Z"
   },
   {
     "id": "aws_e7ab1a0a32e9294cf0af",
@@ -5759,7 +6825,7 @@
       "c3118240-d521-4f78-a75d-c0a9a0eb8d77"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:55:02Z"
+    "lastCheckedAt": "2026-12-24T01:05:34Z"
   },
   {
     "id": "aws_78897181fd28ac8af700",
@@ -5780,7 +6846,7 @@
       "fa0f6975-f097-4b61-89af-27f86bb69d19"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:58:58Z"
+    "lastCheckedAt": "2026-12-24T06:13:11Z"
   },
   {
     "id": "aws_6b05acf5a50631397225",
@@ -5799,7 +6865,7 @@
       "620141bb-e39d-4466-b1b2-466f2098cb17"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:25:52Z"
+    "lastCheckedAt": "2026-12-24T02:47:15Z"
   },
   {
     "id": "aws_240061ead3efb6e47eca",
@@ -5820,7 +6886,7 @@
       "RS:radio-s-pop-rock"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:13:37Z"
+    "lastCheckedAt": "2026-12-24T08:22:32Z"
   },
   {
     "id": "aws_ec310a9231cb34e0fdd5",
@@ -5841,7 +6907,7 @@
       "RS:radio-s-pop-ballads"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:20:33Z"
+    "lastCheckedAt": "2026-12-24T08:35:15Z"
   },
   {
     "id": "aws_b73dc3dd1ce723bce127",
@@ -5862,7 +6928,7 @@
       "RS:radio-s-pop-folk"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:40:17Z"
+    "lastCheckedAt": "2026-12-23T20:52:24Z"
   },
   {
     "id": "aws_f81be1f5f984813364dd",
@@ -5881,7 +6947,7 @@
       "481fe1a9-2519-4d5c-8a67-32898ea422be"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:54:20Z"
+    "lastCheckedAt": "2026-12-23T16:57:32Z"
   },
   {
     "id": "aws_197b92e536bf73abe839",
@@ -5902,7 +6968,7 @@
       "ddd0cab0-67b4-4196-837b-21aed57b1b2d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:56:47Z"
+    "lastCheckedAt": "2026-12-24T04:12:20Z"
   },
   {
     "id": "aws_10c92b39a35cf28cb53c",
@@ -5923,7 +6989,7 @@
       "RS:radio-s-rock-ballads"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:04:28Z"
+    "lastCheckedAt": "2026-12-24T06:08:05Z"
   },
   {
     "id": "aws_1b19512265f2a57f50cf",
@@ -5944,7 +7010,7 @@
       "f55b8afc-eb40-4725-ad05-e583719311f4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:28:12Z"
+    "lastCheckedAt": "2026-12-24T09:14:56Z"
   },
   {
     "id": "aws_da1a13096650e9e912e7",
@@ -5965,7 +7031,7 @@
       "RS:radio-s-sport-urban"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:36:26Z"
+    "lastCheckedAt": "2026-12-24T07:24:11Z"
   },
   {
     "id": "aws_7d16faf3b6ff0a7c92f8",
@@ -5986,7 +7052,7 @@
       "c0d363e9-32df-49cf-abbd-025fc35a2de1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:32:38Z"
+    "lastCheckedAt": "2026-12-24T01:35:45Z"
   },
   {
     "id": "aws_1a8cd3d20e7db1a62b1b",
@@ -6007,7 +7073,7 @@
       "RS:radio-s-trap-rap"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:45:05Z"
+    "lastCheckedAt": "2026-12-23T21:13:25Z"
   },
   {
     "id": "aws_7872e0a60ac93b1be9f9",
@@ -6028,7 +7094,7 @@
       "RS:radio-s-xtra"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:14:02Z"
+    "lastCheckedAt": "2026-12-24T08:12:40Z"
   },
   {
     "id": "aws_18c177a56bb09ea118ae",
@@ -6047,7 +7113,26 @@
       "f1480b88-c069-4424-ba3a-5222e5dda3db"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:41:46Z"
+    "lastCheckedAt": "2026-12-24T09:53:13Z"
+  },
+  {
+    "id": "aws_06f9864f5d840fd1f246",
+    "stationId": "awb_1acd7d7b2e3299eabc47",
+    "name": "Radio S Zavičaj",
+    "country": "RS",
+    "url": "https://stream.radios.rs:9040/stream",
+    "codec": "aac+",
+    "bitrate": 32,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "52f94018-ce87-4191-9493-645a712d3ce0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_65bf961a6407c447fd8b",
@@ -6066,7 +7151,7 @@
       "96edc994-64de-11e8-b15b-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:18:00Z"
+    "lastCheckedAt": "2026-12-24T05:26:03Z"
   },
   {
     "id": "aws_340ab6a60ce79b278a32",
@@ -6087,7 +7172,7 @@
       "ee16d62a-c4ba-4bb0-be5b-2ddaa571a0ba"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:25:47Z"
+    "lastCheckedAt": "2026-12-24T07:40:08Z"
   },
   {
     "id": "aws_0b1a1d0093eb282a6432",
@@ -6106,7 +7191,7 @@
       "d24068ef-3cdb-41fd-b929-175490049a17"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:25:00Z"
+    "lastCheckedAt": "2026-12-24T07:27:36Z"
   },
   {
     "id": "aws_d798215de30b56c4cf66",
@@ -6125,7 +7210,7 @@
       "f946a9d9-31de-4b07-be97-0ae734f8bc78"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:44:37Z"
+    "lastCheckedAt": "2026-12-24T02:32:41Z"
   },
   {
     "id": "aws_6603e769753a1109eb59",
@@ -6163,7 +7248,7 @@
       "bfbe02c2-eadc-4d37-9f69-f57104aad8aa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:26:48Z"
+    "lastCheckedAt": "2026-12-24T09:50:58Z"
   },
   {
     "id": "aws_ba5895bef9a90994eb23",
@@ -6182,7 +7267,26 @@
       "99eab096-d331-4a4f-9f8f-5e864710d853"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:25:52Z"
+    "lastCheckedAt": "2026-12-24T06:13:11Z"
+  },
+  {
+    "id": "aws_757f11bf82ed578ac91b",
+    "stationId": "awb_a657c70229699003e39d",
+    "name": "Radio S3",
+    "country": "RS",
+    "url": "https://stream.radios.rs:9004/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ac41ca54-5445-497a-b446-3879dd26c237"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:08:13Z"
   },
   {
     "id": "aws_106d2ae4953043ebb0a1",
@@ -6203,7 +7307,7 @@
       "d330d0b5-cd47-448b-a31a-6beba8523f02"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:23:01Z"
+    "lastCheckedAt": "2026-12-24T06:26:15Z"
   },
   {
     "id": "aws_7fb971f9ee6715beb7ed",
@@ -6224,7 +7328,7 @@
       "RS:radio-s3-juzni"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:01:43Z"
+    "lastCheckedAt": "2026-12-24T06:26:02Z"
   },
   {
     "id": "aws_49a6798226d8e40b1f92",
@@ -6245,7 +7349,7 @@
       "d6e1ff18-6c76-4fb4-a978-fcc78a7b5706"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:15:33Z"
+    "lastCheckedAt": "2026-12-24T03:21:48Z"
   },
   {
     "id": "aws_e7b9482078911bbc8aaa",
@@ -6266,7 +7370,7 @@
       "RS:radio-s3-trap-and-rap"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:40:45Z"
+    "lastCheckedAt": "2026-12-24T07:01:05Z"
   },
   {
     "id": "aws_01af1fe12471d02ea746",
@@ -6285,7 +7389,7 @@
       "16844f50-34b8-46b5-b95e-ea26fa448714"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:24:44Z"
+    "lastCheckedAt": "2026-12-24T07:27:36Z"
   },
   {
     "id": "aws_be74a2792de0f5bc48a4",
@@ -6306,7 +7410,7 @@
       "RS:radio-s4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:36:26Z"
+    "lastCheckedAt": "2026-12-24T08:07:26Z"
   },
   {
     "id": "aws_81c77dd00bbf4090ff59",
@@ -6325,7 +7429,7 @@
       "2e734c07-144f-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:28:12Z"
+    "lastCheckedAt": "2026-12-24T07:11:38Z"
   },
   {
     "id": "aws_5ce093ee64a98c9c23bd",
@@ -6346,7 +7450,7 @@
       "RS:radio-san-loznica"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:56:08Z"
+    "lastCheckedAt": "2026-12-24T05:03:23Z"
   },
   {
     "id": "aws_acab4f7d086718520e90",
@@ -6365,7 +7469,26 @@
       "2c33db50-05b4-4f64-82a0-65ae8fd6b36a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:27:58Z"
+    "lastCheckedAt": "2026-12-24T04:04:09Z"
+  },
+  {
+    "id": "aws_0b22c84c529538116955",
+    "stationId": "awb_be1299a33001c4d4d781",
+    "name": "Radio Santos Zrenjanin",
+    "country": "RS",
+    "url": "https://radio.simplecloud.rs:8311/listen.pls?sid=1",
+    "codec": "aac+",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bb16e06f-7c76-4cb1-ae74-72ce5b1f14a6"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_e56b889890bb6534f9f2",
@@ -6384,7 +7507,7 @@
       "bdb0d10e-48e8-45d5-9f7b-6d7ea00f6af5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:57:00Z"
+    "lastCheckedAt": "2026-12-24T04:37:05Z"
   },
   {
     "id": "aws_1a2ced06560ead988515",
@@ -6403,7 +7526,26 @@
       "0ed57735-b198-4343-b91e-69a85533a3ae"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:12:13Z"
+    "lastCheckedAt": "2026-12-23T21:16:24Z"
+  },
+  {
+    "id": "aws_ff9d72347fdba88c863d",
+    "stationId": "awb_3a8f6b334545c3ca676a",
+    "name": "Radio Signal Novi Sad",
+    "country": "RS",
+    "url": "https://radio.dukahosting.com/8082/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f37e61a2-e8a0-4120-ac32-878545713bde"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_091ff68690988c253eb2",
@@ -6422,7 +7564,7 @@
       "4139a23c-1d69-4fbb-8e8f-34389d828534"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:51:51Z"
+    "lastCheckedAt": "2026-12-24T09:50:58Z"
   },
   {
     "id": "aws_6b4ddcb313693b33c64e",
@@ -6443,7 +7585,7 @@
       "RS:radio-skay"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:22:20Z"
+    "lastCheckedAt": "2026-12-23T23:07:32Z"
   },
   {
     "id": "aws_e6cf2968d7ea871cfcd6",
@@ -6462,7 +7604,7 @@
       "5026d307-7f20-488f-9869-941f356ccf78"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:00:20Z"
+    "lastCheckedAt": "2026-12-23T18:14:38Z"
   },
   {
     "id": "aws_c2a14b9c4eafac819376",
@@ -6481,7 +7623,7 @@
       "6b308c2a-523a-4453-9e89-2e8d4c441652"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:02:32Z"
+    "lastCheckedAt": "2026-12-24T01:50:50Z"
   },
   {
     "id": "aws_a79bd22e14594711b31a",
@@ -6502,7 +7644,7 @@
       "RS:radio-sloboda-kraljevo"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:13:23Z"
+    "lastCheckedAt": "2026-12-23T23:20:43Z"
   },
   {
     "id": "aws_c42e59a551268b26e78f",
@@ -6521,7 +7663,7 @@
       "f83bf9c2-fcfe-4880-8195-27b7a68ac9c7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:29:55Z"
+    "lastCheckedAt": "2026-12-24T03:35:55Z"
   },
   {
     "id": "aws_5e967fedacccad9fd891",
@@ -6540,7 +7682,7 @@
       "fb15114d-87f2-4a14-9322-03b797c10c31"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:07:18Z"
+    "lastCheckedAt": "2026-12-24T00:16:07Z"
   },
   {
     "id": "aws_dde1b6cbf1207dd67017",
@@ -6561,7 +7703,7 @@
       "eec94976-7d89-4afd-a37a-57137f7bbf50"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:23:52Z"
+    "lastCheckedAt": "2026-12-24T06:32:27Z"
   },
   {
     "id": "aws_444a6e9a2f647b8d12af",
@@ -6582,7 +7724,7 @@
       "e6c98f7a-865a-4e38-bc77-872262bb4d2a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:04:07Z"
+    "lastCheckedAt": "2026-12-24T06:58:59Z"
   },
   {
     "id": "aws_8f015729b4eb50ecb09e",
@@ -6601,7 +7743,26 @@
       "0db0b0b0-b89e-4be1-a2e1-dec53820a7cc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:07:52Z"
+    "lastCheckedAt": "2026-12-24T00:35:22Z"
+  },
+  {
+    "id": "aws_92c9f010e78f5ce265d3",
+    "stationId": "awb_93247af44f1cc2e8b730",
+    "name": "Radio Srpski Sion",
+    "country": "RS",
+    "url": "https://radio.cyberguard.rs/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5356e5a3-b926-4cf5-a9ef-123fe1b98b68"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_7843ee4fc27ac5bb9817",
@@ -6620,7 +7781,7 @@
       "a853adfd-d27f-45be-8fcc-427ce89ae162"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T21:42:47Z"
+    "lastCheckedAt": "2026-12-23T22:05:21Z"
   },
   {
     "id": "aws_53eaf162c341feb47274",
@@ -6639,7 +7800,7 @@
       "31805bba-ea45-4636-85e3-0767fd6cc501"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:46:43Z"
+    "lastCheckedAt": "2026-12-24T06:26:15Z"
   },
   {
     "id": "aws_90cee8cdaaa12551be23",
@@ -6658,7 +7819,7 @@
       "2da7d113-21ee-47c5-ace1-0dde304fb136"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:00:06Z"
+    "lastCheckedAt": "2026-12-24T04:01:50Z"
   },
   {
     "id": "aws_84ee2bb0f5704c190824",
@@ -6677,7 +7838,83 @@
       "f9a75cc9-aa3f-47f6-aa25-b6e0d9533c6f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:57:30Z"
+    "lastCheckedAt": "2026-12-24T08:29:58Z"
+  },
+  {
+    "id": "aws_903f78c0ac22e4b05cf0",
+    "stationId": "awb_622ebdf25eab486cecf6",
+    "name": "Radio Stari Grad - Dvojka",
+    "country": "RS",
+    "url": "https://stream.rsg.rs/dvojka/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cad4919e-a53c-4da2-bf5d-debb8643d2a4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_f0f20e74ff4e9430fbfd",
+    "stationId": "awb_68ef0b5bce447805b89c",
+    "name": "Radio Stari Grad - Folk",
+    "country": "RS",
+    "url": "https://stream.rsg.rs/folk/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "18d2ee90-b8d1-4def-b340-5ebb0c07004b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_9d2d748913cbe7950cb4",
+    "stationId": "awb_86e0c1d87bb6d6949ca9",
+    "name": "Radio Stari Grad - Pop",
+    "country": "RS",
+    "url": "https://stream.rsg.rs/pop/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0a80024d-2587-45e5-ac09-2f367688233a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_966c943fa437a6015158",
+    "stationId": "awb_a3b5a3947e8864890ec8",
+    "name": "Radio Stari Grad - Trending (Top 44)",
+    "country": "RS",
+    "url": "https://stream.rsg.rs/trending/",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a193ece2-5956-449b-93c2-199e79eb3d27"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
   },
   {
     "id": "aws_d8285f711e23483395be",
@@ -6696,7 +7933,7 @@
       "96188acd-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:09:42Z"
+    "lastCheckedAt": "2026-12-24T06:30:32Z"
   },
   {
     "id": "aws_5b1edc3b8fa4db76b489",
@@ -6715,7 +7952,7 @@
       "412e1f3c-831b-4590-a9c6-adb5637f0c13"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:08:41Z"
+    "lastCheckedAt": "2026-12-24T08:42:06Z"
   },
   {
     "id": "aws_e5c476553539c62f931d",
@@ -6736,7 +7973,45 @@
       "acf5ee7c-2d17-4714-8a0b-1db39a9343b4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:42:14Z"
+    "lastCheckedAt": "2026-12-24T02:57:38Z"
+  },
+  {
+    "id": "aws_8dae73faf4f8ffaeb1c3",
+    "stationId": "awb_b370c64587b926153b7a",
+    "name": "Radio Šumadinac EX YU",
+    "country": "RS",
+    "url": "https://media.srb-streaming.com:8002/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b24fffb1-4a79-4209-ac00-c7875d6ab0ef"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_3ba2599fabef21cc19c7",
+    "stationId": "awb_6197399ef461d65c99b3",
+    "name": "Radio Šumadinac Folk",
+    "country": "RS",
+    "url": "https://media.srb-streaming.com:8004/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "14108042-d1b0-417e-8567-d741ac4a5ba4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
   },
   {
     "id": "aws_547072abf820c1867f46",
@@ -6757,7 +8032,26 @@
       "RS:radio-sumadinac-juzni-vetar"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:41:18Z"
+    "lastCheckedAt": "2026-12-24T00:45:33Z"
+  },
+  {
+    "id": "aws_78021e567c104ddba2e4",
+    "stationId": "awb_dfc9737b6555fc65e2e8",
+    "name": "Radio Šumadinac Kolo",
+    "country": "RS",
+    "url": "https://media.srb-streaming.com:8040/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e42da45d-5196-4b4a-95f2-a5a9b16a9bde"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
   },
   {
     "id": "aws_6521ebc78e444dcaf0e3",
@@ -6778,7 +8072,7 @@
       "f7a56bbc-06a2-47eb-b014-04b1e2bfa5db"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:18:06Z"
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
   },
   {
     "id": "aws_3c6668108f46751ca8eb",
@@ -6799,7 +8093,64 @@
       "RS:radio-sumadinac-narodna"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:28:37Z"
+    "lastCheckedAt": "2026-12-24T03:37:41Z"
+  },
+  {
+    "id": "aws_02a2f6cdfe2466e3e100",
+    "stationId": "awb_c39ad8ebaf5ff3721235",
+    "name": "Radio Šumadinac Sevdah",
+    "country": "RS",
+    "url": "https://media.srb-streaming.com:8044/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "856d6e5b-ddcb-4a80-bdfb-07be115d7c5d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_bd14941f861d77502392",
+    "stationId": "awb_1f7daca7033d63bbad76",
+    "name": "Radio Šumadinac Starogradska",
+    "country": "RS",
+    "url": "https://media.srb-streaming.com:8046/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b5a3d804-8925-4298-9750-018f9c29bd3a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_c39cbcd85a520dc33745",
+    "stationId": "awb_a4c143240da07ba909f6",
+    "name": "Radio Šumadinac Strana",
+    "country": "RS",
+    "url": "https://media.srb-streaming.com:8060/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0fb0d2f2-12fd-4313-9ba2-d6a16428c5a0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
   },
   {
     "id": "aws_52c5003fd1f8e7323468",
@@ -6818,7 +8169,26 @@
       "249a2f45-b384-4df8-be0f-d2ddfa74cfa3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:01:11Z"
+    "lastCheckedAt": "2026-12-24T10:23:08Z"
+  },
+  {
+    "id": "aws_7dea6948585dbc537265",
+    "stationId": "awb_a4510aa32870fa9fef21",
+    "name": "Radio Tarantula",
+    "country": "RS",
+    "url": "https://a2.asurahosting.com:8400/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "457aba97-8c56-4cf9-ac5e-33e67fc7917c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_fab1f36ea2c1e6e3741c",
@@ -6837,7 +8207,7 @@
       "32b770c2-bc31-4b01-bc86-84351cb99e10"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T16:21:16Z"
+    "lastCheckedAt": "2026-12-23T16:24:26Z"
   },
   {
     "id": "aws_b3e4dc86bcb1bda6517f",
@@ -6858,7 +8228,7 @@
       "dc34b468-4fef-4ef9-a060-8d80ba46ce29"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:53:28Z"
+    "lastCheckedAt": "2026-12-24T07:56:44Z"
   },
   {
     "id": "aws_56042c333f68dc71a438",
@@ -6877,7 +8247,26 @@
       "5417a630-99d5-45df-bbd2-07b6b7055efb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:14:41Z"
+    "lastCheckedAt": "2026-12-24T04:32:41Z"
+  },
+  {
+    "id": "aws_c9dbe3f2d8dfc69b9f52",
+    "stationId": "awb_42bbc23fdd69cbfcf9f7",
+    "name": "Radio Una Bečej",
+    "country": "RS",
+    "url": "https://stream.zeno.fm/vq1hfpen8x8uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "27f62cf4-50f5-420d-90d9-6416216663ce"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_fe45e4dbb9b62620695b",
@@ -6896,7 +8285,7 @@
       "391cb605-04a1-461c-8d8a-990fba344c41"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:49:28Z"
+    "lastCheckedAt": "2026-12-24T03:36:13Z"
   },
   {
     "id": "aws_8f34b45ec90696beab29",
@@ -6915,7 +8304,7 @@
       "c78a3978-7ef0-47c2-89f7-0e97cd748a04"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:28:12Z"
+    "lastCheckedAt": "2026-12-24T05:51:22Z"
   },
   {
     "id": "aws_9d4d59e67bd6792a2c27",
@@ -6934,7 +8323,7 @@
       "c004e6fa-2ea1-4199-ba96-8092bdd6e760"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:01:46Z"
+    "lastCheckedAt": "2026-12-24T01:09:19Z"
   },
   {
     "id": "aws_f2ebe62c2ca7ddb46d86",
@@ -6953,7 +8342,7 @@
       "c7df8c0b-143f-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:12:01Z"
+    "lastCheckedAt": "2026-12-23T19:17:18Z"
   },
   {
     "id": "aws_bef99e0223eb9d81d997",
@@ -6972,7 +8361,7 @@
       "473c6083-7b90-4dd8-a35a-a9193eda3015"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:01:11Z"
+    "lastCheckedAt": "2026-12-24T09:42:55Z"
   },
   {
     "id": "aws_04e340e0c5197e61210d",
@@ -6991,7 +8380,7 @@
       "576a771b-e8e2-4370-bcab-87a13118ca9a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:21:34Z"
+    "lastCheckedAt": "2026-12-24T05:09:52Z"
   },
   {
     "id": "aws_88e2a1a0adc0eac7ea26",
@@ -7010,14 +8399,14 @@
       "c2f40439-c768-46eb-a2e8-d8fb87c22741"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-23T10:14:38Z"
+    "lastCheckedAt": "2026-12-24T06:37:49Z"
   },
   {
     "id": "aws_f85242912ad27d041827",
     "stationId": "awb_6703e9402f79a042de4a",
     "name": "RADIO.D59B",
     "country": "RS",
-    "url": "http://n06.radiojar.com/gn6dqzhf9mzuv",
+    "url": "http://n11.radiojar.com/gn6dqzhf9mzuv",
     "codec": "mp3",
     "bitrate": 0,
     "protocol": "http",
@@ -7029,7 +8418,7 @@
       "025e6fba-d2eb-45ca-9b9b-ffa08ae49806"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:51:26Z"
+    "lastCheckedAt": "2026-12-24T05:48:52Z"
   },
   {
     "id": "aws_d9be3c78f879d584a355",
@@ -7050,7 +8439,7 @@
       "da5f8fc8-6e8a-4d7d-bad7-e9ea957d78bf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:15:01Z"
+    "lastCheckedAt": "2026-12-24T04:26:35Z"
   },
   {
     "id": "aws_abe0db86cb6a2f410657",
@@ -7071,7 +8460,7 @@
       "bfcfd328-fe96-4f4f-9044-623ba6341078"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T19:28:18Z"
+    "lastCheckedAt": "2026-12-23T20:17:58Z"
   },
   {
     "id": "aws_2a6cb114e93192c16c3e",
@@ -7090,7 +8479,7 @@
       "00ed507b-9dc1-4ad9-b855-f04f95a7f0bc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:29:19Z"
+    "lastCheckedAt": "2026-12-24T03:37:50Z"
   },
   {
     "id": "aws_9ea0f2190a90a405f64a",
@@ -7109,7 +8498,7 @@
       "326954aa-5ff3-4242-a275-4e85379b52d6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T10:00:56Z"
+    "lastCheckedAt": "2026-12-24T10:12:22Z"
   },
   {
     "id": "aws_c55dd164c721c39e17bb",
@@ -7128,7 +8517,7 @@
       "d8cf4712-0fef-4617-8e9e-aafb4f9b1631"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:04:07Z"
+    "lastCheckedAt": "2026-12-24T05:10:26Z"
   },
   {
     "id": "aws_ee8be454454cb5f18f48",
@@ -7168,7 +8557,7 @@
       "db4feb1f-93ad-418d-8124-2896035429d3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:54:55Z"
+    "lastCheckedAt": "2026-12-24T04:27:02Z"
   },
   {
     "id": "aws_4b6cc7ebaaa331dba57d",
@@ -7189,7 +8578,7 @@
       "RS:rsg-party-time"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:29:52Z"
+    "lastCheckedAt": "2026-12-24T04:33:47Z"
   },
   {
     "id": "aws_88fa829a30d2cb6382c3",
@@ -7229,7 +8618,26 @@
       "RS:rsg-relax"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:18:30Z"
+    "lastCheckedAt": "2026-12-24T03:52:26Z"
+  },
+  {
+    "id": "aws_5e88155540cae5fb81f0",
+    "stationId": "awb_bb3c420d11b73df0556c",
+    "name": "RTI FM",
+    "country": "RS",
+    "url": "https://radio.dukahosting.com/8030/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e766eae0-5d43-4822-80bb-bc82fe14fa8a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_ab06f06f450c71150b39",
@@ -7248,7 +8656,7 @@
       "8f4affb4-a1ba-4f6d-a5a3-df4d84788e51"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:22:46Z"
+    "lastCheckedAt": "2026-12-23T23:30:17Z"
   },
   {
     "id": "aws_f2e3943ca51dc9a975bd",
@@ -7267,7 +8675,7 @@
       "74054117-207b-45e0-942c-51ff3659ecb1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:14:01Z"
+    "lastCheckedAt": "2026-12-24T06:46:44Z"
   },
   {
     "id": "aws_cc7d4cf43e76c8093c2b",
@@ -7286,7 +8694,121 @@
       "9502566c-6dc3-41e6-8efd-fb19c6757e0d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:31:03Z"
+    "lastCheckedAt": "2026-12-24T03:29:39Z"
+  },
+  {
+    "id": "aws_0f1fec4f38abe18ace66",
+    "stationId": "awb_9aed96ee2d436ab022ac",
+    "name": "Rubin Plus Radio 92.2 FM",
+    "country": "RS",
+    "url": "https://streaming.tvplus.rs:8000/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b6437e54-9847-44e8-a163-b8bbd85e8c79"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_d2db98fbfb25af0ad5ab",
+    "stationId": "awb_e0d3e47fcb471f78502e",
+    "name": "Rubin Plus Radio Boem",
+    "country": "RS",
+    "url": "https://streaming.tvplus.rs:8030/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "678d59b2-8b0b-458d-a6ad-7bd3cfa1810b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_152341e1237262971c5d",
+    "stationId": "awb_55d85480bfa181d6f831",
+    "name": "Rubin Plus Radio Caffe Lounge",
+    "country": "RS",
+    "url": "https://streaming.tvplus.rs:8040/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c9050ad3-57ab-44f1-8c0d-451cb9cbd3b4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_044afbc6e843fbe3c871",
+    "stationId": "awb_0d6fbe74324d035f6b9e",
+    "name": "Rubin Plus Radio Club",
+    "country": "RS",
+    "url": "https://streaming.tvplus.rs:8060/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "83e8e79e-01a1-4154-aa22-91eeef6c1499"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_8c379f05343d3b19fc7e",
+    "stationId": "awb_caa9479b60967c793009",
+    "name": "Rubin Plus Radio Mediteran",
+    "country": "RS",
+    "url": "https://streaming.tvplus.rs:8050/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f7e48bad-39eb-48d3-8964-6df2e118c145"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
+  },
+  {
+    "id": "aws_461dcb9084ff0b8f0001",
+    "stationId": "awb_6fb8e76cef36a7252459",
+    "name": "Rubin Plus Radio Pop Rock",
+    "country": "RS",
+    "url": "https://streaming.tvplus.rs:8010/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "504d2a4f-99e3-44e8-9be7-ff1bcd29849b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:42:46Z"
   },
   {
     "id": "aws_16bf2798fae78ed3f17e",
@@ -7324,7 +8846,7 @@
       "4fb07744-2b1e-4a0c-88fd-073684b4cd71"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:25:52Z"
+    "lastCheckedAt": "2026-12-24T03:05:59Z"
   },
   {
     "id": "aws_1f7238055335971b4fa7",
@@ -7343,7 +8865,7 @@
       "663e3bf6-37d1-4b8d-bd0d-bb0d7967624c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:41:17Z"
+    "lastCheckedAt": "2026-12-24T04:15:20Z"
   },
   {
     "id": "aws_101cc4ac1f45b7732bd5",
@@ -7362,7 +8884,7 @@
       "96ea6f7c-f7e1-4931-8c61-3680be5a2cb8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T17:00:46Z"
+    "lastCheckedAt": "2026-12-23T17:21:22Z"
   },
   {
     "id": "aws_21e70ef4fa8409fa65e6",
@@ -7381,7 +8903,7 @@
       "ba8e173e-8742-411b-8033-123b62313c07"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:20:19Z"
+    "lastCheckedAt": "2026-12-24T01:44:12Z"
   },
   {
     "id": "aws_f1960c930e853e0b647c",
@@ -7400,7 +8922,7 @@
       "7ba61471-aa4e-4d50-a01b-f36e232fb2fc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T02:05:57Z"
+    "lastCheckedAt": "2026-12-24T02:20:06Z"
   },
   {
     "id": "aws_8e45ffa281befb5d4bb0",
@@ -7421,7 +8943,26 @@
       "RS:super-fm-beograd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:36:26Z"
+    "lastCheckedAt": "2026-12-24T07:05:15Z"
+  },
+  {
+    "id": "aws_72790aaea0b74018e38b",
+    "stationId": "awb_0c01807fb484f06f7f41",
+    "name": "Svetski Radio",
+    "country": "RS",
+    "url": "https://s1.skeletor.rs/svetski",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4d65c868-a990-4083-bbf6-96b8d514bb35"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_ad00cf66925b62c47743",
@@ -7440,7 +8981,7 @@
       "3c847ac7-3295-4bad-8ded-b3f7514bf976"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:56:50Z"
+    "lastCheckedAt": "2026-12-24T08:22:17Z"
   },
   {
     "id": "aws_453e9d21742d17c31c87",
@@ -7461,7 +9002,7 @@
       "RS:tdi-bez-reklama"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:18:06Z"
+    "lastCheckedAt": "2026-12-23T19:28:18Z"
   },
   {
     "id": "aws_bf30cbe9910abb6138c5",
@@ -7480,7 +9021,7 @@
       "9618db81-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:22:49Z"
+    "lastCheckedAt": "2026-12-24T09:14:56Z"
   },
   {
     "id": "aws_d4b01f4f143094d50b10",
@@ -7499,7 +9040,26 @@
       "963ba04e-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:59:34Z"
+    "lastCheckedAt": "2026-12-23T23:22:51Z"
+  },
+  {
+    "id": "aws_243593654a213d5ffbb9",
+    "stationId": "awb_37a8082568efd6a6a53d",
+    "name": "TDI Radio Čačak",
+    "country": "RS",
+    "url": "https://streaming.tdiradio.com/tdiradiocacak.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "85e0b6a9-24b5-4214-bcf8-1bfa9a31cf79"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_3f7385a8a5459f4d8dc1",
@@ -7518,7 +9078,26 @@
       "6ebbae67-9180-43e4-9c5e-effcd675789c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:53:40Z"
+    "lastCheckedAt": "2026-12-24T06:44:38Z"
+  },
+  {
+    "id": "aws_39e5ba6eefefe4659419",
+    "stationId": "awb_109eb621365398b3f55b",
+    "name": "TDI Radio Niš",
+    "country": "RS",
+    "url": "https://streaming.tdiradio.com/tdiradionis.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f28c0d36-f99c-4ad4-af24-ab5814e8834f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_2184c67b8da8886c6df6",
@@ -7537,7 +9116,7 @@
       "915a8a9d-9393-46a0-a1a7-42154962a6db"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:33:26Z"
+    "lastCheckedAt": "2026-12-24T04:58:07Z"
   },
   {
     "id": "aws_1026f4db52521a7bb508",
@@ -7556,7 +9135,7 @@
       "e0f1535e-d224-4980-ba9b-b5592154acfb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:51:50Z"
+    "lastCheckedAt": "2026-12-24T06:20:09Z"
   },
   {
     "id": "aws_74b77a14ab53312dd99e",
@@ -7577,7 +9156,7 @@
       "RS:top-fm-belgrade-106-8-mhz"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:51:50Z"
+    "lastCheckedAt": "2026-12-24T05:57:51Z"
   },
   {
     "id": "aws_874668b62ab283f9ca59",
@@ -7596,7 +9175,45 @@
       "ad34a71d-2038-495a-92d0-81a1bb181ce2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:52:42Z"
+    "lastCheckedAt": "2026-12-24T10:15:26Z"
+  },
+  {
+    "id": "aws_48a263ab3ee766be4ad9",
+    "stationId": "awb_39bed0196e1e6a496b90",
+    "name": "Trideset Petica Folk",
+    "country": "RS",
+    "url": "https://stream.astrasv.net/listen/radio35folk/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2b31daf0-b61f-499d-8a4d-2e87e372e3c7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
+  },
+  {
+    "id": "aws_e3742b2d53a8ffdd9882",
+    "stationId": "awb_7c2ed6abfc5680d8e3da",
+    "name": "Trideset Petica Narodni",
+    "country": "RS",
+    "url": "https://stream.astrasv.net/listen/radio35narodni/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "893c2fef-dfea-4a82-8b39-818ae8c87c48"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_4c5906667e7b1d2a58c2",
@@ -7615,7 +9232,7 @@
       "b01b08ab-2866-4ddf-a406-2c773ec1bfc7"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:51:49Z"
+    "lastCheckedAt": "2026-12-24T05:20:56Z"
   },
   {
     "id": "aws_c55eb68f9c47091ae0b2",
@@ -7634,7 +9251,7 @@
       "636e3762-b648-46c5-8130-6d79625c2089"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:14:41Z"
+    "lastCheckedAt": "2026-12-24T04:09:22Z"
   },
   {
     "id": "aws_5836ac4136c38ea54777",
@@ -7653,7 +9270,7 @@
       "0f12a31a-ffc5-43ab-856a-ba381b610aa9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:44:18Z"
+    "lastCheckedAt": "2026-12-23T23:46:56Z"
   },
   {
     "id": "aws_2905790ed8736942a5c9",
@@ -7672,7 +9289,7 @@
       "0195ba1e-bcba-441b-b092-1304a1369018"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T01:15:11Z"
+    "lastCheckedAt": "2026-12-24T01:20:45Z"
   },
   {
     "id": "aws_22fcc1ffa1b01cfd9366",
@@ -7691,7 +9308,7 @@
       "fd3727c6-20bf-4e0c-834c-7d9cf171b571"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:40:51Z"
+    "lastCheckedAt": "2026-12-24T07:55:12Z"
   },
   {
     "id": "aws_19f2f59eaec48ba8ac52",
@@ -7710,7 +9327,7 @@
       "070be3bd-2bda-404a-93d9-e3ef11c20f54"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:28:38Z"
+    "lastCheckedAt": "2026-12-23T22:40:54Z"
   },
   {
     "id": "aws_6594eb6f14f520d71f5e",
@@ -7729,7 +9346,26 @@
       "024c6626-3842-4ff9-809e-f2e975896ac6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:59:11Z"
+    "lastCheckedAt": "2026-12-24T10:15:33Z"
+  },
+  {
+    "id": "aws_cadbe9dd9fed69e6bb14",
+    "stationId": "awb_27eba6057de042a4c95c",
+    "name": "Vladix 3 Soft",
+    "country": "RS",
+    "url": "https://stream.dukahosting.com:7676/;",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cd9766db-e40f-4ac7-b198-03414a617c0c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_65ccfca4a478ecabbc44",
@@ -7748,7 +9384,26 @@
       "d12819e6-6499-493f-a4e3-e64a041e4f5d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:04:28Z"
+    "lastCheckedAt": "2026-12-24T06:08:05Z"
+  },
+  {
+    "id": "aws_d414aaefe389f44f57db",
+    "stationId": "awb_6d4bd0e6c463d7391844",
+    "name": "Vladix 5 Super",
+    "country": "RS",
+    "url": "https://stream.dukahosting.com:7026/;",
+    "codec": "mp3",
+    "bitrate": 160,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2dd97678-6582-44bc-8064-5237a3ccd413"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T18:48:46Z"
   },
   {
     "id": "aws_5faa908ac54931e7f028",
@@ -7767,7 +9422,7 @@
       "a4231ad2-e576-416c-b7d7-93ebd078d670"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:15:44Z"
+    "lastCheckedAt": "2026-12-24T04:38:51Z"
   },
   {
     "id": "aws_00903383da1b63530fd5",
@@ -7786,7 +9441,7 @@
       "2aea8265-109b-43da-bde6-6402a7b30e56"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:37:34Z"
+    "lastCheckedAt": "2026-12-23T18:53:59Z"
   },
   {
     "id": "aws_35774b278cb457927f70",
@@ -7805,7 +9460,26 @@
       "b4a2c95f-b2c7-463c-a989-c403bec6c672"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T18:08:19Z"
+    "lastCheckedAt": "2026-12-23T18:20:18Z"
+  },
+  {
+    "id": "aws_e7cbe63b87ebc964b689",
+    "stationId": "awb_f58f898f8f5485442745",
+    "name": "Xera Radio",
+    "country": "RS",
+    "url": "https://stream.zeno.fm/1lb6ggir9mdtv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a5c4ed42-6895-4e2c-b368-ce61a193d47a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-23T19:01:01Z"
   },
   {
     "id": "aws_b9f0d49cf14797865b35",
@@ -7824,7 +9498,7 @@
       "22552d2c-c7a9-4b97-ae55-20e26bf085fb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:53:09Z"
+    "lastCheckedAt": "2026-12-23T23:42:48Z"
   },
   {
     "id": "aws_d512e06a5950205d12d1",
@@ -7845,7 +9519,7 @@
       "RS:yu-novi-pazar"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:45:28Z"
+    "lastCheckedAt": "2026-12-24T09:50:58Z"
   },
   {
     "id": "aws_cce09919de8c47f3bc90",
@@ -7864,7 +9538,7 @@
       "c389a4bd-6057-4965-a58b-f801f0f6c0c4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T09:20:19Z"
+    "lastCheckedAt": "2026-12-24T10:33:16Z"
   },
   {
     "id": "aws_f0c66672c14cfd5446b3",
@@ -7883,7 +9557,7 @@
       "be074d17-69ee-4731-897b-4ee2ed83f07e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-23T10:18:25Z"
+    "lastCheckedAt": "2026-12-24T01:12:21Z"
   },
   {
     "id": "aws_c49bfcb3dcb9e8204f8f",
@@ -7902,7 +9576,7 @@
       "3a0ecf67-f428-466b-afe9-d378acf45edd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:33:43Z"
+    "lastCheckedAt": "2026-12-24T04:06:30Z"
   },
   {
     "id": "aws_971cde59a27cf1f954be",
@@ -7923,7 +9597,7 @@
       "RS:zrenjanin-103-6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T23:26:57Z"
+    "lastCheckedAt": "2026-12-23T23:37:44Z"
   },
   {
     "id": "aws_49bcf73dd85064a92b7c",
@@ -7942,7 +9616,7 @@
       "89751194-b5b7-4da8-bdc5-0dcd83cace0e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T00:31:57Z"
+    "lastCheckedAt": "2026-12-24T03:24:18Z"
   },
   {
     "id": "aws_577f7af7b2fa52698a1f",
@@ -7961,7 +9635,7 @@
       "539684b6-9542-4cdc-be2d-1bb570ee545d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T20:40:17Z"
+    "lastCheckedAt": "2026-12-23T20:46:36Z"
   },
   {
     "id": "aws_02007e13505133a89257",
@@ -7980,7 +9654,7 @@
       "ec37f9d8-dc2d-49ae-aa89-c9c378f0653b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T04:57:30Z"
+    "lastCheckedAt": "2026-12-24T06:44:38Z"
   },
   {
     "id": "aws_b4a637c6f7637d9b2a85",
@@ -7999,7 +9673,7 @@
       "72a04ab0-d747-4c0d-b93e-f2ecb6cdf661"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T06:42:17Z"
+    "lastCheckedAt": "2026-12-24T07:18:43Z"
   },
   {
     "id": "aws_26d85dc80fc8195d1bb0",
@@ -8018,7 +9692,7 @@
       "dbb5fe68-3a2c-40f1-a328-fcfd7c84a737"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T03:02:04Z"
+    "lastCheckedAt": "2026-12-24T03:24:18Z"
   },
   {
     "id": "aws_eef38b079ee89f777137",
@@ -8037,7 +9711,7 @@
       "fa26e27a-3027-4ce6-ac92-c0b03d31ead6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T08:49:25Z"
+    "lastCheckedAt": "2026-12-24T09:01:31Z"
   },
   {
     "id": "aws_12bb565d6ec1881071fd",
@@ -8056,7 +9730,7 @@
       "68dc3cb2-ee79-40c3-9bc6-ffc1ea6c846d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T05:46:43Z"
+    "lastCheckedAt": "2026-12-24T06:31:53Z"
   },
   {
     "id": "aws_c72180bd846c6b9e69bc",
@@ -8075,7 +9749,7 @@
       "61162e50-3b48-452a-b467-349415ec4995"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-22T07:45:13Z"
+    "lastCheckedAt": "2026-12-24T08:06:45Z"
   },
   {
     "id": "aws_43b47e1afc57f4e849f4",
@@ -8094,6 +9768,6 @@
       "12ef899a-aa39-455c-98c0-0c46eb2c874f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-21T22:35:21Z"
+    "lastCheckedAt": "2026-12-23T23:07:32Z"
   }
 ]
