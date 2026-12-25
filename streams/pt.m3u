@@ -51,7 +51,7 @@ http://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
 #EXTINF:-1 station-id="awb_86f02609910a703fc5c1" stream-id="aws_b06a2e55b9aeaa2683db" codec="aac" bitrate="195",Antena 1 (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8?DVR
-#EXTINF:-1 station-id="awb_037cf23a7b59bc3b0690" stream-id="aws_28c53f6a5ea16c09e363" codec="aac" bitrate="183",Antena 1 Açores (Portugal)
+#EXTINF:-1 station-id="awb_037cf23a7b59bc3b0690" stream-id="aws_28c53f6a5ea16c09e363" codec="aac" bitrate="168",Antena 1 Açores (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
 #EXTINF:-1 station-id="awb_385a9d8254148d66fb6f" stream-id="aws_f73e39c5b467019e3517" codec="mp3" bitrate="0",Antena 1 Fado
 http://radiocast.rtp.pt/antena1fado80a.mp3
@@ -231,7 +231,7 @@ https://stream-icy.rayo.pt/m80disco.aac
 https://stream-icy.bauermedia.pt/m80indie.aac
 #EXTINF:-1 station-id="awb_5f59d602abbffedd16e7" stream-id="aws_2b4940c9f6a73b424237" codec="aac" bitrate="128",M80 Rádio – Natal
 https://stream-icy.rayo.pt/m80natal.aac
-#EXTINF:-1 station-id="awb_01e7c99428afe3268e95" stream-id="aws_d1ce08a5015190038ae0" codec="aac" bitrate="128",M80 Rádio – Pop
+#EXTINF:-1 station-id="awb_01e7c99428afe3268e95" stream-id="aws_d1ce08a5015190038ae0" codec="aac" bitrate="127",M80 Rádio – Pop
 https://stream-icy.bauermedia.pt/m80pop.aac
 #EXTINF:-1 station-id="awb_1c5a63e458dc770834ed" stream-id="aws_4a5537ecab7908e9826f" codec="aac" bitrate="128",M80 Rádio – Portugal
 https://stream-icy.bauermedia.pt/m80nacional.aac
@@ -707,6 +707,8 @@ https://stream.radiomusgo.com/main
 https://server.vendaslotus.pt/8014/stream
 #EXTINF:-1 station-id="awb_5739f552f1081a786c2c" stream-id="aws_008afbb5efa50f4d2a17" codec="aac" bitrate="128",Rádio Neptuno
 http://85.25.185.202:8801/autodj
+#EXTINF:-1 station-id="awb_7fb0c61b69a3f2149298" stream-id="aws_61584e3c4ba40f996610" codec="mp3" bitrate="128",Rádio no Ar
+https://radios3.justweb.pt:8026/stream
 #EXTINF:-1 station-id="awb_b13ed73317b506396273" stream-id="aws_71ab9ae061110d20c9e2" codec="mp3" bitrate="128",Rádio NoAr
 https://radios.justweb.pt/8034/stream
 #EXTINF:-1 station-id="awb_bbef8375ab2e591be032" stream-id="aws_e16adcde129ca193da26" codec="aac+" bitrate="64",Rádio Nostalgia Elvas
@@ -879,6 +881,8 @@ https://nl.digitalrm.pt:8046/stream
 https://stm1.voxhd.com.br:9094/stream
 #EXTINF:-1 station-id="awb_24b9e4c0c40e14f4a99f" stream-id="aws_189b7d1a29c11f39567d" codec="mp3" bitrate="128",Rádio Terra Nova
 http://centova.radio.com.pt:9404/;
+#EXTINF:-1 station-id="awb_6fc4c3e663a99623a98a" stream-id="aws_f75fb6caa0f4bc25c11a" codec="mp3" bitrate="96",Rádio TM TUCAMAYA
+https://usa6.fastcast4u.com/proxy/tmtucamaya/stream
 #EXTINF:-1 station-id="awb_9ffca4950fd1e4b1f246" stream-id="aws_c626f786457f2e604d0c" codec="mp3" bitrate="192",Rádio Toca a Dançar
 https://sp0.redeaudio.com:7086/stream
 #EXTINF:-1 station-id="awb_2195ad6f416a214e087c" stream-id="aws_ced767e40b915c88b4c4" codec="mp3" bitrate="128",Rádio Torre de Moncorvo 95.9
