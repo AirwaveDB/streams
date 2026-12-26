@@ -1,11 +1,9 @@
 #EXTM3U
 #EXTINF:-1 station-id="awb_358c035cee4ad4488780" stream-id="aws_0a00d4ea8eded0f5232b" codec="mp3" bitrate="0",1 Rock Bulgaria
 http://31.13.223.148:8000/1_rock.mp3
-#EXTINF:-1 station-id="awb_7b4323faef0c92758a57" stream-id="aws_5df5154231853712ea81" codec="mp3" bitrate="320",Antenna Web Sofia
-https://tinyurl.com/Antenna-Web-Sofia
 #EXTINF:-1 station-id="awb_e5e7400b031a536f140c" stream-id="aws_36cac50a29202a2eac52" codec="mp3" bitrate="32",ARHEA ORG
 http://stream.zeno.fm/na6nbx6qqwzuv
-#EXTINF:-1 station-id="awb_cc868a1e61227f5dabed" stream-id="aws_529b8ecef33087221bd1" codec="unknown" bitrate="0",Art Berry Music
+#EXTINF:-1 station-id="awb_cc868a1e61227f5dabed" stream-id="aws_529b8ecef33087221bd1" codec="aac" bitrate="0",Art Berry Music
 https://stream.artberry.eu/public/stream8434/index.m3u8
 #EXTINF:-1 station-id="awb_9eeb507d296c3a62fbc1" stream-id="aws_78537654f1aef538f4e6" codec="aac+" bitrate="48",Avto Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_L.aac
@@ -69,7 +67,7 @@ https://play.global.audio/testb.aac?dist=RADIOPLAY
 http://82.103.99.99:8000/radiosz
 #EXTINF:-1 station-id="awb_bffdf09b1e1c95dd265e" stream-id="aws_2a2221adb616923444b8" codec="mp3" bitrate="192",Braille FM
 http://play-radio0.jump.bg:8181/live
-#EXTINF:-1 station-id="awb_8f1eecf367b556bee882" stream-id="aws_b17f6ae024f2481f9925" codec="mp3" bitrate="192",Braille FM
+#EXTINF:-1 station-id="awb_8f1eecf367b556bee882" stream-id="aws_b17f6ae024f2481f9925" codec="mp3" bitrate="64",Braille FM
 https://radio.jump.bg:7181/live
 #EXTINF:-1 station-id="awb_e6b998fff7870f3e429f" stream-id="aws_a7f51b518723782fe53d" codec="mp3" bitrate="128",Briefley Radio
 https://listen.radioking.com/radio/772229/stream/839543
@@ -477,7 +475,7 @@ http://79.98.108.170:8243/stream
 https://web.static.btv.bg/radio/njoy-radio-proxy/index.php
 #EXTINF:-1 station-id="awb_61abf5cf2085518e2745" stream-id="aws_80fc111a06263b3d18f5" codec="mp3" bitrate="192",Radio NET
 https://icecast.haskovo.net:9443/
-#EXTINF:-1 station-id="awb_2c4ebdc99b2013ab3acc" stream-id="aws_adcfbcb225e4664ab87f" codec="aac+" bitrate="384",Radio Nostalgia
+#EXTINF:-1 station-id="awb_2c4ebdc99b2013ab3acc" stream-id="aws_adcfbcb225e4664ab87f" codec="aac" bitrate="384",Radio Nostalgia
 https://sc.mpbnl.nl/radionostalgia.mp3
 #EXTINF:-1 station-id="awb_bbfc0ef7cb87b0c7eb71" stream-id="aws_e1c9b838cda8c6ff2e76" codec="aac+" bitrate="128",Radio Nova
 https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac
@@ -555,7 +553,7 @@ http://stream.radioextra-bg.net:8000/viva
 http://stream.radioextra-bg.net:8000/viva-eurodance
 #EXTINF:-1 station-id="awb_436a809cab9c8939400c" stream-id="aws_0311dd5fdd92e7db5bb5" codec="mp3" bitrate="192",Radio Winbet
 http://79.98.108.170:8010/autodj
-#EXTINF:-1 station-id="awb_5e5c580c28a986e6c787" stream-id="aws_a34caa07b101194ec982" codec="aac+" bitrate="256",Radio ZARA
+#EXTINF:-1 station-id="awb_5e5c580c28a986e6c787" stream-id="aws_a34caa07b101194ec982" codec="aac" bitrate="256",Radio ZARA
 https://www.radiozara.bg/play
 #EXTINF:-1 station-id="awb_7b1ce6a22b79277cc71b" stream-id="aws_690ade295bdd05ff17a7" codec="mp3" bitrate="192",RADIO ZETRA
 https://radio.jump.bg/proxy/etzetrap/;stream/1
@@ -605,7 +603,7 @@ http://stream-bg-01.radiotangra.com:8000/Tangra.ogg
 http://stream-bg-01.radiotangra.com/Tangra-high.aac
 #EXTINF:-1 station-id="awb_eebab4e816707604e006" stream-id="aws_22ec75d9808bc543ae35" codec="mp3" bitrate="128",Test NRJ Sergio IP
 http://149.13.0.80/energy-90s
-#EXTINF:-1 station-id="awb_09eda02d1f6c507bd8f5" stream-id="aws_b9e2b1deed3a43b77439" codec="unknown" bitrate="0",The Vibe Radio
+#EXTINF:-1 station-id="awb_09eda02d1f6c507bd8f5" stream-id="aws_b9e2b1deed3a43b77439" codec="aac" bitrate="0",The Vibe Radio
 https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8
 #EXTINF:-1 station-id="awb_f8daf5cb9ca24065ec3f" stream-id="aws_616e0b351939a0c9c75b" codec="mp3" bitrate="128",The Voice
 https://nova-radio.neterra.tv/thevoice
@@ -675,15 +673,13 @@ https://lb-hls.cdn.bg/2003/fls/BINAR-BgPop.stream/playlist.m3u8
 http://stream.bnr.bg:8035/radio-blagoevgrad.aac
 #EXTINF:-1 station-id="awb_0e458b49ef9b8e3cb439" stream-id="aws_315bd8467be331ebea29" codec="aac" bitrate="140",БНР – Радио Благоевград
 https://lb-hls.cdn.bg/2032/fls/Blagoevgrad.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_53bc795a3c96e907f185" stream-id="aws_c4978e038c12a7ab7194" codec="aac+" bitrate="64",БНР – Радио Бургас
-http://stream.bnr.bg:8037/radio-burgas.aac
 #EXTINF:-1 station-id="awb_2257814131e6958c0672" stream-id="aws_867090b91e300acea5ac" codec="aac+" bitrate="128",БНР – Радио Видин
 http://stream.bnr.bg:8036/radio-vidin.aac
 #EXTINF:-1 station-id="awb_d6f2b483dedf3b56154b" stream-id="aws_989e492c8b6b5b904b91" codec="aac" bitrate="140",БНР – Радио Видин
 https://lb-hls.cdn.bg/2032/fls/Vidin.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_3a189057bc06b6111317" stream-id="aws_06cfecb3300a008cce18" codec="aac+" bitrate="64",БНР – Радио Кърджали
 http://stream.bnr.bg:8038/radio-kardzhali.aac
-#EXTINF:-1 station-id="awb_cb169c20cefb2de8feb2" stream-id="aws_10b8070f4a2f794d1f78" codec="unknown" bitrate="0",БНР Радио Русе 98.6 FM
+#EXTINF:-1 station-id="awb_cb169c20cefb2de8feb2" stream-id="aws_10b8070f4a2f794d1f78" codec="aac" bitrate="0",БНР Радио Русе 98.6 FM
 https://e106-ts.cdn.bg/regstations/fls/Shumen.stream/chunklist.m3u8
 #EXTINF:-1 station-id="awb_507b830f4c6363828152" stream-id="aws_19e68022653a32a072e7" codec="mp3" bitrate="320",Дарик Радио (Darik Radio)
 https://a12.asurahosting.com/listen/darik_radio/radio.mp3?station=darik-radio
@@ -725,7 +721,7 @@ http://88.80.96.25:40070/ultra.mp3
 https://27913.live.streamtheworld.com/BG_RADIOAAC_H.aac
 #EXTINF:-1 station-id="awb_7c7b717e63b622200aba" stream-id="aws_d93b1d4a9eb6c6ba2449" codec="aac" bitrate="41",Радио БНР програма Хоризонт Русе 103.0 FM
 https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_9b4997dba7efef8a5813" stream-id="aws_18a77ba6c85501616cbd" codec="unknown" bitrate="0",Радио БНР програма Христо Ботев Русе 95.7 FM
+#EXTINF:-1 station-id="awb_9b4997dba7efef8a5813" stream-id="aws_18a77ba6c85501616cbd" codec="aac" bitrate="0",Радио БНР програма Христо Ботев Русе 95.7 FM
 https://e106-ts.cdn.bg/regstations/fls/HrBotev.stream/chunklist.m3u8
 #EXTINF:-1 station-id="awb_3dc4f7cd86593c779bbd" stream-id="aws_4cd8cd263df67b3d7ff8" codec="mp3" bitrate="128",Радио Варна
 http://broadcast.masters.bg:8000/live
@@ -735,7 +731,7 @@ https://play.global.audio/veronika.opus
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_L_SC
 #EXTINF:-1 station-id="awb_a5424efd5b53ce06cc62" stream-id="aws_560ecc413345a65869d8" codec="aac+" bitrate="128",Радио Вероника Русе 99.0 FM
 https://28933.live.streamtheworld.com/RADIO_VERONIKAAAC_H.aac
-#EXTINF:-1 station-id="awb_48ee774be901f2b78a20" stream-id="aws_7450d9818f13060ae9e6" codec="unknown" bitrate="0",Радио Веселина Русе 93.1 FM
+#EXTINF:-1 station-id="awb_48ee774be901f2b78a20" stream-id="aws_7450d9818f13060ae9e6" codec="aac" bitrate="0",Радио Веселина Русе 93.1 FM
 https://bss1.neterra.tv/veselina/stream_0.m3u8
 #EXTINF:-1 station-id="awb_e859208ce81d62c4ac11" stream-id="aws_63c366b420fc64380d3d" codec="mp3" bitrate="96",Радио Гама
 http://g5.turbohost.eu:8003/gama?type=.mp3

@@ -27,7 +27,7 @@ http://radio.servradio.com:9398/;stream.mp3
 https://a10.asurahosting.com:8250/radio.mp3
 #EXTINF:-1 station-id="awb_f75afc7c656128ee67c4" stream-id="aws_dc26e3c2f3088c502517" codec="mp3" bitrate="128",94 Bangkok Smile
 http://fm94.tv5.co.th:8000/fm94ch3
-#EXTINF:-1 station-id="awb_1ffae07d2831d331f7bb" stream-id="aws_2d7916da19198eba75bf" codec="unknown" bitrate="0",96.5 FM Thinking Radio
+#EXTINF:-1 station-id="awb_1ffae07d2831d331f7bb" stream-id="aws_2d7916da19198eba75bf" codec="aac" bitrate="0",96.5 FM Thinking Radio
 https://play-fm965.mcot.net/fm965/fm965.m3u8
 #EXTINF:-1 station-id="awb_092d1238b78c2adba6b4" stream-id="aws_6befc783270a7ac3e9bc" codec="mp3" bitrate="128",97qfm
 https://cdn-th2.livestreaming.in.th/shoutcast/8610
@@ -49,29 +49,27 @@ http://atlanticthai.primcast.com:5898/
 http://112.121.151.133:8124/live
 #EXTINF:-1 station-id="awb_0e18802da4ea1ea9f1bd" stream-id="aws_4cb959fa146adb1ef368" codec="mp3" bitrate="256",Chili Radio Thailand
 https://stream.chiliradio.app/chiliclassics
-#EXTINF:-1 station-id="awb_034f7a9793d378b08b06" stream-id="aws_48b64bfa1455466165eb" codec="aac" bitrate="914",Chula Radio Plus
+#EXTINF:-1 station-id="awb_034f7a9793d378b08b06" stream-id="aws_48b64bfa1455466165eb" codec="aac" bitrate="912",Chula Radio Plus
 https://media.curadio.chula.ac.th/live/liveradio128/playlist.m3u8
 #EXTINF:-1 station-id="awb_b5cfaf8a3134f7d80c7f" stream-id="aws_e9f248a07c045822be5f" codec="mp3" bitrate="320",City Radio Pattaya
 https://media.onair.one:8200/stream/1/?v=1769497160087
-#EXTINF:-1 station-id="awb_a1558dde1321a6957712" stream-id="aws_b9b66a14b804d7b5c752" codec="mp3" bitrate="192",CityLife 93.75 FM
-http://onair.onair.network:8076/
 #EXTINF:-1 station-id="awb_e89268d88eb9449b5f9e" stream-id="aws_b788f44c6f43a6352078" codec="mp3" bitrate="128",Cool Fahrenheit
 https://coolism-web.cdn.byteark.com/;stream/1
 #EXTINF:-1 station-id="awb_e89268d88eb9449b5f9e" stream-id="aws_ae8fc87b76ce586b65b0" codec="mp3" bitrate="128",Cool fahrenheit
 https://coolism-web3rd.cdn.byteark.com/stream/1/
 #EXTINF:-1 station-id="awb_2d712b08b970c136fe87" stream-id="aws_67306ead9aead41c9946" codec="mp3" bitrate="128",DontreeSeason Modern 9875 FM
 https://80.hostpleng.com/api.php?url=http://112.121.150.133:8203/live
-#EXTINF:-1 station-id="awb_03e995b072f211c7c4b9" stream-id="aws_6e91e606e396bb71cd42" codec="unknown" bitrate="0",EFM 94
+#EXTINF:-1 station-id="awb_03e995b072f211c7c4b9" stream-id="aws_6e91e606e396bb71cd42" codec="aac,h.264" bitrate="0",EFM 94
 https://atimehd2.smartclick.co.th/efm/hls/efm.m3u8
 #EXTINF:-1 station-id="awb_9cc4d64008aeddd88d1d" stream-id="aws_aa66a0a88af5a6447479" codec="mp3" bitrate="0",Fabulous 103
 https://fabulous.thailandstreaming.net/fabulous.mp3
-#EXTINF:-1 station-id="awb_4756dc963bb27f928dc8" stream-id="aws_5280bb6e3973675a4c9b" codec="mp3" bitrate="320",Farclubradio
+#EXTINF:-1 station-id="awb_4756dc963bb27f928dc8" stream-id="aws_5280bb6e3973675a4c9b" codec="mp3" bitrate="96",Farclubradio
 https://radio14.plathong.net/7030/stream.mp3
-#EXTINF:-1 station-id="awb_8c81cd0ace48878df459" stream-id="aws_0b4dd6714ce26e130b2f" codec="unknown" bitrate="0",Flex 104.5
+#EXTINF:-1 station-id="awb_8c81cd0ace48878df459" stream-id="aws_0b4dd6714ce26e130b2f" codec="aac" bitrate="0",Flex 104.5
 https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8
 #EXTINF:-1 station-id="awb_a62ba80e082936ac33db" stream-id="aws_023cc47c167cc805a89d" codec="mp3" bitrate="185",FM 100.5 MCOT News Network
 http://rstream.mcot.net:8000/fm1005
-#EXTINF:-1 station-id="awb_33fe127df634920150a1" stream-id="aws_ff132515a8a19e6e977b" codec="unknown" bitrate="0",FM 100.5 MHz MCOT news network
+#EXTINF:-1 station-id="awb_33fe127df634920150a1" stream-id="aws_ff132515a8a19e6e977b" codec="aac" bitrate="0",FM 100.5 MHz MCOT news network
 https://play-fm1005.mcot.net/fm1005/fm1005.m3u8
 #EXTINF:-1 station-id="awb_d34e9140733e5cfb480c" stream-id="aws_4827e79183decd02f7b5" codec="mp3" bitrate="128",FM 103 MHz คนลูกทุ่ง
 http://fm94.tv5.co.th:8000/armystream
@@ -79,11 +77,11 @@ http://fm94.tv5.co.th:8000/armystream
 https://www.fm91bkk.com:8900/;stream.mp3
 #EXTINF:-1 station-id="awb_d6162712f39497a00d8f" stream-id="aws_bfe1490a4c823d5487a5" codec="mp3" bitrate="192",FM 93.50 MHz บ้านใหม่ เรดิโอ
 https://radio10.plathong.net/7590/;stream.mp3
-#EXTINF:-1 station-id="awb_862a14b4e95b8953fb54" stream-id="aws_a052514078f933779781" codec="unknown" bitrate="0",FM 95 ลูกทุ่งมหานคร
+#EXTINF:-1 station-id="awb_862a14b4e95b8953fb54" stream-id="aws_a052514078f933779781" codec="aac" bitrate="0",FM 95 ลูกทุ่งมหานคร
 https://play-fm95.mcot.net/fm95/fm95.m3u8
 #EXTINF:-1 station-id="awb_e69075cc3047cf0035fa" stream-id="aws_223cdd7bf50d5e5e84a7" codec="mp3" bitrate="128",FM 96 MHz. Zaab news radio
 https://sapircast.caster.fm:17039/aRsGW
-#EXTINF:-1 station-id="awb_4e01f0415606b7bb9617" stream-id="aws_a80d67bf8a4a2efb0882" codec="unknown" bitrate="0",fm99 new
+#EXTINF:-1 station-id="awb_4e01f0415606b7bb9617" stream-id="aws_a80d67bf8a4a2efb0882" codec="aac" bitrate="0",fm99 new
 https://play-fm99.mcot.net/fm99/fm99.m3u8
 #EXTINF:-1 station-id="awb_072782ecf80e1520f920" stream-id="aws_0cc9ae4e99e475d62214" codec="mp3" bitrate="192",Friends Bangkok
 https://c14.radioboss.fm:8369/stream
@@ -95,7 +93,7 @@ https://streaming.live365.com/a94344
 https://a.hostpleng.cloud/8062/live.mp3
 #EXTINF:-1 station-id="awb_276d100c8d210dd50725" stream-id="aws_a452451b3bdcb3795ea9" codec="aac+" bitrate="128",Great 93 FM
 https://radio.vpsthai.net/proxy/chydhnxz/stream/1/
-#EXTINF:-1 station-id="awb_465f4aa5d1152aa2aba3" stream-id="aws_c48c032de7f8c2f0894e" codec="unknown" bitrate="0",Green Wave 106.5
+#EXTINF:-1 station-id="awb_465f4aa5d1152aa2aba3" stream-id="aws_c48c032de7f8c2f0894e" codec="aac,h.264" bitrate="0",Green Wave 106.5
 https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8
 #EXTINF:-1 station-id="awb_2c58756d1c1f09504e21" stream-id="aws_bb90e560de380d02a7d6" codec="mp3" bitrate="96",Huahin Radio
 https://radio10.plathong.net/7008/stream.mp3
@@ -145,7 +143,7 @@ http://rstream.mcot.net:9050/
 http://rstream.mcot.net:9066/
 #EXTINF:-1 station-id="awb_3021619a0567a7e9479a" stream-id="aws_9ae071e0394e54bf005c" codec="mp3" bitrate="185",MCOT อุดรธานี
 http://rstream.mcot.net:9044/;.mp3
-#EXTINF:-1 station-id="awb_f0a30dc0edcfc9b34bbd" stream-id="aws_1725945a9bffe2f6cb15" codec="unknown" bitrate="0",MET 107
+#EXTINF:-1 station-id="awb_f0a30dc0edcfc9b34bbd" stream-id="aws_1725945a9bffe2f6cb15" codec="aac" bitrate="0",MET 107
 https://play-fm107.mcot.net/fm107/fm107.m3u8
 #EXTINF:-1 station-id="awb_640aa6bc1fcf838d34ca" stream-id="aws_b2dc5c3c587a80ad18a7" codec="mp3" bitrate="128",MjuRadio FM 95.50 MHz
 https://hp2.hostpleng.cloud/9000/stream
@@ -153,19 +151,19 @@ https://hp2.hostpleng.cloud/9000/stream
 http://112.121.150.133:9386/autodj
 #EXTINF:-1 station-id="awb_549efdae381cea495cac" stream-id="aws_5f9d703a2627d1d79863" codec="mp3" bitrate="128",Mommaemradio
 https://radio.garden/api/ara/content/listen/JQQSk8M9/channel.mp3?r=1&1722272627481
-#EXTINF:-1 station-id="awb_d500023651419325f40f" stream-id="aws_81888c3e2890e5c4fb53" codec="mp3" bitrate="160",MUN Forward 103
+#EXTINF:-1 station-id="awb_d500023651419325f40f" stream-id="aws_81888c3e2890e5c4fb53" codec="mp3" bitrate="192",MUN Forward 103
 https://cdn-th2.livestreaming.in.th/shoutcast/8730
 #EXTINF:-1 station-id="awb_4c6cd85bb2b3ed63c9f0" stream-id="aws_53d3194269b402726c23" codec="mp3" bitrate="128",MUN Forward Xtra 88
 https://cdn-th2.livestreaming.in.th/shoutcast/8795
-#EXTINF:-1 station-id="awb_1cab7b623b79f3681939" stream-id="aws_d2dacff74d074cf24199" codec="unknown" bitrate="3128",NBT Central: digital TV channel 11
+#EXTINF:-1 station-id="awb_1cab7b623b79f3681939" stream-id="aws_d2dacff74d074cf24199" codec="aac,h.264" bitrate="3128",NBT Central: digital TV channel 11
 https://cdn-edge.iiptvcdn.com/live_event/smil:6ee0-5126-0cee-7ba2-18b7.smil/playlist.m3u8?null
-#EXTINF:-1 station-id="awb_07a5647d8458efa462ff" stream-id="aws_33bd7a98c216c99ccf7c" codec="unknown" bitrate="3128",NBT North Ease: digital TV channel 11
+#EXTINF:-1 station-id="awb_07a5647d8458efa462ff" stream-id="aws_33bd7a98c216c99ccf7c" codec="aac,h.264" bitrate="3128",NBT North Ease: digital TV channel 11
 https://cdn-edge.iiptvcdn.com/live_event/smil:98ff-027d-46aa-1a6a-8480.smil/playlist.m3u8?null
-#EXTINF:-1 station-id="awb_81cc1af187d2ac92a3c9" stream-id="aws_dd353527bf4eb1115abd" codec="unknown" bitrate="3128",NBT North: digital TV channel 11
+#EXTINF:-1 station-id="awb_81cc1af187d2ac92a3c9" stream-id="aws_dd353527bf4eb1115abd" codec="aac,h.264" bitrate="3128",NBT North: digital TV channel 11
 https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8?null
-#EXTINF:-1 station-id="awb_9cf47a88a105fe268e8b" stream-id="aws_baa955acfb9f8c14ab5b" codec="unknown" bitrate="3128",NBT South: digital tv channel 11
+#EXTINF:-1 station-id="awb_9cf47a88a105fe268e8b" stream-id="aws_baa955acfb9f8c14ab5b" codec="aac,h.264" bitrate="3128",NBT South: digital tv channel 11
 https://cdn-edge.iiptvcdn.com/live_event/smil:a834-75a7-a662-db55-5fa3.smil/playlist.m3u8?null
-#EXTINF:-1 station-id="awb_f049c8fd18a76778c201" stream-id="aws_d675a5e47dc90cf0803b" codec="unknown" bitrate="3128",NBT2HD
+#EXTINF:-1 station-id="awb_f049c8fd18a76778c201" stream-id="aws_d675a5e47dc90cf0803b" codec="aac,h.264" bitrate="3128",NBT2HD
 https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
 #EXTINF:-1 station-id="awb_7e41c6e8af251f47e31f" stream-id="aws_06a8c6d491d2ca69bf4f" codec="mp3" bitrate="128",Northeastenjoymusic
 https://radio10.plathong.net/7084/stream.mp3
@@ -215,9 +213,9 @@ https://stream.surf.radio/surf1025
 https://stream.talay.asia/talay
 #EXTINF:-1 station-id="awb_1b4528c56492e8d8715e" stream-id="aws_4143c63c1c764dba3d3f" codec="mp3" bitrate="192",Thai Muslim Radio
 https://radio12.plathong.net/7234/stream.mp3
-#EXTINF:-1 station-id="awb_2af785efbb555acc21c0" stream-id="aws_3c57e7391101e13e7ed8" codec="unknown" bitrate="0",Thai PBS TV
+#EXTINF:-1 station-id="awb_2af785efbb555acc21c0" stream-id="aws_3c57e7391101e13e7ed8" codec="aac,h.264" bitrate="0",Thai PBS TV
 http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8
-#EXTINF:-1 station-id="awb_1efda74973622fa38265" stream-id="aws_530104bb0f585f8babcf" codec="unknown" bitrate="0",ThaiRadio 96.5 thinking
+#EXTINF:-1 station-id="awb_1efda74973622fa38265" stream-id="aws_530104bb0f585f8babcf" codec="aac" bitrate="0",ThaiRadio 96.5 thinking
 https://live-org-01-cdn.mcot.net/radiocdn_edge/fm965.stream_aac/chunklist.m3u8
 #EXTINF:-1 station-id="awb_9d6041817699ae99a080" stream-id="aws_72c81139cd2e2936be0c" codec="aac" bitrate="64",theSPOT.fm
 https://rsas.bkk.fm/spot
@@ -225,11 +223,11 @@ https://rsas.bkk.fm/spot
 http://myradio.plathong.net:8068/
 #EXTINF:-1 station-id="awb_344005ff83a96f9b1284" stream-id="aws_37c1cc2728df25aff3ae" codec="unknown" bitrate="300",Top News
 https://live.topnews.co.th/hls/topnews.m3u8
-#EXTINF:-1 station-id="awb_ff1e072cfd4212d4d63b" stream-id="aws_fbbd2753c8cbd1998686" codec="unknown" bitrate="0",Top News (Live1 - Low 240p)
+#EXTINF:-1 station-id="awb_ff1e072cfd4212d4d63b" stream-id="aws_fbbd2753c8cbd1998686" codec="aac,h.264" bitrate="0",Top News (Live1 - Low 240p)
 https://live.topnews.co.th/hls/topnews_a_240.m3u8
 #EXTINF:-1 station-id="awb_a1bbfd7a1b27e56c9885" stream-id="aws_174c50853bbd228501d9" codec="mp3" bitrate="96",Top Viewpoint Radio 93.75 FM.
 https://radio9.plathong.net/7146/stream.mp3
-#EXTINF:-1 station-id="awb_c787748bd854bf85603e" stream-id="aws_d476a0f5ffd618d09322" codec="unknown" bitrate="153",TP TV channel: digital TV channel 10
+#EXTINF:-1 station-id="awb_c787748bd854bf85603e" stream-id="aws_d476a0f5ffd618d09322" codec="aac,h.264" bitrate="153",TP TV channel: digital TV channel 10
 https://tv-live.tpchannel.org/live/tv.m3u8
 #EXTINF:-1 station-id="awb_ad130a17c998395109e2" stream-id="aws_55789d0ae01ad07dfe76" codec="mp3" bitrate="320",Traffic pro
 http://122.155.16.48:8955/stream.mp3
@@ -247,7 +245,7 @@ http://radio2.comgig.com:4122/stream.mp4
 https://4122.radio4.thzhost.com/stream
 #EXTINF:-1 station-id="awb_cc2555c31582beb0c7d8" stream-id="aws_7ef615a72bc052a6f73b" codec="aac+" bitrate="128",Yesterday 106.5
 http://radio4.thzhost.com:4122/
-#EXTINF:-1 station-id="awb_146b96f49028a6782305" stream-id="aws_711f4f1c69af433aa5a5" codec="unknown" bitrate="2000",ช่อง 9 MCOT HD: digital TV channel 30
+#EXTINF:-1 station-id="awb_146b96f49028a6782305" stream-id="aws_711f4f1c69af433aa5a5" codec="aac,h.264" bitrate="2000",ช่อง 9 MCOT HD: digital TV channel 30
 https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
 #EXTINF:-1 station-id="awb_2153de7bbd0fa8abdff7" stream-id="aws_9b1d39f13373a766414f" codec="mp3" bitrate="320",ไทยลานนาเรดิโอ FM 106.5 จังหวัดตาก
 https://inter.lannaradio.com/radio/8000/radio.mp3
@@ -271,8 +269,6 @@ https://radio9.plathong.net/7162/;
 http://radio1.siamlivehost.com:8001/;
 #EXTINF:-1 station-id="awb_127b9bea8e4a01a8d278" stream-id="aws_8c9b23de7de016e71893" codec="mp3" bitrate="128",วัดป่าไทรงาม
 https://radio10.plathong.net/7110/;stream.mp3
-#EXTINF:-1 station-id="awb_e75c517d4c2d711f2e39" stream-id="aws_566d53ab4d56f9b4f842" codec="mp3" bitrate="64",วิทยุวัดนายโรง
-http://103.7.56.219:4106/
 #EXTINF:-1 station-id="awb_fed9a70dab6dafbcaea9" stream-id="aws_e16c792cab20f86fbe65" codec="mp3" bitrate="192",วิทยุเสียงอิสลาม
 https://radio12.plathong.net/7234/;stream.mp3
 #EXTINF:-1 station-id="awb_fabd3cd8dc87fdbb39d1" stream-id="aws_130911bbc0d6d6e1fa6d" codec="aac" bitrate="128",สถานีวิทยุกระจายเสียงแห่งประเทศไทย (AM 891 KHz)

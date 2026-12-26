@@ -451,13 +451,13 @@ https://stream.iradio.pro/proxy/balkanfox?mp=/stream
 https://stream.iradio.pro/proxy/radiobanja2?mp=/stream
 #EXTINF:-1 station-id="awb_534d505cee6d05437468" stream-id="aws_5666c5a99f1799c16219" codec="mp3" bitrate="128",Radio Banker
 http://banker96-naxinacional.streaming.rs:8540/;
-#EXTINF:-1 station-id="awb_e4f5ebbdecf41713ce1f" stream-id="aws_f971d983ac952c044466" codec="unknown" bitrate="128",Radio Beograd 2 link 2
+#EXTINF:-1 station-id="awb_e4f5ebbdecf41713ce1f" stream-id="aws_f971d983ac952c044466" codec="aac" bitrate="128",Radio Beograd 2 link 2
 https://rtsradio-live.morescreens.com/RTS_2_002/playlist.m3u8
-#EXTINF:-1 station-id="awb_9f09cb9550ebb70a9c56" stream-id="aws_bfa0bc1fa70e3df7bf40" codec="unknown" bitrate="128",Radio Beograd 202
+#EXTINF:-1 station-id="awb_9f09cb9550ebb70a9c56" stream-id="aws_bfa0bc1fa70e3df7bf40" codec="aac" bitrate="128",Radio Beograd 202
 https://rtsradio-live.morescreens.com/RTS_2_004/playlist.m3u8
 #EXTINF:-1 station-id="awb_7116dfaf3146ab1126a4" stream-id="aws_bccdae6f190a97c12434" codec="mp3" bitrate="128",Radio Beseda
 http://radio.eparhijabacka.info:8000/RadioBeseda
-#EXTINF:-1 station-id="awb_4dcee3f3fb190856a2bb" stream-id="aws_6d6083f0564aae7b6b46" codec="unknown" bitrate="128",Radio BG1
+#EXTINF:-1 station-id="awb_4dcee3f3fb190856a2bb" stream-id="aws_6d6083f0564aae7b6b46" codec="aac" bitrate="128",Radio BG1
 https://rtsradio-live.morescreens.com/RTS_2_001/playlist.m3u8
 #EXTINF:-1 station-id="awb_c4804b9a837c9c373e1c" stream-id="aws_79d2f794b2183ccb967d" codec="mp3" bitrate="128",Radio Blagovesnik
 http://radio.eparhijabacka.info:8000/RadioBlagovesnik
@@ -727,7 +727,7 @@ https://stream.radios.rs:9026/;*.mp3
 https://stream.radios.rs:9026/stream
 #EXTINF:-1 station-id="awb_1acd7d7b2e3299eabc47" stream-id="aws_06f9864f5d840fd1f246" codec="aac+" bitrate="32",Radio S Zavičaj
 https://stream.radios.rs:9040/stream
-#EXTINF:-1 station-id="awb_0e779e53449cf3dae688" stream-id="aws_65bf961a6407c447fd8b" codec="unknown" bitrate="0",Radio S1
+#EXTINF:-1 station-id="awb_0e779e53449cf3dae688" stream-id="aws_65bf961a6407c447fd8b" codec="aac" bitrate="0",Radio S1
 http://edge-rs-01.maksnet.tv/asmedia/radios/chunklist_w2049618642.m3u8
 #EXTINF:-1 station-id="awb_ebe4e268c3ef395d6e44" stream-id="aws_340ab6a60ce79b278a32" codec="aac+" bitrate="64",Radio S1
 https://stream.radios.rs:9000/;
@@ -737,7 +737,7 @@ https://53be5ef2d13aa.streamlock.net/asmedia/index/playlist.m3u8
 https://stream.radios.rs:9002/;
 #EXTINF:-1 station-id="awb_4b784f80568828a140f0" stream-id="aws_6603e769753a1109eb59" codec="aac" bitrate="64",Radio S2 - Index radio
 https://stream.radios.rs:9002/;
-#EXTINF:-1 station-id="awb_d314a34eba078a7cd9ea" stream-id="aws_4901e73c5045fff3c5f9" codec="unknown" bitrate="0",Radio S3
+#EXTINF:-1 station-id="awb_d314a34eba078a7cd9ea" stream-id="aws_4901e73c5045fff3c5f9" codec="aac" bitrate="0",Radio S3
 http://edge-rs-01.maksnet.tv/asmedia/pingvin/chunklist_w12686921.m3u8
 #EXTINF:-1 station-id="awb_a657c70229699003e39d" stream-id="aws_ba5895bef9a90994eb23" codec="aac" bitrate="43",Radio S3
 https://53be5ef2d13aa.streamlock.net/asmedia/pingvin/playlist.m3u8
@@ -858,7 +858,7 @@ https://live.rtvvrnjackabanja.com/rvb.mp3
 #EXTINF:-1 station-id="awb_4547ad2124efc1ed94dc" stream-id="aws_88e2a1a0adc0eac7ea26" codec="mp3" bitrate="128",Radio Zelengrad - Milwaukee - USA
 http://usa5.fastcast4u.com:16276/;stream.nsv
 #EXTINF:-1 station-id="awb_6703e9402f79a042de4a" stream-id="aws_f85242912ad27d041827" codec="mp3" bitrate="0",RADIO.D59B
-http://n11.radiojar.com/gn6dqzhf9mzuv
+http://n0f.radiojar.com/gn6dqzhf9mzuv
 #EXTINF:-1 station-id="awb_ac38d2b43d4b74e65a8f" stream-id="aws_d9be3c78f879d584a355" codec="mp3" bitrate="192",Red radio Beograd
 https://stream.redradio.rs/sid=1
 #EXTINF:-1 station-id="awb_6bd321bece6b796e1f6f" stream-id="aws_abe0db86cb6a2f410657" codec="mp3" bitrate="128",Resavski radio
@@ -903,8 +903,6 @@ https://streaming.tvplus.rs:8010/;
 https://radiozender.mpbnetwerken.nl/s21radio?v=1.0
 #EXTINF:-1 station-id="awb_dce16dc53c9fe954074a" stream-id="aws_9a458a092839b0f20399" codec="mp3" bitrate="192",Spa 105
 https://stream.it4radio.com/listen/spa105/radio.mp3
-#EXTINF:-1 station-id="awb_ce42b9b69fee1abe78ae" stream-id="aws_1f7238055335971b4fa7" codec="mp3" bitrate="0",Starica Radio
-https://stream.radiojar.com/z31unp2afepwv.m4a
 #EXTINF:-1 station-id="awb_5570ee59507832e79e94" stream-id="aws_101cc4ac1f45b7732bd5" codec="mp3" bitrate="192",Su-Data Radio
 https://radio.su-data.com/listen/su-data/radio.mp3
 #EXTINF:-1 station-id="awb_252b646bfeafd02239f3" stream-id="aws_21e70ef4fa8409fa65e6" codec="mp3" bitrate="0",Sun Radio Novi Sad
@@ -921,8 +919,6 @@ http://stream.nmih.hu:4110/live.mp3
 https://streaming.tdiradio.com/tdiradiobezreklama.mp3
 #EXTINF:-1 station-id="awb_47bc456701afb18a10a1" stream-id="aws_bf30cbe9910abb6138c5" codec="aac" bitrate="0",TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
-#EXTINF:-1 station-id="awb_6e754e8797297b91a376" stream-id="aws_d4b01f4f143094d50b10" codec="aac" bitrate="128",TDI Radio - Love
-http://streaming.tdiradio.com:8000/love
 #EXTINF:-1 station-id="awb_37a8082568efd6a6a53d" stream-id="aws_243593654a213d5ffbb9" codec="mp3" bitrate="128",TDI Radio Čačak
 https://streaming.tdiradio.com/tdiradiocacak.mp3
 #EXTINF:-1 station-id="awb_6da2ead606bb89c444f4" stream-id="aws_3f7385a8a5459f4d8dc1" codec="mp3" bitrate="0",TDI Radio CRNA GORA
@@ -965,8 +961,6 @@ https://stream.dukahosting.com:7026/;
 http://vladix.dukahosting.com:8000/;stream.nsv
 #EXTINF:-1 station-id="awb_aff5f283db1411b81edc" stream-id="aws_00903383da1b63530fd5" codec="mp3" bitrate="128",WTF Radio
 http://live.wtfradio.rs/wtfradio.mp3
-#EXTINF:-1 station-id="awb_d2c8dc5f8dfc001ba7f2" stream-id="aws_35774b278cb457927f70" codec="mp3" bitrate="192",XDDance eurodance radio
-http://94.241.171.205:8000/stream
 #EXTINF:-1 station-id="awb_f58f898f8f5485442745" stream-id="aws_e7cbe63b87ebc964b689" codec="mp3" bitrate="128",Xera Radio
 https://stream.zeno.fm/1lb6ggir9mdtv
 #EXTINF:-1 station-id="awb_42d934ea05208f110933" stream-id="aws_b9f0d49cf14797865b35" codec="mp3" bitrate="128",Yu Eco Subotica 100.6
@@ -981,21 +975,21 @@ https://eu8.fastcast4u.com/proxy/ziginfo/stream
 http://213.239.205.210:8082/stream
 #EXTINF:-1 station-id="awb_32d33e7102885e1cdea9" stream-id="aws_971cde59a27cf1f954be" codec="mp3" bitrate="128",Zrenjanin 103.6
 https://radio.dukahosting.com:7031/stream
-#EXTINF:-1 station-id="awb_bba12bf74564590626d8" stream-id="aws_49bcf73dd85064a92b7c" codec="unknown" bitrate="0",Блок Радио (Blok Radio)
+#EXTINF:-1 station-id="awb_bba12bf74564590626d8" stream-id="aws_49bcf73dd85064a92b7c" codec="aac" bitrate="0",Блок Радио (Blok Radio)
 https://stream.blokradio.com/hls/blok_radio/live.m3u8
-#EXTINF:-1 station-id="awb_a5878b4125a99c676989" stream-id="aws_577f7af7b2fa52698a1f" codec="unknown" bitrate="0",Радио Београд - 1
+#EXTINF:-1 station-id="awb_a5878b4125a99c676989" stream-id="aws_577f7af7b2fa52698a1f" codec="aac" bitrate="0",Радио Београд - 1
 https://rtsradio-live.morescreens.com/RTS_2_001/audio/chunklist.m3u8
-#EXTINF:-1 station-id="awb_962ecb1ade00aef6564b" stream-id="aws_02007e13505133a89257" codec="unknown" bitrate="0",РТС - Радио Београд - 2
+#EXTINF:-1 station-id="awb_962ecb1ade00aef6564b" stream-id="aws_02007e13505133a89257" codec="aac" bitrate="0",РТС - Радио Београд - 2
 https://rtsradio-live.morescreens.com/RTS_2_002/audio/chunklist.m3u8
-#EXTINF:-1 station-id="awb_fdfe865ed977fe9652d0" stream-id="aws_b4a637c6f7637d9b2a85" codec="unknown" bitrate="0",РТС - Радио Београд - 202
+#EXTINF:-1 station-id="awb_fdfe865ed977fe9652d0" stream-id="aws_b4a637c6f7637d9b2a85" codec="aac" bitrate="0",РТС - Радио Београд - 202
 https://rtsradio-live.morescreens.com/RTS_2_004/audio/chunklist.m3u8
-#EXTINF:-1 station-id="awb_e96c5fcc5aa753d2427e" stream-id="aws_26d85dc80fc8195d1bb0" codec="unknown" bitrate="0",РТС - Радио Београд - 3
+#EXTINF:-1 station-id="awb_e96c5fcc5aa753d2427e" stream-id="aws_26d85dc80fc8195d1bb0" codec="aac" bitrate="0",РТС - Радио Београд - 3
 https://rtsradio-live.morescreens.com/RTS_2_003/audio/chunklist.m3u8
-#EXTINF:-1 station-id="awb_5376e27546bf755e1eb8" stream-id="aws_eef38b079ee89f777137" codec="unknown" bitrate="0",РТС - Радио Београд - Вртешка
+#EXTINF:-1 station-id="awb_5376e27546bf755e1eb8" stream-id="aws_eef38b079ee89f777137" codec="aac" bitrate="0",РТС - Радио Београд - Вртешка
 https://rtsradio-live.morescreens.com/RTS_2_008/audio/chunklist.m3u8
-#EXTINF:-1 station-id="awb_c09225ac82b5b8f4bea9" stream-id="aws_12bb565d6ec1881071fd" codec="unknown" bitrate="0",РТС - Радио Београд - Плетеница
+#EXTINF:-1 station-id="awb_c09225ac82b5b8f4bea9" stream-id="aws_12bb565d6ec1881071fd" codec="aac" bitrate="0",РТС - Радио Београд - Плетеница
 https://rtsradio-live.morescreens.com/RTS_2_005/audio/chunklist.m3u8
-#EXTINF:-1 station-id="awb_41c6bc22593c28b3bf90" stream-id="aws_c72180bd846c6b9e69bc" codec="unknown" bitrate="0",РТС - Радио Београд - Рокенролер
+#EXTINF:-1 station-id="awb_41c6bc22593c28b3bf90" stream-id="aws_c72180bd846c6b9e69bc" codec="aac" bitrate="0",РТС - Радио Београд - Рокенролер
 https://rtsradio-live.morescreens.com/RTS_2_006/audio/chunklist.m3u8
-#EXTINF:-1 station-id="awb_383a2188b545f77faab6" stream-id="aws_43b47e1afc57f4e849f4" codec="unknown" bitrate="0",РТС - Радио Београд - Џубокс
+#EXTINF:-1 station-id="awb_383a2188b545f77faab6" stream-id="aws_43b47e1afc57f4e849f4" codec="aac" bitrate="0",РТС - Радио Београд - Џубокс
 https://rtsradio-live.morescreens.com/RTS_2_007/audio/chunklist.m3u8

@@ -135,7 +135,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LATVIESU_HITI_
 https://radio.lkr.lv/
 #EXTINF:-1 station-id="awb_df94f17bd0df5de1eb6c" stream-id="aws_7a8da593a651f16f73f8" codec="aac+" bitrate="128",Latvijas Kristīgais Radio
 https://radio.lkr.lv/;?type=http&nocache=40
-#EXTINF:-1 station-id="awb_32f4fcf4068acb84f174" stream-id="aws_bc1011b4be6ec23ae8f2" codec="aac" bitrate="161",Latvijas Radio - LR2
+#EXTINF:-1 station-id="awb_32f4fcf4068acb84f174" stream-id="aws_bc1011b4be6ec23ae8f2" codec="aac" bitrate="160",Latvijas Radio - LR2
 https://5a44e5b800a41.streamlock.net/shoutcast/mp4:lr2a.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_2c48340a676f3cec9a8a" stream-id="aws_06087fe04971f445cf98" codec="aac" bitrate="128",Latvijas Radio - LR6 Naba
 https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8
@@ -161,8 +161,6 @@ https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8
 https://stream.loungefm.lv:8443/lounge
 #EXTINF:-1 station-id="awb_9ec7c0351f4a3f0c15cd" stream-id="aws_05695f9222c8fe6446bb" codec="aac+" bitrate="128",LOUNGE PRIVATE
 https://streams.radioskonto.lv:8443/lounge-private
-#EXTINF:-1 station-id="awb_c7db20809e2889455a84" stream-id="aws_b91e8f7df91d760ca891" codec="aac" bitrate="96",LRADIO BALTIJA
-http://balticom-238-238.balticom.lv/live.aac
 #EXTINF:-1 station-id="awb_da0a6fa3e35129b08e32" stream-id="aws_cffc9717deae2c18fc91" codec="mp3" bitrate="128",LRMAROCKRADIO
 https://c22.radioboss.fm:18318/stream
 #EXTINF:-1 station-id="awb_117a6677f1931cdec86a" stream-id="aws_ddfc4582c84ab2c11eca" codec="aac" bitrate="128",Lustīgs Radio
@@ -207,7 +205,7 @@ http://radioenergy.lv:9000/;stream.mp3
 http://radio1.radioenergy.lv:8000/
 #EXTINF:-1 station-id="awb_0e74552febe95ab90b45" stream-id="aws_ac3b32efbc4d024fb8bf" codec="mp3" bitrate="192",Radio ENERGY.LV - Russian
 http://radio1.radioenergy.lv:8000/
-#EXTINF:-1 station-id="awb_68e1bdd83d844176bf86" stream-id="aws_49ecef382ef387e0d7a6" codec="mp4" bitrate="128",Radio Liepāja
+#EXTINF:-1 station-id="awb_68e1bdd83d844176bf86" stream-id="aws_49ecef382ef387e0d7a6" codec="aac" bitrate="128",Radio Liepāja
 https://stream.radioliepaja.lv/live/playlist.m3u8
 #EXTINF:-1 station-id="awb_b1c179477c195f6b3f9a" stream-id="aws_0dd816d221a65ac36c9f" codec="mp3" bitrate="192",RADIO MARIA LATVIA
 http://dreamsiteradiocp2.com:8046/stream
@@ -217,7 +215,7 @@ https://dreamsiteradiocp2.com/proxy/rmlatvia?mp=/stream
 https://live.relaxfm.lv/08
 #EXTINF:-1 station-id="awb_dd66090ae4a667c1e280" stream-id="aws_a2d978d545cbb4f6b509" codec="aac" bitrate="160",Radio NABA
 http://nabamp0.latvijasradio.lv:8016/;
-#EXTINF:-1 station-id="awb_d4771ad0cd4559840f16" stream-id="aws_7d1d428cfe051b400bde" codec="mp4" bitrate="128",Radio Nemiers
+#EXTINF:-1 station-id="awb_d4771ad0cd4559840f16" stream-id="aws_7d1d428cfe051b400bde" codec="aac" bitrate="128",Radio Nemiers
 https://stream.radionemiers.com/nmrs/playlist.m3u8
 #EXTINF:-1 station-id="awb_aa8f83436faecc4fb8db" stream-id="aws_587887503bb7070f3a10" codec="aac" bitrate="96",Radio Roks
 https://live.relaxfm.lv/06
@@ -225,8 +223,6 @@ https://live.relaxfm.lv/06
 https://streams.radioskonto.lv:8443/skonto-70-80-90
 #EXTINF:-1 station-id="awb_a006e8436e27cf0d5508" stream-id="aws_24db80fd84b7129ecc65" codec="aac+" bitrate="128",Radio Skonto Chill
 https://streams.radioskonto.lv:8443/chill
-#EXTINF:-1 station-id="awb_e6b118325048f723f02e" stream-id="aws_45319fe70792b7e161f7" codec="aac+" bitrate="192",Radio Skonto Mūsējie
-https://streams.radioskonto.lv:8443/skonto-musejie
 #EXTINF:-1 station-id="awb_26af904b432d4607b7c5" stream-id="aws_2da52c71d96bc1aaa1a3" codec="aac+" bitrate="128",Radio Skonto Plus
 https://stream.radioskontoplus.lv:8443/st128
 #EXTINF:-1 station-id="awb_c1dc9b00e115759d11ae" stream-id="aws_dcb8480e2c8184f4a52d" codec="mp3" bitrate="192",Radio SWH

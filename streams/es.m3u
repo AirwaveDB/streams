@@ -9,7 +9,7 @@ https://streamtotal.net/proxy/carnaval/stream
 https://streamtotal.net/proxy/guiniguada/;.mp3
 #EXTINF:-1 station-id="awb_3b52e2d912242bfd9aed" stream-id="aws_f4ebe7e7529281208ce4" codec="mp3" bitrate="192",!MODA
 https://server5.mediasector.es:8180/moda.mp3
-#EXTINF:-1 station-id="awb_a710e783722ee786a5ac" stream-id="aws_c6b883d1abd3d4445a33" codec="unknown" bitrate="0",[REE] Radio Exterior de España
+#EXTINF:-1 station-id="awb_a710e783722ee786a5ac" stream-id="aws_c6b883d1abd3d4445a33" codec="aac" bitrate="0",[REE] Radio Exterior de España
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_720.m3u8
 #EXTINF:-1 station-id="awb_8a9ce6352e6cce222568" stream-id="aws_8c98787b1869b2225408" codec="mp3" bitrate="128",#1 Splash 90s
 https://c4.auracast.net/radio/8050/radio.mp3
@@ -49,7 +49,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ASO_JERE
 https://sonic.sistemahost.es/40200radiovilla/stream
 #EXTINF:-1 station-id="awb_fa767b5d751cd1ca536b" stream-id="aws_d6f648ab4841836c9153" codec="mp3" bitrate="128",7.7 RADIO LA PALMA (FM 88.3 - 99.8)
 https://radioserver11.profesionalhosting.com/proxy/suoqgqzc?mp=/stream
-#EXTINF:-1 station-id="awb_7a237cd71ee86f317948" stream-id="aws_086c6f79121daf76fb10" codec="unknown" bitrate="0",7TV CADIZ
+#EXTINF:-1 station-id="awb_7a237cd71ee86f317948" stream-id="aws_086c6f79121daf76fb10" codec="aac,h.264" bitrate="0",7TV CADIZ
 https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
 #EXTINF:-1 station-id="awb_df8681a04c3ed889f0d3" stream-id="aws_ff840e18f3895ec7e8a8" codec="mp3" bitrate="128",80 Hits Barcelona
 https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22&uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a
@@ -98,11 +98,11 @@ https://stream.tunerplay.com/radio/8010/adagioradioHD.mp3
 #EXTINF:-1 station-id="awb_c1f853f7f6e524384f09" stream-id="aws_44441ed187faaefb4e87" codec="mp3" bitrate="256",AdagioRadio
 https://stream.tunerplay.com/radio/8010/adagioradio.mp3
 #EXTINF:-1 station-id="awb_ada45106855caea7f355" stream-id="aws_d7072492c307cc6d729f" codec="mp3" bitrate="96",AFN 360 Rota
-http://25603.live.streamtheworld.com/AFNE_RTA_SC
-#EXTINF:-1 station-id="awb_fa9d5c94849348761dc2" stream-id="aws_e00b2370e25832e8010a" codec="mp3" bitrate="112",AGNIUSA FM
-https://stream.zeno.fm/xg24amve4qzuv
+http://25683.live.streamtheworld.com/AFNE_RTA_SC
 #EXTINF:-1 station-id="awb_2011c38dda45b19bca5d" stream-id="aws_65e8155350f6b1d767a2" codec="mp3" bitrate="128",Agro Radio 103.0
 https://sonicpanel.streamsolutions.us/8038/stream
+#EXTINF:-1 station-id="awb_820841f4cc003af7dd05" stream-id="aws_e5f4f090a9c9f32c84a4" codec="mp3" bitrate="128",Ahora Radio - Gelves
+https://relay.stream.enacast-cloud.com:30293/ahoraradiogelvesHD.mp3
 #EXTINF:-1 station-id="awb_687764399651ff2f6d0b" stream-id="aws_2836d31f1e4467e7030d" codec="mp3" bitrate="192",AirmaxFM
 https://streaming2.elitecomunicacion.es:8014/stream
 #EXTINF:-1 station-id="awb_21ab341722fa312ecb50" stream-id="aws_55eaaf47846263ad691a" codec="mp3" bitrate="128",AIthropology Lab FM
@@ -131,8 +131,6 @@ https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3
 https://frilab.wlan.cat/amb2fm
 #EXTINF:-1 station-id="awb_f10e1899bc7c089b6f2f" stream-id="aws_26da69ca6e3b7442188c" codec="aac" bitrate="320",Amor FM
 https://stream.zeno.fm/fqmu9c005hhvv
-#EXTINF:-1 station-id="awb_5854aa22a8e41176474f" stream-id="aws_f7cb9fa4ec36ad801996" codec="mp3" bitrate="256",Anda Onda Lerma
-https://topradio.uno:8006/stream
 #EXTINF:-1 station-id="awb_9efdf120fbd997bb277e" stream-id="aws_f358e05d764960ef41b6" codec="mp3" bitrate="128",ANDARAX STUDIO
 https://stream.zeno.fm/df0rsjia6uwuv
 #EXTINF:-1 station-id="awb_dbf21742c7dd4515c497" stream-id="aws_9d5f1b3479aa3c1d2616" codec="mp3" bitrate="192",AnimeRadio.GAL
@@ -157,11 +155,11 @@ https://sonic.sistemahost.es:7002/;
 https://stm2.emiteonline.com:9012/apqradio
 #EXTINF:-1 station-id="awb_e234205156adb59a81e9" stream-id="aws_fef02c19e16be41a87f8" codec="mp3" bitrate="192",Aqua Radio
 https://quincy.torontocast.com:2260/;
-#EXTINF:-1 station-id="awb_3bacfb1269ef9962f728" stream-id="aws_5c9b2fdebd8de63ac6de" codec="aac" bitrate="149",Aragon Play
+#EXTINF:-1 station-id="awb_3bacfb1269ef9962f728" stream-id="aws_5c9b2fdebd8de63ac6de" codec="aac" bitrate="148",Aragon Play
 https://eu.mdstrm.com/audio/69934495897db8e420c636a4/live.m3u8
-#EXTINF:-1 station-id="awb_3bacfb1269ef9962f728" stream-id="aws_33c3c0c5b926691ea83b" codec="aac" bitrate="147",Aragon Play
+#EXTINF:-1 station-id="awb_3bacfb1269ef9962f728" stream-id="aws_33c3c0c5b926691ea83b" codec="aac" bitrate="149",Aragon Play
 https://eu.mdstrm.com/audio/699349982b90ae14fd23be88/live.m3u8
-#EXTINF:-1 station-id="awb_3bacfb1269ef9962f728" stream-id="aws_448c608d2a70d61907f2" codec="aac" bitrate="148",Aragon Play
+#EXTINF:-1 station-id="awb_3bacfb1269ef9962f728" stream-id="aws_448c608d2a70d61907f2" codec="aac" bitrate="150",Aragon Play
 https://eu.mdstrm.com/audio/699349cc460ec30e4113f42c/live.m3u8
 #EXTINF:-1 station-id="awb_0238a1da37cbcdce0fbf" stream-id="aws_a720796ba0659bae5946" codec="mp3" bitrate="96",ArcoFM
 https://hisparadio.duckdns.org/stream/1/stream.mp3
@@ -412,7 +410,7 @@ https://25453.live.streamtheworld.com/SER_MAS_MADRID_SC
 #EXTINF:-1 station-id="awb_457697733ba57eec58a0" stream-id="aws_69e54b04848da9ff1d41" codec="mp3" bitrate="128",Cadena SER Málaga
 http://playerservices.streamtheworld.com/api/livestream-redirect/SER_MALAGA.mp3
 #EXTINF:-1 station-id="awb_f040b7d0f91e86758725" stream-id="aws_014bb6564ec51135c7cd" codec="mp3" bitrate="128",Cadena Ser Mallorca
-http://25633.live.streamtheworld.com/SER_MALLORCA_SC
+http://22183.live.streamtheworld.com/SER_MALLORCA_SC
 #EXTINF:-1 station-id="awb_d6de639682a689bbfba0" stream-id="aws_39fc9bbd5a6f96ffb0c9" codec="mp3" bitrate="128",Cadena SER Palencia
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PALENCIA.mp3
 #EXTINF:-1 station-id="awb_d930f212a1537392ba6c" stream-id="aws_c4ff2b470b6a59c5ac7c" codec="mp3" bitrate="96",Cadena SER Pontevedra
@@ -420,13 +418,13 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_PONTEV
 #EXTINF:-1 station-id="awb_5ae210df669d00848a46" stream-id="aws_b98a08c6bf3ac5485781" codec="mp3" bitrate="96",Cadena SER Radio Ferrol
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_FERROL.mp3
 #EXTINF:-1 station-id="awb_123d82eb23670768be76" stream-id="aws_e2c7675b6053305fcbe8" codec="mp3" bitrate="128",Cadena Ser Radio Galicia
-http://23543.live.streamtheworld.com/SER_GALICIA_SC
+http://20103.live.streamtheworld.com/SER_GALICIA_SC
 #EXTINF:-1 station-id="awb_c1f58b2a492ccf551d4c" stream-id="aws_20b90b05fdbdc87e5f06" codec="mp3" bitrate="64",Cadena SER Radio MADRID
 http://server7.20comunicacion.com:8040/
 #EXTINF:-1 station-id="awb_c331f31f5e10ffb77cb7" stream-id="aws_e8cf18a53f1634683683" codec="mp3" bitrate="64",Cadena SER Radio Menorca
 http://server10.emitironline.com:8040/
 #EXTINF:-1 station-id="awb_2e51b430363e964ff3bb" stream-id="aws_53cd8d2a6fb79084008e" codec="mp3" bitrate="128",Cadena SER Radio Murcia
-http://19993.live.streamtheworld.com/SER_MURCIA_SC
+http://23603.live.streamtheworld.com/SER_MURCIA_SC
 #EXTINF:-1 station-id="awb_c3f2170014fcd22af3b5" stream-id="aws_86e57a6a08c375c7c949" codec="mp3" bitrate="96",Cadena Ser Radio Nordes
 https://25483.live.streamtheworld.com/SER_ASO_CEE.mp3
 #EXTINF:-1 station-id="awb_98ea624abf9ca578eff5" stream-id="aws_9d3818e49c9e1ad7050e" codec="aac+" bitrate="48",Cadena SER Radio San Sebastián
@@ -473,7 +471,7 @@ http://radioserver11.profesionalhosting.com:9177/live
 https://enacast.com/canalblau/streams/SD
 #EXTINF:-1 station-id="awb_4de705cc7108da0390d2" stream-id="aws_3ff18e822951e6c6dff3" codec="mp3" bitrate="96",Canal Ebro Radio
 http://streaming.capsulaimposible.com:8000/stream/2/canalebro.mp3
-#EXTINF:-1 station-id="awb_ffd105215e14a3dd4ada" stream-id="aws_2884b20f8b73f754c98f" codec="mp4" bitrate="128",Canal Extremadura Radio
+#EXTINF:-1 station-id="awb_ffd105215e14a3dd4ada" stream-id="aws_2884b20f8b73f754c98f" codec="aac" bitrate="128",Canal Extremadura Radio
 https://dpdcrurkn82q1.cloudfront.net/wct-24e14bfa-c6bf-4b58-9b12-dda97484f818/continuous/4d975a39-0232-43e0-9277-9503453777a9/radio-live/radio_128k-aac.m3u8
 #EXTINF:-1 station-id="awb_d0ca13e6841012cfe7f3" stream-id="aws_fb5b21ba784fa0242e6a" codec="mp3" bitrate="320",Canal Fiesta Radio
 https://rtva-live-radio.flumotion.com/rtva/cfr.mp3
@@ -483,7 +481,7 @@ https://canalmalaga-radio-live-hls.flumotion.com/playlist.m3u8
 https://radioserver11.profesionalhosting.com/proxy/pkg78607?mp=/stream
 #EXTINF:-1 station-id="awb_b2922569d12dc5ebadbb" stream-id="aws_969f1fc69434c124140b" codec="mp3" bitrate="128",Canal Sevilla Visión
 https://sevillavision.radioca.st/stream
-#EXTINF:-1 station-id="awb_1d26cabb87e6a96e4fc7" stream-id="aws_b068c5b96dedfb238765" codec="unknown" bitrate="2200",Canal Sur Noticias Andalucia
+#EXTINF:-1 station-id="awb_1d26cabb87e6a96e4fc7" stream-id="aws_b068c5b96dedfb238765" codec="aac,h.264" bitrate="2200",Canal Sur Noticias Andalucia
 https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
 #EXTINF:-1 station-id="awb_e8d64329052c14e59134" stream-id="aws_bcb850be414150b5979b" codec="mp3" bitrate="320",Canal Sur Radio Almería
 https://rtva-live-radio.flumotion.com/rtva/csralm.mp3
@@ -521,7 +519,7 @@ http://stream.zeno.fm/jndgdm0esn9vv
 https://cantabria.radioca.st/stream
 #EXTINF:-1 station-id="awb_2ee628b559deabf3f79f" stream-id="aws_7c95389e3226d65dbc18" codec="aac+" bitrate="65",Capital Radio Madrid
 https://mdstrm.com/audio/67d2a8685ae4234de49e40f6/live.m3u8?_=1748201428470&dnt=true&player=67bf8d9eb8fdbbe59cb3dc1e&uid=ZGjN46saKhxpR9l4R89Rah2jvFyKlii2&sid=Ylu5J6JhzLU9YYjHNlrKub2B78xqLdvG&pid=FM2735sWw0sy8ShSstpnBPcUEKzC3DWC&an=lightning-player&at=web-app&av=v1.0.19&sc=0&ds=67bf8b74ff9cc60dd3e575b4&ref=www.capitalradio.es&res=1600x900
-#EXTINF:-1 station-id="awb_d97947f79370cef0ddd4" stream-id="aws_698a2f27e3644d684f49" codec="aac" bitrate="72",Capital Radio Valencia
+#EXTINF:-1 station-id="awb_d97947f79370cef0ddd4" stream-id="aws_698a2f27e3644d684f49" codec="aac" bitrate="74",Capital Radio Valencia
 https://mdstrm.com/audio/67e287c809f9212593c3a7c5/live.m3u8
 #EXTINF:-1 station-id="awb_35534192e769df0d4219" stream-id="aws_4f6dda6942c2e7e83615" codec="mp3" bitrate="128",Cappuccino Radio Station
 https://stream.recasound.es/proxy/breakfast/stream
@@ -616,7 +614,7 @@ https://server9.emitironline.com:19244/
 #EXTINF:-1 station-id="awb_d1f7129cec7a285ea965" stream-id="aws_1754c5b943efc94c6019" codec="mp3" bitrate="96",COPE + Sevilla
 http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3
 #EXTINF:-1 station-id="awb_55581f3ccfafa189c48c" stream-id="aws_58be4a38228958bfea5e" codec="mp3" bitrate="96",Cope + Valencia
-https://wecast-bl02.flumotion.com/copesedes/valencia-mas.mp3
+https://wecast01-o-cloud.flumotion.com/copesedes/valencia-mas.mp3
 #EXTINF:-1 station-id="awb_4601a2d2b8611a4f1b93" stream-id="aws_9f25add7cb202fd6ec8b" codec="mp3" bitrate="96",Cope + Zamora
 https://wecast-bl02.flumotion.com/copesedes/zamora.mp3
 #EXTINF:-1 station-id="awb_aa7b0a1105f991d68410" stream-id="aws_f86bb8c2bd1c12bbdada" codec="mp3" bitrate="96",COPE A CORUÑA
@@ -656,14 +654,14 @@ https://wecast-bl01.flumotion.com/copesedes/cadiz.mp3
 #EXTINF:-1 station-id="awb_3ede332e08b9f2f1e3ea" stream-id="aws_cd15905dc5bafae4c101" codec="mp3" bitrate="0",Cope Carballiño
 http://radio.copecarballino.es:8000/directo.mp3
 #EXTINF:-1 station-id="awb_8b2ac3d97e504561682b" stream-id="aws_9ed524b17eaab6fa16a8" codec="mp3" bitrate="96",COPE Cartagena
-http://wecast-bl02.flumotion.com/copesedes/cartagena.mp3
+http://wecast12-o-cloud.flumotion.com/copesedes/cartagena.mp3
 #EXTINF:-1 station-id="awb_7da2635417e11845df20" stream-id="aws_c22f052d1adbab983f6c" codec="mp3" bitrate="96",COPE Castellón
 https://wecast-bl01.flumotion.com/copesedes/castellon.mp3
 #EXTINF:-1 station-id="awb_3ff95833e4e8e1aa588c" stream-id="aws_eb12e724a0f15ed80b38" codec="mp3" bitrate="320",Cope Cieza
 https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036
 #EXTINF:-1 station-id="awb_57e17050e59d7e7692c4" stream-id="aws_a7059f95d23e8dad88ff" codec="mp3" bitrate="96",COPE Ciudad Real
 https://wecast-bl01.flumotion.com/copesedes/ciudadreal.mp3
-#EXTINF:-1 station-id="awb_d860dd68d1d367eea8c9" stream-id="aws_12d03462d3b74983ce3e" codec="unknown" bitrate="0",COPE Córdoba
+#EXTINF:-1 station-id="awb_d860dd68d1d367eea8c9" stream-id="aws_12d03462d3b74983ce3e" codec="unknown,h.264" bitrate="0",COPE Córdoba
 https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a6/jit/2/hls-ts-5s/gcs/a-68f8c7362b8a568613046da5/v-68f8c7362b8a568613046da3.68f8c7362b8a568613046da4.68f8c7362b8a568613046da5/s-661a4d540b0bd57b8304/index-f3-v1.m3u8
 #EXTINF:-1 station-id="awb_2d770cd3ff9fac5434b6" stream-id="aws_eea5ad1326f80c4bc61f" codec="mp3" bitrate="96",COPE Cuenca
 https://wecast-bl01.flumotion.com/copesedes/cuenca.mp3
@@ -716,7 +714,7 @@ https://wecast-bl01.flumotion.com/copesedes/lugo.mp3
 #EXTINF:-1 station-id="awb_d075136c041c77724abb" stream-id="aws_c6eb0ba91483190db18a" codec="mp3" bitrate="64",Cope Madrid FM
 https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3
 #EXTINF:-1 station-id="awb_88e80590943dec934621" stream-id="aws_71bc8e19b3a3d0cf1e99" codec="mp3" bitrate="96",COPE Málaga
-http://flucast-rb02-03.flumotion.com/cope/net1.mp3
+http://flucast-bl04.flumotion.com/cope/net1.mp3
 #EXTINF:-1 station-id="awb_f00294c29e82ead93976" stream-id="aws_5eb70554fca6ad34e994" codec="mp3" bitrate="96",COPE Mallorca
 https://wecast-bl01.flumotion.com/copesedes/mallorca.mp3
 #EXTINF:-1 station-id="awb_89d2c03cd889c94adb1e" stream-id="aws_dddec97d59e740538ed3" codec="mp3" bitrate="128",COPE Marbella
@@ -756,13 +754,13 @@ https://wecast-bl01.flumotion.com/copesedes/salamanca.mp3
 #EXTINF:-1 station-id="awb_843e6b69e3986531c590" stream-id="aws_07801d2f0f0b55ec61e6" codec="mp3" bitrate="96",COPE San Sebastián
 https://wecast-bl01.flumotion.com/copesedes/ssebastian.mp3
 #EXTINF:-1 station-id="awb_e9594e2459a41da83c25" stream-id="aws_5e300e27ad7e3dbb5733" codec="mp3" bitrate="96",COPE Santander
-http://wecast11-o-cloud.flumotion.com/copesedes/santander.mp3
+http://wecast10-h-cloud.flumotion.com/copesedes/santander.mp3
 #EXTINF:-1 station-id="awb_b2469ea334ae2fce935d" stream-id="aws_2ad37f5f4599ff3ef650" codec="mp3" bitrate="96",COPE Santiago
 https://wecast-bl01.flumotion.com/copesedes/santiago.mp3
 #EXTINF:-1 station-id="awb_6bf34d47446c4dc26540" stream-id="aws_47ad18db553d6316ce40" codec="mp3" bitrate="96",COPE Segovia
 https://wecast-bl01.flumotion.com/copesedes/segovia.mp3
 #EXTINF:-1 station-id="awb_d1f7129cec7a285ea965" stream-id="aws_0e32bd174ed57c665cbe" codec="mp3" bitrate="96",Cope Sevilla
-http://wecast-bl01.flumotion.com/copesedes/sevilla.mp3
+http://wecast04-h-cloud.flumotion.com/copesedes/sevilla.mp3
 #EXTINF:-1 station-id="awb_4c111f4afd8e78632f99" stream-id="aws_38a957c3aff18fc387f2" codec="mp3" bitrate="128",COPE Sierra Norte
 https://eu1.lhdserver.es:8011/stream
 #EXTINF:-1 station-id="awb_33faf197d8255f613851" stream-id="aws_222e0a23706389b7ed92" codec="mp3" bitrate="96",COPE Soria
@@ -770,7 +768,7 @@ https://wecast-bl01.flumotion.com/copesedes/soria.mp3
 #EXTINF:-1 station-id="awb_631cddeb7c7c4071ef02" stream-id="aws_a1411510a211a50e50ac" codec="mp3" bitrate="96",COPE Tarragona
 https://wecast-bl01.flumotion.com/copesedes/tarragona.mp3
 #EXTINF:-1 station-id="awb_3a5863ca21fc08bbb679" stream-id="aws_291fd0f600b626ab16db" codec="mp3" bitrate="96",COPE Tenerife
-https://wecast07-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3
+https://wecast06-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3
 #EXTINF:-1 station-id="awb_fcf292bf0154c65cb79a" stream-id="aws_f156f0c91266f9ab8e37" codec="mp3" bitrate="96",COPE Teruel
 https://wecast-bl01.flumotion.com/copesedes/teruel.mp3
 #EXTINF:-1 station-id="awb_22a39edee0f9631fbaf0" stream-id="aws_3ab973f5aad82aaba80f" codec="mp3" bitrate="64",Cope Tierra Estella
@@ -853,6 +851,8 @@ http://streamplus55.leonex.de:10636/stream/1/
 https://server31435.streamplus.de/;stream.mp3
 #EXTINF:-1 station-id="awb_9f37ad0b27609460f381" stream-id="aws_dce59216faaf90d29d92" codec="aac" bitrate="320",Deluxe Radio - Flamenco Flow
 https://stream.zeno.fm/z9fm6v2d6ehvv
+#EXTINF:-1 station-id="awb_1d32424550ab116f5bf6" stream-id="aws_062bc6651c4dfd5bfe88" codec="aac" bitrate="32",Deluxe Radio - Perreo
+https://stream-286.surfernetwork.com/ikhwrm0mzwmtv
 #EXTINF:-1 station-id="awb_cfdcac7b9c01f3a05c9e" stream-id="aws_c7270528b003d8bed90a" codec="mp3" bitrate="0",Dial Almería
 https://streaming.indalteco.net/proxy/dial?mp=/dial.mp3
 #EXTINF:-1 station-id="awb_20b28dde6b25ac151caf" stream-id="aws_5df8f00b7f138895c9f0" codec="aac+" bitrate="56",Dial Latino
@@ -931,7 +931,7 @@ http://mp3-eitb.stream.flumotion.com/eitb/radioeuskadi.mp3
 https://directe.eixamplebarcelonaradio.com:8443/radioOnline
 #EXTINF:-1 station-id="awb_7b7931f7388c0e872582" stream-id="aws_8cf1bf8b097ddd92baa8" codec="mp3" bitrate="128",El 9 FM
 http://radio.el9fm.cat:8000/stream
-#EXTINF:-1 station-id="awb_e53f30d92f7e0967f1c1" stream-id="aws_3b8ca4a9cc1cb9e19bee" codec="unknown" bitrate="0",El Toro TV
+#EXTINF:-1 station-id="awb_e53f30d92f7e0967f1c1" stream-id="aws_3b8ca4a9cc1cb9e19bee" codec="aac,h.264" bitrate="0",El Toro TV
 https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/tracks-v1a1/mono.m3u8
 #EXTINF:-1 station-id="awb_805d26be23deb600b407" stream-id="aws_d6e1fe03122a4ecf72a4" codec="aac" bitrate="128",ElectroDanceWorld Radio
 http://stream.zeno.fm/s70bvdgqks8uv
@@ -947,10 +947,6 @@ https://streaming2.elitecomunicacion.es/proxy/elitelove/stream
 https://streaming2.elitecomunicacion.es/proxy/eliteoldies/stream
 #EXTINF:-1 station-id="awb_a1fa18c8633e77f5820b" stream-id="aws_095fef324e7bfce7ddc5" codec="aac" bitrate="128",Elite Urban
 https://streaming2.elitecomunicacion.es/proxy/eliteurban/stream
-#EXTINF:-1 station-id="awb_e80d1e5d2eee5eae4571" stream-id="aws_b88e54d26dc32ecabb71" codec="aac" bitrate="128",Elixir FM
-https://radio.grupoelixir.es:9009/stream
-#EXTINF:-1 station-id="awb_9c2103cc047dcfd5603c" stream-id="aws_948758d60e7ec2fa1e34" codec="mp3" bitrate="128",Eme Radio
-https://streaming.enacast.com/emeradiofmHD.mp3
 #EXTINF:-1 station-id="awb_e0069307ae153814b32f" stream-id="aws_e3e86167dfbc1bbd111b" codec="mp3" bitrate="128",Emisión en directo de Onda Fuenlabrada
 https://radioserver12.profesionalhosting.com/proxy/pkg78581/stream.mp3
 #EXTINF:-1 station-id="awb_c8432a1f1f82f765c2eb" stream-id="aws_706f18ae8ec32aa3ceea" codec="aac" bitrate="64",Emision moviles
@@ -1087,8 +1083,6 @@ https://sound.gigaradius.eu/proxy/fibwiradio/stream
 https://eu1.lhdserver.es:9035/stream
 #EXTINF:-1 station-id="awb_4be49f8a7cbbaf49ecab" stream-id="aws_cfc7f91ab9cf71afca24" codec="aac" bitrate="128",FIESTA El Vigia 101.1 FM
 https://acp2.lorini.net:28058/stream
-#EXTINF:-1 station-id="awb_607f50e358b0cf244523" stream-id="aws_016ef79739e48af78f5e" codec="aac+" bitrate="128",Fiesta FM 87.6
-https://radio.fiestamallorca.com/fiesta?1724972882139
 #EXTINF:-1 station-id="awb_c51f03406c4567d3c90b" stream-id="aws_44d08c15fa5ea7614e70" codec="mp3" bitrate="192",FIESTA FM LEVANTE - ALICANTE 88,4 / ELCHE 95.2
 http://cdn4.onstream.audio:9181/stream
 #EXTINF:-1 station-id="awb_c95f26e8197ac81d0b9f" stream-id="aws_6d38c6975a4a61dab17a" codec="aac" bitrate="125",Flaix FM
@@ -1225,8 +1219,6 @@ https://radio7.pro-fhi.net/radio/9006/hits1ibiza
 https://makri.cdnstream.com/1898_128
 #EXTINF:-1 station-id="awb_c592b56a116a4a86f965" stream-id="aws_fdab7da11abdfd1ae42c" codec="mp3" bitrate="192",HITS MUSIC RADIO ROCK
 https://stream.radiositemaker.com/s/hits-music-radio-rock.mp3
-#EXTINF:-1 station-id="awb_849d20bb3088f0c17cf9" stream-id="aws_c8a210e7319a9ea5cc85" codec="mp3" bitrate="192",hits1
-https://radio12.pro-fhi.net:19018/David%20Guetta%20&%20Bebe%20Rexha%20-%20I'm%20Good%20(Blue)%20[HEADER%20Remix]
 #EXTINF:-1 station-id="awb_849d20bb3088f0c17cf9" stream-id="aws_dc6edce047aa3f7a3f81" codec="mp3" bitrate="256",hits1
 https://radio12.pro-fhi.net:19018/Paul%20Rudd%20-%20GLOBAL%20Sessions
 #EXTINF:-1 station-id="awb_d54aae3faa64961847d1" stream-id="aws_7eb6504ca682e390cd5a" codec="mp3" bitrate="128",Hitz 90s FM
@@ -1385,6 +1377,8 @@ https://radio.josema.zapto.org:8443/listen/metal/radio
 https://radio.josema.zapto.org:8443/listen/msx/radio
 #EXTINF:-1 station-id="awb_70c272e12dd7f0865831" stream-id="aws_80c1d5a312d6574802ed" codec="aac" bitrate="64",Josema Retro Radio
 https://radio.josema.zapto.org:8443/listen/retro/radio
+#EXTINF:-1 station-id="awb_b185a35bb9fcc78f3c27" stream-id="aws_83d61f6535553e52bbba" codec="mp3" bitrate="0",JuanTV (ONLY AUDIO)
+https://tv.juanspain.es/juantv.mp3
 #EXTINF:-1 station-id="awb_d864279f25bb5cdc22d3" stream-id="aws_c0c024f31312e4b444a5" codec="aac+" bitrate="192",K-Rock Europe
 http://s12.myradiostream.com:7958/stream
 #EXTINF:-1 station-id="awb_d864279f25bb5cdc22d3" stream-id="aws_3f1d4f64a177075ff227" codec="mp3" bitrate="192",K-Rock Europe
@@ -1597,8 +1591,6 @@ https://digitalcreative.es:9000/lolafm_dance
 https://27913.live.streamtheworld.com/LOS40_ASO_ASTURIASAAC.aac
 #EXTINF:-1 station-id="awb_f5b5841c999c4a96c430" stream-id="aws_fd0a731e61564b74b234" codec="mp3" bitrate="96",Los 40 Catalunya
 http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC
-#EXTINF:-1 station-id="awb_d2a28fc6bb2f6db0c030" stream-id="aws_d4ca76d8c8b5a3c0ceab" codec="mp3" bitrate="128",Los 40 classic
-https://22543.live.streamtheworld.com/LOS40_CLASSIC.mp3
 #EXTINF:-1 station-id="awb_9b48ae12ddf4f8fdb83a" stream-id="aws_8cb93d56ca5aeb82f3c0" codec="mp3" bitrate="128",Los 40 Dance
 http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC
 #EXTINF:-1 station-id="awb_3fee8c02932dc159234b" stream-id="aws_a67e82219f055434ec66" codec="mp3" bitrate="128",LOS 40 DANCE
@@ -1649,7 +1641,7 @@ https://loungeandcoffee.coolmusicradio.com/
 https://lounge-radio-ibiza.stream.laut.fm/lounge-radio-ibiza
 #EXTINF:-1 station-id="awb_2761dc61f5964ac5ef93" stream-id="aws_12cfe84e5ac3a72b8c28" codec="mp3" bitrate="320",Lounge Radio Ibiza
 https://stream.laut.fm/lounge-radio-ibiza
-#EXTINF:-1 station-id="awb_27882ada51fdf9a23766" stream-id="aws_55b72d33b948be8df86c" codec="aac+" bitrate="194",LOVE RADIO - LOVE.radio
+#EXTINF:-1 station-id="awb_27882ada51fdf9a23766" stream-id="aws_55b72d33b948be8df86c" codec="aac+" bitrate="196",LOVE RADIO - LOVE.radio
 https://loveradio.streamingmedia.it/espana
 #EXTINF:-1 station-id="awb_1100d52dbc9e6cb6ad70" stream-id="aws_077580c673d865e5fa5c" codec="mp3" bitrate="320",Mad Radio Barcelona
 https://c2.radioboss.fm/stream/588
@@ -1669,7 +1661,7 @@ https://mallorcasunshine--di--nacs-ais-lgc--05--cdn.cast.addradio.de/mallorcasun
 http://streaming.mallorcahit.fm/live
 #EXTINF:-1 station-id="awb_fc704e9ce74d3ed4165b" stream-id="aws_45596a399db2f949680b" codec="mp3" bitrate="192",Mambo Radio
 https://streamer.radio.co/sd7b28e5f3/listen
-#EXTINF:-1 station-id="awb_9f6b3a449025fdd43655" stream-id="aws_fe7c7038203cd488cd1b" codec="mp3" bitrate="0",Manantial fm
+#EXTINF:-1 station-id="awb_9f6b3a449025fdd43655" stream-id="aws_fe7c7038203cd488cd1b" codec="mp3" bitrate="128",Manantial fm
 https://cast4.prosandoval.com/listen/bcn_gospel_channel/radio.mp3
 #EXTINF:-1 station-id="awb_8e76e2e7804ed5de70e9" stream-id="aws_876ad85745d90944a891" codec="mp3" bitrate="192",Maratón Radio On Air
 https://a12.asurahosting.com/listen/maratonradio/radio.mp3
@@ -1712,11 +1704,13 @@ https://listen1.myradio24.com/37511
 #EXTINF:-1 station-id="awb_db5f6038dfdbb832c3db" stream-id="aws_e567719be7dbf8c81837" codec="mp3" bitrate="128",Mega St☆r Spain
 http://stream.zeno.fm/04uk5f3aqs8uv
 #EXTINF:-1 station-id="awb_a91f6d8c161fcd1df056" stream-id="aws_cd8da9efd3d156774967" codec="mp3" bitrate="128",MegaStarFM
-http://flucast25-h-cloud.flumotion.com/cope/megastar.mp3
+http://flucast01-o-cloud.flumotion.com/cope/megastar.mp3
 #EXTINF:-1 station-id="awb_64c82dbb4ef0c8f852cb" stream-id="aws_769b41bad7985dba6bd7" codec="mp3" bitrate="128",Melodia Para Dos
 https://sp.totalstreaming.net:8170/stream
 #EXTINF:-1 station-id="awb_0db410f487f530a094e8" stream-id="aws_43b36c041bdbd03cd574" codec="aac+" bitrate="320",Memorias Classics Benidorm
 https://srtm1.msinteractiva.com:7008/stream/;
+#EXTINF:-1 station-id="awb_14e69aed98cb2a15084f" stream-id="aws_acde69fdbd296d95788e" codec="aac+" bitrate="288",Memorias del corazon-Benidorm
+https://srtm1.msinteractiva.com:7010/stream.m3u/;
 #EXTINF:-1 station-id="awb_22dcaa07cab92ac7655d" stream-id="aws_12968552f95f865ed3f7" codec="aac" bitrate="64",METAL BROTHERS
 https://azuracast.javidai.uk/listen/metalmeria/radio.mp3
 #EXTINF:-1 station-id="awb_2ac1ed4d108cb1a89acf" stream-id="aws_5c2f4db9ce57019af026" codec="mp3" bitrate="128",MetrofmFerrol
@@ -1767,8 +1761,10 @@ https://stream.emisorasmusicales.net/radio/8010/muybuena.mp3
 https://pl.crystalweb.net:5112/stream
 #EXTINF:-1 station-id="awb_53b80a7a38625643e7d2" stream-id="aws_280e511d3b3fed72c4d9" codec="mp3" bitrate="320",naiz:irratia
 https://zuzenean.naizirratia.eus/naiz_irratia.mp3
-#EXTINF:-1 station-id="awb_799101055c0ee6b80256" stream-id="aws_012a214e03d99171911f" codec="unknown" bitrate="0",NEGOCIOS.COM
+#EXTINF:-1 station-id="awb_799101055c0ee6b80256" stream-id="aws_012a214e03d99171911f" codec="aac,h.264" bitrate="0",NEGOCIOS.COM
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:-1 station-id="awb_eea52a0d77bab09b6ce0" stream-id="aws_5b90167d2ead96d6e203" codec="mp3" bitrate="128",Neo FM Sevilla
+https://streaming.enacast.com/neofm128.mp3
 #EXTINF:-1 station-id="awb_ebd14c3105b8be353942" stream-id="aws_44fbcad976efd3e8c915" codec="mp3" bitrate="128",NET GALICIA RADIO
 https://sonicpanel.streaming10.net/8140/stream
 #EXTINF:-1 station-id="awb_737e3afdc825dc2963f4" stream-id="aws_28dc62b00f23ba9759d6" codec="mp3" bitrate="320",NexRadio
@@ -1793,8 +1789,6 @@ https://radios.ocionews.com/listen/ocionews_indie/radio128.mp3
 https://radios.ocionews.com/listen/ocionews/radio320.mp3
 #EXTINF:-1 station-id="awb_972de5041c3e29f50fee" stream-id="aws_a4c7098e2dd249f4ea8a" codec="mp3" bitrate="128",OcioNews Urbanwine
 https://radios.ocionews.com/listen/ocionews_urbanwine/radio128.mp3
-#EXTINF:-1 station-id="awb_f4e16c9b0c08d360c2b7" stream-id="aws_5a54610f11f4c55512ae" codec="mp3" bitrate="0",OFW Live Europe
-http://158.158.169.83:8000/ofw-europe.mp3
 #EXTINF:-1 station-id="awb_2e763ceaba30141d0dc7" stream-id="aws_77d9da139e8a95b1b6a0" codec="aac+" bitrate="64",Oldies FM
 https://h3004255.stratoserver.net:8000/oldiesfm
 #EXTINF:-1 station-id="awb_2e763ceaba30141d0dc7" stream-id="aws_185737f81f2b49679aa8" codec="aac+" bitrate="64",Oldies FM
@@ -1807,7 +1801,7 @@ https://sonic2.sistemahost.es:7036/stream
 https://eu1.lhdserver.es:3083/stream
 #EXTINF:-1 station-id="awb_06466ea456e705321dc3" stream-id="aws_79a46f5655b2f38e3c62" codec="mp3" bitrate="160",Olimpica Stereo Zaragoza
 https://eu1.lhdserver.es:3081/stream
-#EXTINF:-1 station-id="awb_ef97c62fc29e5793f5e1" stream-id="aws_4b38af6bcd99020b4dd2" codec="aac+" bitrate="192",Olímpica Valencia
+#EXTINF:-1 station-id="awb_ef97c62fc29e5793f5e1" stream-id="aws_4b38af6bcd99020b4dd2" codec="mp3" bitrate="192",Olímpica Valencia
 https://sonicpanel.zonaradio.net/8320/stream
 #EXTINF:-1 station-id="awb_92aa1bb3ac6244fd7ccf" stream-id="aws_7f2b44f0152335b01c33" codec="mp3" bitrate="128",OMC Radio
 https://radio.radiobot.org/listen/omc/directo.mp3
@@ -1853,11 +1847,11 @@ https://stream-179.surfernetwork.com/ptzhy52dcchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://usa3.lhdserver.es:8199/stream?type=.mp3
 #EXTINF:-1 station-id="awb_cb1885795be453a73cd9" stream-id="aws_f8a854da6601e0c91ac6" codec="mp3" bitrate="120",Onda Bierzo
 https://pr1cen101.emisionlocal.com/proxy/ondabierzo?mp=/stream
-#EXTINF:-1 station-id="awb_16e9e161fbbb81b8c10d" stream-id="aws_1ad6b8e4166f009cb5b3" codec="aac" bitrate="212",Onda Cádiz Radio
+#EXTINF:-1 station-id="awb_16e9e161fbbb81b8c10d" stream-id="aws_1ad6b8e4166f009cb5b3" codec="aac" bitrate="213",Onda Cádiz Radio
 https://ondacadiztv.es:30443/ocr/directo_radio/playlist.m3u8
 #EXTINF:-1 station-id="awb_3a24f42c2b2ea9736ee6" stream-id="aws_20c7081f29d9150c46df" codec="mp3" bitrate="192",Onda Capital
 https://server1.radiocast.es/listen/onda_capital/capitalweb
-#EXTINF:-1 station-id="awb_ebd7a15c268388662765" stream-id="aws_0711793be27dd3955ede" codec="unknown" bitrate="0",Onda Cero (Eventos 1)
+#EXTINF:-1 station-id="awb_ebd7a15c268388662765" stream-id="aws_0711793be27dd3955ede" codec="aac" bitrate="0",Onda Cero (Eventos 1)
 https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8
 #EXTINF:-1 station-id="awb_9392afd73f6df878a04f" stream-id="aws_b35be3cd354e5268ac7e" codec="aac" bitrate="128",Onda Cero A Coruña
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OCAAC.m3u8
@@ -1967,7 +1961,7 @@ https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALLORCAAAC.m3u8
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MARBELLAAAC.m3u8
 #EXTINF:-1 station-id="awb_32b43906b6cd2ba088a1" stream-id="aws_38392f5d56f806dfd400" codec="aac" bitrate="128",Onda Cero Marina Baixa
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VILLAJOYOSAAAC.m3u8
-#EXTINF:-1 station-id="awb_f12c6d725ab0616842a6" stream-id="aws_8da881998bcd96ee58eb" codec="unknown" bitrate="0",Onda Cero Más +
+#EXTINF:-1 station-id="awb_f12c6d725ab0616842a6" stream-id="aws_8da881998bcd96ee58eb" codec="aac" bitrate="0",Onda Cero Más +
 https://agregadores-atres-live.atresmedia.com/tunein/live/ondaceroeventos1/bitrate_1.m3u8
 #EXTINF:-1 station-id="awb_5c1f3377e1edfac3d9ea" stream-id="aws_49792af4b489cd85d9b5" codec="mp3" bitrate="128",Onda Cero Melilla
 http://radioserver4.profesionalhosting.com:8146/;.mp3
@@ -2061,7 +2055,7 @@ https://radio.ondajerez.com:8443/Ondajerez.mp3
 https://control.streaming-pro.com:6004/emartvlink3.mp3
 #EXTINF:-1 station-id="awb_cfb4e4f7c3b6924b901b" stream-id="aws_7427f4c8a16f6f7df555" codec="mp3" bitrate="128",Onda Loja
 https://stream.radiofutura.es:8090/stream
-#EXTINF:-1 station-id="awb_8fbdc32fb6e215d457f2" stream-id="aws_a2d5f537f9cde92f30b4" codec="mp4" bitrate="0",Onda Madrid
+#EXTINF:-1 station-id="awb_8fbdc32fb6e215d457f2" stream-id="aws_a2d5f537f9cde92f30b4" codec="aac" bitrate="0",Onda Madrid
 https://live.telemadrid.cross-media.es/6389770485112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNDg1MTEyIn0.MZsybG7gZngXIa5TKgjC4kKqA5hzM_oyShyMLKKaohQ/chunklist_audio0.m3u8
 #EXTINF:-1 station-id="awb_8b8b97def1d1ff245696" stream-id="aws_edec722adde8b0844b60" codec="aac" bitrate="647",Onda Madrid Deportes
 https://live.telemadrid.cross-media.es/6389770485112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNDg1MTEyIn0.MZsybG7gZngXIa5TKgjC4kKqA5hzM_oyShyMLKKaohQ/playlist-hls-dvr.m3u8
@@ -2081,9 +2075,9 @@ https://server9.emitironline.com:10944/;.mp3
 https://eu1.lhdserver.es:2999/stream?type=.mp3
 #EXTINF:-1 station-id="awb_d41e48d0f8d47a4d6309" stream-id="aws_04e7e17cebda2aaf9044" codec="aac" bitrate="192",Onda Poligono
 https://icecast.ondapoligono.org/stream
-#EXTINF:-1 station-id="awb_97cf287ccbdd895ff33d" stream-id="aws_81502705d5d35b96fc54" codec="unknown" bitrate="0",Onda Regional de Murcia
+#EXTINF:-1 station-id="awb_97cf287ccbdd895ff33d" stream-id="aws_81502705d5d35b96fc54" codec="aac" bitrate="0",Onda Regional de Murcia
 https://crmlive.redctnet.es/liveedge/orm/orm/chunklist_w329392737.m3u8
-#EXTINF:-1 station-id="awb_06f711a21fa5a717b1e9" stream-id="aws_9bff98d7e125df0594fd" codec="unknown" bitrate="0",Onda Regional Música
+#EXTINF:-1 station-id="awb_06f711a21fa5a717b1e9" stream-id="aws_9bff98d7e125df0594fd" codec="aac" bitrate="0",Onda Regional Música
 https://crmlive.redctnet.es/liveedge/orm/ormmusical/chunklist_w835504041.m3u8
 #EXTINF:-1 station-id="awb_7fabb7d0450377dba7ec" stream-id="aws_70778aa426c778669dec" codec="aac" bitrate="165",Onda Regional Musica (Murcia)
 https://crmlive.redctnet.es/liveedge/orm/ormmusical/playlist.m3u8
@@ -2173,8 +2167,6 @@ https://stream.radiojar.com/eq8txpg1b5zuv
 https://icecast.gocast.fm/stream/pinnacle-nexus-radio
 #EXTINF:-1 station-id="awb_2fe33ebda380c59d87ca" stream-id="aws_c0703d8eb294139559ef" codec="aac" bitrate="96",PLAY FM
 https://radioplaneta.emitironline.com:9000/radio
-#EXTINF:-1 station-id="awb_255bf3c0961257639315" stream-id="aws_43912bcecb791c6fcff0" codec="mp3" bitrate="192",Play Radio Valencia
-https://radio1.serviciosderadio.com/listen/playradio/web.mp3
 #EXTINF:-1 station-id="awb_73b1e9a62536614ca596" stream-id="aws_63912464067c7e2e6e19" codec="aac" bitrate="64",Play Trance Radio Main Channel (High Quality)
 https://streaming.playtrance.com/playtrance-main-high
 #EXTINF:-1 station-id="awb_d8a865522a2bff467029" stream-id="aws_696f1d1b66d087ddce55" codec="aac" bitrate="64",Play Trance Radio Uplifting Only Channel (High Quality)
@@ -2229,7 +2221,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RAC105.mp3
 https://laut.fm/radio
 #EXTINF:-1 station-id="awb_01aa37de2ebc85864f27" stream-id="aws_ba42436019f26825d150" codec="mp3" bitrate="128",Radio 1 Hits 90s
 http://c4.auracast.net:8050/stream
-#EXTINF:-1 station-id="awb_6d9ac7a4382fa9d201d1" stream-id="aws_f2e3a8f10443da88350c" codec="unknown" bitrate="0",Ràdio 4 RNE
+#EXTINF:-1 station-id="awb_6d9ac7a4382fa9d201d1" stream-id="aws_f2e3a8f10443da88350c" codec="aac" bitrate="0",Ràdio 4 RNE
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main.m3u8
 #EXTINF:-1 station-id="awb_a4c1e6c5b559159a6e00" stream-id="aws_23c4d369779abf5d4360" codec="aac" bitrate="128",Radio 5 Alicante
 https://f141.rndfnk.com/star/crtve/rne5/ali/aac/128/stream.aac?cid=01GEPV1RQWM6FBR5D3JWNZ4NAT&sid=2doJPSzrCWJNnhkcMyUScdD9XE5&token=ccUK_6DiP-vqS9k6R8cqcDpJBqPgeK8FLtD4qc1aDBU&tvf=44FI4I6XvRdmMTQxLnJuZGZuay5jb20
@@ -2241,7 +2233,7 @@ https://dispatcher.rndfnk.com/crtve/rne5/ten/mp3/high
 https://dispatcher.rndfnk.com/crtve/rne5/ctb/mp3/high
 #EXTINF:-1 station-id="awb_a577e14696ff07fc36b2" stream-id="aws_1bcb9e2b74afb7149c1d" codec="mp3" bitrate="128",Radio 5 Catalunya
 https://dispatcher.rndfnk.com/crtve/rne5/bcn/mp3/high
-#EXTINF:-1 station-id="awb_e058da03d12449b50001" stream-id="aws_f97472893831725091bc" codec="unknown" bitrate="0",Radio 5 RNE
+#EXTINF:-1 station-id="awb_e058da03d12449b50001" stream-id="aws_f97472893831725091bc" codec="aac" bitrate="0",Radio 5 RNE
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8
 #EXTINF:-1 station-id="awb_2a5418244809ae67fbcd" stream-id="aws_1458548346b974a727c9" codec="mp3" bitrate="128",Radio 5 RNE Almería
 https://dispatcher.rndfnk.com/crtve/rne5/alm/mp3/high
@@ -2453,8 +2445,6 @@ https://streaming.radioesport914.com:58000/stream
 http://argentina.republicahosting.com:8138/stream
 #EXTINF:-1 station-id="awb_569790c91a3a1651079f" stream-id="aws_222a64df3f889494dca6" codec="mp3" bitrate="128",Radio Estel
 https://srv6021.dns-lcinternet.com:10244/stream
-#EXTINF:-1 station-id="awb_b8570c23bd2ba001df08" stream-id="aws_fb756045716a7f6396cf" codec="mp3" bitrate="160",Radio Estepona-Costa del Sol
-https://streaming2.elitecomunicacion.es:8602/stream
 #EXTINF:-1 station-id="awb_3d30cb3376e4a000eab7" stream-id="aws_73e744a447ee3ff05594" codec="mp3" bitrate="128",Radio Europa
 https://server9.emitironline.com:19144/
 #EXTINF:-1 station-id="awb_0fe8309f3e11deec308b" stream-id="aws_c41d8ed2ac3fab5567be" codec="aac" bitrate="64",Radio Evolución Burgos
@@ -2485,7 +2475,7 @@ https://foramontanos.fm:8443/live
 https://stream.rubostudio.es/listen/formula24/radio.mp3
 #EXTINF:-1 station-id="awb_f1aa6b5b72514c68f070" stream-id="aws_d7ab4cc74df23a50d1eb" codec="mp3" bitrate="256",Radio Gáldar
 http://195.77.177.94:8000/stream
-#EXTINF:-1 station-id="awb_5f7517a1f0263a7b63ef" stream-id="aws_c9a33080184de997b16e" codec="unknown" bitrate="0",Radio Galega
+#EXTINF:-1 station-id="awb_5f7517a1f0263a7b63ef" stream-id="aws_c9a33080184de997b16e" codec="aac" bitrate="0",Radio Galega
 https://crtvg-radiogalega-hls.flumotion.cloud/chunklist.m3u8
 #EXTINF:-1 station-id="awb_196cc9acc05bd0ee1068" stream-id="aws_c0bd9ac1090016276c5b" codec="aac" bitrate="192",Radio Galega
 https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8
@@ -2499,8 +2489,8 @@ https://enacast.com/radiogava/streams/SD
 https://server8.emitironline.com:18163/stream
 #EXTINF:-1 station-id="awb_928341ba9a15a3498a21" stream-id="aws_37ec2a50f61bfe3ff85b" codec="mp3" bitrate="0",Radio Gorbea
 https://cdn-peer021.streaming-pro.com:6135/radiogorbea.mp3
-#EXTINF:-1 station-id="awb_8ba436cbf916fa98f4da" stream-id="aws_8631b48367129886a398" codec="mp3" bitrate="128",Ràdio Granollers
-https://relay.stream.enacast-cloud.com:30324/radiogranollersHD.mp3
+#EXTINF:-1 station-id="awb_28b512c88cb265cd4dab" stream-id="aws_870593a824340c4ac85f" codec="mp3" bitrate="54",Radio Grazalema
+http://srv6021.dns-lcinternet.com:10132/stream
 #EXTINF:-1 station-id="awb_acfe290900d413ec27ac" stream-id="aws_79210848702f2f68af4b" codec="mp3" bitrate="128",Radio Guadaira
 https://control.streaming-pro.com:8052/stream
 #EXTINF:-1 station-id="awb_dc8f1d61487289dfd3e6" stream-id="aws_ace2b56a4252184788ce" codec="mp3" bitrate="128",Radio Guadalix
@@ -2535,6 +2525,8 @@ https://radioserver12.profesionalhosting.com/proxy/pkg156993/stream
 https://cast5.servcast.net/proxy/inter/stream
 #EXTINF:-1 station-id="awb_5aeddc56fb8053323ff6" stream-id="aws_700411d4b12291cebdbd" codec="mp3" bitrate="128",Radio Intereconomía
 https://intereconomia.emitironline.com/
+#EXTINF:-1 station-id="awb_7370b9a8d7e7a4f56ff9" stream-id="aws_e906de70e3665e9c68ac" codec="aac+" bitrate="32",Radio J. Jaén
+https://diariojaenradio.streaming-pro.com:6125/diariojaenradio.aacp
 #EXTINF:-1 station-id="awb_0b57af7ae14b8bc2d60f" stream-id="aws_21f16ebfc003283105be" codec="mp3" bitrate="128",Radio Jerez
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_JEREZ.mp3
 #EXTINF:-1 station-id="awb_fcdec63c56dabbc92d9a" stream-id="aws_1fa66871718d8aa63660" codec="mp3" bitrate="128",Radio Jesus
@@ -2623,7 +2615,7 @@ http://radiomalva.ddns.net:8000/rmbc.ogg
 https://radiomandra.cat/radio/radiomandra.ogg
 #EXTINF:-1 station-id="awb_3d3752f64cb725285848" stream-id="aws_4d6d48e8a3f296ac751d" codec="mp3" bitrate="140",Ràdio Manlleu
 https://enacast.com/radiomanlleu/streams/HD
-#EXTINF:-1 station-id="awb_4cee9a683328cb37277f" stream-id="aws_16cfb134bd255310811f" codec="unknown" bitrate="0",Radio Marbella
+#EXTINF:-1 station-id="awb_4cee9a683328cb37277f" stream-id="aws_16cfb134bd255310811f" codec="aac,h.264" bitrate="0",Radio Marbella
 https://streaming.rtvmarbella.tv/hls/streamingradio.m3u8
 #EXTINF:-1 station-id="awb_81b714b808f90c50a8db" stream-id="aws_6a63f2ae2ab9d6e38e0d" codec="mp3" bitrate="128",Radio Marca
 https://sonic.mediatelekom.net/9316/stream
@@ -2649,6 +2641,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NAC
 http://malagafm.streaming-pro.com:8130/malagafmmobile
 #EXTINF:-1 station-id="awb_38e626acd3c6e21333fa" stream-id="aws_976eeab224a105eb226c" codec="mp3" bitrate="170",Radio Marca Malaga
 https://malagafm.streaming-pro.com:8131/malagafmmobile
+#EXTINF:-1 station-id="awb_37e9bfd21a17ea5cee52" stream-id="aws_cb8db6fff772da1559ef" codec="mp3" bitrate="128",Radio Marca Sevilla
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_SEVILLA_SC
 #EXTINF:-1 station-id="awb_88d84d5400aaf30c6365" stream-id="aws_fefc562f0e43fc547a44" codec="mp3" bitrate="128",Radio Marca Zaragoza
 https://c6.auracast.net/radio/8020/radio.mp3
 #EXTINF:-1 station-id="awb_07b14453a759a00034ba" stream-id="aws_3568842683e85c1b1c69" codec="mp3" bitrate="0",Radio MARCA, escucha la radio que hace afición
@@ -2767,7 +2761,7 @@ https://stream.radio.co/s2d5fcbba2/listen
 http://streaming.enantena.com:8000/radiopalafolls128.mp3
 #EXTINF:-1 station-id="awb_f65bfbacc85652eac1fb" stream-id="aws_5124ac8161e48da69ae5" codec="mp3" bitrate="128",Ràdio Palafrugell
 https://radio.martiproduccions.com/radiopalafrugell
-#EXTINF:-1 station-id="awb_110b7cdd120ffdbfffe5" stream-id="aws_4fcdc024e8f4a8bf54ef" codec="unknown" bitrate="2200",Radio Picariña
+#EXTINF:-1 station-id="awb_110b7cdd120ffdbfffe5" stream-id="aws_4fcdc024e8f4a8bf54ef" codec="mp3" bitrate="2200",Radio Picariña
 https://crtvg-picarina-schlive.flumotion.cloud/crtvglive/smil:channel11PRG.smil/playlist.m3u8
 #EXTINF:-1 station-id="awb_1bc957be779ca7d22ed6" stream-id="aws_da9de9703a711009aa22" codec="mp3" bitrate="0",Radio Pimienta
 https://www.ivoox.com/emision-1451_mh_120373925_feed_1.mp3
@@ -2793,8 +2787,6 @@ http://broadcast.radioponiente.org:8036/;
 https://enacast.com/radioponts/streams/HD
 #EXTINF:-1 station-id="awb_f2a2b9302fc305aa1aa4" stream-id="aws_47512b9cd82a40fb26f2" codec="mp3" bitrate="128",Radio Popular
 https://stream.mediasector.es/listen/radio_popular/radiopopular.mp3
-#EXTINF:-1 station-id="awb_63185c0e2764121c0a4b" stream-id="aws_5db5c21e0b17dc3937d8" codec="mp3" bitrate="128",Radio Popular Herri Irratia - Bilbao
-http://79.137.33.224/radiopopular2
 #EXTINF:-1 station-id="awb_8b8791ccfe6eef93a4aa" stream-id="aws_de7b26d56f6b1fd04ea2" codec="aac" bitrate="128",Radio Porcuna 80
 https://canalretrohits.online:8443/stream
 #EXTINF:-1 station-id="awb_b4c8daa9c67113635e8e" stream-id="aws_b9038fd79bf884c286c1" codec="mp3" bitrate="128",Ràdio Premià de Mar
@@ -2813,12 +2805,8 @@ http://138.68.82.118:8000/radioqk_master.mp3
 https://az.csolarosa.net/listen/radio_radio/radio.mp3
 #EXTINF:-1 station-id="awb_80b86f88178fb21a0bf8" stream-id="aws_fb02a66770bc97fee68b" codec="mp3" bitrate="128",Radio Radio Network
 http://radioradio.es:8000/stream
-#EXTINF:-1 station-id="awb_80b86f88178fb21a0bf8" stream-id="aws_0be051277694f1b057be" codec="mp3" bitrate="128",Radio Radio Network
-https://stream.radioradio.es:4020/stream
 #EXTINF:-1 station-id="awb_d2d2d868a1fa28aff7e6" stream-id="aws_67fe230d91fd4f2c4733" codec="mp3" bitrate="128",Radio Radio Network España
 https://cast5.magicstreams.gr/sc/rrn/stream.mp3
-#EXTINF:-1 station-id="awb_18472c160f8ba1d7cd2f" stream-id="aws_285e9c17861df99bbe91" codec="mp3" bitrate="128",Radio Radio Network Jazz
-https://premium.streams.gr/sc/rrnjazz/stream
 #EXTINF:-1 station-id="awb_cc7f0ea4bf01226dfffb" stream-id="aws_a7b59b3d4bd50aa55af2" codec="mp3" bitrate="128",Radio Radio Network Spain
 http://radioradio.es:8000/stream
 #EXTINF:-1 station-id="awb_b0dbb860f484cb35b8fd" stream-id="aws_8811f7dcee0a1f5f3a91" codec="mp3" bitrate="128",Ràdio Ràpita
@@ -2987,9 +2975,9 @@ https://radio.rtvvilafranca.cat/rtvvilafranca.mp3
 https://s9.citrus3.com:8174/stream
 #EXTINF:-1 station-id="awb_cafb341a00a15ba14cce" stream-id="aws_611546b87e3b3206f6ae" codec="mp3" bitrate="160",Radio Villaba
 https://srv7041.dns-lcinternet.com/8042/stream
-#EXTINF:-1 station-id="awb_9ebc4d6914c5f5d0ed06" stream-id="aws_d02c7db4916cf2c816d2" codec="unknown" bitrate="0",Radio Vitoria
+#EXTINF:-1 station-id="awb_9ebc4d6914c5f5d0ed06" stream-id="aws_d02c7db4916cf2c816d2" codec="aac" bitrate="0",Radio Vitoria
 https://multimedia.eitb.eus/live-content/radiovitoria-hls/bitrate_1.m3u8
-#EXTINF:-1 station-id="awb_a1493c6126c7f62dadb7" stream-id="aws_ffb33dca8024ea2abf20" codec="aac+" bitrate="88",Ràdio Voltregà
+#EXTINF:-1 station-id="awb_a1493c6126c7f62dadb7" stream-id="aws_ffb33dca8024ea2abf20" codec="aac" bitrate="88",Ràdio Voltregà
 https://streaming.radiovoltrega.com/directe
 #EXTINF:-1 station-id="awb_dfa6b44ac829da605a85" stream-id="aws_360ea681838138ff012e" codec="mp3" bitrate="64",Radio Voz (Compostela)
 https://live.radiovoz.es/mp3/stream_santiago.mp3?source=web&JSESSIONID=B2F48ECDF937FC52DF9C6620C5562234&station=7&dial=Santiago_de_Compostela
@@ -3039,8 +3027,10 @@ https://srv7031.dns-lcinternet.com/8032/stream
 https://streaming12.elitecomunicacion.es:8218/stream
 #EXTINF:-1 station-id="awb_552ec41771fef044f6ad" stream-id="aws_57ec5cd4b277b26ee93b" codec="mp3" bitrate="128",Ràdioilla Formentera
 https://srv6021.dns-lcinternet.com:10220/stream
+#EXTINF:-1 station-id="awb_68bc28be413d7e9552e2" stream-id="aws_c495a5d37762bf1454df" codec="aac,h.264" bitrate="0",RadiOlavide - Radio de la Universidad Pablo de Olavide (Sevilla)
+https://upotv.upo.es/radio/olavide.m3u8
 #EXTINF:-1 station-id="awb_0f824c260eafcadc358d" stream-id="aws_85a0321df7637ca804fb" codec="aac+" bitrate="56",Radiolé
-http://25493.live.streamtheworld.com/RADIOLEAAC_SC
+http://23623.live.streamtheworld.com/RADIOLEAAC_SC
 #EXTINF:-1 station-id="awb_17bde7fabdc1fbb57832" stream-id="aws_a62591e8ba889ecd1235" codec="mp3" bitrate="128",RADIOLÉ
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE.mp3
 #EXTINF:-1 station-id="awb_6dd6b4ec59d70f19cb05" stream-id="aws_3f3657b4b3016a466a3e" codec="mp3" bitrate="128",RADIOLE (España)
@@ -3109,7 +3099,7 @@ https://stream-153.zeno.fm/xilwjn4t17qvv
 https://radio.remember4u.es/live
 #EXTINF:-1 station-id="awb_2f81da090556d3fdc4a0" stream-id="aws_d2c71cd809576f947c44" codec="mp3" bitrate="128",REPLAY NEWS - Español La radio de información cada 5 minutos
 https://replaynewses.ice.infomaniak.ch/replaynewses-128.mp3
-#EXTINF:-1 station-id="awb_4f33ebde59be3bb8f71d" stream-id="aws_dcad265941422ce29128" codec="aac,h.264" bitrate="2490",Retro Plus TV
+#EXTINF:-1 station-id="awb_4f33ebde59be3bb8f71d" stream-id="aws_dcad265941422ce29128" codec="aac,h.264" bitrate="2560",Retro Plus TV
 https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
 #EXTINF:-1 station-id="awb_6f95a1dc546be6dd30fe" stream-id="aws_ea86ec3a8e05ff3f2f85" codec="mp3" bitrate="128",Revive FM
 https://radio.revivefm.es/stream
@@ -3117,13 +3107,11 @@ https://radio.revivefm.es/stream
 http://lyra.shoutca.st:8151/rfcmp3
 #EXTINF:-1 station-id="awb_2fb05670cea573bc75eb" stream-id="aws_8676e152a769dc986b12" codec="mp3" bitrate="192",RFC Radio
 https://rfcradio.radioca.st/rfcmp3
-#EXTINF:-1 station-id="awb_2f6f96b6793e18726f01" stream-id="aws_e57f0c06b44175e9df0c" codec="mp3" bitrate="128",RIBA-ROJA RADIO by Xopo
-https://streaming.enacast.com/radioribarroja128.mp3
 #EXTINF:-1 station-id="awb_cf9c886e36019d2280a6" stream-id="aws_934132e3d7cc82529a83" codec="mp3" bitrate="128",Ripollet Ràdio
 https://directe.ripolletradio.cat/live?mp3
 #EXTINF:-1 station-id="awb_3040d1e977ebe82d5a51" stream-id="aws_7a0125d40c6029ed086a" codec="mp3" bitrate="96",RM BCN
 https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream
-#EXTINF:-1 station-id="awb_5f72b5599e7e8e13241b" stream-id="aws_42091d774a7e064b9c80" codec="unknown" bitrate="0",RN1 - Valencia
+#EXTINF:-1 station-id="awb_5f72b5599e7e8e13241b" stream-id="aws_42091d774a7e064b9c80" codec="aac" bitrate="0",RN1 - Valencia
 https://rnelivestream.rtve.es/rne1/val/128/seglist.m3u8
 #EXTINF:-1 station-id="awb_4b62b6e7ee24e4077d11" stream-id="aws_c7d36415392ef5672b00" codec="mp3" bitrate="128",RNE - R1 --> Madrid
 https://d121.rndfnk.com/star/crtve/rne1/mad/mp3/128/stream.mp3?cid=01GEM7S23A9B744SKFN04XA893&sid=2HgEg5aD71G8EuEf67MKTba5AnL&token=n_qXJorii6EVsZ_IP-RSzQP8sRamUc8gqb1nDnqiNT8&tvf=HHgasgd8KBdkMTIxLnJuZGZuay5jb20
@@ -3137,21 +3125,27 @@ https://f131.rndfnk.com/star/crtve/rne5/vlc/mp3/128/stream.mp3?cid=01GEP70HQKHM3
 https://dispatcher.rndfnk.com/crtve/rne5/ter/mp3/high?idasset=6116428
 #EXTINF:-1 station-id="awb_686e71983abf46124c08" stream-id="aws_63c30b88c27a9e41d018" codec="mp3" bitrate="128",RNE - Radio 5 Teruel
 https://dispatcher.rndfnk.com/crtve/rne1/ara/mp3/high?idasset=3893524
-#EXTINF:-1 station-id="awb_69eb1632d0ede2b872f2" stream-id="aws_153bb531e4be40408b3e" codec="unknown" bitrate="0",RNE - Radio Clásica
+#EXTINF:-1 station-id="awb_69eb1632d0ede2b872f2" stream-id="aws_153bb531e4be40408b3e" codec="aac" bitrate="0",RNE - Radio Clásica
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main.m3u8
 #EXTINF:-1 station-id="awb_11cc05d0058f3802f0e9" stream-id="aws_a81b440041ad70bb9ddf" codec="mp3" bitrate="128",RNE - Radio Nacional de España
 https://dispatcher.rndfnk.com/crtve/rne1/mad/mp3/high
 #EXTINF:-1 station-id="awb_27e42e3ed78a72d07d69" stream-id="aws_b1656f591de7094f60b4" codec="mp3" bitrate="128",RNE 1 - Zaragoza
 https://dispatcher.rndfnk.com/crtve/rne5/zgz/mp3/high?idasset=3894741
+#EXTINF:-1 station-id="awb_7f4f5bb8bb0abb6308ae" stream-id="aws_7532ade6ccd59217b39b" codec="mp3" bitrate="128",RNE 1 Jaén
+https://dispatcher.rndfnk.com/crtve/rne1/jae/mp3/high
 #EXTINF:-1 station-id="awb_c767669d4c009955cf2b" stream-id="aws_62249a4dbadb367f7c6b" codec="mp3" bitrate="128",RNE 1 Málaga
 https://dispatcher.rndfnk.com/crtve/rne1/mal/mp3/high
+#EXTINF:-1 station-id="awb_3125ff77f3d365add459" stream-id="aws_d6e22c63c80364bb08bd" codec="mp3" bitrate="128",RNE 5 Jaén
+https://dispatcher.rndfnk.com/crtve/rne5/jae/mp3/high
 #EXTINF:-1 station-id="awb_e2ea26898f27e0017b42" stream-id="aws_517ff01888f76e65c4d1" codec="mp3" bitrate="128",RNE 5 Málaga
 https://dispatcher.rndfnk.com/crtve/rne5/mal/mp3/high
 #EXTINF:-1 station-id="awb_7f68c480391a1ca04b71" stream-id="aws_dcb095820fefbb743f59" codec="mp3" bitrate="128",RNE Murcia
 https://d121.rndfnk.com/star/crtve/rne1/mur/mp3/128/stream.mp3?cid=01GEP3ZKY6YSV20P6RMNTKNDD6&sid=2ar2W2AJRHCleglLtfnn6nLklsU&token=25qdZ9PRjFVlFZkLiFrLLCHGs5cDbRXkhlVCjXwNN8Q&tvf=kGi_U96sqRdkMTIxLnJuZGZuay5jb20
 #EXTINF:-1 station-id="awb_2fd55ff591077e83b978" stream-id="aws_07113cc50d3be2df8f09" codec="mp3" bitrate="128",RNE Radio 1 Galicia
 https://dispatcher.rndfnk.com/crtve/rne1/gal/mp3/high
-#EXTINF:-1 station-id="awb_0c3f94f626b2de8eee27" stream-id="aws_56dd3d5628a5c4580cf3" codec="unknown" bitrate="0",RNE Radio 3
+#EXTINF:-1 station-id="awb_0c3f94f626b2de8eee27" stream-id="aws_2276bf56f47c09033f54" codec="mp3" bitrate="128",RNE Radio 3
+https://dispatcher.rndfnk.com/crtve/rner3/main/mp3/high
+#EXTINF:-1 station-id="awb_0c3f94f626b2de8eee27" stream-id="aws_56dd3d5628a5c4580cf3" codec="aac" bitrate="0",RNE Radio 3
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
 #EXTINF:-1 station-id="awb_f85f0234534314d5c93f" stream-id="aws_ad49c5b79fca448a7c95" codec="unknown" bitrate="0",RNE Ràdio 4
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main_dvr.m3u8?hdnts=exp=1782392866~hmac=8ebec3f5f9443fbf60b0b65e094ee9e561e3dc720b976e24a3000d0a68687b14&idasset=1712438
@@ -3169,14 +3163,14 @@ https://f141.rndfnk.com/star/crtve/rne5/gra/mp3/128/stream.mp3?cid=01GEPXW032X3Y
 https://d121.rndfnk.com/star/crtve/rne5/lpa/mp3/128/stream.mp3?cid=01GEP4X9Y3EYSQDV2G2MRTWGGZ&sid=2KXdzbu8f6MPAaCmdrAfA7scSHY&token=wiTLRflaxoLHseM8UraPggqszRT9NNr2mUoTnKi8TdU&tvf=6Up4UpPDOxdkMTIxLnJuZGZuay5jb20
 #EXTINF:-1 station-id="awb_6098438ec6353a24352d" stream-id="aws_20c0d80fcf26e6481b1f" codec="aac" bitrate="128",RNE Radio 5 Valencia
 https://d131.rndfnk.com/star/crtve/rne5/vlc/aac/128/stream.aac?cid=01GEP70HQKHM3WJB5GHG662KX3&sid=2MHsjXUN7pFK03vBbXrL08rOPRJ&token=Gu5PoCVPt238lI_sOeSzHZPRNJrKj8eeS4mPRqXzSX4&tvf=AvB-hceGRxdkMTMxLnJuZGZuay5jb20
-#EXTINF:-1 station-id="awb_e0e7b8821b441732e5ee" stream-id="aws_9f5fe5ba19ff31e73694" codec="unknown" bitrate="0",RNE Radio Nacional
+#EXTINF:-1 station-id="awb_e0e7b8821b441732e5ee" stream-id="aws_9f5fe5ba19ff31e73694" codec="aac" bitrate="0",RNE Radio Nacional
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8
 #EXTINF:-1 station-id="awb_2b8169cd2ba038d3ca31" stream-id="aws_d0c40c556d8e5aed9b67" codec="mp3" bitrate="128",RNE Radio Nacional Almería
 https://dispatcher.rndfnk.com/crtve/rne1/alm/mp3/high
 #EXTINF:-1 station-id="awb_3cb99669f114be9ea666" stream-id="aws_e86065672ff3fd22cd47" codec="mp3" bitrate="128",RNE Radio Nacional Cantabria
 https://dispatcher.rndfnk.com/crtve/rne1/ctb/mp3/high
 #EXTINF:-1 station-id="awb_ab053c361e376ff4927e" stream-id="aws_21feff8d18c8c1f37cb5" codec="mp3" bitrate="96",Rock FM
-http://flucast09-h-cloud.flumotion.com/cope/rockfm-low.mp3
+http://flucast02-o-cloud.flumotion.com/cope/rockfm-low.mp3
 #EXTINF:-1 station-id="awb_ab053c361e376ff4927e" stream-id="aws_904bc7536f9a3cfa4e25" codec="aac" bitrate="64",Rock FM
 https://rockfm-cope.flumotion.com/playlist.m3u8
 #EXTINF:-1 station-id="awb_5c2e022af3ebd614a6d0" stream-id="aws_2ca291fcd145c389f52b" codec="aac" bitrate="64",ROCK FM (España)
@@ -3188,7 +3182,7 @@ https://a10.asurahosting.com:7570/radio.mp3
 #EXTINF:-1 station-id="awb_e1ee680e3db666a06efe" stream-id="aws_f4b9fda1b2f955177eb9" codec="aac+" bitrate="128",Rock Space Radio
 https://dagstreaming.com:8030/radio.aac
 #EXTINF:-1 station-id="awb_6d89d768636c720ace0c" stream-id="aws_c54ea66c90cad9f560fe" codec="aac+" bitrate="64",RockFM
-http://flucast-bl05.flumotion.com/cope/rockfm.aac
+http://flucast22-h-cloud.flumotion.com/cope/rockfm.aac
 #EXTINF:-1 station-id="awb_33bb823e62fa0777427b" stream-id="aws_6210da21a7e92a588de7" codec="mp3" bitrate="256",rockSateliteONE
 https://server5.mediasector.es:8050/rocksatelite.mp3
 #EXTINF:-1 station-id="awb_5aa2cacbaaaeae85bbc1" stream-id="aws_88aff08d711b1ea6bef0" codec="mp3" bitrate="256",rockSateliteONE
@@ -3201,8 +3195,6 @@ https://stream.radio-pv.com/
 https://srv7031.dns-lcinternet.com/8044/stream
 #EXTINF:-1 station-id="awb_0db8962590c8fd0f9657" stream-id="aws_ff09efe8c159438de659" codec="mp3" bitrate="128",RTV Mogán
 https://streaming.elitecomunicacion.cloud:8334/stream
-#EXTINF:-1 station-id="awb_c92b723ec855a91d9699" stream-id="aws_72f31e2b7b9d7998ef38" codec="aac" bitrate="317",RTVCE
-https://5924d3ad0efcf.streamlock.net/ceutaradio/ceutaradiolive/playlist.m3u8
 #EXTINF:-1 station-id="awb_cdb83f1e52193d4276d0" stream-id="aws_35ab41217d7406aabddd" codec="aac,h.264" bitrate="3012",RTVE 24h
 https://ztnr.rtve.es/ztnr/1694255.m3u8
 #EXTINF:-1 station-id="awb_82ffe8aae2f2a87b3d4a" stream-id="aws_40cd90aabacc57384f72" codec="mp3" bitrate="128",Rumba FM
@@ -3429,6 +3421,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_VITORIA.mp
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_XATIVA.mp3
 #EXTINF:-1 station-id="awb_b62798c30fb80ab6ac24" stream-id="aws_dea426943aa570396645" codec="mp3" bitrate="56",SER Zaragoza
 https://zaragoza-copesedes-rrcast.flumotion.com/copesedes/zaragoza-low.mp3
+#EXTINF:-1 station-id="awb_fa4b05dffb56b5b2a417" stream-id="aws_9ee2ed15ad884241432c" codec="unknown" bitrate="0",SFC Sevilla Fútbol Club Radio
+https://livesg.sevillafc.hiway.media/restreamer/sevillafc_client/gpu-f-c1-7/restreamer/outgest/77e28a19-40d0-4940-8524-d2fab3d287e6/audio_manifest.m3u8
 #EXTINF:-1 station-id="awb_af3c64eb6b1f29d7111c" stream-id="aws_18411904805c7aaf8563" codec="aac" bitrate="64",Shock FM
 https://streaming2.shock.fm:8040/normal
 #EXTINF:-1 station-id="awb_0e4bd9123736fd645400" stream-id="aws_1582dca8f6b1bb1708ed" codec="aac+" bitrate="128",SI RADIO DE GALICIA CONDADO
@@ -3451,7 +3445,7 @@ https://stream.zeno.fm/w3phtkukfg8uv
 https://stream.emisorasmusicales.net/listen/sol-latino/sol-latino.mp3
 #EXTINF:-1 station-id="awb_47f418c8a2e7b0ddc727" stream-id="aws_8afba17541151b228c70" codec="aac+" bitrate="96",Sol Radio
 https://azura.abcorp.es/radio/8220/solradio
-#EXTINF:-1 station-id="awb_eeec6cc1b368d3de1077" stream-id="aws_222d1e9aa8b5cd5b08c3" codec="unknown" bitrate="0",Son Galicia Radio
+#EXTINF:-1 station-id="awb_eeec6cc1b368d3de1077" stream-id="aws_222d1e9aa8b5cd5b08c3" codec="aac" bitrate="0",Son Galicia Radio
 https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8
 #EXTINF:-1 station-id="awb_19f3a01770002f110625" stream-id="aws_df35932ff787efde5e99" codec="mp3" bitrate="0",Sonica Tribe
 https://ibizasonica.streaming-pro.com:8010/sonicatribe
@@ -3543,7 +3537,7 @@ https://pr1cen101.emisionlocal.com/proxy/trakfm?mp=/stream
 https://radio.hostlagarto.com/8054/stream
 #EXTINF:-1 station-id="awb_9ea69b655ce0cbd45e08" stream-id="aws_05548c68b151b8f4b0bf" codec="aac,h.264" bitrate="1192",TVE INT
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
-#EXTINF:-1 station-id="awb_14ecea486aa31eee9add" stream-id="aws_e25c8a9e60dab0db341b" codec="unknown" bitrate="2140",TVLeganés
+#EXTINF:-1 station-id="awb_14ecea486aa31eee9add" stream-id="aws_e25c8a9e60dab0db341b" codec="aac,h.264" bitrate="2160",TVLeganés
 https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1 station-id="awb_c4442db7b7b1916fe737" stream-id="aws_510dc10971406db335b5" codec="mp3" bitrate="128",U Ràdio
 https://streaming.enacast.com/radioulldecona128.mp3

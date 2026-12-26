@@ -113,11 +113,11 @@ https://streaming.exclusive.radio/er/thewho/icecast.audio
 https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_08AAC.aac
 #EXTINF:-1 station-id="awb_2d2582054df6486d5f97" stream-id="aws_7a9732bf809c84afb3bc" codec="mp3" bitrate="0",FLEET FM
 https://audio.fleetfm.co.nz/shows/jimmy_210115.mp3
-#EXTINF:-1 station-id="awb_236eb3427938ecf5edda" stream-id="aws_727d6963ce56fa69ee2b" codec="unknown" bitrate="0",Free FM 89 Hamilton
+#EXTINF:-1 station-id="awb_236eb3427938ecf5edda" stream-id="aws_727d6963ce56fa69ee2b" codec="aac" bitrate="0",Free FM 89 Hamilton
 https://live.accessmedia.nz/FreeFM.stream_aac/chunklist_w1448621681.m3u8
 #EXTINF:-1 station-id="awb_3ecda432148131574558" stream-id="aws_6137c7e65613f6c74b9e" codec="aac" bitrate="150",Fresh FM
 https://live.accessmedia.nz/Fresh.stream_aac/playlist.m3u8
-#EXTINF:-1 station-id="awb_976faccca9d118513577" stream-id="aws_959d8bf36734768c4683" codec="unknown" bitrate="0",FreshFM
+#EXTINF:-1 station-id="awb_976faccca9d118513577" stream-id="aws_959d8bf36734768c4683" codec="aac" bitrate="0",FreshFM
 https://live.accessmedia.nz/Fresh.stream_aac/chunklist_w1462567576.m3u8
 #EXTINF:-1 station-id="awb_154a7d532413ac583872" stream-id="aws_a15f15946ef742d055f3" codec="aac+" bitrate="128",Gaia FM (New Zealand)
 https://s2.stationplaylist.com:9000/gaiafm.aac
@@ -189,7 +189,7 @@ https://mediaworks.streamguys1.com/magic_net_icy
 https://ais-sa1.streamon.fm/7102_128k.aac
 #EXTINF:-1 station-id="awb_a3d7cfbff0e221668363" stream-id="aws_0a8c91f7ad370544bc97" codec="aac" bitrate="131",Mai FM
 https://mediaworks.streamguys1.com/mai_net_icy
-#EXTINF:-1 station-id="awb_a84e8dc2b0fec87a1d56" stream-id="aws_a007908ab252e8a2904a" codec="aac" bitrate="151",Manawatu People's
+#EXTINF:-1 station-id="awb_a84e8dc2b0fec87a1d56" stream-id="aws_a007908ab252e8a2904a" codec="aac" bitrate="150",Manawatu People's
 https://live.accessmedia.nz/MPR.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_6591fc743d071aa30a63" stream-id="aws_93259356f7bf652d9332" codec="mp3" bitrate="128",Maunganui FM
 https://radio.mmc.school.nz/listen/mmc_radio/radio.mp3
@@ -253,7 +253,7 @@ https://nuifmjac-gecko.radioca.st/index
 http://202.9.116.204:8000/ohrweb
 #EXTINF:-1 station-id="awb_ede46a4e1e8d79f48216" stream-id="aws_a3c97beb891fb578e405" codec="mp3" bitrate="134",OAR 105.4FM Dunedin
 https://live.accessmedia.nz/Otago.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_fefa779404fd6974b39e" stream-id="aws_8ca1766432439c7f7cfa" codec="unknown" bitrate="0",OAR FM - Otago Access Radio
+#EXTINF:-1 station-id="awb_fefa779404fd6974b39e" stream-id="aws_8ca1766432439c7f7cfa" codec="aac" bitrate="0",OAR FM - Otago Access Radio
 https://live.accessmedia.nz/Otago.stream_aac/chunklist_w1332745084.m3u8
 #EXTINF:-1 station-id="awb_64b7908b9bfa6037fc79" stream-id="aws_73f940b41bfc524cde09" codec="mp3" bitrate="128",One Christian Radio
 https://radio.wanderingsheep.net:33001/onechristianradio
@@ -261,13 +261,13 @@ https://radio.wanderingsheep.net:33001/onechristianradio
 http://icecast.groundtruth.co.nz:8000/paekakfm.mp3
 #EXTINF:-1 station-id="awb_ba912c2c5d37862f77c8" stream-id="aws_687c65ef054188c23d19" codec="aac" bitrate="64",Paekakariki 88.2FM
 https://icecast.groundtruth.co.nz/paekakfm.aac
-#EXTINF:-1 station-id="awb_407a97ed22e987cbb182" stream-id="aws_82af6660e978d7f4fba1" codec="aac" bitrate="151",Plains FM
+#EXTINF:-1 station-id="awb_407a97ed22e987cbb182" stream-id="aws_82af6660e978d7f4fba1" codec="aac" bitrate="150",Plains FM
 https://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
-#EXTINF:-1 station-id="awb_52f0ba76457b60f41ae5" stream-id="aws_f2f1a832878d21d1dd5b" codec="aac" bitrate="150",Plains FM 96.9
+#EXTINF:-1 station-id="awb_52f0ba76457b60f41ae5" stream-id="aws_f2f1a832878d21d1dd5b" codec="aac" bitrate="151",Plains FM 96.9
 http://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_52f0ba76457b60f41ae5" stream-id="aws_e17809ebae845958fccf" codec="mp3" bitrate="134",Plains FM 96.9
 https://live.accessmedia.nz/plains.stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_ca8a984992a3a0735227" stream-id="aws_9bdd8ac43566ef7cb665" codec="aac" bitrate="151",Planet FM 104.6 - AAC
+#EXTINF:-1 station-id="awb_ca8a984992a3a0735227" stream-id="aws_9bdd8ac43566ef7cb665" codec="aac" bitrate="150",Planet FM 104.6 - AAC
 https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_241e5f77056815075b66" stream-id="aws_ca4a644be7a92fdd9c43" codec="mp3" bitrate="134",Planet FM 104.6 - MP3
 https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8
@@ -309,7 +309,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_04AAC_SC
 https://live.accessmedia.nz/Kidnappers.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_0ef2b7b3f90103ffb283" stream-id="aws_2dbd0f1083f4ba741029" codec="aac" bitrate="192",Radio Hydra
 https://streaming.radio.co/sed9109681/listen
-#EXTINF:-1 station-id="awb_82a3f85da3c5c257cd83" stream-id="aws_92926e0de0a00ec365ee" codec="aac" bitrate="151",Radio Kidnappers
+#EXTINF:-1 station-id="awb_82a3f85da3c5c257cd83" stream-id="aws_92926e0de0a00ec365ee" codec="aac" bitrate="149",Radio Kidnappers
 https://live.accessmedia.nz/Kidnappers.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_eb6686c00c2710ee4c4b" stream-id="aws_574f01effcd2d7fd82e0" codec="mp3" bitrate="128",Radio one 91 fm
 https://play.r1.co.nz/live
@@ -325,7 +325,7 @@ https://stream.zeno.fm/x4hneey2vwzuv
 http://radiosamoa.stream.broadcast.co.nz:8000/rsamoa48k
 #EXTINF:-1 station-id="awb_09eab2c247078158818a" stream-id="aws_8eb962fa325c776306a1" codec="mp3" bitrate="192",Radio Sangeet Masti
 https://servidor19-4.brlogic.com:7304/live?source=website
-#EXTINF:-1 station-id="awb_3595c8fb776de41dc57c" stream-id="aws_bb310819ecb8d295c8fc" codec="unknown" bitrate="0",Radio Southland
+#EXTINF:-1 station-id="awb_3595c8fb776de41dc57c" stream-id="aws_bb310819ecb8d295c8fc" codec="mp3" bitrate="0",Radio Southland
 https://live.accessmedia.nz/Southland.stream/chunklist_w1501837953.m3u8
 #EXTINF:-1 station-id="awb_7cae41faa2b189eee20e" stream-id="aws_f309fdd91283861d820b" codec="mp3" bitrate="128",Radio Spice (Auckland, New Zealand)
 http://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3
@@ -359,8 +359,6 @@ https://s36.myradiostream.com/20712/;?type=http&nocache=1738237956
 http://apple.irirangi.net:8000/W_Raukava.aac
 #EXTINF:-1 station-id="awb_2c41664e29cd5eb8179c" stream-id="aws_1ae6c0d659a3023df7dd" codec="mp3" bitrate="128",RDU
 https://rdu985fm-gecko.radioca.st/stream
-#EXTINF:-1 station-id="awb_5191f22a05b44c4831a8" stream-id="aws_128708bd3dce5e519ecb" codec="mp3" bitrate="128",RDU 98.5FM
-http://rdu985fm-gecko.radioca.st:8247/stream
 #EXTINF:-1 station-id="awb_4e4aab017f72176acccb" stream-id="aws_26f36f820146fd4bb5be" codec="mp3" bitrate="128",Real Radio Oamaru
 https://stream4.themediasite.co.uk:8016/stream
 #EXTINF:-1 station-id="awb_a38839e692c273398ead" stream-id="aws_d11530d608957fb70daf" codec="aac+" bitrate="80",Retro Hit Radio
@@ -375,7 +373,7 @@ https://rhema-radio.streamguys1.com/rhema.mp3
 http://radionz-ice.streamguys.com/Concert_aac128
 #EXTINF:-1 station-id="awb_14071a76ff99e347db57" stream-id="aws_f12823d17f5affd22da0" codec="mp3" bitrate="64",RNZ Concert MP3
 http://radionz-ice.streamguys.com/concert.mp3
-#EXTINF:-1 station-id="awb_3c601aa3f820934725ea" stream-id="aws_ea0b39864fbe8d1c83e9" codec="unknown" bitrate="0",RNZ National
+#EXTINF:-1 station-id="awb_3c601aa3f820934725ea" stream-id="aws_ea0b39864fbe8d1c83e9" codec="aac" bitrate="0",RNZ National
 https://radionz.streamguys1.com/national/national/national/national-mainstream/chunks.m3u8
 #EXTINF:-1 station-id="awb_01a58ac94613dd3f95dd" stream-id="aws_1a38cc57eea80d94bcf0" codec="aac" bitrate="128",RNZ National AAC (128kbps)
 http://radionz-ice.streamguys.com/National_aac128
@@ -413,8 +411,6 @@ https://cast4.my-control-panel.com/proxy/sleeprad/stream?1721309187745
 https://servidor26.brlogic.com:7110/live
 #EXTINF:-1 station-id="awb_21d74951a4d1218e3745" stream-id="aws_16127d395fe77d82722e" codec="aac" bitrate="50",Sport Nation - AAC
 https://sen.streamguys1.com/SENZ-AAC/playlist.m3u8
-#EXTINF:-1 station-id="awb_becd14841ff5ce390c44" stream-id="aws_3f34dc126ed7abe9d188" codec="mp3" bitrate="128",Static FM
-http://commsweb.aut.ac.nz:8000/live
 #EXTINF:-1 station-id="awb_9a5ece9e368751366888" stream-id="aws_d544a5e074c63f379485" codec="mp3" bitrate="192",Sub FM
 https://fmsub.radioca.st/stream?type=http&nocache=140
 #EXTINF:-1 station-id="awb_e912e5c645bc3acf2154" stream-id="aws_a6fcc8263834abaf2e3f" codec="aac+" bitrate="128",Switch FM Gisborne
@@ -447,11 +443,7 @@ https://cast5.asurahosting.com/proxy/thehawkf/stream
 http://apple2.irirangi.net:8000/The_Heat.aac
 #EXTINF:-1 station-id="awb_b98f9a5e04f6c76d4b71" stream-id="aws_083b92207bdbf4418bfd" codec="aac+" bitrate="64",The Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_71AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9774168307&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9774168307&stationid=6204&terminalId=162&territory=NZ
-#EXTINF:-1 station-id="awb_0368b4e65450370b6a48" stream-id="aws_b6ce277776f2eda6a0ac" codec="mp3" bitrate="160",The Most Fm
-http://gordon.mostfm.com:8000/high
-#EXTINF:-1 station-id="awb_d968da09c53d4fbfaf66" stream-id="aws_719c07c634d94a1bb9f8" codec="mp3" bitrate="160",The Most FM 104.4
-http://gordon.mostfm.com:8000/high
-#EXTINF:-1 station-id="awb_d152a744324e56062556" stream-id="aws_2b3de9acc9830cc6a630" codec="unknown" bitrate="0",The Platform Kiwi
+#EXTINF:-1 station-id="awb_d152a744324e56062556" stream-id="aws_2b3de9acc9830cc6a630" codec="aac" bitrate="0",The Platform Kiwi
 https://hls.exiledkiwi.nz/theplatform.m3u8
 #EXTINF:-1 station-id="awb_d152a744324e56062556" stream-id="aws_1bc58296219c919119aa" codec="aac" bitrate="96",The Platform Kiwi
 https://streaming.shoutcast.com/the-platformlive

@@ -269,13 +269,13 @@ https://sc.mpbnl.nl/radio1.mp3
 https://radiozender.mpbnetwerken.nl/radio1mixmingle.mp3
 #EXTINF:-1 station-id="awb_cb9069df74520665e649" stream-id="aws_f01ca9305539afcbf98c" codec="aac+" bitrate="384",MPB Radio 2
 https://sc.mpbnl.nl/radio2.mp3
-#EXTINF:-1 station-id="awb_09ce91223417498232c1" stream-id="aws_1fdf139237b49688eec3" codec="aac+" bitrate="384",MPB Radio 2 90s & 00s
+#EXTINF:-1 station-id="awb_09ce91223417498232c1" stream-id="aws_1fdf139237b49688eec3" codec="aac" bitrate="384",MPB Radio 2 90s & 00s
 https://sc.mpbnl.nl/radio2-90s00s.mp3
 #EXTINF:-1 station-id="awb_0a70ca4c43d2f9c168be" stream-id="aws_7f4064a2feeffd69e933" codec="mp3" bitrate="192",NEAR FM
 http://stream11.shoutcastsolutions.com:8114/stream
 #EXTINF:-1 station-id="awb_0a70ca4c43d2f9c168be" stream-id="aws_251b983fa29a7d195de7" codec="mp3" bitrate="192",Near FM
 https://nearfm-radiohosting.radioca.st/stream.mp3
-#EXTINF:-1 station-id="awb_186acd4379efea74bdbd" stream-id="aws_74dec09aee22261114b2" codec="unknown" bitrate="0",Near FM (webcam)
+#EXTINF:-1 station-id="awb_186acd4379efea74bdbd" stream-id="aws_74dec09aee22261114b2" codec="aac,h.264" bitrate="0",Near FM (webcam)
 https://vdo.ssl-stream.com:3550/live/nearfmlive.m3u8
 #EXTINF:-1 station-id="awb_83badceaea268894fe6f" stream-id="aws_98bce48762a706143d3d" codec="mp3" bitrate="192",Nearfm
 http://stream11.shoutcastsolutions.com:8114/
@@ -285,7 +285,7 @@ https://edge.audioxi.com/NT
 https://stream.audioxi.com/NT
 #EXTINF:-1 station-id="awb_f266e0918864b9b1fe27" stream-id="aws_3e59a20a688e1db660ac" codec="mp3" bitrate="128",Newstalk Ireland
 https://edge.audioxi.com/NT
-#EXTINF:-1 station-id="awb_b0d3b9c5c53b9ba625db" stream-id="aws_f811bf773a59ea30303c" codec="aac+" bitrate="63",Newstalk Ireland AAC
+#EXTINF:-1 station-id="awb_b0d3b9c5c53b9ba625db" stream-id="aws_f811bf773a59ea30303c" codec="aac+" bitrate="64",Newstalk Ireland AAC
 https://live-bauerie.sharp-stream.com/NTAAC
 #EXTINF:-1 station-id="awb_5d59816b1ee1eba882fa" stream-id="aws_aeaa43802de86449daa5" codec="mp3" bitrate="128",Northern Sound
 http://19983.live.streamtheworld.com/NORTHERN_SOUND_SC
@@ -347,7 +347,7 @@ https://free.rcast.net/64142
 https://wg.cdn.tibus.net/q102MP3128
 #EXTINF:-1 station-id="awb_e47b086df2f2ddec41ea" stream-id="aws_f4f84beae09ad1080600" codec="mp3" bitrate="128",RabbitHole Radio
 http://stream.zeno.fm/c88dha3fmzzuv
-#EXTINF:-1 station-id="awb_7b9c756c7866e63c5174" stream-id="aws_fd5e5bf0860c1db80f2e" codec="unknown" bitrate="0",Radio Ajay
+#EXTINF:-1 station-id="awb_7b9c756c7866e63c5174" stream-id="aws_fd5e5bf0860c1db80f2e" codec="aac" bitrate="0",Radio Ajay
 https://ajayradio.com/stream/radioajay.m3u8
 #EXTINF:-1 station-id="awb_076d341f68968cf1a20c" stream-id="aws_4b8d4032580f36b3c8a8" codec="mp3" bitrate="128",Radio Cenzura
 http://live.radiocenzura.pl:8000/radio.mp3
@@ -471,7 +471,7 @@ https://de2.streamingpulse.com/ssl/THRCL
 https://rsstreaming.com/proxy/tippmwr/stream?type=.mp3
 #EXTINF:-1 station-id="awb_5dbfe49d049c6cda272d" stream-id="aws_4a567c68f6368531470d" codec="mp3" bitrate="192",today evangelho line online
 https://stream2.svrdedicado.org/8474/stream
-#EXTINF:-1 station-id="awb_937725138f025209e840" stream-id="aws_42eeffe0b58d08e05356" codec="aac+" bitrate="64",Today FM
+#EXTINF:-1 station-id="awb_937725138f025209e840" stream-id="aws_42eeffe0b58d08e05356" codec="aac+" bitrate="63",Today FM
 https://live-bauerie.sharp-stream.com/TDAAC
 #EXTINF:-1 station-id="awb_937725138f025209e840" stream-id="aws_7054385d3b6f65e30b91" codec="mp3" bitrate="128",Today FM
 https://stream.audioxi.com/TD
@@ -509,8 +509,6 @@ https://s2.radio.co/sf0986595a/listen
 https://playerservices.streamtheworld.com/api/livestream-redirect/WLR_FM.mp3
 #EXTINF:-1 station-id="awb_a5871314e102faa79013" stream-id="aws_9ac85f07b5be44ae40f8" codec="mp3" bitrate="128",Wmr Radio Online
 https://c2.radioboss.fm:18291/stream
-#EXTINF:-1 station-id="awb_bea5afec5843171e5e28" stream-id="aws_350d25c0cf80aa09a10f" codec="aac+" bitrate="64",XT Alternative
-https://xt.stream.ie:8443/xt
 #EXTINF:-1 station-id="awb_2dcfdc8133b07a0162b3" stream-id="aws_58c7764b5c8958c30299" codec="aac+" bitrate="64",XT independent alternate
 http://xt.stream.ie/xt
 #EXTINF:-1 station-id="awb_d363190346e22d4865a4" stream-id="aws_f1882ba1cb8fa1cb78c4" codec="aac" bitrate="64",Zenith Classic Rock

@@ -37,9 +37,9 @@ http://s2.radio.co/s3801784f1/listen
 https://feeds.intoday.in/aajtak/api/master.m3u8
 #EXTINF:-1 station-id="awb_732e3d09ef84663407a8" stream-id="aws_034c5660d3cfdc79ac71" codec="mp3" bitrate="128",aakashvani
 https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae?listening-from-radio-garden=1607152226837
-#EXTINF:-1 station-id="awb_d2e9dc44951488251485" stream-id="aws_50a2125cf1d1479bf38e" codec="unknown" bitrate="0",Aakashvani Kannur
+#EXTINF:-1 station-id="awb_d2e9dc44951488251485" stream-id="aws_50a2125cf1d1479bf38e" codec="aac,h.264" bitrate="0",Aakashvani Kannur
 https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8
-#EXTINF:-1 station-id="awb_48d1ce08a378f13804b5" stream-id="aws_b49e7bbc573daf4883cb" codec="unknown" bitrate="0",Aakashvani Kochi Main
+#EXTINF:-1 station-id="awb_48d1ce08a378f13804b5" stream-id="aws_b49e7bbc573daf4883cb" codec="aac,h.264" bitrate="0",Aakashvani Kochi Main
 https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8
 #EXTINF:-1 station-id="awb_91889e42886af1cb456b" stream-id="aws_105d3a222a93ad9c2371" codec="mp3" bitrate="128",Aanmeega_Sudar
 https://stream-289.surfernetwork.com/ymkr7th4f2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bWtyN3RoNGYyenV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJZNmNQQ3AteVJVbXRTSks2dVdlNXVBIiwiaWF0IjoxNzg0NTI4NzY1LCJleHAiOjE3ODQ1Mjg4MjV9.-PYWGdeUiHa1nlERt-tUNoOnxWj-FgqTK3i2Oi5sQ9s
@@ -65,17 +65,17 @@ https://cast1.my-control-panel.com/proxy/ahaliafm/stream
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio153/playlist.m3u8
 #EXTINF:-1 station-id="awb_f3e9fb2ad113710a48db" stream-id="aws_cdecccaef1b3114ebcaf" codec="mp3" bitrate="128",AIR Bhuj
 http://117.254.199.9:8081/source
-#EXTINF:-1 station-id="awb_b3bcde2af7d5ecce3a0a" stream-id="aws_d5f609322a8805804550" codec="unknown" bitrate="0",AIR Coimbatore AM 999 Khz
+#EXTINF:-1 station-id="awb_b3bcde2af7d5ecce3a0a" stream-id="aws_d5f609322a8805804550" codec="aac,h.264" bitrate="0",AIR Coimbatore AM 999 Khz
 https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8
-#EXTINF:-1 station-id="awb_3ee86d4664fc85abb3af" stream-id="aws_fe029c0787ed094322db" codec="unknown" bitrate="0",AIR Coimbatore FM
+#EXTINF:-1 station-id="awb_3ee86d4664fc85abb3af" stream-id="aws_fe029c0787ed094322db" codec="aac,h.264" bitrate="0",AIR Coimbatore FM
 https://radio.wavespb.com/live/3622d8d5aa1809b2/3622d8d5aa1809b2.m3u8
 #EXTINF:-1 station-id="awb_2c82f936111282c89f76" stream-id="aws_d591042067f24bf4884b" codec="unknown" bitrate="0",AIR DELHI FM GOLD
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00532kbps.m3u8
-#EXTINF:-1 station-id="awb_97fc7728b8c2b15c7d11" stream-id="aws_3181c6b63a0ef94132e7" codec="unknown" bitrate="0",Air Dharmapuri
+#EXTINF:-1 station-id="awb_97fc7728b8c2b15c7d11" stream-id="aws_3181c6b63a0ef94132e7" codec="aac,h.264" bitrate="0",Air Dharmapuri
 https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8
 #EXTINF:-1 station-id="awb_7183d2a4851c12790ff7" stream-id="aws_a0263f8061492e449da7" codec="unknown" bitrate="0",AIR Fm Gold Delhi
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8
-#EXTINF:-1 station-id="awb_4ef3be871f1997490ff6" stream-id="aws_2e4027c9775fa5be3df1" codec="unknown" bitrate="0",AIR FM Gold Kolkata
+#EXTINF:-1 station-id="awb_4ef3be871f1997490ff6" stream-id="aws_2e4027c9775fa5be3df1" codec="aac" bitrate="0",AIR FM Gold Kolkata
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio05764kbps.m3u8
 #EXTINF:-1 station-id="awb_2a637b8991d44ab21c9c" stream-id="aws_dbfaae129775f8e01a7f" codec="aac" bitrate="95",Air FM Rainbow Bangalore
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8
@@ -85,27 +85,25 @@ https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8
 #EXTINF:-1 station-id="awb_4eb7e56ef14128e7f707" stream-id="aws_d7875569b80e6f38649c" codec="mp3" bitrate="147",Air Karaikal
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8
-#EXTINF:-1 station-id="awb_de0cd3395e028ba3ce59" stream-id="aws_712796c659f1cb0c1fa3" codec="unknown" bitrate="0",AIR KODAI FM
+#EXTINF:-1 station-id="awb_de0cd3395e028ba3ce59" stream-id="aws_712796c659f1cb0c1fa3" codec="aac" bitrate="0",AIR KODAI FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8
 #EXTINF:-1 station-id="awb_470953329a6a8f1db63a" stream-id="aws_38f8d2377997590b1249" codec="aac" bitrate="92",AIR Kolhapur
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8
-#EXTINF:-1 station-id="awb_81639b733ceec9f54468" stream-id="aws_22f1b9ebc3d6a3753806" codec="unknown" bitrate="0",AIR Madurai AM1269
+#EXTINF:-1 station-id="awb_81639b733ceec9f54468" stream-id="aws_22f1b9ebc3d6a3753806" codec="aac" bitrate="0",AIR Madurai AM1269
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio127/chunklist.m3u8
-#EXTINF:-1 station-id="awb_7e7d42ac50e40060ae0e" stream-id="aws_8832d62beab0bf6d4b95" codec="unknown" bitrate="0",AIR Madurai FM
+#EXTINF:-1 station-id="awb_7e7d42ac50e40060ae0e" stream-id="aws_8832d62beab0bf6d4b95" codec="aac" bitrate="0",AIR Madurai FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8
-#EXTINF:-1 station-id="awb_4d52e88ea38dfec35018" stream-id="aws_47ca0e9e1a84fc3c0e70" codec="aac" bitrate="93",AIR Malayalam
+#EXTINF:-1 station-id="awb_4d52e88ea38dfec35018" stream-id="aws_47ca0e9e1a84fc3c0e70" codec="aac" bitrate="94",AIR Malayalam
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8
-#EXTINF:-1 station-id="awb_db33f3aaff38b113740b" stream-id="aws_1beb0d566d96976b189e" codec="unknown" bitrate="0",AIR Mysuru
+#EXTINF:-1 station-id="awb_db33f3aaff38b113740b" stream-id="aws_1beb0d566d96976b189e" codec="aac,h.264" bitrate="0",AIR Mysuru
 https://radio.wavespb.com/live/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8
-#EXTINF:-1 station-id="awb_49e1fe700fde7516dc1e" stream-id="aws_4e68ffa0748e91aa549c" codec="unknown" bitrate="0",AIR Nagercoil
-https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8
 #EXTINF:-1 station-id="awb_812c3cc2721024752912" stream-id="aws_1580ed2abedcba3ec34b" codec="unknown" bitrate="0",AIR News 24/7
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio00264kbps.m3u8
-#EXTINF:-1 station-id="awb_6007cf9375a8afc73e80" stream-id="aws_0d2e3d6bbf5c6cbc1c16" codec="unknown" bitrate="0",AIR Puducherry 1215
+#EXTINF:-1 station-id="awb_6007cf9375a8afc73e80" stream-id="aws_0d2e3d6bbf5c6cbc1c16" codec="aac" bitrate="0",AIR Puducherry 1215
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio097/chunklist.m3u8
 #EXTINF:-1 station-id="awb_66a387d674b848cb5d3f" stream-id="aws_6f534902c85fe43302c1" codec="aac+" bitrate="32",AIR Raagam
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio139/hlspbaudio139_Auto.m3u8
-#EXTINF:-1 station-id="awb_68db3ee44d7d3cb0877c" stream-id="aws_4cc38d271bfad48d6dd4" codec="unknown" bitrate="0",AIR Raagam
+#EXTINF:-1 station-id="awb_68db3ee44d7d3cb0877c" stream-id="aws_4cc38d271bfad48d6dd4" codec="aac" bitrate="0",AIR Raagam
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam64kbps.m3u8
 #EXTINF:-1 station-id="awb_7332c67dc6fceaf09e21" stream-id="aws_f84840b017ec4ef2aad5" codec="unknown" bitrate="0",AIR Solapur
 https://radio.wavespb.com/live/2792d5e06dbdc800/2792d5e06dbdc800.m3u8
@@ -119,7 +117,7 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8
 #EXTINF:-1 station-id="awb_05ee08cc62b61b0c486b" stream-id="aws_e9ccc9eab4f70330da5c" codec="unknown" bitrate="0",AIR Urdu
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio006/hlspbaudio00632kbps.m3u8
-#EXTINF:-1 station-id="awb_ddd068282fe251ca34a6" stream-id="aws_00312df81f3d422c4dd0" codec="unknown" bitrate="0",AIR Vijayawada
+#EXTINF:-1 station-id="awb_ddd068282fe251ca34a6" stream-id="aws_00312df81f3d422c4dd0" codec="aac,h.264" bitrate="0",AIR Vijayawada
 https://radio.wavespb.com/live/2d38e3dcb8d4e0a4/2d38e3dcb8d4e0a4.m3u8
 #EXTINF:-1 station-id="awb_e670c024bf9d9711131d" stream-id="aws_4a04e71466104a9532b0" codec="aac" bitrate="93",Air Vividh Bharti
 http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8
@@ -129,7 +127,7 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/playlist.m3u8
 #EXTINF:-1 station-id="awb_35c2bfc95632e6934a67" stream-id="aws_866ad18e0afb9152e3d1" codec="aac" bitrate="95",airtelugu
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8
-#EXTINF:-1 station-id="awb_10cf9bbacc8495e24c9d" stream-id="aws_bc70aebb75a467fde9d3" codec="unknown" bitrate="0",AIT Tirunelveli FM
+#EXTINF:-1 station-id="awb_10cf9bbacc8495e24c9d" stream-id="aws_bc70aebb75a467fde9d3" codec="mp3" bitrate="0",AIT Tirunelveli FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8
 #EXTINF:-1 station-id="awb_87a5afc35b1c797d6387" stream-id="aws_e109fdcc720ff695ceaf" codec="mp3" bitrate="96",Aivox
 https://usa14.fastcast4u.com/proxy/aivox?mp=/1
@@ -199,8 +197,6 @@ https://radio.wavespb.com/live/e2588cb0ff825cd9/e2588cb0ff825cd9.m3u8
 https://radio.wavespb.com/live/10dd6162d75fb6a4/10dd6162d75fb6a4.m3u8
 #EXTINF:-1 station-id="awb_fa26967d32dfb2ce5746" stream-id="aws_bc8f3d0e6599e9ac0dff" codec="unknown" bitrate="0",Akashvani Calicut
 https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8
-#EXTINF:-1 station-id="awb_a6dc76235af5e10d68a7" stream-id="aws_f3666115034f45ab3031" codec="unknown" bitrate="0",Akashvani Chaibasa
-https://radio.wavespb.com/live/4b077b809c20f314/4b077b809c20f314.m3u8
 #EXTINF:-1 station-id="awb_6165f7464dacf3a8fb9d" stream-id="aws_a430c3bb667a62537f58" codec="unknown" bitrate="0",Akashvani Chandrapur
 https://radio.wavespb.com/live/8469b942291df38f/8469b942291df38f.m3u8
 #EXTINF:-1 station-id="awb_829e98d6512aebc89e12" stream-id="aws_aeaabd4164e7ff1ed88d" codec="unknown" bitrate="0",Akashvani Chhatarpur
@@ -217,7 +213,7 @@ https://radio.wavespb.com/live/c0b739e6443d99be/c0b739e6443d99be.m3u8
 https://radio.wavespb.com/live/1b5f328e785c8cf2/1b5f328e785c8cf2.m3u8
 #EXTINF:-1 station-id="awb_9ad2583f487d3a0f8b8c" stream-id="aws_a0308ad610ba2b13dbcb" codec="unknown" bitrate="0",Akashvani Churu
 https://radio.wavespb.com/live/c6506b14b519d47c/c6506b14b519d47c.m3u8
-#EXTINF:-1 station-id="awb_89691027a6911be4661f" stream-id="aws_074c898a8eb2f07773c9" codec="unknown" bitrate="0",Akashvani Cuttack
+#EXTINF:-1 station-id="awb_89691027a6911be4661f" stream-id="aws_074c898a8eb2f07773c9" codec="aac,h.264" bitrate="0",Akashvani Cuttack
 https://radio.wavespb.com/live/fbcc67ea837b6ea7/fbcc67ea837b6ea7.m3u8
 #EXTINF:-1 station-id="awb_106d957a8fe1d03f224a" stream-id="aws_a027b99cfef2d61f2048" codec="unknown" bitrate="0",Akashvani Daltonganj
 https://radio.wavespb.com/live/d94a676236c31713/d94a676236c31713.m3u8
@@ -227,7 +223,7 @@ https://radio.wavespb.com/live/c124a58382e75a46/c124a58382e75a46.m3u8
 https://radio.wavespb.com/live/8e074285599ed45d/8e074285599ed45d.m3u8
 #EXTINF:-1 station-id="awb_ed97c5774ee8dfcc9021" stream-id="aws_226db06f7407c32bff5d" codec="unknown" bitrate="0",Akashvani Dehradun
 https://radio.wavespb.com/live/355939733d28e2e7/355939733d28e2e7.m3u8
-#EXTINF:-1 station-id="awb_3ce2dde9984373cb9032" stream-id="aws_dc8e5d6a1db128768014" codec="unknown" bitrate="0",Akashvani Devikulam
+#EXTINF:-1 station-id="awb_3ce2dde9984373cb9032" stream-id="aws_dc8e5d6a1db128768014" codec="aac,h.264" bitrate="0",Akashvani Devikulam
 https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8
 #EXTINF:-1 station-id="awb_9472c38db912b3bdab4b" stream-id="aws_9ceeb3870d42c02b96f9" codec="unknown" bitrate="0",Akashvani Dharamshala
 https://radio.wavespb.com/live/c3ae5f110a14d3ba/c3ae5f110a14d3ba.m3u8
@@ -239,17 +235,17 @@ https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8
 https://radio.wavespb.com/live/6db6683f71f6df13/6db6683f71f6df13.m3u8
 #EXTINF:-1 station-id="awb_0b7fc95fd56e11803c1f" stream-id="aws_9ab6da19b3ced01a305b" codec="unknown" bitrate="0",Akashvani Diphu
 https://radio.wavespb.com/live/24092163948ab5d8/24092163948ab5d8.m3u8
-#EXTINF:-1 station-id="awb_4979ca840290f435a1c1" stream-id="aws_a8f60ec0ce9ea7c3cc5e" codec="unknown" bitrate="0",Akashvani FM Rainbow Kolkata
+#EXTINF:-1 station-id="awb_4979ca840290f435a1c1" stream-id="aws_a8f60ec0ce9ea7c3cc5e" codec="aac" bitrate="0",Akashvani FM Rainbow Kolkata
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8
 #EXTINF:-1 station-id="awb_145b99bea15c64bfa540" stream-id="aws_0708c580b933fc6f562d" codec="unknown" bitrate="0",Akashvani FM Raipur
 https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8
 #EXTINF:-1 station-id="awb_3eaa84dbc04910349675" stream-id="aws_958a3f95e40e3ba8b2df" codec="unknown" bitrate="0",Akashvani Gangtok
 https://radio.wavespb.com/live/a2fa73a479445b3d/a2fa73a479445b3d.m3u8
-#EXTINF:-1 station-id="awb_decec2f3f7b1b193706a" stream-id="aws_9513235e591a5d90335f" codec="unknown" bitrate="0",Akashvani Godhra
+#EXTINF:-1 station-id="awb_decec2f3f7b1b193706a" stream-id="aws_9513235e591a5d90335f" codec="aac,h.264" bitrate="0",Akashvani Godhra
 https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8
 #EXTINF:-1 station-id="awb_d5e26ccf231955ae8812" stream-id="aws_f5b384f7c71545e864aa" codec="unknown" bitrate="0",Akashvani Gorakhpur
 https://radio.wavespb.com/live/90f2250fec262bde/90f2250fec262bde.m3u8
-#EXTINF:-1 station-id="awb_f027a898f75cb5bc3afb" stream-id="aws_d94b53fa87926ffee26b" codec="unknown" bitrate="0",Akashvani Gujarati
+#EXTINF:-1 station-id="awb_f027a898f75cb5bc3afb" stream-id="aws_d94b53fa87926ffee26b" codec="aac,h.264" bitrate="0",Akashvani Gujarati
 https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8
 #EXTINF:-1 station-id="awb_4cc9ec44fcd3ed9d644d" stream-id="aws_212780e8dd5a7b11850d" codec="unknown" bitrate="0",Akashvani Guna
 https://radio.wavespb.com/live/e1d62b96207fe4b7/e1d62b96207fe4b7.m3u8
@@ -271,7 +267,7 @@ https://radio.wavespb.com/live/db054b48293b8eb4/db054b48293b8eb4.m3u8
 https://radio.wavespb.com/live/d3f37eacc0dc6495/d3f37eacc0dc6495.m3u8
 #EXTINF:-1 station-id="awb_4de0052b1a1d786f4ea3" stream-id="aws_fa31959e52c30e129bfb" codec="unknown" bitrate="0",Akashvani Hospet
 https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8
-#EXTINF:-1 station-id="awb_5419a738640f453bca51" stream-id="aws_28638625677ca363e957" codec="unknown" bitrate="0",Akashvani Hyderabad
+#EXTINF:-1 station-id="awb_5419a738640f453bca51" stream-id="aws_28638625677ca363e957" codec="aac,h.264" bitrate="0",Akashvani Hyderabad
 https://radio.wavespb.com/live/1c701f7b70df2568/1c701f7b70df2568.m3u8
 #EXTINF:-1 station-id="awb_e718ea4df31bdbaeffae" stream-id="aws_1391b8f47b3ea0320546" codec="unknown" bitrate="0",Akashvani Imphal Sangai
 https://radio.wavespb.com/live/405d96a245accd64/405d96a245accd64.m3u8
@@ -303,8 +299,6 @@ https://radio.wavespb.com/live/f8f027390a964141/f8f027390a964141.m3u8
 https://radio.wavespb.com/live/520ec0fb4a9139a7/520ec0fb4a9139a7.m3u8
 #EXTINF:-1 station-id="awb_8ff51aa1771bd77508a2" stream-id="aws_3b98d2ee32f73c8a9ae3" codec="unknown" bitrate="0",Akashvani Jodhpur Sun City FM
 https://radio.wavespb.com/live/23ae73f45ccdd42d/23ae73f45ccdd42d.m3u8
-#EXTINF:-1 station-id="awb_1e36d7f8623eb690d15a" stream-id="aws_25dd83534124b6356485" codec="unknown" bitrate="0",Akashvani Joranda
-https://radio.wavespb.com/live/3191cc8afa1d559b/3191cc8afa1d559b.m3u8
 #EXTINF:-1 station-id="awb_df2b79eb9fb928174726" stream-id="aws_f13169a17cd71a17acbd" codec="unknown" bitrate="0",Akashvani Jorhat
 https://radio.wavespb.com/live/202fb3b9e2e3f6f1/202fb3b9e2e3f6f1.m3u8
 #EXTINF:-1 station-id="awb_7365a4a9edeaf4f79e75" stream-id="aws_13d3dbe45e916c3fcd2f" codec="unknown" bitrate="0",Akashvani Jowai
@@ -327,7 +321,7 @@ https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8
 https://radio.wavespb.com/live/e1afe27f9ccb5046/e1afe27f9ccb5046.m3u8
 #EXTINF:-1 station-id="awb_188833c4ed9a6896439e" stream-id="aws_85d74afbc7d2a6f7f900" codec="unknown" bitrate="0",Akashvani Khandwa
 https://radio.wavespb.com/live/76260628792d0528/76260628792d0528.m3u8
-#EXTINF:-1 station-id="awb_37799d7993db28370307" stream-id="aws_db5c6df79b27cc14004c" codec="unknown" bitrate="0",Akashvani Kodaikanal
+#EXTINF:-1 station-id="awb_37799d7993db28370307" stream-id="aws_db5c6df79b27cc14004c" codec="aac,h.264" bitrate="0",Akashvani Kodaikanal
 https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
 #EXTINF:-1 station-id="awb_98209e2255583422e7be" stream-id="aws_efd8896c670889c9de24" codec="unknown" bitrate="0",Akashvani Kohima
 https://radio.wavespb.com/live/f5861f9687811aae/f5861f9687811aae.m3u8
@@ -359,7 +353,7 @@ https://radio.wavespb.com/live/1a7150879f9e362c/1a7150879f9e362c.m3u8
 https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8
 #EXTINF:-1 station-id="awb_ccaada5607bd6757c66c" stream-id="aws_afbed067f807a255ef4e" codec="unknown" bitrate="0",Akashvani Mahanadi Sambalpur
 https://radio.wavespb.com/live/a6aee9a607d6b17a/a6aee9a607d6b17a.m3u8
-#EXTINF:-1 station-id="awb_add7d39cc018dcf56a91" stream-id="aws_4ae51fe0197712ef3c94" codec="unknown" bitrate="0",Akashvani Maitree
+#EXTINF:-1 station-id="awb_add7d39cc018dcf56a91" stream-id="aws_4ae51fe0197712ef3c94" codec="aac" bitrate="0",Akashvani Maitree
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio245/hlspbaudio24564kbps.m3u8
 #EXTINF:-1 station-id="awb_68cc8a4ecb8a78ebed29" stream-id="aws_6e8abd506be2a6399541" codec="unknown" bitrate="0",Akashvani Mangalore
 https://radio.wavespb.com/live/3c522579906d4dcb/3c522579906d4dcb.m3u8
@@ -375,8 +369,6 @@ https://radio.wavespb.com/live/4bf7a85c38f41705/4bf7a85c38f41705.m3u8
 https://radio.wavespb.com/live/550cfb9bbee7b16d/550cfb9bbee7b16d.m3u8
 #EXTINF:-1 station-id="awb_7ce8915da5fc69605254" stream-id="aws_a5f46cc6d429fd76e7b0" codec="unknown" bitrate="0",Akashvani Murshidabad
 https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8
-#EXTINF:-1 station-id="awb_18b369af61257aa3a678" stream-id="aws_e3e12840d0e329cea6ea" codec="unknown" bitrate="0",Akashvani Nagaon
-https://radio.wavespb.com/live/f2619d605f469c55/f2619d605f469c55.m3u8
 #EXTINF:-1 station-id="awb_5f9c9260c40959ec0d9b" stream-id="aws_3a1e51580fd859b003a1" codec="unknown" bitrate="0",Akashvani Nagaur
 https://radio.wavespb.com/live/09cb9a0f39768901/09cb9a0f39768901.m3u8
 #EXTINF:-1 station-id="awb_bbd560e8f276347583a9" stream-id="aws_f6056198f1f1087ad37f" codec="unknown" bitrate="0",Akashvani Nagpur
@@ -405,7 +397,7 @@ https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8
 https://radio.wavespb.com/live/101ea47cdd9c59df/101ea47cdd9c59df.m3u8
 #EXTINF:-1 station-id="awb_a1d6caa999d9f4d71453" stream-id="aws_98e54465cd49cc51338e" codec="unknown" bitrate="0",Akashvani Prayagraj
 https://radio.wavespb.com/live/7427fdb9d3f69c5d/7427fdb9d3f69c5d.m3u8
-#EXTINF:-1 station-id="awb_90fa4b435076373f3648" stream-id="aws_d7e97d00c64d7ca8aecf" codec="unknown" bitrate="0",Akashvani Pune
+#EXTINF:-1 station-id="awb_90fa4b435076373f3648" stream-id="aws_d7e97d00c64d7ca8aecf" codec="aac,h.264" bitrate="0",Akashvani Pune
 https://d3hrxqn1tritdh.cloudfront.net/39d650ca0476a1fe/39d650ca0476a1fe.m3u8
 #EXTINF:-1 station-id="awb_14e51ed3477d11c875f9" stream-id="aws_9d784e5477fa3962aadc" codec="unknown" bitrate="0",Akashvani Punjabi
 https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8
@@ -485,7 +477,7 @@ https://radio.wavespb.com/live/a4c3a057df68d422/a4c3a057df68d422.m3u8
 https://radio.wavespb.com/live/85190aca16096832/85190aca16096832.m3u8
 #EXTINF:-1 station-id="awb_c5a6caa1af459f110114" stream-id="aws_bb8f5d5ee238cdf06e6e" codec="unknown" bitrate="0",Akashvani Udaipur FM Lake City
 https://radio.wavespb.com/live/71d3cbef594e01a9/71d3cbef594e01a9.m3u8
-#EXTINF:-1 station-id="awb_841f4f576720777f5d01" stream-id="aws_a2c20a9ea2a68d7bc232" codec="unknown" bitrate="0",Akashvani Vadodara
+#EXTINF:-1 station-id="awb_841f4f576720777f5d01" stream-id="aws_a2c20a9ea2a68d7bc232" codec="aac,h.264" bitrate="0",Akashvani Vadodara
 https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8
 #EXTINF:-1 station-id="awb_d4dcf9d24a0c980ca5f8" stream-id="aws_22060299af71ebbf4062" codec="unknown" bitrate="0",Akashvani Varanasi
 https://radio.wavespb.com/live/43290b0b741fd08f/43290b0b741fd08f.m3u8
@@ -525,7 +517,7 @@ https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio028/hlspbaudio028_Au
 https://stream-151.zeno.fm/r5dxv34smm0uv?zs=-uOwHmM8Tt-OWY6boDO8kA
 #EXTINF:-1 station-id="awb_8b1e660feb9eb50e33f6" stream-id="aws_9fb6344fad318f094ae6" codec="mp3" bitrate="128",Ananda Marga Pracharaka Samgha
 https://stream-152.zeno.fm/216zaqk88a0uv?zs=-fqdY-MsRiGgFdlBNEsYvA
-#EXTINF:-1 station-id="awb_4f19d81075ddb7f7fcb7" stream-id="aws_91a26ae5e692b711a598" codec="unknown" bitrate="0",Ananthapuri FM
+#EXTINF:-1 station-id="awb_4f19d81075ddb7f7fcb7" stream-id="aws_91a26ae5e692b711a598" codec="aac" bitrate="0",Ananthapuri FM
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8
 #EXTINF:-1 station-id="awb_a39cc12801e1e1b7ad06" stream-id="aws_608b053bcc8d1bbed3b2" codec="aac" bitrate="95",ananthapurifm
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8
@@ -571,7 +563,7 @@ https://stream.arulvakku.com/radio/8000/radio.mp3
 https://stream.zeno.fm/22db1xmde2zuv
 #EXTINF:-1 station-id="awb_51a5bfcb872de02a8c44" stream-id="aws_fc50c793a8a1775a42b2" codec="mp3" bitrate="128",asal-fm
 https://stream.zeno.fm/pzgws1kc41zuv
-#EXTINF:-1 station-id="awb_9f9c3794960a3763f41f" stream-id="aws_546096abd4d99b0dd0f1" codec="unknown" bitrate="0",Asianet
+#EXTINF:-1 station-id="awb_9f9c3794960a3763f41f" stream-id="aws_546096abd4d99b0dd0f1" codec="aac,h.264" bitrate="0",Asianet
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 station-id="awb_dc09b639b2d4da515c64" stream-id="aws_3116b8e8478909706418" codec="mp3" bitrate="128",asianfeverfm
 https://radio.canstream.co.uk:8115/live.mp3
@@ -601,7 +593,7 @@ https://a5.asurahosting.com:8340/radio.mp3
 http://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3563475_SC
 #EXTINF:-1 station-id="awb_10925a726ee106eebd78" stream-id="aws_8bca15082c627384f3b4" codec="aac+" bitrate="101",bbcasiannetwork
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_asian_network.m3u8
-#EXTINF:-1 station-id="awb_2ec6560e4a12c8e1c231" stream-id="aws_05def1deb2d0ccf719b0" codec="unknown" bitrate="0",Best fm.
+#EXTINF:-1 station-id="awb_2ec6560e4a12c8e1c231" stream-id="aws_05def1deb2d0ccf719b0" codec="aac,h.264" bitrate="0",Best fm.
 https://radio.mbconline.xyz/hls/bestfm.m3u8
 #EXTINF:-1 station-id="awb_363cce9d6119ae676528" stream-id="aws_7682e6b67f070e13c797" codec="mp3" bitrate="128",BEST OF AR RAHMAN TAMIL SONGS
 https://stream-176.zeno.fm/p7b0e3ms97zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwN2IwZTNtczk3enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IklNa3dEVmF0VEYtVVo5ekQxUURkRVEiLCJpYXQiOjE3MjM3MjM0NTMsImV4cCI6MTcyMzcyMzUxM30.5coumX6SC7zgvRPEriGg9pnWNV6801uGjs4phyhSy6Q
@@ -769,7 +761,7 @@ https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3
 https://icecast.octosignals.com/benziger
 #EXTINF:-1 station-id="awb_d939da3e80b4f6699357" stream-id="aws_358ab7834a839110fa96" codec="mp3" bitrate="128",Covai FM
 https://stream.zeno.fm/kzd2e3tx24zuv
-#EXTINF:-1 station-id="awb_bb7ef3142f037de4f2ae" stream-id="aws_986c8976f445cfc8d49f" codec="unknown" bitrate="0",daBaba Radio
+#EXTINF:-1 station-id="awb_bb7ef3142f037de4f2ae" stream-id="aws_986c8976f445cfc8d49f" codec="aac" bitrate="0",daBaba Radio
 https://dababaradio.com/stream/dababa.m3u8
 #EXTINF:-1 station-id="awb_d2daa28325252f0e74af" stream-id="aws_15dc581f8bcd19a98743" codec="mp3" bitrate="128",Dance Asia Radio
 https://s1.citrus3.com:8124/stream
@@ -843,7 +835,7 @@ https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum01/air049_Auto.m3u8
 https://radio.wavespb.com/live/989abf4a5fee9240/989abf4a5fee9240.m3u8
 #EXTINF:-1 station-id="awb_d05081de2fee30af4bbc" stream-id="aws_ce6c0642a9d8d53a1780" codec="mp3" bitrate="128",Fm Kottarakkara
 https://stream.zeno.fm/gqdb1rev5s8uv
-#EXTINF:-1 station-id="awb_eecd78b57136636f306e" stream-id="aws_22ac12c4055b1b486665" codec="unknown" bitrate="0",FM Rainbow 101.4 Chennai
+#EXTINF:-1 station-id="awb_eecd78b57136636f306e" stream-id="aws_22ac12c4055b1b486665" codec="aac,h.264" bitrate="0",FM Rainbow 101.4 Chennai
 https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8
 #EXTINF:-1 station-id="awb_360cb58ebe75149f7987" stream-id="aws_203c04eab98584a293a0" codec="unknown" bitrate="0",FM Rainbow Cuttack
 https://radio.wavespb.com/live/e0ad71c249a45867/e0ad71c249a45867.m3u8
@@ -851,7 +843,7 @@ https://radio.wavespb.com/live/e0ad71c249a45867/e0ad71c249a45867.m3u8
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00432kbps.m3u8
 #EXTINF:-1 station-id="awb_c3e8f956b20d50df2786" stream-id="aws_d525a1c190d976da57ab" codec="unknown" bitrate="0",FM Rainbow Goa
 https://radio.wavespb.com/live/39dd51a3e97b19b1/39dd51a3e97b19b1.m3u8
-#EXTINF:-1 station-id="awb_31c8d403b0f4c2fe1a79" stream-id="aws_8e33f67d41980266ac2e" codec="unknown" bitrate="0",Fm Rainbow Hyderabad
+#EXTINF:-1 station-id="awb_31c8d403b0f4c2fe1a79" stream-id="aws_8e33f67d41980266ac2e" codec="aac" bitrate="0",Fm Rainbow Hyderabad
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/chunklist.m3u8
 #EXTINF:-1 station-id="awb_e257747a97ccc0fd203a" stream-id="aws_dee595ec735bf3854ff4" codec="unknown" bitrate="0",FM Rainbow Hyderabad
 https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8
@@ -869,7 +861,7 @@ https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Au
 https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum02/air050_Auto.m3u8
 #EXTINF:-1 station-id="awb_cd19e0c00e6e242340d7" stream-id="aws_0b2b542468b4556846df" codec="unknown" bitrate="0",FM Rainbow Ranchi
 https://radio.wavespb.com/live/af6f533f997d4ae1/af6f533f997d4ae1.m3u8
-#EXTINF:-1 station-id="awb_1b03e808db76baa590e3" stream-id="aws_eeb0580237abf3b55355" codec="unknown" bitrate="0",FM Rainbow Vijayawada
+#EXTINF:-1 station-id="awb_1b03e808db76baa590e3" stream-id="aws_eeb0580237abf3b55355" codec="aac,h.264" bitrate="0",FM Rainbow Vijayawada
 https://radio.wavespb.com/live/bad174fd7eac38d0/bad174fd7eac38d0.m3u8
 #EXTINF:-1 station-id="awb_84ba020bff96ce1ebda2" stream-id="aws_37caf57384573f184cd0" codec="unknown" bitrate="0",FM Rainbow Visakhapatnam
 https://radio.wavespb.com/live/147314c8aedf4389/147314c8aedf4389.m3u8
@@ -881,13 +873,13 @@ https://radio.wavespb.com/live/fff99886b825e2ae/fff99886b825e2ae.m3u8
 https://radio.wavespb.com/live/d65912ef9829b8c9/d65912ef9829b8c9.m3u8
 #EXTINF:-1 station-id="awb_ce2be44c46e8eec60dcb" stream-id="aws_b7785615a764f8f7caa8" codec="mp3" bitrate="112",fm-city-100-1
 https://stream-158.zeno.fm/4yfsm0d8n98uv?zs=gkh46OMDR-6sribg1nE_Ow
-#EXTINF:-1 station-id="awb_4361990e161d7f942167" stream-id="aws_58af3e780ba0c34701f1" codec="unknown" bitrate="0",fm-rainbow-puducherry
+#EXTINF:-1 station-id="awb_4361990e161d7f942167" stream-id="aws_58af3e780ba0c34701f1" codec="aac" bitrate="0",fm-rainbow-puducherry
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/chunklist.m3u8
 #EXTINF:-1 station-id="awb_c5b5f64cb7058e958bf6" stream-id="aws_29a39c8b5f100d1c8fa6" codec="mp3" bitrate="126",fm-rainbow-tirunelveli
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/playlist.m3u8
 #EXTINF:-1 station-id="awb_e78d6fe735293d64cd50" stream-id="aws_8d3895f22be3124f1a6b" codec="aac+" bitrate="32",fmrainbowkannada
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio027/hlspbaudio027_Auto.m3u8
-#EXTINF:-1 station-id="awb_3af358ac7280345b2b77" stream-id="aws_3c20b262d1cf51dbd69d" codec="aac" bitrate="118",fmrainbowpuducherry
+#EXTINF:-1 station-id="awb_3af358ac7280345b2b77" stream-id="aws_3c20b262d1cf51dbd69d" codec="aac" bitrate="119",fmrainbowpuducherry
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/playlist.m3u8
 #EXTINF:-1 station-id="awb_96704107a68f6dbc1309" stream-id="aws_06aa77a83f3ded670770" codec="mp3" bitrate="64",FnF Hindi
 https://usa1.fastcast4u.com/proxy/qrekthei?mp=/
@@ -923,7 +915,7 @@ https://stream-159.zeno.fm/s3sqemewrg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ
 https://stream.zeno.fm/s3sqemewrg0uv
 #EXTINF:-1 station-id="awb_3ff145309acbe402fab5" stream-id="aws_6390dd3f118a44667710" codec="aac" bitrate="112",Goldy Bhal
 https://stream.zeno.fm/rfxzab5h3p8uv
-#EXTINF:-1 station-id="awb_135591b41792d53b8ad8" stream-id="aws_ed39a9ba9eacd61f222d" codec="aac" bitrate="96",Goldy Blast
+#EXTINF:-1 station-id="awb_135591b41792d53b8ad8" stream-id="aws_ed39a9ba9eacd61f222d" codec="aac" bitrate="112",Goldy Blast
 https://stream.zeno.fm/d0rwvvwa6p8uv
 #EXTINF:-1 station-id="awb_bb690f2b2c3632559434" stream-id="aws_30f520a1e6e289e44c1d" codec="aac" bitrate="128",Goldy Cool
 https://stream.zeno.fm/3k1fb86tfm8uv
@@ -967,6 +959,8 @@ https://stream-154.zeno.fm/csw7fv7sz1zuv?zs=ABfIaXh5T-65UHo9uTNoAQ
 https://c13.radioboss.fm:8552/healerradio
 #EXTINF:-1 station-id="awb_113c80a658d30da4b48e" stream-id="aws_c02a7c5cd8ca37e14bc1" codec="aac+" bitrate="128",Hello FM 106.4
 https://listen.openstream.co/4428/audio
+#EXTINF:-1 station-id="awb_4ad8fe1ec3298df9b4e0" stream-id="aws_de0ff5bc8ff3437ce673" codec="mp3" bitrate="128",Highrise 24/7 Radio - NAMASTE
+http://78.154.103.2:9326/stream/music
 #EXTINF:-1 station-id="awb_93e912a07493e3471c3f" stream-id="aws_73937c9c9c333e4d48d3" codec="mp3" bitrate="96",Highrise Dedicated Audio Stream
 http://92.118.206.166:30238/stream
 #EXTINF:-1 station-id="awb_3f66f4fdb26fec1d8dad" stream-id="aws_5ef65b55c2b5a5b9689e" codec="aac" bitrate="72",Himal Radio
@@ -1047,7 +1041,7 @@ https://streams.radio.co/s937ac5492/listen
 http://148.251.43.214:14088/jagatradio
 #EXTINF:-1 station-id="awb_2d562df04f5a137b8b32" stream-id="aws_2588a3572bb54a504023" codec="aac" bitrate="128",Jaipur radio
 https://streamasiacdn.atc-labs.com/jaipurradio.aac
-#EXTINF:-1 station-id="awb_87e2b28cfe0041aff9bb" stream-id="aws_5f8c36019fa612407325" codec="unknown" bitrate="0",Janadhwani Kannada
+#EXTINF:-1 station-id="awb_87e2b28cfe0041aff9bb" stream-id="aws_5f8c36019fa612407325" codec="aac" bitrate="0",Janadhwani Kannada
 https://d3n2o48cmfppr2.cloudfront.net/svymradio.m3u8
 #EXTINF:-1 station-id="awb_018bb596e694d68be603" stream-id="aws_ecee12397b4ae9e1cb52" codec="mp3" bitrate="192",JANVANI 90.8 FM
 https://radiosavre.com:8060/radio.mp3
@@ -1057,6 +1051,8 @@ http://stream.zeno.fm/r3m0whh0kxquv
 https://javamastikhor.duckdns.org/live
 #EXTINF:-1 station-id="awb_1e7e00b52d903b558521" stream-id="aws_b2da32a0a643c769b1a1" codec="mp3" bitrate="32",Jay Jagannath
 https://stream.zeno.fm/xm5ezmsj7efuv
+#EXTINF:-1 station-id="awb_8020fe3369cadfa6eaa3" stream-id="aws_599cd173a4a774d1dda7" codec="mp3" bitrate="96",Jay Maa Tarini Radio
+https://usa3.fastcast4u.com/proxy/lopita00086/stream
 #EXTINF:-1 station-id="awb_03b589459cf9695a1000" stream-id="aws_7eaa223a657e6702c7f8" codec="mp3" bitrate="96",jcbroadcast
 https://eu9.fastcast4u.com/proxy/simon?mp=/1
 #EXTINF:-1 station-id="awb_7ce05a5d44ec703ece6d" stream-id="aws_ed349249011d03a360ba" codec="aac+" bitrate="64",jehovahrapha-fm
@@ -1159,13 +1155,15 @@ https://listen-lycaradio.sharp-stream.com/1035.mp3
 https://ads-direct.sharp-stream.com/1458.mp3
 #EXTINF:-1 station-id="awb_4607df9f08dabee974a0" stream-id="aws_4a96483eebb7058dc4be" codec="mp3" bitrate="128",M S Viswanathan FM
 http://stream.zeno.fm/x7wc1xgllvsvv
+#EXTINF:-1 station-id="awb_d89b1cb32d25b668f32f" stream-id="aws_81615ac3f5c65e0e1ce5" codec="mp3" bitrate="96",Maa Sarala Radio
+http://167.114.131.90:5018/stream
 #EXTINF:-1 station-id="awb_df6e2f33a33766c0dd1d" stream-id="aws_3e0169dce0788c0dd44f" codec="mp3" bitrate="64",Maayboli Marathi
 http://stream.zeno.fm/48kybvzrwfeuv
 #EXTINF:-1 station-id="awb_fcb79bd4bddd918f4b21" stream-id="aws_2a575736960a83aaf075" codec="mp3" bitrate="128",Madhur radio
 https://stream.zeno.fm/yv2k0dp18vzuv
 #EXTINF:-1 station-id="awb_c8910ebd7e15260244d4" stream-id="aws_371053b696b9d263c4c1" codec="mp3" bitrate="128",Madhur Sangeet
 https://stream.zeno.fm/8kqd6dp18vzuv
-#EXTINF:-1 station-id="awb_b6c3be06faf9aec9478a" stream-id="aws_2c0f19f893782abb5660" codec="aac" bitrate="120",maduraifm
+#EXTINF:-1 station-id="awb_b6c3be06faf9aec9478a" stream-id="aws_2c0f19f893782abb5660" codec="aac" bitrate="121",maduraifm
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/playlist.m3u8
 #EXTINF:-1 station-id="awb_e82e8c1214ad56570082" stream-id="aws_fb465c6b447dc9819d4e" codec="mp3" bitrate="128",magizhchifm
 https://usa15.fastcast4u.com/proxy/magizhchifm?mp=/1
@@ -1187,7 +1185,7 @@ http://air.radioart.online/hMantras.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317
 https://stream.zeno.fm/g5ay9q4dgrruv
 #EXTINF:-1 station-id="awb_52003d8b0812109540db" stream-id="aws_bdbf6eabb0be17720e89" codec="mp3" bitrate="128",mazhai-fm
 https://stream.zeno.fm/yu4c9ms3h2zuv
-#EXTINF:-1 station-id="awb_095d04cf70d031cf1370" stream-id="aws_725834eb050b4be56540" codec="aac" bitrate="320",mellisai-fm
+#EXTINF:-1 station-id="awb_095d04cf70d031cf1370" stream-id="aws_725834eb050b4be56540" codec="aac" bitrate="96",mellisai-fm
 https://stream.zeno.fm/e9hsbbbey4zuv
 #EXTINF:-1 station-id="awb_23cdf6e9006e3724b3db" stream-id="aws_65022d97353ea0430c06" codec="aac" bitrate="64",Minnal FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC.aac
@@ -1217,8 +1215,6 @@ https://server.mixify.in/listen/english/radio.mp3
 https://server.mixify.in:8010/
 #EXTINF:-1 station-id="awb_9cb62887536d6a529b99" stream-id="aws_c5be22a6f101b0c597b0" codec="aac+" bitrate="64",Mixify Hindi Hits
 https://server.mixify.in/listen/new_hits/radio.mp3
-#EXTINF:-1 station-id="awb_a0be7dc5df843797ab65" stream-id="aws_5bbe381ba8ea12a3b2eb" codec="mp3" bitrate="128",mmi catholic media St. Xavier Province
-https://165.22.217.209:8010/radio.mp3
 #EXTINF:-1 station-id="awb_6501108fe115008f1929" stream-id="aws_7b7a36529481c3035227" codec="mp3" bitrate="128",Mohabbat Radio
 https://stream.zeno.fm/t2ekq8zsgtzuv
 #EXTINF:-1 station-id="awb_75db69e77fe1acfe3982" stream-id="aws_3abb02f03e5db4215416" codec="mp3" bitrate="128",Mohabbat Radio Punjabi
@@ -1235,8 +1231,6 @@ https://stream.zeno.fm/wkqvzsg1238uv
 https://stream.zeno.fm/5vva7u4ts0quv
 #EXTINF:-1 station-id="awb_b14455015486fb676282" stream-id="aws_e85b5f7faa51b7e7aa1a" codec="mp3" bitrate="128",mohanlalhits
 http://stream.zeno.fm/5vva7u4ts0quv
-#EXTINF:-1 station-id="awb_31ef03c240584768fb8d" stream-id="aws_7a995e9fd8a5187c0d79" codec="mp3" bitrate="0",MR.JAWAAN HOME RADIO
-http://201.7.16.154:40001/Mr.Jawaan
 #EXTINF:-1 station-id="awb_778722c9053df4be06f3" stream-id="aws_f3b5e735edd77f6011d1" codec="mp3" bitrate="128",mtrfm
 https://radio.mediacp.eu/stream/mtr-fm/stream
 #EXTINF:-1 station-id="awb_ecdf57f6df0d6a630438" stream-id="aws_50fe4fb1d7e43eaf8340" codec="aac" bitrate="112",Mukesh Radio
@@ -1257,8 +1251,6 @@ http://stream.zeno.fm/84h97t3ewg0uv
 https://stream.zeno.fm/84h97t3ewg0uv
 #EXTINF:-1 station-id="awb_d2779bfa63a58b268509" stream-id="aws_a0742c7b624afca4359d" codec="mp3" bitrate="112",N Radio Live
 https://stream.zeno.fm/4yfsm0d8n98uv
-#EXTINF:-1 station-id="awb_29c9b4e6821c40dee97d" stream-id="aws_8529b9b5311cfb675569" codec="mp3" bitrate="128",Naibedya
-https://castradio.nrglifetech.in/listen/naibedya/radiohd.mp3
 #EXTINF:-1 station-id="awb_3e1b38ed37ddde3a69b2" stream-id="aws_3c1c710bddb5daa21405" codec="aac+" bitrate="64",nakshatraradio
 https://playerservices.streamtheworld.com/api/livestream-redirect/NAKSHATRA_S01AAC_SC
 #EXTINF:-1 station-id="awb_9d102397048bb7255441" stream-id="aws_42a5a246748a9fa6b60d" codec="mp3" bitrate="0",NAMASTE DJ
@@ -1399,7 +1391,7 @@ https://c7.radioboss.fm:18052/stream
 https://stream.zeno.fm/1t5ceyhcxbruv
 #EXTINF:-1 station-id="awb_d7d8b1ef4678ed713017" stream-id="aws_525f210c2eef105c8480" codec="mp3" bitrate="0",Radio Caravan
 https://stream.voxx.pro/radio/8260/radio.mp3
-#EXTINF:-1 station-id="awb_3170c8d7379acc7599f4" stream-id="aws_6f23a4e724d34b602cf0" codec="unknown" bitrate="0",Radio Chinar 90.4FM
+#EXTINF:-1 station-id="awb_3170c8d7379acc7599f4" stream-id="aws_6f23a4e724d34b602cf0" codec="aac" bitrate="0",Radio Chinar 90.4FM
 https://d3413g2ooyoexr.cloudfront.net/radiochinar.m3u8
 #EXTINF:-1 station-id="awb_33edf956e862e066205a" stream-id="aws_c289a21c37305be02958" codec="aac+" bitrate="64",Radio City 91.1 Chennai
 https://listen.openstream.co/4426/audio
@@ -1459,7 +1451,7 @@ https://stream.zeno.fm/7yhq985hnxhvv
 https://radio.pblab.in/radiokhushbu
 #EXTINF:-1 station-id="awb_9c1c54f8ae6e1dd46e21" stream-id="aws_fde1237af8b8947d4444" codec="aac" bitrate="64",Radio Khushi
 https://stream.zeno.fm/etf3x2h5rrhvv
-#EXTINF:-1 station-id="awb_d854e328e1d61e743a1f" stream-id="aws_8e44a28a91d8d1d6328b" codec="unknown" bitrate="0",Radio Kochi
+#EXTINF:-1 station-id="awb_d854e328e1d61e743a1f" stream-id="aws_8e44a28a91d8d1d6328b" codec="aac" bitrate="0",Radio Kochi
 https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8
 #EXTINF:-1 station-id="awb_b8d20f946c9ce3855f20" stream-id="aws_f79b4a5ca5aab0737aff" codec="mp3" bitrate="48",Radio Krishna
 https://millenniumhits.out.airtime.pro:8000/millenniumhits_a?fbclid=IwAR0qP_F8RgDCq3gX8g7U8Dmm_uZedtPrqxCf8iIDAW5Jcd5ktA0XMs6BJu4
@@ -1471,7 +1463,7 @@ https://stream.zeno.fm/7rsl8fsccf8uv
 http://stream.zeno.fm/g95zm67prfhvv
 #EXTINF:-1 station-id="awb_cf10664ff5d4b207bd1a" stream-id="aws_e42b6cf49272416f7f9f" codec="aac" bitrate="128",Radio Maharani
 https://streamasiacdn.atc-labs.com/radiomaharani.aac
-#EXTINF:-1 station-id="awb_40e85b2060c8870894ca" stream-id="aws_f30c6a1dd2319316ce92" codec="unknown" bitrate="0",Radio Malabar
+#EXTINF:-1 station-id="awb_40e85b2060c8870894ca" stream-id="aws_f30c6a1dd2319316ce92" codec="aac" bitrate="0",Radio Malabar
 https://d98pmgd7by0qx.cloudfront.net/radiomalabar.m3u8
 #EXTINF:-1 station-id="awb_33644ce743a1af0af6c7" stream-id="aws_49d2b0c424290eb406ab" codec="mp3" bitrate="128",Radio Malda
 http://stream.zeno.fm/10rt7tpf6ehvv
@@ -1773,13 +1765,11 @@ https://spice988fm.radioca.st/stream
 https://spice988fm.radioca.st/stream
 #EXTINF:-1 station-id="awb_3c9682fabc7c9b9d03f2" stream-id="aws_1afca23d5d212a035597" codec="aac+" bitrate="80",Sri Harmandir Sahib Live Kirtan
 https://radio.sikhnet.com/proxy/channel9/live
-#EXTINF:-1 station-id="awb_62aa38fa6a23b16b0ed8" stream-id="aws_5a7ecc797c3eb42ff511" codec="aac+" bitrate="64",SS Radio Natham
-https://cast6.asurahosting.com/proxy/ssradio/stream
 #EXTINF:-1 station-id="awb_4c9ccfe7718025e291d6" stream-id="aws_ea99be07a27abd8047d0" codec="mp3" bitrate="128",subikshafm
 https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1
 #EXTINF:-1 station-id="awb_d45bf6de5fa8a21eb100" stream-id="aws_48afbfb46e2e7eae4b2b" codec="mp3" bitrate="128",sun-tamil-radio
 https://stream.zeno.fm/yavek61461zuv.aac
-#EXTINF:-1 station-id="awb_b3e755f0825b6e91c3b3" stream-id="aws_1f11b5de4148c0c0bbde" codec="aac+" bitrate="64",Suno Sharda - 90.8FM
+#EXTINF:-1 station-id="awb_b3e755f0825b6e91c3b3" stream-id="aws_1f11b5de4148c0c0bbde" codec="aac" bitrate="64",Suno Sharda - 90.8FM
 https://streamasiacdn.atc-labs.com/shardaradio.aac
 #EXTINF:-1 station-id="awb_da6bbc9ea171d18450ca" stream-id="aws_54fcd5a676c15e630ac4" codec="mp3" bitrate="320",Sunrise Radio
 https://stream1.themediasite.co.uk/8070/stream
@@ -1809,7 +1799,7 @@ https://centova71.instainternet.com/proxy/sweetyfm?mp=/stream2
 https://usa19.fastcast4u.com/swiss
 #EXTINF:-1 station-id="awb_514a2fba0edf73f7322c" stream-id="aws_06409a19ac883a348da2" codec="mp3" bitrate="128",swisstamilradio
 https://usa19.fastcast4u.com/swiss
-#EXTINF:-1 station-id="awb_e434f549f23f277d7b6a" stream-id="aws_0acfdf298a901d8d8573" codec="unknown" bitrate="0",taalfm
+#EXTINF:-1 station-id="awb_e434f549f23f277d7b6a" stream-id="aws_0acfdf298a901d8d8573" codec="aac,h.264" bitrate="0",taalfm
 https://radio.mbconline.xyz/hls/tallfm.m3u8
 #EXTINF:-1 station-id="awb_c807db7c26224a5243ff" stream-id="aws_2182d1e048ab1a22b6f4" codec="aac" bitrate="32",Taj 92.3 FM
 https://ice66.securenetsystems.net/TAJ
@@ -1875,12 +1865,14 @@ https://s3.yesstreaming.net:17045/stream
 http://icy.aweradio.app/thecorehead/music
 #EXTINF:-1 station-id="awb_0e576c0ecda6fa57cb7d" stream-id="aws_22fcf85dddf0cb7672c4" codec="mp3" bitrate="192",the-leader-fm
 https://stream.zeno.fm/whwy245c2wzuv
-#EXTINF:-1 station-id="awb_0e4f303dfcdcea577869" stream-id="aws_17d2d143b59f84f9f3b9" codec="mp3" bitrate="128",thenaruvifm
+#EXTINF:-1 station-id="awb_0e4f303dfcdcea577869" stream-id="aws_17d2d143b59f84f9f3b9" codec="mp3" bitrate="64",thenaruvifm
 https://thenaruvivaanoli.radioca.st/stream
 #EXTINF:-1 station-id="awb_ddc031eb4f58093687ec" stream-id="aws_ec62770960fa6a048676" codec="mp3" bitrate="128",thendral-fm-radio
 https://stream.zeno.fm/xzt706p3h2zuv
 #EXTINF:-1 station-id="awb_304165a098bae114b789" stream-id="aws_2d577d1b11beecb42e84" codec="mp3" bitrate="128",thentamilradio
 https://usa9.fastcast4u.com/proxy/thentamilfm?mp=/;
+#EXTINF:-1 station-id="awb_702df9b19c23050a84be" stream-id="aws_dd7d34eb7b7801d39913" codec="mp3" bitrate="128",Theophony Christian Music Radio
+https://panel.theophony.com/listen/theophony_tamil_radio/radio.aac
 #EXTINF:-1 station-id="awb_9613bab66f91e44c15b3" stream-id="aws_c0b04bb195f9fec5a82f" codec="aac" bitrate="128",Theophony English Christian Radio
 https://stream.theophony.com/listen/theophony_gospel_radio/radio.aac
 #EXTINF:-1 station-id="awb_766781d4e6e15f5a3afe" stream-id="aws_1a8ec8564b74fa014d8a" codec="mp3" bitrate="128",Theophony Tamil Christian Radio
@@ -1949,9 +1941,9 @@ https://stream.zeno.fm/xpbsngksa2zuv
 https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream
 #EXTINF:-1 station-id="awb_6a63ca16aba478372cdd" stream-id="aws_77e3812d47226fb036a4" codec="unknown" bitrate="0",VB Malayalam
 https://radio.wavespb.com/live/ad3a8436a329e2d6/ad3a8436a329e2d6.m3u8
-#EXTINF:-1 station-id="awb_f7845f7f73b21849141c" stream-id="aws_7cfac8249b93098116e0" codec="unknown" bitrate="0",VB Telugu Hyderabad
+#EXTINF:-1 station-id="awb_f7845f7f73b21849141c" stream-id="aws_7cfac8249b93098116e0" codec="aac,h.264" bitrate="0",VB Telugu Hyderabad
 https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8
-#EXTINF:-1 station-id="awb_c2f5cf628202dae9a342" stream-id="aws_ac21139aa70abb69bb2a" codec="unknown" bitrate="0",VBS Ahmedabad
+#EXTINF:-1 station-id="awb_c2f5cf628202dae9a342" stream-id="aws_ac21139aa70abb69bb2a" codec="aac,h.264" bitrate="0",VBS Ahmedabad
 https://radio.wavespb.com/live/983903b6acb669f3/983903b6acb669f3.m3u8
 #EXTINF:-1 station-id="awb_dbb0c6ac260b80f6cd3f" stream-id="aws_4f771afeefc14a02eeb0" codec="unknown" bitrate="0",VBS Bhopal
 https://radio.wavespb.com/live/f717aeec095b1dd3/f717aeec095b1dd3.m3u8
@@ -1983,13 +1975,13 @@ http://136.243.44.41:8513/stream
 https://vijayfm-prabak78.radioca.st/stream
 #EXTINF:-1 station-id="awb_f1144d458510f1b0e91e" stream-id="aws_b7ccfff7b4cf0c34f3d8" codec="aac+" bitrate="64",Visionary Odiya
 http://malta2044.startdedicated.com:8853/stream
-#EXTINF:-1 station-id="awb_9e6698c45acb9422d752" stream-id="aws_c3acb85d6fb9d5b7f1ba" codec="unknown" bitrate="0",Vividh Bharati
+#EXTINF:-1 station-id="awb_9e6698c45acb9422d752" stream-id="aws_c3acb85d6fb9d5b7f1ba" codec="aac,h.264" bitrate="0",Vividh Bharati
 https://d3hrxqn1tritdh.cloudfront.net/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
 #EXTINF:-1 station-id="awb_fbe78ed2f9c9e1c42ba3" stream-id="aws_32a71584783939ec5d1d" codec="aac" bitrate="95",Vividh Bharati 102.8 FM in Hyderabad
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio034/playlist.m3u8
-#EXTINF:-1 station-id="awb_623088e4458f3c25c2f4" stream-id="aws_8ff4f392b5ccb4432286" codec="aac" bitrate="94",Vividh Bharati Cuttack (VBS)
+#EXTINF:-1 station-id="awb_623088e4458f3c25c2f4" stream-id="aws_8ff4f392b5ccb4432286" codec="aac" bitrate="93",Vividh Bharati Cuttack (VBS)
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8
-#EXTINF:-1 station-id="awb_500f057d5498711d3d21" stream-id="aws_add3d321658ce86aad36" codec="unknown" bitrate="0",Vividh Bharati Service (VBS)
+#EXTINF:-1 station-id="awb_500f057d5498711d3d21" stream-id="aws_add3d321658ce86aad36" codec="aac,h.264" bitrate="0",Vividh Bharati Service (VBS)
 https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
 #EXTINF:-1 station-id="awb_de110af01012ef5baf89" stream-id="aws_b2f8fec5fe7787cc246e" codec="unknown" bitrate="0",Vividh Bharati Telugu Vijayawada
 https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8
@@ -1997,9 +1989,9 @@ https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8
 https://radio.wavespb.com/live/fbc6b60c0bdf0293/fbc6b60c0bdf0293.m3u8
 #EXTINF:-1 station-id="awb_9a3a2baa0ba3bd708711" stream-id="aws_1d8868f3af92d4f3195f" codec="aac+" bitrate="32",Vividh Bharti Mumbai
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8
-#EXTINF:-1 station-id="awb_dffa939fc86d3625c437" stream-id="aws_03d2b1208caaae07d1b0" codec="unknown" bitrate="0",vividh-bharati-chennai
+#EXTINF:-1 station-id="awb_dffa939fc86d3625c437" stream-id="aws_03d2b1208caaae07d1b0" codec="aac" bitrate="0",vividh-bharati-chennai
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8
-#EXTINF:-1 station-id="awb_29d936d30cc10fea7b40" stream-id="aws_cea8e5851d0db532bfc7" codec="aac+" bitrate="78",vividhbharathitamil
+#EXTINF:-1 station-id="awb_29d936d30cc10fea7b40" stream-id="aws_cea8e5851d0db532bfc7" codec="aac+" bitrate="79",vividhbharathitamil
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8
 #EXTINF:-1 station-id="awb_06cd2cdf00909a379177" stream-id="aws_7aaedb82e86109bce1da" codec="aac+" bitrate="32",vividhbharatikannada
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8
@@ -2009,7 +2001,7 @@ https://stream.zeno.fm/bps115unz5uvv
 http://stream.zeno.fm/egprld1sdsvvv
 #EXTINF:-1 station-id="awb_52d238756f3b1aab5428" stream-id="aws_482ae6177196eaddf258" codec="aac" bitrate="128",West Indian Vibes Radio
 https://s6.citrus3.com:8396/stream
-#EXTINF:-1 station-id="awb_061f75628525208de039" stream-id="aws_9d94b07cb2bb5d0d7ea3" codec="unknown" bitrate="0",WION LIVE TV
+#EXTINF:-1 station-id="awb_061f75628525208de039" stream-id="aws_9d94b07cb2bb5d0d7ea3" codec="aac,h.264" bitrate="0",WION LIVE TV
 https://d7x8z4yuq42qn.cloudfront.net/index_3.m3u8
 #EXTINF:-1 station-id="awb_917d4668b0d91c98992d" stream-id="aws_ef862c9aa766bc73ffb3" codec="aac" bitrate="128",worldtoworldradio
 https://streaming.radio.co/s4f2cc35de/listen

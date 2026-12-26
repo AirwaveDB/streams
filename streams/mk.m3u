@@ -21,6 +21,8 @@ https://stream.clubradio.mk/club.mp3
 https://s1.skyradio.com.mk/hits.mp3
 #EXTINF:-1 station-id="awb_8ad87f4c07e655949b8c" stream-id="aws_df509952e2227d32cf88" codec="mp3" bitrate="320",Jazz FM
 https://radio.jazzfm.mk/listen/jazzfm/live
+#EXTINF:-1 station-id="awb_45e3e47acd6f44534ffe" stream-id="aws_27a37f9c3f571c1f3d98" codec="mp3" bitrate="256",Jon Radio
+https://fms.off.net.mk:8000/jon.stream
 #EXTINF:-1 station-id="awb_5b1c68e2cd9fc94e2391" stream-id="aws_d8d536d3ae0e8801d58a" codec="mp3" bitrate="256",Just Music Radio
 https://radiostream.neotel.mk/justmusicradio
 #EXTINF:-1 station-id="awb_1b412a840e1f66a93dc9" stream-id="aws_88b4da5c6b54b81fc8cb" codec="mp3" bitrate="128",Lider FM 107,4
@@ -69,13 +71,11 @@ https://radiovmro.radioca.st/;*.mp3
 https://visual.shoutca.st:8122/stream
 #EXTINF:-1 station-id="awb_531bccfe3c8db64c441b" stream-id="aws_da70b88bf42431582122" codec="mp3" bitrate="192",Retro Sky Radio 102.5 FM Macedonia (MP3 128 kbps)
 https://s1.skyradio.com.mk/retro.mp3
-#EXTINF:-1 station-id="awb_cac36716b7a2847af41b" stream-id="aws_bb821cf6562abd46f1e4" codec="mp3" bitrate="128",RFM 91.3 - North Macedonia
-http://213.133.109.18:10004/stream
 #EXTINF:-1 station-id="awb_c336965545bb7516265f" stream-id="aws_60537f02eacc22d80be9" codec="mp3" bitrate="256",Samo MK
 https://radiostream.neotel.mk/samomk
 #EXTINF:-1 station-id="awb_b65d2757c2cea0f69ffc" stream-id="aws_7207ae1cefad255b62a5" codec="mp3" bitrate="256",SamoMK
 http://radiostream.neotel.mk/samomk
-#EXTINF:-1 station-id="awb_90148deab5e4ed0ac36e" stream-id="aws_bdce8169a4b5b8593085" codec="unknown" bitrate="0",SKY FOLK
+#EXTINF:-1 station-id="awb_90148deab5e4ed0ac36e" stream-id="aws_bdce8169a4b5b8593085" codec="aac,h.264" bitrate="0",SKY FOLK
 https://eu.live.skyfolk.mk/live.m3u8
 #EXTINF:-1 station-id="awb_2c7b45d0370854ed34e8" stream-id="aws_6f742c11bda1832093c2" codec="mp3" bitrate="192",Sky Radio 102.5 Skopje, Macedonia
 https://s1.skyradio.com.mk/;*.mp3

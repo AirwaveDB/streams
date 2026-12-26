@@ -31,8 +31,6 @@ https://streamsrv-airradio.kechit.eu/128
 https://stream.laut.fm/all-in-1
 #EXTINF:-1 station-id="awb_b8e6672b3e592f8caaa8" stream-id="aws_a3f7b25bcb950e3ba57c" codec="aac" bitrate="0",Antenna Österreich
 https://edge64.streamonkey.net/antoesterreich-live
-#EXTINF:-1 station-id="awb_2af39d08d566d069e20a" stream-id="aws_0fc6bc63074062f21a2b" codec="mp3" bitrate="320",Antenna Web Vienna
-https://tinyurl.com/Antenna-Web-Vienna
 #EXTINF:-1 station-id="awb_f99d797759342e4a07ac" stream-id="aws_1c9a7879336a9e873ff3" codec="mp3" bitrate="128",Antenne Austro Hits
 https://live.antenne.at/auh
 #EXTINF:-1 station-id="awb_744a5763cc59f4bead5b" stream-id="aws_9b9849d1d224f3da9c13" codec="mp3" bitrate="128",Antenne Kärnten
@@ -209,7 +207,7 @@ https://stream.laut.fm/darksynthradio
 https://listen.radioking.com/radio/712037/stream/777617
 #EXTINF:-1 station-id="awb_94e6d46a708f6e1bf792" stream-id="aws_43e5fc07e72dc2b5e52d" codec="aac+" bitrate="64",dbFM Radio
 https://stream.dbfmradio.org:8030/stream
-#EXTINF:-1 station-id="awb_26a9c441b04d5d05c251" stream-id="aws_f76940b1f8e8997b9cd8" codec="unknown" bitrate="0",digitalhandwerk Radio
+#EXTINF:-1 station-id="awb_26a9c441b04d5d05c251" stream-id="aws_f76940b1f8e8997b9cd8" codec="mp3" bitrate="0",digitalhandwerk Radio
 https://radio.digitalhandwerk.rocks/hls/live.m3u8
 #EXTINF:-1 station-id="awb_b745eb0c4c05dafac521" stream-id="aws_710ebc42eb852bc0f609" codec="mp3" bitrate="256",Diks Дикс
 http://strm112.1.fm/acpl_mobile_mp3
@@ -351,7 +349,7 @@ https://kronehit.streamabc.net/50-fschannel2-aac-128-1016557
 http://onair-ha1.krone.at/kronehit.aac
 #EXTINF:-1 station-id="awb_2c6cc1abfbacbdff0a4b" stream-id="aws_4be182f56930e9f4fda6" codec="aac" bitrate="163",KroneHit Radio
 http://onair-ha1.krone.at/kronehit64.aac
-#EXTINF:-1 station-id="awb_e08a72cb41b747375d3d" stream-id="aws_4d87ecc19f97e3c21f77" codec="unknown" bitrate="0",Kronehit TV
+#EXTINF:-1 station-id="awb_e08a72cb41b747375d3d" stream-id="aws_4d87ecc19f97e3c21f77" codec="aac,h.264" bitrate="0",Kronehit TV
 https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 station-id="awb_959cca79d9fa8005401b" stream-id="aws_b74c8d1b844f613d715a" codec="mp3" bitrate="128",LabsFM
 https://stream.laut.fm/nxtradio
@@ -741,8 +739,6 @@ http://mp3.radioypsilon.at:8000/mp3-160
 https://regionalradiosalzkammergut.stream.laut.fm/regionalradio_salzkammergut
 #EXTINF:-1 station-id="awb_c734f5b06344c06e0c2d" stream-id="aws_7729f6583ed239845d6f" codec="mp3" bitrate="128",Regionalradio Salzburg
 https://stream.laut.fm/radio-salzburg
-#EXTINF:-1 station-id="awb_975df4df2ae25d623b64" stream-id="aws_f93392afa2ed33c88c74" codec="mp3" bitrate="128",ReplayScape
-https://radio.replayscape.com:8443/128k.mp3
 #EXTINF:-1 station-id="awb_61a4d8fa339621f59881" stream-id="aws_2b0a973837dea4bf326c" codec="mp3" bitrate="0",RES.RADIO
 https://edge.mixlr.com/channel/zwtuo
 #EXTINF:-1 station-id="awb_b40d284d10ab6b1a92c3" stream-id="aws_7682dc9764d5bec6f112" codec="mp3" bitrate="128",Revisited
