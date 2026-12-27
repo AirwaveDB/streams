@@ -135,7 +135,7 @@ https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8
 https://hepsibest.radyotvonline.net/bestslow
 #EXTINF:-1 station-id="awb_caa189f742840ebb2103" stream-id="aws_24ad3f6c77b26aae6edf" codec="aac" bitrate="128",BesteFM
 https://stream.zeno.fm/tnvnovtgozstv
-#EXTINF:-1 station-id="awb_321bf15a6efe6be31bfe" stream-id="aws_eef010476246ccdf014e" codec="unknown" bitrate="0",Beyaz TV
+#EXTINF:-1 station-id="awb_321bf15a6efe6be31bfe" stream-id="aws_eef010476246ccdf014e" codec="aac,h.264" bitrate="0",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTINF:-1 station-id="awb_ae6244b2bbbab824b1a1" stream-id="aws_d191a158c4ff0f8cef42" codec="mp3" bitrate="128",Biber FM
 https://radyo1.radyo-dinle.tc/8142/stream
@@ -213,8 +213,6 @@ https://stream.datelineip.com/hls/datelineip/live.m3u8
 https://stream.zeno.fm/xzuwreqpfg0uv
 #EXTINF:-1 station-id="awb_e9ccc07e56bfbaf0fc1a" stream-id="aws_afaceb7bae496b1def1c" codec="mp3" bitrate="128",DEDEMİN RADYOSU
 https://anadolu.liderhost.com.tr/9002/stream
-#EXTINF:-1 station-id="awb_9da456c335a38a0aef72" stream-id="aws_aeaefca1154954dbc0c4" codec="mp3" bitrate="320",Demokrat FM
-https://sonic.dcnet.com.tr/8078/stream
 #EXTINF:-1 station-id="awb_cccbefb263963289c472" stream-id="aws_c3316bc761bec19b0cc2" codec="mp3" bitrate="128",Denge Gundeme
 http://kesintisizyayin.com:1656/
 #EXTINF:-1 station-id="awb_d69f580d0920f536fafd" stream-id="aws_a2eda3ed444962d9c3c2" codec="aac+" bitrate="64",DERYA FM
@@ -265,6 +263,8 @@ http://yayin1.yayindakiler.com:3156/
 http://yayin.dostfm.com:8920/;.mp3?no_dl
 #EXTINF:-1 station-id="awb_87aee94950dbd06bde86" stream-id="aws_d037c561dcb2c513fe3d" codec="aac+" bitrate="128",Dost Radyo
 http://yayin1.yayindakiler.com:3156/;
+#EXTINF:-1 station-id="awb_329ff0880448e22c6fbe" stream-id="aws_4c53a64e9be1f06804c7" codec="mp3" bitrate="64",DostFM
+http://dinle.dostfm.org:8948/stream
 #EXTINF:-1 station-id="awb_2207dce094d8a922601b" stream-id="aws_019abcc5e00991341393" codec="aac" bitrate="0",DREAM TÜRK
 https://radyo.duhnet.tv/dreamturk
 #EXTINF:-1 station-id="awb_db33cc4ff5559aae56fe" stream-id="aws_8b5e8acbab3fe52a66dd" codec="aac,h.264" bitrate="331",Dream Türk Radyo
@@ -315,7 +315,7 @@ http://radyo.yayindakiler.com:3000/stream
 https://api-tv5.yayin.com.tr:8002/mp3
 #EXTINF:-1 station-id="awb_9ff3ac48a54427172ff5" stream-id="aws_dad14e559ab9549befa2" codec="mp3" bitrate="128",Erkam Radyo 2nd Stream
 https://yayin2.canliyayin.org:10910/stream?
-#EXTINF:-1 station-id="awb_06ddb74021b5c63050b5" stream-id="aws_f9b6720572b7244b16da" codec="aac" bitrate="125",ERT ELAZIĞ
+#EXTINF:-1 station-id="awb_06ddb74021b5c63050b5" stream-id="aws_f9b6720572b7244b16da" codec="aac" bitrate="127",ERT ELAZIĞ
 https://radyo.yayin.com.tr:8012/
 #EXTINF:-1 station-id="awb_3d4935993e98ece102f5" stream-id="aws_79728d18a10273eaf95d" codec="aac" bitrate="96",Erzincan Cem Radyo
 https://erzincan.80.yayin.com.tr/stream
@@ -367,6 +367,8 @@ https://edge1.radyotvonline.net/shoutcast/play/fg
 https://stream.zeno.fm/lyl2uv7fcvovv
 #EXTINF:-1 station-id="awb_6ee321e718bb52b7f50b" stream-id="aws_4d364e7a5ba001681448" codec="aac+" bitrate="128",Fırat FM
 https://anadolu.liderhost.com.tr:10912/;
+#EXTINF:-1 station-id="awb_23c33ecf49902bf5f8a8" stream-id="aws_84db626d6187946a4569" codec="mp3" bitrate="128",FlatRadyo
+https://ssl22.radyotelekom.com:8002/;
 #EXTINF:-1 station-id="awb_8ad3ba54bb239c7c7c12" stream-id="aws_331096747dda66e1001b" codec="unknown" bitrate="0",FLOW RADYO
 https://moondigitaledge.radyotvonline.net/flow/playlist.m3u8
 #EXTINF:-1 station-id="awb_982fd4e546db111223b7" stream-id="aws_ac0bdd0407bdf8e8b353" codec="mp3" bitrate="128",FRİGBO
@@ -511,7 +513,7 @@ https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8
 https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/chunks.m3u8
 #EXTINF:-1 station-id="awb_de5235a2e86ddd6c9155" stream-id="aws_fa2262bad2fdd23502ad" codec="aac" bitrate="64",İstanbul FM Slow
 https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8
-#EXTINF:-1 station-id="awb_77b112b547e450183fa1" stream-id="aws_f975a42acf5ef0352fae" codec="aac" bitrate="145",istanbulfm
+#EXTINF:-1 station-id="awb_77b112b547e450183fa1" stream-id="aws_f975a42acf5ef0352fae" codec="aac" bitrate="147",istanbulfm
 https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 #EXTINF:-1 station-id="awb_6e2cd01cfb7b24a5241d" stream-id="aws_2330804d4a164267a154" codec="unknown" bitrate="0",Jazzland
 https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8
@@ -749,7 +751,7 @@ https://ozelfm.80.yayin.com.tr/;stream/1
 https://stream.zeno.fm/okfptuc4fgmuv
 #EXTINF:-1 station-id="awb_81c199669802a819a08e" stream-id="aws_0ece6e0c013833d2ae61" codec="aac+" bitrate="96",Pal Doğa
 http://shoutcast.radyogrup.com:1040/;*.mp3
-#EXTINF:-1 station-id="awb_297fbc806460b1a51f3f" stream-id="aws_b6676214d727c4c648f2" codec="aac+" bitrate="96",Pal Doğa
+#EXTINF:-1 station-id="awb_297fbc806460b1a51f3f" stream-id="aws_b6676214d727c4c648f2" codec="aac+" bitrate="95",Pal Doğa
 https://moondigitaledge.radyotvonline.net/paldoga/playlist.m3u8
 #EXTINF:-1 station-id="awb_0d2f6f77fdc7c524f6f0" stream-id="aws_75df6e2ac410efea184f" codec="aac" bitrate="128",Pal FM
 https://ssl4.radyotvonline.com/radyohome/palfmhome.stream_aac/playlist.m3u
@@ -793,7 +795,7 @@ https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
 http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
 #EXTINF:-1 station-id="awb_523d171b58b752a74f34" stream-id="aws_9d9acc8a505f5f28c801" codec="mp3" bitrate="250",Power FM
 https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio
-#EXTINF:-1 station-id="awb_ed350dfa4505d1725014" stream-id="aws_92ca9fb513920f567d43" codec="aac" bitrate="278",Power Gold TR
+#EXTINF:-1 station-id="awb_ed350dfa4505d1725014" stream-id="aws_92ca9fb513920f567d43" codec="aac" bitrate="277",Power Gold TR
 https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
 #EXTINF:-1 station-id="awb_d8f453f71312a6303c1e" stream-id="aws_4c9ba59dfcbd2048883f" codec="aac,h.264" bitrate="2769",Power Love
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8

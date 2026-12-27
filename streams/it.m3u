@@ -52,11 +52,11 @@ https://www.myipcast.com/radio/adriatic
 #EXTINF:-1 station-id="awb_d00d6c3ae3c378bae376" stream-id="aws_7646f9ffdf8d89469ae3" codec="mp3" bitrate="96",AFN 360 Aviano
 http://27823.live.streamtheworld.com/AFNE_AVN_SC
 #EXTINF:-1 station-id="awb_8a537e218919f1b293c3" stream-id="aws_090e1c3b98cbc78a20a9" codec="mp3" bitrate="96",AFN 360 Naples
-http://20043.live.streamtheworld.com/AFNE_NAP_SC
+http://25503.live.streamtheworld.com/AFNE_NAP_SC
 #EXTINF:-1 station-id="awb_1d5100011f3750722f24" stream-id="aws_771f5f3f4a0069507552" codec="mp3" bitrate="96",AFN 360 Sigonella
 http://20103.live.streamtheworld.com/AFNE_SIG_SC
 #EXTINF:-1 station-id="awb_7f4eb0ba4f83e55ef868" stream-id="aws_85444c094f5dd58e82b1" codec="mp3" bitrate="96",AFN 360 Vicenza
-http://27793.live.streamtheworld.com/AFNE_VIC_SC
+http://20103.live.streamtheworld.com/AFNE_VIC_SC
 #EXTINF:-1 station-id="awb_fb1a235774a73b6c4147" stream-id="aws_7955792d7284fa504540" codec="aac" bitrate="128",AFRO HOUSE NIGHT
 https://stream.zeno.fm/qyetbbtattvtv
 #EXTINF:-1 station-id="awb_9aea7b8a845b2b758523" stream-id="aws_235ba61c8a2f166c922e" codec="mp3" bitrate="128",Aldobaraldo - WebRadio
@@ -1801,7 +1801,7 @@ http://nr8.newradio.it:9093/;
 https://stream3.xdevel.com/audio0s975604-233/stream/icecast.audio
 #EXTINF:-1 station-id="awb_cad836caa5b2f43a038f" stream-id="aws_7993111963fe48f01ddc" codec="mp3" bitrate="192",Radio InBlu
 http://nr1.newradio.it:9030/stream
-#EXTINF:-1 station-id="awb_f0c4d12f4f77af4464df" stream-id="aws_b59649a57b537daf9b39" codec="unknown" bitrate="0",Radio InBlu2000
+#EXTINF:-1 station-id="awb_f0c4d12f4f77af4464df" stream-id="aws_b59649a57b537daf9b39" codec="aac" bitrate="0",Radio InBlu2000
 https://hls.live2.meride.tv/hls/live/2028947/inblu2000/inblu_1_128/chunklist_ao.m3u8
 #EXTINF:-1 station-id="awb_f0c4d12f4f77af4464df" stream-id="aws_7bcc5d3a60bf9ee4b712" codec="aac" bitrate="128",Radio InBlu2000
 https://www.radioinblu.it/live-stream/inblu2000-playlist.m3u8
@@ -2671,6 +2671,8 @@ https://nr6.newradio.it:19104/;
 https://nr6.newradio.it:19393/;
 #EXTINF:-1 station-id="awb_11ad7ebdf63a31f77672" stream-id="aws_8c6ec0b9d306ca328e98" codec="mp3" bitrate="128",Radio Studio Nord Rock Cafè
 https://nr6.newradio.it:19363/;
+#EXTINF:-1 station-id="awb_3f2097383319996614da" stream-id="aws_1f5f49537a5fbd44389f" codec="aac+" bitrate="128",RADIO STUDIO ONE
+https://sp4.server89.com:7052/stream
 #EXTINF:-1 station-id="awb_33889f7a65fbe404fcfb" stream-id="aws_d6e8a0ba51a3de953227" codec="aac" bitrate="64",Radio Studio Piu
 https://ice.studiopiu.net/rete.aac
 #EXTINF:-1 station-id="awb_d8519ef39dddefa5239c" stream-id="aws_52c6cdfcbb3ff890c510" codec="mp3" bitrate="0",Radio Studio Più - HQ
@@ -3095,7 +3097,7 @@ https://rdrtv.radioca.st/stream
 https://stream.rcs.revma.com/x3ab37sgn7uvv
 #EXTINF:-1 station-id="awb_b043a8a8ae07d5da2a36" stream-id="aws_d363a015e41d9709abef" codec="aac" bitrate="0",RDS
 https://stream.rds.radio/audio/rds.stream_aac/chunklist.m3u8
-#EXTINF:-1 station-id="awb_0dea551db9772f2ae6f5" stream-id="aws_35481d82852ad54b7f7d" codec="aac" bitrate="131",RDS - Radio Dimensione Suono
+#EXTINF:-1 station-id="awb_0dea551db9772f2ae6f5" stream-id="aws_35481d82852ad54b7f7d" codec="aac" bitrate="129",RDS - Radio Dimensione Suono
 https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_a56d5a00a21c4e7ed2b4" stream-id="aws_b883d5353fcca60d2e8f" codec="aac" bitrate="0",RDS 100% Grandi Successi
 https://stream.rds.radio/audio/rds.stream_aac64/chunklist.m3u8

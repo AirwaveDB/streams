@@ -11,7 +11,7 @@ https://stream.24dubstep.pl/listen/dubstep/mp3_best
 http://live.r357.eu/
 #EXTINF:-1 station-id="awb_57814e5f9df50c1474ba" stream-id="aws_d223b31d9b0beca35c26" codec="aac" bitrate="128",357
 https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
-#EXTINF:-1 station-id="awb_f1f91e9b588dce255eae" stream-id="aws_43f15c5804770d1ef8d5" codec="unknown" bitrate="450",4fun tv
+#EXTINF:-1 station-id="awb_f1f91e9b588dce255eae" stream-id="aws_43f15c5804770d1ef8d5" codec="aac,h.264" bitrate="450",4fun tv
 https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 station-id="awb_fe2a244f7e27d3255892" stream-id="aws_0b5904355456247ca482" codec="mp3" bitrate="128",4Music
 https://s1.slotex.pl/shoutcast/7102/stream
@@ -19,7 +19,7 @@ https://s1.slotex.pl/shoutcast/7102/stream
 https://myradio24.org/2455
 #EXTINF:-1 station-id="awb_fa1fe433d725f8111e84" stream-id="aws_6bed3ccdd673cac91ea1" codec="mp3" bitrate="192",Affi Radio
 https://affiradio.pl/listen/radio-browser/stream.mp3
-#EXTINF:-1 station-id="awb_219991f1ba2e06d203c3" stream-id="aws_8d3ed5d198534a4d9ff2" codec="unknown" bitrate="0",AH.FM - Afterhours FM
+#EXTINF:-1 station-id="awb_219991f1ba2e06d203c3" stream-id="aws_8d3ed5d198534a4d9ff2" codec="aac" bitrate="0",AH.FM - Afterhours FM
 https://hls.ah.fm/live.m3u8
 #EXTINF:-1 station-id="awb_219991f1ba2e06d203c3" stream-id="aws_973397a57cd069040c0c" codec="mp3" bitrate="192",AH.FM - Afterhours FM
 https://us.ah.fm/live
@@ -459,6 +459,8 @@ http://stream3.polskieradio.pl:8080/
 http://stream3.polskieradio.pl:8916/
 #EXTINF:-1 station-id="awb_066f70790b0875d73e8d" stream-id="aws_a848b7d1f7a184015fcc" codec="mp3" bitrate="128",MojePolskieRadio - РАДИО ПОЛЬША
 http://stream3.polskieradio.pl:8914/
+#EXTINF:-1 station-id="awb_2e5be615c84ef3fe40b4" stream-id="aws_70b10db647241e9e355e" codec="aac" bitrate="320",Monty Sounds Radio
+https://mpc.my-control-panel.eu:8034/stream
 #EXTINF:-1 station-id="awb_1f96b4b74188d5e4620a" stream-id="aws_ca63ffb21b3e1e6edd6b" codec="mp3" bitrate="192",MS RADIO 90
 http://audio.msradio.pl:8000/radio.mp3
 #EXTINF:-1 station-id="awb_fd07f34275dbf34cf156" stream-id="aws_f63b0012558fd216a3e7" codec="mp3" bitrate="192",Ms Radio 90's Selected Polska
@@ -571,7 +573,7 @@ https://rostr1.radioolsztyn.pl:8443/RO
 http://stream4.nadaje.com:8578/poznan
 #EXTINF:-1 station-id="awb_508ee2a3cfd3cfaac774" stream-id="aws_8d625cc7d32604dd5321" codec="aac+" bitrate="320",Polskie Radio Program 2
 http://stream3.polskieradio.pl:8952/;.mp3
-#EXTINF:-1 station-id="awb_53de1849cd101e269411" stream-id="aws_c9ec286be6a09c26d898" codec="unknown" bitrate="0",Polskie Radio Trójka
+#EXTINF:-1 station-id="awb_53de1849cd101e269411" stream-id="aws_c9ec286be6a09c26d898" codec="aac" bitrate="0",Polskie Radio Trójka
 https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8
 #EXTINF:-1 station-id="awb_3ba2a1a7ef09206627ed" stream-id="aws_5e976721c65017ccaa3d" codec="mp3" bitrate="128",POP Radio 92,8 FM
 https://sluchaj.link:5443/popradio
@@ -1602,7 +1604,7 @@ http://195.150.20.4/rmf_4
 #EXTINF:-1 station-id="awb_8d99c87cbc7f4344e5f8" stream-id="aws_21f97f6008c10ef33b17" codec="mp3" bitrate="128",RMF 4 DANCE & RNB
 https://rs6-krk2.rmfstream.pl/rmf_4
 #EXTINF:-1 station-id="awb_0b0fcc2c007cd2d085d5" stream-id="aws_d47eeab7561bbea69bc7" codec="mp3" bitrate="128",RMF 5 Lagodne Przeboje
-http://217.74.72.10/rmf_5
+http://31.192.216.3/rmf_5
 #EXTINF:-1 station-id="awb_0b0fcc2c007cd2d085d5" stream-id="aws_95e799a14ca6922898f1" codec="aac+" bitrate="64",RMF 5 Lagodne Przeboje
 http://31.192.216.8/RMF5
 #EXTINF:-1 station-id="awb_6939dc2feff05a8d25c1" stream-id="aws_107cba45c399bfee7874" codec="aac+" bitrate="64",RMF 5 Lagodne Przeboje + FAKTY
@@ -1708,7 +1710,7 @@ http://31.192.216.10/DANCEF
 #EXTINF:-1 station-id="awb_5b40904d07d97237a83d" stream-id="aws_5e1aa678828f51585617" codec="mp3" bitrate="128",RMF DANCE FAKTY
 http://195.150.20.7/rmf_dance_f
 #EXTINF:-1 station-id="awb_943d923125cbb334339a" stream-id="aws_00c0560e0fb1d3b41fd6" codec="mp3" bitrate="128",RMF Disco polo
-http://217.74.72.12/rmf_disco_polo
+http://31.192.216.3/rmf_disco_polo
 #EXTINF:-1 station-id="awb_bac8b1e61fcd2577a721" stream-id="aws_46b495b395a7069b26c9" codec="aac+" bitrate="64",RMF Dla dzieci
 http://195.150.20.8/BABY
 #EXTINF:-1 station-id="awb_e505930270c4f4511ac5" stream-id="aws_6665b527eeb1cc364dda" codec="aac+" bitrate="64",RMF Dla dzieci + FAKTY
@@ -1786,7 +1788,7 @@ https://rs202-krk-cyfronet.rmfstream.pl/MAXXXSLK?aw_0_req.gdpr=true&aw_0_req.use
 #EXTINF:-1 station-id="awb_20362fbe531ce013b6b1" stream-id="aws_8e48c8a7b50f2573efce" codec="mp3" bitrate="128",RMF MAXX Trójmiasto
 https://rs6-krk2.rmfstream.pl/rmf_maxxx_gda
 #EXTINF:-1 station-id="awb_cfd1ea94130ded95814a" stream-id="aws_97b1aa01791f7226f496" codec="mp3" bitrate="128",RMF Maxx Włocławek
-http://31.192.216.5/rmf_maxxx_wlc
+http://217.74.72.6/rmf_maxxx_wlc
 #EXTINF:-1 station-id="awb_9e65b3fcaf93b0f3a0cc" stream-id="aws_57122b107cb55489fc14" codec="mp3" bitrate="128",RMF MAXXX 99.7 Pomorze
 https://rs202-krk-cyfronet.rmfstream.pl/rmf_maxxx?aw_0_1st.playerid=RMF_TuneIn&skey=1616600473
 #EXTINF:-1 station-id="awb_2810d7fc90fb29b323df" stream-id="aws_f5a8810638333d3d3061" codec="aac+" bitrate="64",RMF MAXXX Hop bec
@@ -1876,13 +1878,13 @@ http://195.150.20.8/SPRZEBOJE
 #EXTINF:-1 station-id="awb_7f7b37f4b9b21593d3ea" stream-id="aws_4e249a38da02810a6293" codec="aac+" bitrate="64",RMF Sloneczne Przeboje + FAKTY
 http://195.150.20.8/SPRZEBOJEF
 #EXTINF:-1 station-id="awb_27e5645abeb5fc348ba9" stream-id="aws_07b0069078803e6309b2" codec="mp3" bitrate="128",RMF Smooth jazz
-http://195.150.20.5/rmf_smooth_jazz
+http://217.74.72.12/rmf_smooth_jazz
 #EXTINF:-1 station-id="awb_27e5645abeb5fc348ba9" stream-id="aws_ae9cdc1e019dd05f6542" codec="aac+" bitrate="64",RMF Smooth Jazz
 http://31.192.216.8/SJAZZ
 #EXTINF:-1 station-id="awb_40cfe87d2893e1c7fb28" stream-id="aws_2b7c4e54d6e8bd65ae8a" codec="aac+" bitrate="64",RMF Smooth Jazz + FAKTY
 http://31.192.216.8/SJAZZF
 #EXTINF:-1 station-id="awb_69497795162553ab96d4" stream-id="aws_11ce24d3a0330a12b00c" codec="mp3" bitrate="128",RMF Styl
-http://195.150.20.246/rmf_styl
+http://31.192.216.3/rmf_styl
 #EXTINF:-1 station-id="awb_69497795162553ab96d4" stream-id="aws_7816805764de1402a431" codec="aac+" bitrate="64",RMF Styl
 http://31.192.216.7/STYL
 #EXTINF:-1 station-id="awb_4b4b1b70207aa334a4bb" stream-id="aws_fdf67eb862cf7b782bee" codec="aac+" bitrate="64",RMF Styl + FAKTY

@@ -99,7 +99,7 @@ https://live.ecast.co.il/stream/khz
 https://live.ecast.co.il/stream/galimlive
 #EXTINF:-1 station-id="awb_10900b4d5899f5f03618" stream-id="aws_5bec3dffb1ff997d04fc" codec="aac" bitrate="128",kol hai
 https://live.kcm.fm/livemusic
-#EXTINF:-1 station-id="awb_3e36dfb3bf65d544da7b" stream-id="aws_d8870bf810fce0333c84" codec="mp3" bitrate="0",Kol Ramat Hasharon
+#EXTINF:-1 station-id="awb_3e36dfb3bf65d544da7b" stream-id="aws_d8870bf810fce0333c84" codec="mp3" bitrate="128",Kol Ramat Hasharon
 https://radio.streamgates.net/stream/1036
 #EXTINF:-1 station-id="awb_7ecb3c95666b382f1ac4" stream-id="aws_d7848116b75581b95174" codec="mp3" bitrate="0",Kol Rega קול רגע 91.5/96
 https://cdn.cybercdn.live/Kol_Rega/Live_Audio/icecast.audio
@@ -181,6 +181,8 @@ https://menta-fm.co.il/radio/
 https://carina.streamerr.co/stream/metsiot2
 #EXTINF:-1 station-id="awb_80a522236be9c2a16ab5" stream-id="aws_90f4a53d211425fe2fb1" codec="mp3" bitrate="24",Radio Mevaser Tov
 https://liveradio.co.il/chasidi
+#EXTINF:-1 station-id="awb_2af668feaaef0c24583a" stream-id="aws_9521921137cd1ac0a964" codec="mp3" bitrate="128",Radio Muzyka 106.4 FM
+https://cdna.streamgates.net/TheBest/live/icecast.audio
 #EXTINF:-1 station-id="awb_cfdbc0eba1ed2f81e116" stream-id="aws_11286f10fecc8374e897" codec="aac" bitrate="128",Radio Nahariya
 https://cast.radionahariya.com:8443/main.mp3
 #EXTINF:-1 station-id="awb_18d81637d96c70e7fc57" stream-id="aws_e2ec1d54a72dc0d859d6" codec="aac+" bitrate="64",Radio Nas
@@ -199,13 +201,15 @@ https://stream10.vestaradio.com/radiotikva
 http://s3.yesstreaming.net:7049/stream
 #EXTINF:-1 station-id="awb_1a32578a10c5b1bed2bd" stream-id="aws_194de6b1053981fb1c38" codec="aac+" bitrate="128",Radios 100FM
 http://gb25.streamgates.net/radios-audio/100Workout/icecast.audio
+#EXTINF:-1 station-id="awb_9967ed070d7b9e564998" stream-id="aws_8915d74b08bdeedcaed8" codec="aac+" bitrate="128",Radios 100FM - 100% 70's
+https://gb25.streamgates.net/radios-audio/10070s/icecast.audio
 #EXTINF:-1 station-id="awb_5e902f01d4edee9ec55e" stream-id="aws_e49aaaf21790fee3feda" codec="aac+" bitrate="128",Radios 100FM - 100% 80s
 http://gb25.streamgates.net/radios-audio/10080s/icecast.audio
-#EXTINF:-1 station-id="awb_4d56086139df54d90d60" stream-id="aws_975cc7550e0470e185dc" codec="aac" bitrate="146",Radios 100FM - 100% Blues
+#EXTINF:-1 station-id="awb_4d56086139df54d90d60" stream-id="aws_975cc7550e0470e185dc" codec="aac" bitrate="147",Radios 100FM - 100% Blues
 https://gb25.streamgates.net/radios-audio/100Blues/playlist.m3u8
 #EXTINF:-1 station-id="awb_b03e46d63d780d7dc270" stream-id="aws_d312ae2e455bad44f6e6" codec="aac" bitrate="145",Radios 100FM - 100% Britpop
 https://gb25.streamgates.net/radios-audio/100Britpop/playlist.m3u8
-#EXTINF:-1 station-id="awb_c812d63fb45267c8f3c3" stream-id="aws_f53c934438f750b914c4" codec="aac" bitrate="143",Radios 100FM - 100% Chillout
+#EXTINF:-1 station-id="awb_c812d63fb45267c8f3c3" stream-id="aws_f53c934438f750b914c4" codec="aac" bitrate="146",Radios 100FM - 100% Chillout
 https://gb25.streamgates.net/radios-audio/100Chillout/playlist.m3u8
 #EXTINF:-1 station-id="awb_760725e80fd41a150faa" stream-id="aws_0f291da2e5b4331f28ee" codec="aac" bitrate="144",Radios 100FM - 100% Classic
 https://gb25.streamgates.net/radios-audio/100Classic/playlist.m3u8
@@ -217,14 +221,24 @@ https://gb25.streamgates.net/radios-audio/100Club/icecast.audio
 https://gb25.streamgates.net/radios-audio/100Country/playlist.m3u8
 #EXTINF:-1 station-id="awb_10f4f84dbc82b77808f4" stream-id="aws_5691c8e47e41e3c60193" codec="aac" bitrate="146",Radios 100FM - 100% Covers
 https://gb25.streamgates.net/radios-audio/100Covers/playlist.m3u8
+#EXTINF:-1 station-id="awb_26358c97750e92a2883c" stream-id="aws_7870baeaea70389ffacf" codec="aac+" bitrate="128",Radios 100FM - 100% Dance
+https://gb25.streamgates.net/radios-audio/100Dance/icecast.audio
 #EXTINF:-1 station-id="awb_e50e0dee26079ee06350" stream-id="aws_b56bce998473859745ee" codec="aac+" bitrate="128",Radios 100FM - 100% Disney
 https://gb25.streamgates.net/radios-audio/100Disney/icecast.audio
 #EXTINF:-1 station-id="awb_4a66084f4cba528081ce" stream-id="aws_66fc397cad148e48b192" codec="aac" bitrate="146",Radios 100FM - 100% Eurovision
 https://gb25.streamgates.net/radios-audio/100Special/playlist.m3u8
 #EXTINF:-1 station-id="awb_46762c6648fa62f0fa40" stream-id="aws_32bb97815b88ce85b2ac" codec="aac+" bitrate="128",Radios 100FM - 100% Gamer
 https://gb25.streamgates.net/radios-audio/100Gamer/icecast.audio
+#EXTINF:-1 station-id="awb_2fbc68e23951d14b8615" stream-id="aws_69ad8a46c4a6ec238e75" codec="aac+" bitrate="128",Radios 100FM - 100% Greek
+https://gb25.streamgates.net/radios-audio/100Greek/icecast.audio
+#EXTINF:-1 station-id="awb_a0ac2f6025a4539630c6" stream-id="aws_50dcfd49fd8be0e88a98" codec="aac+" bitrate="128",Radios 100FM - 100% Hiphop
+https://gb25.streamgates.net/radios-audio/100Hiphop/icecast.audio
 #EXTINF:-1 station-id="awb_65379d6dd0a800c25428" stream-id="aws_56e7e14bba92022efffa" codec="aac" bitrate="144",Radios 100FM - 100% Hits
 https://gb25.streamgates.net/radios-audio/100Hits/playlist.m3u8
+#EXTINF:-1 station-id="awb_678ea3e4a02cbd52601b" stream-id="aws_2a49b8e7b846cec8d72e" codec="aac+" bitrate="128",Radios 100FM - 100% Hot
+https://gb25.streamgates.net/radios-audio/91Hot/icecast.audio
+#EXTINF:-1 station-id="awb_64716d9189b48754a1da" stream-id="aws_75ffbc72b44255c43015" codec="aac+" bitrate="128",Radios 100FM - 100% Israeli
+https://gb25.streamgates.net/radios-audio/100Israeli/icecast.audio
 #EXTINF:-1 station-id="awb_b36947fda13f7cb72adb" stream-id="aws_613ec546962f9ce0ab91" codec="aac+" bitrate="128",Radios 100FM - 100% Jazz
 https://gb25.streamgates.net/radios-audio/100Jazz/icecast.audio
 #EXTINF:-1 station-id="awb_68ea5e0677ada3c141a3" stream-id="aws_8f1b48c41df9408c2b73" codec="aac+" bitrate="128",Radios 100FM - 100% K-pop
@@ -239,8 +253,10 @@ https://gb25.streamgates.net/radios-audio/100Legends/playlist.m3u8
 https://gb25.streamgates.net/radios-audio/100Love/playlist.m3u8
 #EXTINF:-1 station-id="awb_7f9a57a7e171465fb2d3" stream-id="aws_f59696306faa76271f6a" codec="mp3" bitrate="128",Radios 100FM - 100% Mizrachit (מזרחי)
 https://gb25.streamgates.net/radios-audio/100Mizrachit/icecast.audio
-#EXTINF:-1 station-id="awb_77c0bdb0325470fbf03d" stream-id="aws_247356a51330dddebcb7" codec="aac" bitrate="144",Radios 100FM - 100% Movies
+#EXTINF:-1 station-id="awb_77c0bdb0325470fbf03d" stream-id="aws_247356a51330dddebcb7" codec="aac" bitrate="148",Radios 100FM - 100% Movies
 https://gb25.streamgates.net/radios-audio/100Movies/playlist.m3u8
+#EXTINF:-1 station-id="awb_abf467087cc72070e105" stream-id="aws_e83018041894ccba8c65" codec="aac+" bitrate="128",Radios 100FM - 100% No.1
+https://gb25.streamgates.net/radios-audio/100Number1/icecast.audio
 #EXTINF:-1 station-id="awb_20ec105e641586b89ede" stream-id="aws_6fa37f090859c851955f" codec="aac" bitrate="146",Radios 100FM - 100% Nostalgia
 https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8
 #EXTINF:-1 station-id="awb_80e6de4b859a7b936512" stream-id="aws_31327714844c2e6c8712" codec="aac+" bitrate="128",Radios 100FM - 100% Oldies

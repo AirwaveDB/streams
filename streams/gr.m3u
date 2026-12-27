@@ -297,8 +297,6 @@ http://ant1patra.live24.gr/ant1patra1053
 http://i3.streams.ovh:12043/autodj
 #EXTINF:-1 station-id="awb_798ee929c044b62270a7" stream-id="aws_1063aad865ca81e860ad" codec="mp3" bitrate="128",Antenna 94
 https://ant1grevena.live24.gr/ant1grevena
-#EXTINF:-1 station-id="awb_618b91efb15fcf3adabc" stream-id="aws_44451bba20c3fab52377" codec="mp3" bitrate="128",Antenna Star 103.5
-https://cast5.asurahosting.com/proxy/antenna/stream
 #EXTINF:-1 station-id="awb_5361555958be51bc9920" stream-id="aws_59c8b6a299200ade8806" codec="mp3" bitrate="320",Antennes Καστοριά
 http://cast.streams.ovh:9177/live?1494329758071
 #EXTINF:-1 station-id="awb_d05ad2c1eff847f126f0" stream-id="aws_908b13c061d9a1690c81" codec="mp3" bitrate="128",Apollon
@@ -419,7 +417,7 @@ https://softloop.gr/8004/stream
 https://cast4.magicstreams.gr:2200/ssl/maiqrgfd?mp=/stream;
 #EXTINF:-1 station-id="awb_10241988475be42cc34e" stream-id="aws_11fdc36c71c20eea9994" codec="mp3" bitrate="256",Best 92.6
 http://best.live24.gr/best1222
-#EXTINF:-1 station-id="awb_62032caf42a01ef930ef" stream-id="aws_f4ac3569f67773e05f7b" codec="aac" bitrate="194",Best 92.6
+#EXTINF:-1 station-id="awb_62032caf42a01ef930ef" stream-id="aws_f4ac3569f67773e05f7b" codec="mp3" bitrate="256",Best 92.6
 https://best.live24.gr/best1222
 #EXTINF:-1 station-id="awb_7c5f895b6c73b08e50bf" stream-id="aws_98f417220eae55c26bbe" codec="mp3" bitrate="160",Best 94.7
 https://i2.streams.ovh:9470/stream
@@ -1951,6 +1949,8 @@ http://nemstream.ddns.net:12032/stream?type=http&nocache=25
 https://sh.onweb.gr:7043/;
 #EXTINF:-1 station-id="awb_5e8838218c94329ecc51" stream-id="aws_5b4f81d963822eb38056" codec="mp3" bitrate="320",PLANET RADIO
 https://stream.bestgreek.info/planetradio
+#EXTINF:-1 station-id="awb_af2c2afc0f81c8169239" stream-id="aws_79aff99784fbbba55cc3" codec="mp3" bitrate="128",PLANET RADIO 128k
+https://stream.bestgreek.info/planetradio128
 #EXTINF:-1 station-id="awb_48faad13e448df6b77ea" stream-id="aws_93215167888be90c8bb8" codec="mp3" bitrate="128",Play 91.5
 http://s6.onweb.gr:8058/stream
 #EXTINF:-1 station-id="awb_66c611f92d34a35408b6" stream-id="aws_289b5e99ce61009d4e2c" codec="mp3" bitrate="0",Play Gold
@@ -3367,6 +3367,8 @@ http://s3.onweb.gr:8536/;
 https://loki.mental-media.gr/proxy/armonia?mp=/stream
 #EXTINF:-1 station-id="awb_a55a44ecb1cba02953d4" stream-id="aws_0849d763847ad2197b29" codec="mp3" bitrate="128",Αρμονία Web Αθήνα
 http://sh.onweb.gr:8844/stream?type=http&nocache=1024
+#EXTINF:-1 station-id="awb_5920ac1b84574af7f7b2" stream-id="aws_c799131ea696852b7102" codec="mp3" bitrate="128",Άρτεμις
+https://stream.radio.co/sb24af0a8b/listen
 #EXTINF:-1 station-id="awb_0ba75693fe43b57c1433" stream-id="aws_f1cfcfa726ebfab8d18d" codec="mp3" bitrate="128",Αρχάγγελος 94.1
 http://eco.onestreaming.com:8536/;
 #EXTINF:-1 station-id="awb_b74947b5d54a1b8e6fae" stream-id="aws_394944c5a2a809fb167a" codec="mp3" bitrate="128",Άρωμα FM 88.2 (Aroma)
