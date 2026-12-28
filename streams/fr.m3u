@@ -153,7 +153,7 @@ https://live.4uradios.com/4upowermetal.mp3?provider=radiobrowser
 https://live.4uradios.com/4urocklive.mp3?provider=radiobrowser
 #EXTINF:-1 station-id="awb_03f9cc80a16d6816b918" stream-id="aws_dd98bfa956685c2475bd" codec="mp3" bitrate="128",4U Smooth Jazz
 https://live.4uradios.com/4usmoothjazz.mp3?provider=radiobrowser
-#EXTINF:-1 station-id="awb_11271c211f7a2a9de50c" stream-id="aws_e3d95c3bf7070ae3471c" codec="mp3" bitrate="0",5Sens Radio
+#EXTINF:-1 station-id="awb_11271c211f7a2a9de50c" stream-id="aws_e3d95c3bf7070ae3471c" codec="unknown" bitrate="0",5Sens Radio
 https://radio.5sens.fr/radio/stream.php
 #EXTINF:-1 station-id="awb_63257feff7d88cc346a8" stream-id="aws_1a42515343ab5a4a2150" codec="mp3" bitrate="128",6coup.fm
 http://stream.zeno.fm/p4cea0p314zuv
@@ -451,6 +451,8 @@ https://www.radioking.com/play/alternative-radio-1
 https://www.radioking.com/play/alternative-radio-1/224215
 #EXTINF:-1 station-id="awb_9a62cb84d3c1fc4a73f0" stream-id="aws_d64bf6e42e72b8e504d7" codec="mp3" bitrate="0",Amiga Paradise Radio
 http://amigaparadise.com:8000/amigaparadise.mp3
+#EXTINF:-1 station-id="awb_e02b88eb044a527c1422" stream-id="aws_5b13e446c1bb9bb9907f" codec="mp3" bitrate="192",Amplitudes Radio
+https://www.radioking.com/play/amplitudes/654688
 #EXTINF:-1 station-id="awb_8d2b59979616bdf4b3fc" stream-id="aws_0cd36712c5846434afbf" codec="aac" bitrate="16",Angel City FC | I Heart Radio
 https://stream.revma.ihrhls.com/zc9419/hls.m3u8
 #EXTINF:-1 station-id="awb_f14efb694f9b4e2c8805" stream-id="aws_35d06de66b25ba48f29e" codec="mp3" bitrate="320",Antenne Web Paris
@@ -515,16 +517,12 @@ https://eu10.fastcast4u.com:8120/
 http://stream.rcs.revma.com/s96twa7faxhvv
 #EXTINF:-1 station-id="awb_d8d38bf7e7139106d014" stream-id="aws_4e981e3b239aa8f36eef" codec="mp3" bitrate="320",Banquise FM
 http://ecoute.banquisefm.com/
-#EXTINF:-1 station-id="awb_c9f494b47611adcd5cd9" stream-id="aws_15bf715cfece6a894fc1" codec="mp3" bitrate="256",BCC Blues Rock Radio
-https://radio12.pro-fhi.net/radio/9132/stream.mp3
-#EXTINF:-1 station-id="awb_1303acaf04f460d0025d" stream-id="aws_63fa2d643d90e7ba6aad" codec="mp3" bitrate="256",BCC Classic Rock Radio
-https://radio12.pro-fhi.net/radio/9134/stream.mp3
 #EXTINF:-1 station-id="awb_537754dc75fe95d433e9" stream-id="aws_6fd6356a4e0abd9e7fad" codec="mp3" bitrate="192",Beem Boom Radio
 https://listen.radioking.com/radio/299368/stream/356549
-#EXTINF:-1 station-id="awb_0e00e3e1c1dd40764bc2" stream-id="aws_f7855f5e392dc4e7b684" codec="mp3" bitrate="128",Beur FM
-http://beurfm.ice.infomaniak.ch/beurfm-high.mp3
 #EXTINF:-1 station-id="awb_0e00e3e1c1dd40764bc2" stream-id="aws_09b12d389ca135edd82d" codec="aac+" bitrate="64",Beur FM
 http://broadcast.infomaniak.ch/beurfm-high.aac
+#EXTINF:-1 station-id="awb_0e00e3e1c1dd40764bc2" stream-id="aws_f7855f5e392dc4e7b684" codec="mp3" bitrate="128",Beur FM
+http://broadcast.infomaniak.ch/beurfm-high.mp3
 #EXTINF:-1 station-id="awb_b3643d7a31d49ee75e0f" stream-id="aws_f4b81ed077b3337b14be" codec="mp3" bitrate="128",BFM Avec RMC
 https://audio.bfmtv.com/rmcradio_128.mp3
 #EXTINF:-1 station-id="awb_c8e90e4f2df96259450c" stream-id="aws_5e9de15d00a95d7d2092" codec="mp3" bitrate="256",BFM Business
@@ -603,7 +601,7 @@ http://brendradio.com:8008/;stream.nsv?1687286261195
 https://breniges.fr/flux/radio-browser-9df9.mp3
 #EXTINF:-1 station-id="awb_9faa9d012bed15b957b2" stream-id="aws_8cbc57f0205c5cc26c7e" codec="mp3" bitrate="0",Bréniges FM
 https://stream.rcs.revma.com/uzz0fgg64zcwv
-#EXTINF:-1 station-id="awb_4c412c177a9b26e645a5" stream-id="aws_3b3739e8c556cd99708c" codec="mp3" bitrate="0",Bretagne 5
+#EXTINF:-1 station-id="awb_4c412c177a9b26e645a5" stream-id="aws_3b3739e8c556cd99708c" codec="mp3" bitrate="192",Bretagne 5
 http://bretagne5.streamakaci.com/bretagne5.mp3
 #EXTINF:-1 station-id="awb_e3acaeecf58b316911bd" stream-id="aws_10e9c452e771bc9b4100" codec="aac" bitrate="192",bringthenoise
 https://radio.bringthenoi.se/listen/dj_nocide/default
@@ -1055,7 +1053,7 @@ http://croonerradio_zen.ice.infomaniak.ch/croonerradio-zen-midfi.mp3
 http://croonerradio_julioiglesias.ice.infomaniak.ch/croonerradio-julioiglesias-midfi.mp3
 #EXTINF:-1 station-id="awb_874b8d3029f5d94ded84" stream-id="aws_f94d15145bb5f6ab4d73" codec="mp3" bitrate="320",Crossroad Cafe
 https://ecmanager3.pro-fhi.net/CROSSROADCAFE
-#EXTINF:-1 station-id="awb_b3132066bd2ec7e49587" stream-id="aws_eddebbc868342f70821b" codec="mp3" bitrate="0",cyb.rip radio
+#EXTINF:-1 station-id="awb_b3132066bd2ec7e49587" stream-id="aws_eddebbc868342f70821b" codec="mp3" bitrate="192",cyb.rip radio
 https://cyb.rip/radio/stream
 #EXTINF:-1 station-id="awb_82c793e3dc7ec3017152" stream-id="aws_5a54958f1e4bbf9f4632" codec="mp3" bitrate="96",D4B
 https://d4b.ice.infomaniak.ch/d4b-96.mp3
@@ -1241,13 +1239,13 @@ https://wr.lmn.fm/e1-wr5.aac?aw_0_1st.playerid=lgrdnwsRadioplayer
 https://wr.lmn.fm/e1-wr3.aac?aw_0_1st.playerid=lgrdnwsRadioplayer
 #EXTINF:-1 station-id="awb_397b20e196ffcba53e8f" stream-id="aws_cd09d549f6f1650a32fa" codec="mp3" bitrate="128",Europe 2
 http://europe2.lmn.fm/europe2.mp3
-#EXTINF:-1 station-id="awb_397b20e196ffcba53e8f" stream-id="aws_ecc1180908368d924c36" codec="aac" bitrate="127",Europe 2
+#EXTINF:-1 station-id="awb_397b20e196ffcba53e8f" stream-id="aws_ecc1180908368d924c36" codec="aac" bitrate="128",Europe 2
 https://europe2.lmn.fm/europe2-85000/playlist.m3u8
 #EXTINF:-1 station-id="awb_a74cf686c95f6692c724" stream-id="aws_1a5211bdbbb0b225af85" codec="mp3" bitrate="128",Europe 2 90's
 http://europe2.lmn.fm/vr-wr12.mp3
 #EXTINF:-1 station-id="awb_45daaa82f95f3b7f48e5" stream-id="aws_002242e1fa7b13107011" codec="aac" bitrate="128",Europe 2 aac
 http://europe2.lmn.fm/europe2.aac
-#EXTINF:-1 station-id="awb_79bea2a6e8bec33f4f70" stream-id="aws_607fb7aa421e3278a848" codec="aac" bitrate="127",Europe 2 Centre
+#EXTINF:-1 station-id="awb_79bea2a6e8bec33f4f70" stream-id="aws_607fb7aa421e3278a848" codec="aac" bitrate="128",Europe 2 Centre
 https://europe2.lmn.fm/europe2-37000/playlist.m3u8
 #EXTINF:-1 station-id="awb_e9c5574b2f244b86a0e7" stream-id="aws_cd5388838ad038238f13" codec="mp3" bitrate="128",Europe 2 Classics
 https://europe2.lmn.fm/vr-wr2.mp3?aw_0_1st.playerid=lagardereappVirgin
@@ -1261,7 +1259,7 @@ https://europe2.lmn.fm/vr-wr5.mp3?aw_0_1st.playerid=lagardereappVirgin
 https://europe2.lmn.fm/vr-wr4.mp3?aw_0_1st.playerid=lagardereappVirgin
 #EXTINF:-1 station-id="awb_f68e114bcde9100d3979" stream-id="aws_b3ca307136e38fdd171b" codec="mp3" bitrate="128",Europe 2 Hits
 https://wr.lmn.fm/vr-wr4.mp3
-#EXTINF:-1 station-id="awb_8cdada58752e59c58e1b" stream-id="aws_126703b3c1d49b66fea4" codec="aac" bitrate="128",Europe 2 Maine et loire
+#EXTINF:-1 station-id="awb_8cdada58752e59c58e1b" stream-id="aws_126703b3c1d49b66fea4" codec="aac" bitrate="127",Europe 2 Maine et loire
 https://europe2.lmn.fm/europe2-49000/playlist.m3u8
 #EXTINF:-1 station-id="awb_c73e2d35894b983ca806" stream-id="aws_dac893a463062480a267" codec="mp3" bitrate="128",Europe 2 Mix / Rock, Electro, Pop
 https://europe2.lmn.fm/vr-wr6.mp3?aw_0_1st.playerid=lagardereappVirgin
@@ -2733,6 +2731,8 @@ https://listen.radioking.com/radio/262753/stream/307888
 https://streams.dez.ovh/listen/chillofi/radio.mp3
 #EXTINF:-1 station-id="awb_ecd74784cae19bf287c3" stream-id="aws_7166542c6ad383534a90" codec="mp3" bitrate="128",Kernews
 http://kernews.ice.infomaniak.ch:8000/kernews-128.mp3
+#EXTINF:-1 station-id="awb_34cb218ce0f3dd0507c3" stream-id="aws_f659332a4ae3b3b6958f" codec="mp3" bitrate="128",KFM
+http://10191.go2stream.fr:8000/stream
 #EXTINF:-1 station-id="awb_7470107e13ffbec5ec15" stream-id="aws_db9071119d86b58cc4d8" codec="mp3" bitrate="128",Kickdrum
 https://kickdrum.internal-server.work/radio.mp3
 #EXTINF:-1 station-id="awb_9001837497504c9782a9" stream-id="aws_6fc1aa8f7f763c488bd2" codec="aac" bitrate="320",Kif Radio
@@ -3659,19 +3659,19 @@ http://nova-vnt.ice.infomaniak.ch/nova-vnt-256.aac
 http://nova-dance.ice.infomaniak.ch/nova-dance-256.aac
 #EXTINF:-1 station-id="awb_6a6fb93e5621dbe481e6" stream-id="aws_bf9e5e6f372437175e60" codec="mp3" bitrate="128",Nova Danse
 https://nova-dance.ice.infomaniak.ch/nova-dance-128.mp3
-#EXTINF:-1 station-id="awb_833914dc1b5ead402790" stream-id="aws_7f950d168ce92e7445cf" codec="aac" bitrate="255",Nova Hip-Hop
+#EXTINF:-1 station-id="awb_833914dc1b5ead402790" stream-id="aws_7f950d168ce92e7445cf" codec="aac" bitrate="256",Nova Hip-Hop
 http://nova-odn.ice.infomaniak.ch/nova-odn-256.aac
-#EXTINF:-1 station-id="awb_947a4ef4b60eb1b75507" stream-id="aws_c02af2342a83f0077506" codec="aac" bitrate="255",Nova HipHop
+#EXTINF:-1 station-id="awb_947a4ef4b60eb1b75507" stream-id="aws_c02af2342a83f0077506" codec="aac" bitrate="256",Nova HipHop
 https://nova-odn.ice.infomaniak.ch/nova-odn-256.aac
 #EXTINF:-1 station-id="awb_0c8e698b8016806eca7e" stream-id="aws_d1d1ce1c2336af061ac1" codec="mp3" bitrate="128",Nova la Plage
 https://novalaplage.ice.infomaniak.ch/nova-plage-128.mp3
 #EXTINF:-1 station-id="awb_1656f18961ff72e12084" stream-id="aws_bb015db8c278225e1f7f" codec="mp3" bitrate="128",Nova Nouva
 https://nova-nouvo.ice.infomaniak.ch/nova-nouvo-128.mp3
-#EXTINF:-1 station-id="awb_3daef3839cc24ae8414e" stream-id="aws_4954063d00a149ee7534" codec="aac" bitrate="255",Nova Reggae
+#EXTINF:-1 station-id="awb_3daef3839cc24ae8414e" stream-id="aws_4954063d00a149ee7534" codec="aac" bitrate="256",Nova Reggae
 http://nova-reggae.ice.infomaniak.ch/nova-reggae-256.aac
 #EXTINF:-1 station-id="awb_3daef3839cc24ae8414e" stream-id="aws_ea6745f059c9a4e2c647" codec="mp3" bitrate="128",Nova Reggae
 https://nova-reggae.ice.infomaniak.ch/nova-reggae-128.mp3
-#EXTINF:-1 station-id="awb_3daef3839cc24ae8414e" stream-id="aws_8d47361b7c1dca5d2cf3" codec="aac" bitrate="255",Nova Reggae
+#EXTINF:-1 station-id="awb_3daef3839cc24ae8414e" stream-id="aws_8d47361b7c1dca5d2cf3" codec="aac" bitrate="256",Nova Reggae
 https://nova-reggae.ice.infomaniak.ch/nova-reggae-256.aac
 #EXTINF:-1 station-id="awb_90807c72196f94f6f7e5" stream-id="aws_8c259eeb637735ad8d59" codec="aac" bitrate="255",Nova Sono Mondiale
 https://novaworld.ice.infomaniak.ch/novaworld-256.aac
@@ -4019,7 +4019,7 @@ https://streaming.nrjaudio.fm/ou5z8wirv93h
 https://streaming.nrjaudio.fm/ouhsujapu6pb
 #EXTINF:-1 station-id="awb_d5c21a718106498ed11d" stream-id="aws_a7b9d4d93059981d6c3c" codec="mp3" bitrate="128",NRJ Rock
 https://streaming.nrjaudio.fm/oug7qvrb92oc
-#EXTINF:-1 station-id="awb_fe2d71a33a5fcd3c9883" stream-id="aws_ae4ad14860b7989b7c27" codec="aac+" bitrate="64",NRJ Rouen
+#EXTINF:-1 station-id="awb_fe2d71a33a5fcd3c9883" stream-id="aws_ae4ad14860b7989b7c27" codec="aac+" bitrate="128",NRJ Rouen
 https://streaming.nrjaudio.fm/ou62mhxp336f
 #EXTINF:-1 station-id="awb_936495e2deca8da01d88" stream-id="aws_045472690499cb594e6e" codec="aac+" bitrate="64",NRJ Saint-Brieuc
 https://streaming.nrjaudio.fm/our79kvukkaq
@@ -4099,6 +4099,8 @@ https://ods-rock.ice.infomaniak.ch/ods-rock.mp3
 http://ecmanager.pro-fhi.net:1400/stream
 #EXTINF:-1 station-id="awb_f01094d95a8d8d276bb7" stream-id="aws_621fe7751c339aad80d3" codec="mp3" bitrate="320",Ola Radio
 https://ola-radio.radiocult.fm/stream
+#EXTINF:-1 station-id="awb_a5cc8b752a85cd0333a7" stream-id="aws_84bb03985cc5a200864f" codec="ogg" bitrate="0",ONAIR66
+https://manager11.streamradio.fr:1065/stream
 #EXTINF:-1 station-id="awb_b81479c45bea22b4aeee" stream-id="aws_f8d99b86266e42364ec2" codec="aac" bitrate="96",Ondi Radio
 https://str3.openstream.co/1637?aw_0_1st.collectionid%3D5462%26stationId%3D5462%26publisherId%3D1661%26k%3D1792398617
 #EXTINF:-1 station-id="awb_f675ffc46b566097ada9" stream-id="aws_53acd4132f25320afb21" codec="mp3" bitrate="128",One Station
@@ -4419,8 +4421,6 @@ http://91.121.29.128:8068/;
 http://hosting.studioradiomedia.fr:1700/stream
 #EXTINF:-1 station-id="awb_11023cb5eb3ae8f734d8" stream-id="aws_d396fdb8c639f2497962" codec="mp3" bitrate="320",R40
 https://ecmanager5.pro-fhi.net:2410/stream
-#EXTINF:-1 station-id="awb_dfb747aed13b7a832372" stream-id="aws_fdbf5ab2d26d553b19e5" codec="aac+" bitrate="320",RABI015-FM
-http://rabi015-fm.fr:8000/rabi015-fm
 #EXTINF:-1 station-id="awb_ffccebb0115352c89093" stream-id="aws_ab91a2fa8d2eafe00331" codec="mp3" bitrate="128",Radio 17bis
 http://listen.radioking.com/radio/444/stream/1754
 #EXTINF:-1 station-id="awb_7344caed5f5e8d778941" stream-id="aws_63fffc494888492ca18a" codec="mp3" bitrate="192",Radio 4
@@ -4539,7 +4539,7 @@ https://stream.radiobeton.com:8001/stream.mp3
 http://51.254.220.198:8000/stream.mp3
 #EXTINF:-1 station-id="awb_9e2169feb54f98ae5187" stream-id="aws_d0c40a914669935652f5" codec="mp3" bitrate="128",Radio BIP
 http://flux1.radiobip.fr:8000/live
-#EXTINF:-1 station-id="awb_ff09a9a87f5e70814e7f" stream-id="aws_efc8285f113a01fcf0db" codec="unknown" bitrate="0",Radio BOA
+#EXTINF:-1 station-id="awb_ff09a9a87f5e70814e7f" stream-id="aws_efc8285f113a01fcf0db" codec="aac" bitrate="0",Radio BOA
 https://stream.radios.bzh/hls/boa/aac_hifi.m3u8
 #EXTINF:-1 station-id="awb_79f9193201d2daa54e35" stream-id="aws_a578b798a8b153543cd5" codec="mp3" bitrate="128",Radio Bonheur
 http://radiobonheur.ice.infomaniak.ch/radiobonheur-128-1.mp3
@@ -4803,8 +4803,6 @@ http://diffusion.lafrap.fr/fidelite.mp3
 https://diffusion.lafrap.fr/fidelite.mp3
 #EXTINF:-1 station-id="awb_7b128a21a86b1c293c0b" stream-id="aws_6ec906983e252835fab6" codec="mp3" bitrate="0",Radio Flash (Montpellier)
 http://37.187.16.224:8000/radioflash.mp3
-#EXTINF:-1 station-id="awb_d735c4ba7e4459e99d25" stream-id="aws_8f720c16a8a7911ffda7" codec="mp3" bitrate="128",Radio Flemme
-http://str45.streamakaci.com:8014/;*.mp3
 #EXTINF:-1 station-id="awb_cafb6647642a64c6072f" stream-id="aws_3714ec0229361ad80358" codec="mp3" bitrate="160",Radio FM 43
 https://fm43.ice.infomaniak.ch/fm43-128.mp3
 #EXTINF:-1 station-id="awb_68152908061d69892e40" stream-id="aws_2de309ad4563d3488a49" codec="mp3" bitrate="320",Radio FM Plus 91Mhz
@@ -5037,7 +5035,7 @@ https://radio.kasumay.fr/radiomulhouse.mp3
 https://stream.laut.fm/radio-n4
 #EXTINF:-1 station-id="awb_63e3d4ce83e2bd92dc57" stream-id="aws_2c2e8743a00ede70fb55" codec="mp3" bitrate="256",Radio Naoned
 https://stream.radios.bzh/listen/naoned/radio.mp3
-#EXTINF:-1 station-id="awb_c6c19f44769f1e2b6d81" stream-id="aws_37da20be3904a943e4a0" codec="aac" bitrate="128",Radio Nelly
+#EXTINF:-1 station-id="awb_c6c19f44769f1e2b6d81" stream-id="aws_37da20be3904a943e4a0" codec="aac" bitrate="160",Radio Nelly
 https://stream.radionelly.com:8443/nelly.aac
 #EXTINF:-1 station-id="awb_be7707d7dae0384a1608" stream-id="aws_b7d7fbfeff20c275960a" codec="mp3" bitrate="128",Radio Néo
 https://ice.creacast.com/radio-neo-paris
@@ -5309,7 +5307,7 @@ https://st8.hotradio.fr/tfm
 https://flux.radioflow.fr/radio-the-wolf/stream
 #EXTINF:-1 station-id="awb_4e3effa0f870131630a7" stream-id="aws_2e9a2727e157c1b515f4" codec="mp3" bitrate="192",Radio ThurTàl
 https://stream10.vestaradio.com/RadioThurtal
-#EXTINF:-1 station-id="awb_fe401978371eff90806c" stream-id="aws_44b79e038164a8ff1fe4" codec="mp3" bitrate="192",Radio TIA Media
+#EXTINF:-1 station-id="awb_fe401978371eff90806c" stream-id="aws_44b79e038164a8ff1fe4" codec="mp3" bitrate="320",Radio TIA Media
 https://radio.radio-associative-humanitaire-tia-media.fr/listen/radio-tia-media/radio.mp3
 #EXTINF:-1 station-id="awb_fdb9be56e9c56d7f3bdc" stream-id="aws_30575dae0654222d5d36" codec="mp3" bitrate="320",Radio Tintouin
 https://play.radiotintouin.org/listen/play/tintouin_hd
@@ -5835,7 +5833,7 @@ http://hosting.studioradiomedia.fr:2520/stream
 https://sanef.ice.infomaniak.ch/sanef1077-est.mp3
 #EXTINF:-1 station-id="awb_ed4ac48eb6a393ecd764" stream-id="aws_e428d9b74347f0cbcca2" codec="mp3" bitrate="128",Sanef 107.7 - Île-de-France
 http://sanef.ice.infomaniak.ch/sanef1077-idf.mp3
-#EXTINF:-1 station-id="awb_d6746dc520d8ce89402d" stream-id="aws_f8f75349b9876a102748" codec="aac" bitrate="255",Santa Nova
+#EXTINF:-1 station-id="awb_d6746dc520d8ce89402d" stream-id="aws_f8f75349b9876a102748" codec="aac" bitrate="256",Santa Nova
 https://novasanta.ice.infomaniak.ch/nova-santa-256.aac
 #EXTINF:-1 station-id="awb_bf7e693373c9d38a853a" stream-id="aws_32c7c7e16390dbf1a194" codec="mp3" bitrate="320",Saravadio
 https://radio.saravadio.fr/studio.mp3
@@ -5874,7 +5872,7 @@ http://n01.radiojar.com/atr1e8aswa5tv?rj-ttl=5&rj-tok=AAABhBO5yeUAhfsJOCv6Zdl9QA
 #EXTINF:-1 station-id="awb_221a4a628453adf51f9a" stream-id="aws_1eaaca6f4834cbbf894d" codec="mp3" bitrate="0",Size
 http://n01.radiojar.com/atr1e8aswa5tv?rj-ttl=5&rj-tok=AAABhBPPq2QAgtFa9ZK1B4aqYA
 #EXTINF:-1 station-id="awb_13e59cd40ee8f73f2705" stream-id="aws_b1b4299e3af0bf3b7d17" codec="mp3" bitrate="0",size
-http://n0a.radiojar.com/atr1e8aswa5tv
+http://n06.radiojar.com/atr1e8aswa5tv
 #EXTINF:-1 station-id="awb_f6ed98220ad3056af8f5" stream-id="aws_323c04f9051455ead655" codec="mp3" bitrate="320",SKYLEGEND
 https://webradiostream.eu:8200/stream
 #EXTINF:-1 station-id="awb_b4e77d4874dd0d5a9c5e" stream-id="aws_92dd5f69c3cce42c3512" codec="aac" bitrate="128",Skyrock
@@ -6023,7 +6021,7 @@ http://serveur2.wanastream.com:25000/stream?fbclid=IwY2xjawJWfg1leHRuA2FlbQIxMQA
 https://www.superloustic.com/listen
 #EXTINF:-1 station-id="awb_3024f7ffdaa52b3e0b65" stream-id="aws_a896f038acd6a1e58d4f" codec="mp3" bitrate="96",Supernana
 https://radiosurle.net:8765/showsupernana
-#EXTINF:-1 station-id="awb_036c7851122b52d48394" stream-id="aws_78ec2cedc51c6804c523" codec="mp3" bitrate="160",Surf FM 102.3 Hossegor FRANCE
+#EXTINF:-1 station-id="awb_036c7851122b52d48394" stream-id="aws_78ec2cedc51c6804c523" codec="mp3" bitrate="128",Surf FM 102.3 Hossegor FRANCE
 http://69.30.214.54:12340/;
 #EXTINF:-1 station-id="awb_e6d0f4ea96b5cb654d9b" stream-id="aws_b0ab2116b1630fd4d663" codec="mp3" bitrate="128",Surf Radio Hits
 https://manager5.streamradio.fr:1635/stream
@@ -6345,7 +6343,7 @@ https://listen.radioking.com/radio/121099/stream/160645
 https://s34.myradiostream.com/:12340/listen.mp3
 #EXTINF:-1 station-id="awb_e64155c83f9c9bd4dd27" stream-id="aws_a5e149c4214b28480de9" codec="mp3" bitrate="160",WAVE RADIO 89.8 Hossegor
 https://s34.myradiostream.com/12340/listen.mp3
-#EXTINF:-1 station-id="awb_51bd2c60c4282d78c313" stream-id="aws_fc15c3c19fa4c00ffca5" codec="mp3" bitrate="160",WaveRadio
+#EXTINF:-1 station-id="awb_51bd2c60c4282d78c313" stream-id="aws_fc15c3c19fa4c00ffca5" codec="mp3" bitrate="128",WaveRadio
 https://s34.myradiostream.com/:12340/listen.mp3?nocache=1661856064
 #EXTINF:-1 station-id="awb_ddb43e3a48a6cd5bff7d" stream-id="aws_96864641adf9d5074e53" codec="mp3" bitrate="128",WAXS la voix de l'eau
 https://play.radioking.io/waxs

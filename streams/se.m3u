@@ -137,7 +137,7 @@ https://mml2.prostream.se/listen/harmony_frequencies_radio/radio.mp3
 https://mml1.prostream.se/listen/hello_africa/radio.mp3
 #EXTINF:-1 station-id="awb_3fe14ffbb4bf2bd84c2b" stream-id="aws_3e1487cc74eacb01c7e6" codec="mp3" bitrate="140",Helsinborgs närradio
 http://deb.patrikmalmgrenrask.se:8010/
-#EXTINF:-1 station-id="awb_d192b8acf04baf2ffba0" stream-id="aws_ea96a45b68ba2114bcd9" codec="aac" bitrate="3023",Himlen TV7
+#EXTINF:-1 station-id="awb_d192b8acf04baf2ffba0" stream-id="aws_ea96a45b68ba2114bcd9" codec="aac" bitrate="3002",Himlen TV7
 http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
 #EXTINF:-1 station-id="awb_437dfe09343bc24cb572" stream-id="aws_6999e82edbe4b5b59254" codec="unknown" bitrate="0",HITCITY
 https://stream.hitcity.se/live
@@ -293,7 +293,7 @@ https://streaming.943.se/radio88dans
 https://stream.radio943.se/stream
 #EXTINF:-1 station-id="awb_5af6a90a20026723d0db" stream-id="aws_41740aeccdefdac8dae7" codec="aac+" bitrate="48",Radio Active
 http://stream.nsp.se:8000/radioactive48
-#EXTINF:-1 station-id="awb_b04b230dd615968ef293" stream-id="aws_36bfbb5aabf2966df506" codec="unknown" bitrate="0",Radio Aftonbladet
+#EXTINF:-1 station-id="awb_b04b230dd615968ef293" stream-id="aws_36bfbb5aabf2966df506" codec="aac" bitrate="0",Radio Aftonbladet
 https://abtvlive-lh.akamaized.net/hls/live/msl5/20001068/ab/radio/master.m3u8
 #EXTINF:-1 station-id="awb_f2f429302cc3c74edfa3" stream-id="aws_86c0111d1aaa31c588a5" codec="mp3" bitrate="192",Radio Amerigano
 https://radio-amerigano.fablesh.com/radio.mp3
@@ -413,7 +413,7 @@ https://s2.radio.co/s74d4d7992/listen
 https://radio-schweden.stream.laut.fm/radio-schweden
 #EXTINF:-1 station-id="awb_53f07c3767fe55ed6523" stream-id="aws_6264f2e37def1c86924c" codec="aac+" bitrate="128",Radio45 (Dalsland Sweden)
 https://streaming.943.se/radio45
-#EXTINF:-1 station-id="awb_2c54dc2ec8688a62344a" stream-id="aws_125edccc952e39ac9c2a" codec="aac" bitrate="312",Radioapans knattekanal (aac-320)
+#EXTINF:-1 station-id="awb_2c54dc2ec8688a62344a" stream-id="aws_125edccc952e39ac9c2a" codec="aac" bitrate="248",Radioapans knattekanal (aac-320)
 https://live1.sr.se/knattekanalen-aac-320
 #EXTINF:-1 station-id="awb_926a4f5e93c731164bb5" stream-id="aws_ca74f62d739c5a3922a1" codec="mp3" bitrate="320",RadioHits
 https://stream.rcast.net/71184
@@ -487,7 +487,7 @@ https://laut.fm/soulfood
 https://stream.zeno.fm/9q3ez3k3fchvv
 #EXTINF:-1 station-id="awb_02c41c3da99289399cef" stream-id="aws_8699820ad5029ee3b911" codec="aac" bitrate="128",SR P1
 https://live1.sr.se/p1-aac-32
-#EXTINF:-1 station-id="awb_42d601942cd0038b100a" stream-id="aws_d0ad16dc29b4a256ac2e" codec="aac" bitrate="312",SR P4 Jönköping
+#EXTINF:-1 station-id="awb_42d601942cd0038b100a" stream-id="aws_d0ad16dc29b4a256ac2e" codec="aac" bitrate="288",SR P4 Jönköping
 https://live1.sr.se/p4jkpg-aac-320
 #EXTINF:-1 station-id="awb_b4e2e9733728ac0d1c54" stream-id="aws_4ad53c4a3b1ce21efe4e" codec="mp3" bitrate="152",SR P4 Malmöhus
 https://live1.sr.se/p4malm-mp3-96
@@ -545,13 +545,13 @@ https://live1.sr.se/p2sm-aac-320
 https://live1.sr.se/p3-aac-320
 #EXTINF:-1 station-id="awb_0a5bb37a06bc661bf11c" stream-id="aws_0bfce3763dd74140b0c5" codec="aac" bitrate="312",Sveriges Radio - P3 Din gata
 https://live1.sr.se/dingata-aac-320
-#EXTINF:-1 station-id="awb_c589badd1b5dd4a7f688" stream-id="aws_86d1d78a30cb1020e032" codec="mp3" bitrate="188",Sveriges Radio - P4 Blekinge
+#EXTINF:-1 station-id="awb_c589badd1b5dd4a7f688" stream-id="aws_86d1d78a30cb1020e032" codec="mp3" bitrate="152",Sveriges Radio - P4 Blekinge
 https://live1.sr.se/p4blek-mp3-96
 #EXTINF:-1 station-id="awb_b9d6b49ce6e5425fdf61" stream-id="aws_ff901a438a989918a538" codec="mp3" bitrate="0",Sveriges Radio - P4 Halland
 https://sverigesradio.se/topsy/ljudfil/srse/8266576.mp3
 #EXTINF:-1 station-id="awb_eb8de0357f980bf28f91" stream-id="aws_18d3605d00bd8d95af13" codec="aac" bitrate="304",Sveriges Radio - P4 Plus
 https://live1.sr.se/p4plus-aac-320
-#EXTINF:-1 station-id="awb_a65efbbaaf7e54756f62" stream-id="aws_3fc3ec18def862eae061" codec="mp3" bitrate="208",Sveriges Radio - P4 Sjuhärad
+#EXTINF:-1 station-id="awb_a65efbbaaf7e54756f62" stream-id="aws_3fc3ec18def862eae061" codec="mp3" bitrate="164",Sveriges Radio - P4 Sjuhärad
 https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1 station-id="awb_46a6ca83996d6c455fa5" stream-id="aws_50b122acc578870e47b5" codec="mp3" bitrate="118",Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
@@ -585,7 +585,7 @@ https://live1.sr.se/p4gbg-aac-320
 https://live1.sr.se/p4hall-aac-128
 #EXTINF:-1 station-id="awb_7719a8d0e740fa121eba" stream-id="aws_e8f32787fb048ad7ad05" codec="mp3" bitrate="184",Sveriges Radio P4 Jönköping
 https://live1.sr.se/p4jkpg-mp3-96
-#EXTINF:-1 station-id="awb_67a9ad6e4b5249257fc6" stream-id="aws_f22f321071c8bf8aec6a" codec="mp3" bitrate="146",Sveriges Radio P4 Kronoberg
+#EXTINF:-1 station-id="awb_67a9ad6e4b5249257fc6" stream-id="aws_f22f321071c8bf8aec6a" codec="mp3" bitrate="172",Sveriges Radio P4 Kronoberg
 https://live1.sr.se/p4kron-mp3-96
 #EXTINF:-1 station-id="awb_5e26f96559ab410880cb" stream-id="aws_52a0f3cd8d3da9d045ce" codec="aac" bitrate="128",Sveriges Radio P4 Malmöhus
 https://live1.sr.se/p4malm-aac-32
@@ -595,7 +595,7 @@ https://edge1.sr.se/p4sth-aac-320
 https://live1.sr.se/p4sth-mp3-96
 #EXTINF:-1 station-id="awb_245fcdc8da33454da0df" stream-id="aws_63da344b04665480a290" codec="aac" bitrate="312",Sveriges Radio P4 Uppland
 https://live1.sr.se/p4uppl-aac-320
-#EXTINF:-1 station-id="awb_796bec6412d6ad971d9b" stream-id="aws_8d3650d39bb0cbc4f82b" codec="mp3" bitrate="156",Sveriges Radio P4 Värmland
+#EXTINF:-1 station-id="awb_796bec6412d6ad971d9b" stream-id="aws_8d3650d39bb0cbc4f82b" codec="mp3" bitrate="132",Sveriges Radio P4 Värmland
 https://live1.sr.se/p4vrml-mp3-96
 #EXTINF:-1 station-id="awb_4111ec30907939402626" stream-id="aws_5cf8eea68b54929f9c09" codec="mp3" bitrate="172",Sveriges Radio P4 Västerbotten
 https://live1.sr.se/p4vbtn-mp3-96

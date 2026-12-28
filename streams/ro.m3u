@@ -247,6 +247,8 @@ https://fra-pioneer01.dedicateware.com:2930/stream
 http://live.dancemusic.ro:7000/radio.mp3
 #EXTINF:-1 station-id="awb_76e12c8da0995945bd5a" stream-id="aws_91d41ae0294794c5fd40" codec="mp3" bitrate="128",Deep Radio Hits
 https://stream.adradio.ro/deep
+#EXTINF:-1 station-id="awb_a6d901b992070d334fea" stream-id="aws_4e48aa8b98fa77c2744d" codec="aac+" bitrate="128",DeepSound Radio
+https://live.deepsound-radio.com/9000/stream
 #EXTINF:-1 station-id="awb_a098df8b945002b0842a" stream-id="aws_d4f81c0615de4749512e" codec="mp3" bitrate="128",DejaVuMusic -MG Kollyma
 https://stream.zeno.fm/yrs7fychej9vv
 #EXTINF:-1 station-id="awb_402a8a1510e8b215af03" stream-id="aws_28c154a90b846adad4bc" codec="mp3" bitrate="128",DejaVuMusic -Radio DejaVu
@@ -557,7 +559,7 @@ http://stream.mariaradio.ro:8000/MRE
 http://stream.mariaradio.ro:8000/MRE
 #EXTINF:-1 station-id="awb_6f3d1525c4ecfe4563df" stream-id="aws_6224d14d1470addefc9f" codec="mp3" bitrate="128",Marionet Online Radio
 https://stream.clever-host.ro/8006/stream
-#EXTINF:-1 station-id="awb_7cfa27945a8b6deeeb98" stream-id="aws_60bbd812e5412e2539fb" codec="mp3" bitrate="128",Marlene Radio
+#EXTINF:-1 station-id="awb_7cfa27945a8b6deeeb98" stream-id="aws_60bbd812e5412e2539fb" codec="mp3" bitrate="192",Marlene Radio
 https://live.gofm.ro:2000/stream/MARLENERADIO/stream.mp3
 #EXTINF:-1 station-id="awb_16ff4ac55dad10b71d29" stream-id="aws_abe44076068f763844fa" codec="mp3" bitrate="256",Marosvásárhelyi Rádió
 http://streaming.radiomures.ro:8312/;stream.nsv&type=mp3
@@ -1435,7 +1437,7 @@ https://listen.radioking.com/radio/494884/stream/551902
 http://162.244.80.32:6700/
 #EXTINF:-1 station-id="awb_9a40ccae6aacc078a303" stream-id="aws_ad0ace202df9fee962d1" codec="mp3" bitrate="128",Radio Vocea Evangheliei Timişoara
 https://lb01.bpstream.com:8624/rvetm.mp3
-#EXTINF:-1 station-id="awb_f5fd1c88dc366ab09174" stream-id="aws_8c7c6f221a5e5d4043e7" codec="mp3" bitrate="192",Radio Vocea Sperantei - Valeni, Maramures
+#EXTINF:-1 station-id="awb_f5fd1c88dc366ab09174" stream-id="aws_8c7c6f221a5e5d4043e7" codec="mp3" bitrate="128",Radio Vocea Sperantei - Valeni, Maramures
 https://voceasperanteimm.ro/listen/radio_vocea_sperantei_valeni_maramures/radio.mp3
 #EXTINF:-1 station-id="awb_979aebc3c929adf30eb7" stream-id="aws_8fc6ec7e06ce5d56d6a7" codec="mp3" bitrate="128",Radio Vocea Speranței RVS
 https://live.rvs.ro/play
@@ -1689,8 +1691,6 @@ https://stream.zeno.fm/fc2tinsbwjftv
 https://stream.zeno.fm/87sktrysmuqtv
 #EXTINF:-1 station-id="awb_e7fdf806b118ed3681de" stream-id="aws_2ebc597bf96533801f67" codec="mp3" bitrate="128",Stil Mix Manele 107.9 MHz FM
 https://stream.zeno.fm/zt84vax7ptzuv
-#EXTINF:-1 station-id="awb_9512d4aef0914e3e9f79" stream-id="aws_3ef518c14e466307bb84" codec="mp3" bitrate="128",Stil România -Radio Stil Dance
-https://dance.radiostill.ro/8166/stream
 #EXTINF:-1 station-id="awb_04e8f68c852b801492c3" stream-id="aws_f34000e16330e1f5e6ff" codec="mp3" bitrate="128",Stil România -Radio Stil Manele
 https://mp3.radiostill.ro:8888/stream
 #EXTINF:-1 station-id="awb_ff87b3ccc0a2efd4f690" stream-id="aws_0526dff9a132ab0c972b" codec="mp3" bitrate="128",Stres Radio
@@ -1719,8 +1719,6 @@ https://stream.zeno.fm/8epw07pzm7zuv
 http://asculta.muzicaok.de:8046/stream
 #EXTINF:-1 station-id="awb_247114cadf9bba914740" stream-id="aws_6dc73f51908abc28c95d" codec="mp3" bitrate="192",SuperFM Brasov 93.8 FM
 https://live.superfm.ro/stream.mp3?nocache=0.19023860954617056
-#EXTINF:-1 station-id="awb_c36db681f4b4d04ce2bf" stream-id="aws_00b99981fe9d9cbdddce" codec="mp3" bitrate="192",Supersonic Radio
-https://radiotrucker.com/en/play/supersonic-radio
 #EXTINF:-1 station-id="awb_c36db681f4b4d04ce2bf" stream-id="aws_ebe3a15f4d91cbfd6395" codec="mp3" bitrate="192",Supersonic Radio
 https://s5.radio.co/s08e5c5875/listen
 #EXTINF:-1 station-id="awb_95310da7c23057d91caa" stream-id="aws_f782d359f758b1539b23" codec="mp3" bitrate="128",Superstar_Vip
@@ -1859,7 +1857,7 @@ https://stream.zeno.fm/0mcewk7n5a0uv
 https://live1.radiovip.ro:8969/stream
 #EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_59e0ac514501c3114c34" codec="aac" bitrate="64",Virgin Radio Romania
 http://astreaming.virginradio.ro:8000/virgin_aacp_64k
-#EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_67908bf7e96e10427c72" codec="aac" bitrate="128",Virgin Radio Romania
+#EXTINF:-1 station-id="awb_045be9b6bb69eed7bca1" stream-id="aws_67908bf7e96e10427c72" codec="aac" bitrate="64",Virgin Radio Romania
 https://astreaming.edi.ro:8443/VirginRadio_aac
 #EXTINF:-1 station-id="awb_34401456642f0db92ff5" stream-id="aws_4c949acbb0ad0e492180" codec="aac" bitrate="64",Virgin Radio România -București 100,2 FM
 http://astreaming.virginradio.ro:8000/virgin_aacp_64k
@@ -1883,6 +1881,8 @@ https://cloud.radiosonicpanel.ro:8008/stream
 https://cloud.radiosonicpanel.ro:8014/stream
 #EXTINF:-1 station-id="awb_9930e848f93b9a7239ef" stream-id="aws_1169bd192faaa734f221" codec="mp3" bitrate="128",VIVA FM -statia Suceava 93.7 FM
 https://cloud.radiosonicpanel.ro:8004/stream
+#EXTINF:-1 station-id="awb_da15179eeaeb5d2999ad" stream-id="aws_9c9f38f92276004bb9ee" codec="mp3" bitrate="128",Vivi FM
+https://free.rcast.net/200690
 #EXTINF:-1 station-id="awb_bfa85b4ebc0cf4691194" stream-id="aws_3306c5e7b0e402a1c639" codec="mp3" bitrate="128",Vocea Credinței
 https://c26.radioboss.fm:18191/stream
 #EXTINF:-1 station-id="awb_7747e64797415e4bbc94" stream-id="aws_5d6723fe689f8c62235d" codec="aac+" bitrate="160",Vocea Speranței

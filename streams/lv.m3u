@@ -161,6 +161,8 @@ https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8
 https://stream.loungefm.lv:8443/lounge
 #EXTINF:-1 station-id="awb_9ec7c0351f4a3f0c15cd" stream-id="aws_05695f9222c8fe6446bb" codec="aac+" bitrate="128",LOUNGE PRIVATE
 https://streams.radioskonto.lv:8443/lounge-private
+#EXTINF:-1 station-id="awb_c7db20809e2889455a84" stream-id="aws_b95ce8599ac35a7f4921" codec="aac" bitrate="96",LRADIO BALTIJA
+http://balticom-238-238.balticom.lv/live.aac
 #EXTINF:-1 station-id="awb_da0a6fa3e35129b08e32" stream-id="aws_cffc9717deae2c18fc91" codec="mp3" bitrate="128",LRMAROCKRADIO
 https://c22.radioboss.fm:18318/stream
 #EXTINF:-1 station-id="awb_117a6677f1931cdec86a" stream-id="aws_ddfc4582c84ab2c11eca" codec="aac" bitrate="128",Lustīgs Radio
@@ -221,8 +223,6 @@ https://stream.radionemiers.com/nmrs/playlist.m3u8
 https://live.relaxfm.lv/06
 #EXTINF:-1 station-id="awb_9f7cf920dbbff4340dd1" stream-id="aws_88b499368b04b04721d8" codec="aac+" bitrate="192",Radio Skonto 70's, 80's, 90's
 https://streams.radioskonto.lv:8443/skonto-70-80-90
-#EXTINF:-1 station-id="awb_a006e8436e27cf0d5508" stream-id="aws_24db80fd84b7129ecc65" codec="aac+" bitrate="128",Radio Skonto Chill
-https://streams.radioskonto.lv:8443/chill
 #EXTINF:-1 station-id="awb_26af904b432d4607b7c5" stream-id="aws_2da52c71d96bc1aaa1a3" codec="aac+" bitrate="128",Radio Skonto Plus
 https://stream.radioskontoplus.lv:8443/st128
 #EXTINF:-1 station-id="awb_c1dc9b00e115759d11ae" stream-id="aws_dcb8480e2c8184f4a52d" codec="mp3" bitrate="192",Radio SWH
@@ -281,8 +281,6 @@ https://stream.radioskonto.lv:8443/stereo
 https://streams.radioskonto.lv:8443/skonto-hiti
 #EXTINF:-1 station-id="awb_04438fbc3dbe4ebf7f0c" stream-id="aws_41f1352b8165400f7620" codec="aac" bitrate="128",Skonto Plus
 https://stream.radioskontoplus.lv:8443/st128
-#EXTINF:-1 station-id="awb_99e1e22ec419a2ffa94f" stream-id="aws_5ec7b9917e5bfe68bdf8" codec="aac+" bitrate="128",SKONTONS
-https://streams.radioskonto.lv:8443/skonto-juniors
 #EXTINF:-1 station-id="awb_40916dc35d6d82e50726" stream-id="aws_92c69dba7de6eb52393f" codec="mp3" bitrate="128",Star Fm
 http://starfm.live.advailo.com/audio/mp3/icecast.audio
 #EXTINF:-1 station-id="awb_b272cdb9ddf6d4bea3f4" stream-id="aws_c1874678419aca8334f4" codec="aac" bitrate="128",Star FM Latvia
