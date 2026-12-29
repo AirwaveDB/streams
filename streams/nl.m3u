@@ -613,8 +613,6 @@ https://icecast.omroep.nl/funx-slowjamz-bb-mp3
 http://computerdokter.eu:8000/
 #EXTINF:-1 station-id="awb_7fc0162fd3fb4dbc6c8c" stream-id="aws_d42108702fcfca055ec1" codec="mp3" bitrate="320",GEN-X Radio
 http://computerdokter.eu:8000/;
-#EXTINF:-1 station-id="awb_e892eaeca23ed6780e0c" stream-id="aws_10280dccbcf7d50d3a97" codec="mp3" bitrate="320",GenX Radio
-http://genxradio.nl:8000/
 #EXTINF:-1 station-id="awb_54764846c2c76b370a54" stream-id="aws_6202641a38e65e48b629" codec="mp3" bitrate="192",Gewoon Radio
 https://cast1.torontocast.com:3445/stream
 #EXTINF:-1 station-id="awb_c6a1f61d5de7381089a0" stream-id="aws_0c29da23f98a44fa3dea" codec="mp3" bitrate="192",Gigant FM
@@ -753,6 +751,8 @@ http://mediaserv30.live-streams.nl:8088/live
 http://mediaserv38.live-streams.nl:8006/live
 #EXTINF:-1 station-id="awb_579685414a5d37dbb6e9" stream-id="aws_2bb232ac2c7317399db2" codec="mp3" bitrate="320",Hi On Line Radio - Lounge
 http://mediaserv33.live-streams.nl:8036/stream
+#EXTINF:-1 station-id="awb_d8081f90973ade2f2e2d" stream-id="aws_348d40ec4a9338dc0ac9" codec="mp3" bitrate="128",HiNRG-24/7 Dance Classics
+http://185.2.175.194:8000/live
 #EXTINF:-1 station-id="awb_8b023f529d7433c48671" stream-id="aws_fe9a634e9a3cffb8d34b" codec="mp3" bitrate="128",Hit Radio Loz
 https://loa.beheerstream.nl:8112/stream
 #EXTINF:-1 station-id="awb_84f0ce322340b109df14" stream-id="aws_684e5ed3d34ebe9a13bf" codec="aac+" bitrate="96",HiTec Radio
@@ -1941,7 +1941,7 @@ http://stream.radionoordvaarder.nl:8050/
 https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR17.mp3
 #EXTINF:-1 station-id="awb_aea53d1d0f91936e0602" stream-id="aws_a717cd6cea14bab5c2c8" codec="mp3" bitrate="192",Radio Nostalgia
 http://cast1.torontocast.com:1630/stream
-#EXTINF:-1 station-id="awb_d4811c6501bd92814494" stream-id="aws_ebbd41cd5308bb091c74" codec="mp3" bitrate="320",Radio Nunspeet
+#EXTINF:-1 station-id="awb_d4811c6501bd92814494" stream-id="aws_ebbd41cd5308bb091c74" codec="aac+" bitrate="128",Radio Nunspeet
 https://mars.streamerr.co/8272/stream
 #EXTINF:-1 station-id="awb_48c709874106d55e63b3" stream-id="aws_8d35ba669573f12ce9c2" codec="mp3" bitrate="320",Radio Olympia - 100% Piratenhits en Nederlandstalige muziek
 https://streams.olympia-streams.nl/olympia
@@ -2129,6 +2129,8 @@ https://stream.radionl.fm/radionl
 https://stream.radionlkids.nl/rnlkids
 #EXTINF:-1 station-id="awb_8cd7687559c26ec9f0ae" stream-id="aws_df7c18f4084c224af636" codec="mp3" bitrate="320",RadioPiratenMix.nl
 https://hostingbudgeteverestcast.nl:1990/stream
+#EXTINF:-1 station-id="awb_084a475053843cb2e69e" stream-id="aws_3c3b27c66db46ffda59c" codec="mp3" bitrate="128",RadioSchipluiden
+https://c40.radioboss.fm:8298/stream
 #EXTINF:-1 station-id="awb_47e2eb226736e94958ba" stream-id="aws_a52a8d805cc91e2aec64" codec="mp3" bitrate="320",Radioveronique
 https://server2.inetcast.nl/radioveronique
 #EXTINF:-1 station-id="awb_99c7808aa185bf69df6f" stream-id="aws_0178877dfc5a8909cd89" codec="mp3" bitrate="320",Rainz FM
@@ -2401,6 +2403,8 @@ https://stream.slam.nl/web10_mp3
 http://stream.radiocorp.nl/web12_aac
 #EXTINF:-1 station-id="awb_b7ca740cc1175e1eb787" stream-id="aws_124f374fb17f0e925645" codec="aac+" bitrate="96",SLAM! WKNDMX
 http://streaming.slam.nl/web11_aac
+#EXTINF:-1 station-id="awb_43ee3691854c6989d506" stream-id="aws_14e870c45930f2658663" codec="aac" bitrate="224",Sleutelstad
+https://radio.hostingkw.nl/Sleutelstad
 #EXTINF:-1 station-id="awb_3e387bb20b5b0f541d3d" stream-id="aws_f3ab6b8cea2afa48dd40" codec="mp3" bitrate="192",Slow Radio
 https://stream1.slowradio.com/
 #EXTINF:-1 station-id="awb_32eedc89637798d6f80d" stream-id="aws_653659949878d9683d37" codec="mp3" bitrate="192",Slow Radio Gold

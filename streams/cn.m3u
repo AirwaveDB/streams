@@ -563,7 +563,7 @@ http://ls.qingting.fm/live/1652.m3u8
 http://ls.qingting.fm/live/1655.m3u8
 #EXTINF:-1 station-id="awb_9803e199094af3f33754" stream-id="aws_96d87bc29bbcf001f2d5" codec="aac" bitrate="192",shirley & spinoza
 http://s2.radio.co/sec5fa6199/listen
-#EXTINF:-1 station-id="awb_6e0fbaa75ef59a04871f" stream-id="aws_e0cd850bf59271d01513" codec="aac" bitrate="0",Siaoshan FM Radio
+#EXTINF:-1 station-id="awb_6e0fbaa75ef59a04871f" stream-id="aws_e0cd850bf59271d01513" codec="unknown" bitrate="0",Siaoshan FM Radio
 http://l.cztvcloud.com/channels/lantian/SXxiaoshanaud1/128k.m3u8
 #EXTINF:-1 station-id="awb_a776d648270f120e50f5" stream-id="aws_89de1f1e8a02b3d0d83b" codec="aac,h.264" bitrate="0",Siaoshan Life TV
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
@@ -571,7 +571,7 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 station-id="awb_0415b6f53dade904f348" stream-id="aws_b63dba5081484b0badca" codec="mp3" bitrate="0",Sichuan News 四川综合广播FM98.1
 https://lhttp.qingting.fm/live/4906/64k.mp3
-#EXTINF:-1 station-id="awb_f1cebc6b20d3a89fc3f0" stream-id="aws_01f0ccaf9a9bf4b563c9" codec="aac" bitrate="0",Sichuan News 四川综合广播FM98.1（HLS）
+#EXTINF:-1 station-id="awb_f1cebc6b20d3a89fc3f0" stream-id="aws_01f0ccaf9a9bf4b563c9" codec="unknown" bitrate="0",Sichuan News 四川综合广播FM98.1（HLS）
 https://ls-hw.qtfm.cn/live/4906.m3u8
 #EXTINF:-1 station-id="awb_8e64dbcc892e0409961c" stream-id="aws_eaa01f63e7dda439d16b" codec="aac,h.264" bitrate="0",Sinchang News TV
 http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
@@ -1239,7 +1239,7 @@ https://lhttp.qingting.fm/live/1889/64k.mp3
 https://ls-hw.qtfm.cn/live/1889.m3u8
 #EXTINF:-1 station-id="awb_081fc25cd9cc59155b1a" stream-id="aws_8909a70f561cb4d87f93" codec="mp3" bitrate="0",包头蒙语广播
 https://lhttp.qingting.fm/live/1891/64k.mp3
-#EXTINF:-1 station-id="awb_1efc08b5bca8d51ea346" stream-id="aws_7378ba4164a426d5176d" codec="aac" bitrate="0",包头蒙语广播（HLS）
+#EXTINF:-1 station-id="awb_1efc08b5bca8d51ea346" stream-id="aws_7378ba4164a426d5176d" codec="unknown" bitrate="0",包头蒙语广播（HLS）
 https://ls-hw.qtfm.cn/live/1891.m3u8
 #EXTINF:-1 station-id="awb_e6768c558816d827e43d" stream-id="aws_1ca0f197e225a15b4e7e" codec="mp3" bitrate="0",化州融媒体中心综合广播
 https://lhttp-hw.qtfm.cn/live/15318689/64k.mp3
@@ -1313,6 +1313,8 @@ https://js1.amtb.cn/liveedge/_definst_/wdmaster/chunklist.m3u8
 https://vod.amtb.de/liveedge/_definst_/smil:amtb.smil/chunklist_b828000.m3u8
 #EXTINF:-1 station-id="awb_23dc079059f28bd61652" stream-id="aws_f3c0e8948688c304bb0b" codec="aac,h.264" bitrate="0",南乐县广播节目（HLS）
 https://ls-hw.qtfm.cn/live/20500136/64k.m3u8
+#EXTINF:-1 station-id="awb_23dc079059f28bd61652" stream-id="aws_3a73cd138bd83b66820e" codec="aac" bitrate="0",南乐县广播节目（HLS）
+https://ls-hw.qtfm.cn/live/20500136/64k.m3u8?format=aac
 #EXTINF:-1 station-id="awb_1e9adec89198d5769ae5" stream-id="aws_a4c7c3bc8c600ab67fcb" codec="aac" bitrate="0",南京交通广播
 http://live.xmcdn.com/live/70/64.m3u8
 #EXTINF:-1 station-id="awb_630e015f5b3b62b5a109" stream-id="aws_6202bcefbeee3332b82a" codec="aac" bitrate="0",南京体育广播
@@ -1909,8 +1911,6 @@ https://ls-hw.qtfm.cn/live/15318294/64k.m3u8?format=aac
 https://live.0593tv.cn/live/1x71vlpybkk5.m3u8
 #EXTINF:-1 station-id="awb_7c77aa37a85f51216d56" stream-id="aws_2fc828cf5e666feb548c" codec="aac,h.264" bitrate="0",宁德综合广播
 https://live.0593tv.cn/live/grhg5jjxnev6.m3u8
-#EXTINF:-1 station-id="awb_e1d0232a1c4adfc36883" stream-id="aws_99f8c63686dba253ca4d" codec="mp3" bitrate="0",宁波交通广播
-https://lhttp-hw.qtfm.cn/live/1140/64k.mp3
 #EXTINF:-1 station-id="awb_abedd617595088f157ed" stream-id="aws_2a89b9bce914963471d0" codec="aac" bitrate="0",宁波交通广播（HLS）
 https://ls-hw.qtfm.cn/live/1140.m3u8
 #EXTINF:-1 station-id="awb_d26a82b0219ec0b7dc19" stream-id="aws_05d5fb2195a6f973f8fe" codec="mp3" bitrate="0",宁波经济广播
@@ -1945,7 +1945,7 @@ http://lhttp.qingting.fm/live/5021861/64k.mp3
 http://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
 #EXTINF:-1 station-id="awb_4bf1bcc0f0e2c234cd2c" stream-id="aws_54a45de1d2a1976d962a" codec="mp3" bitrate="0",安徽交通广播
 https://lhttp.qtfm.cn/live/1949/64k.mp3
-#EXTINF:-1 station-id="awb_4bf1bcc0f0e2c234cd2c" stream-id="aws_36f3ee7b59148aff2c02" codec="aac" bitrate="228",安徽交通广播
+#EXTINF:-1 station-id="awb_4bf1bcc0f0e2c234cd2c" stream-id="aws_36f3ee7b59148aff2c02" codec="aac" bitrate="230",安徽交通广播
 https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
 #EXTINF:-1 station-id="awb_b6d381d44d73c2494e28" stream-id="aws_86c87f2ba4c2d55cecfa" codec="aac" bitrate="0",安徽交通广播 高清
 http://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174830326162340&wsIPSercert=cd39a342afce39d82188ebae3a31d1b8
@@ -2371,7 +2371,7 @@ http://ls.qingting.fm/live/1753.m3u8
 https://stream.bbrtv.com:10443/hls/wrr24LJGR/wrr24LJGR_live.m3u8
 #EXTINF:-1 station-id="awb_adceff9cfd2d2a149a26" stream-id="aws_73e37656cac984a386df" codec="mp3" bitrate="0",广西经济广播 970女主播电台
 https://lhttp-hw.qtfm.cn/live/1754/64k.mp3
-#EXTINF:-1 station-id="awb_7cf5107d3c1b029cccdc" stream-id="aws_612a0ca645806f57a19e" codec="aac" bitrate="0",广西经济广播 970女主播电台（HLS）
+#EXTINF:-1 station-id="awb_7cf5107d3c1b029cccdc" stream-id="aws_612a0ca645806f57a19e" codec="unknown" bitrate="0",广西经济广播 970女主播电台（HLS）
 https://ls-hw.qtfm.cn/live/1754.m3u8
 #EXTINF:-1 station-id="awb_9b1b3d120d69e57988e9" stream-id="aws_7d77167150b57a833f74" codec="aac" bitrate="0",广西综合广播
 https://stream.bbrtv.com:10443/hls/sIoyCf1Gg/sIoyCf1Gg_live.m3u8
@@ -3083,7 +3083,7 @@ http://lzlive.vojs.cn/EWpb5Ov/92/live.m3u8?
 http://lzlive.vojs.cn/rWjyus9/92/live.m3u8?
 #EXTINF:-1 station-id="awb_1e8f02e9855304e7faa9" stream-id="aws_cc6c00bf25a49581ea32" codec="unknown" bitrate="0",江苏文艺广播
 http://lzlive.vojs.cn/pL6NkZo/92/live.m3u8?
-#EXTINF:-1 station-id="awb_98f5f05be7ce58f2f4c5" stream-id="aws_07f86a6792628b05ba33" codec="aac" bitrate="0",江苏新闻广播
+#EXTINF:-1 station-id="awb_98f5f05be7ce58f2f4c5" stream-id="aws_07f86a6792628b05ba33" codec="unknown" bitrate="0",江苏新闻广播
 http://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8?
 #EXTINF:-1 station-id="awb_b504a66d75030ef147da" stream-id="aws_2af5bd8d2b362e055fa3" codec="unknown" bitrate="0",江苏经典流行音乐广播
 http://lzlive.vojs.cn/2wtSfrS/92/live.m3u8?
@@ -3505,7 +3505,7 @@ https://lhttp-hw.qtfm.cn/live/20211647/64k.mp3
 https://rscdn.ajmide.com/r_2445/nglive_2445.m3u8
 #EXTINF:-1 station-id="awb_7d3460ec4e2fcdda36a6" stream-id="aws_d9435f900afd58abf724" codec="mp3" bitrate="0",淮安交通文艺
 https://lhttp.qtfm.cn/live/4586/64k.mp3
-#EXTINF:-1 station-id="awb_6164b20729fabf46e41f" stream-id="aws_e9b40a47c2f56aed8077" codec="aac,h.264" bitrate="0",淮安交通文艺（HLS）
+#EXTINF:-1 station-id="awb_6164b20729fabf46e41f" stream-id="aws_e9b40a47c2f56aed8077" codec="unknown" bitrate="0",淮安交通文艺（HLS）
 https://ls-hw.qtfm.cn/live/4586/64k.m3u8
 #EXTINF:-1 station-id="awb_6164b20729fabf46e41f" stream-id="aws_46d86bf5a4f986658ffa" codec="aac" bitrate="0",淮安交通文艺（HLS）
 https://ls-hw.qtfm.cn/live/4586/64k.m3u8?format=aac
@@ -3649,7 +3649,7 @@ https://ls-hw.qtfm.cn/live/2812/64k.m3u8
 https://ls-hw.qtfm.cn/live/2812/64k.m3u8?format=aac
 #EXTINF:-1 station-id="awb_fd5390aa94dca323200a" stream-id="aws_8181a66500fed20cb6ab" codec="mp3" bitrate="0",湖州综合广播
 https://lhttp.qingting.fm/live/2810/64k.mp3
-#EXTINF:-1 station-id="awb_26a7a3da7cbae269ea9b" stream-id="aws_00919965a92e25ed0b49" codec="aac" bitrate="0",湖州综合广播（HLS）
+#EXTINF:-1 station-id="awb_26a7a3da7cbae269ea9b" stream-id="aws_00919965a92e25ed0b49" codec="unknown" bitrate="0",湖州综合广播（HLS）
 https://ls-hw.qtfm.cn/live/2810.m3u8
 #EXTINF:-1 station-id="awb_5aab274a7e27651f6e28" stream-id="aws_e5106540bf1924b5f859" codec="mp3" bitrate="0",湘乡综合广播
 https://lhttp-hw.qtfm.cn/live/15318180/64k.mp3
@@ -3775,7 +3775,7 @@ https://lhttp.qtfm.cn/live/1683/64k.mp3
 https://lhttp.qingting.fm/live/20805/64k.mp3
 #EXTINF:-1 station-id="awb_6f4dc1fd011d1b3d53ff" stream-id="aws_2387ef09bf4d492a8831" codec="mp3" bitrate="0",焦作新闻综合广播
 https://lhttp-hw.qtfm.cn/live/5022557/64k.mp3
-#EXTINF:-1 station-id="awb_758fafee9931073a52d1" stream-id="aws_d1c7f59b9cb634b76442" codec="aac,h.264" bitrate="0",爱上海 LIVE 24
+#EXTINF:-1 station-id="awb_758fafee9931073a52d1" stream-id="aws_d1c7f59b9cb634b76442" codec="unknown" bitrate="0",爱上海 LIVE 24
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 station-id="awb_042f073b757dc9861e39" stream-id="aws_4ae741881bfc3a683b21" codec="mp3" bitrate="64",爵士乐
 https://ec3.yesstreaming.net:3455/stream
@@ -4043,11 +4043,17 @@ https://ls-hw.qtfm.cn/live/20500135/64k.m3u8?format=aac
 https://lhttp-hw.qtfm.cn/live/21001/64k.mp3
 #EXTINF:-1 station-id="awb_739a4f010a46f8c70102" stream-id="aws_f5c8d8eda343809bf7c5" codec="mp3" bitrate="0",娄底综合广播
 https://lhttp.qtfm.cn/live/21213/64k.mp3
+#EXTINF:-1 station-id="awb_480ae37dc630e5cd9b69" stream-id="aws_97be8300f6830f6c697a" codec="aac,h.264" bitrate="0",娄底综合广播（HLS）
+https://ls-hw.qtfm.cn/live/21213/64k.m3u8
 #EXTINF:-1 station-id="awb_480ae37dc630e5cd9b69" stream-id="aws_aa8b7b4b31f42f0b02a9" codec="aac" bitrate="0",娄底综合广播（HLS）
 https://ls-hw.qtfm.cn/live/21213/64k.m3u8?format=aac
+#EXTINF:-1 station-id="awb_6ed0bd14a89239eb3c10" stream-id="aws_6efb0a0af52449d5a4e6" codec="aac,h.264" bitrate="0",红安县电台（HLS）
+https://ls-hw.qtfm.cn/live/5022646/64k.m3u8
+#EXTINF:-1 station-id="awb_6ed0bd14a89239eb3c10" stream-id="aws_cd5d2a9b2a821ce2634e" codec="aac" bitrate="0",红安县电台（HLS）
+https://ls-hw.qtfm.cn/live/5022646/64k.m3u8?format=aac
 #EXTINF:-1 station-id="awb_8b6a1bb61103ace4d269" stream-id="aws_d445c3caf043cfcda339" codec="mp3" bitrate="0",红河综合广播
 https://lhttp-hw.qtfm.cn/live/4033/64k.mp3
-#EXTINF:-1 station-id="awb_d21b11cbe368e9c6ec0d" stream-id="aws_2603483de9148fa0b01a" codec="aac" bitrate="0",红河综合广播（HLS）
+#EXTINF:-1 station-id="awb_d21b11cbe368e9c6ec0d" stream-id="aws_2603483de9148fa0b01a" codec="unknown" bitrate="0",红河综合广播（HLS）
 https://ls-hw.qtfm.cn/live/4033.m3u8
 #EXTINF:-1 station-id="awb_1a323aeec43f64935eed" stream-id="aws_021494b2039d8e90bfc1" codec="mp3" bitrate="0",红调频·九江综合广播
 https://lhttp.qingting.fm/live/5022729/64k.mp3
@@ -4243,8 +4249,6 @@ https://ls-hw.qtfm.cn/live/5022252/64k.m3u8
 https://ls-hw.qtfm.cn/live/5022252/64k.m3u8?format=aac
 #EXTINF:-1 station-id="awb_00a642bdf916ec6bc4d7" stream-id="aws_61987254e93430117040" codec="aac" bitrate="0",蚌埠交通文艺广播
 http://live.ximalaya.com/radio-first-page-app/live/151/64.m3u8
-#EXTINF:-1 station-id="awb_edaa739c9e5af81f5584" stream-id="aws_9c303e7e21c475677040" codec="mp3" bitrate="0",蚌埠交通文艺广播 FM98.4
-https://lhttp-hw.qtfm.cn/live/4577/64k.mp3
 #EXTINF:-1 station-id="awb_2f390a02c70dc67a0011" stream-id="aws_76e0bb2f726f888cb329" codec="aac" bitrate="0",蚌埠交通文艺广播 FM98.4（HLS）
 https://ls-hw.qtfm.cn/live/4577.m3u8
 #EXTINF:-1 station-id="awb_845813cff0ab470851d1" stream-id="aws_e77ed3a1bedeac43f25d" codec="aac" bitrate="0",蚌埠综合广播
@@ -4465,7 +4469,7 @@ https://rscdn.ajmide.com/r_1117/nglive_1117.m3u8
 https://lhttp.qtfm.cn/live/5022018/64k.mp3
 #EXTINF:-1 station-id="awb_79b4e0aacc655ff190f7" stream-id="aws_3c0a8f2d09d4d4a5001b" codec="aac" bitrate="0",辽宁资讯广播
 https://rscdn.ajmide.com/r_1756/nglive_1756.m3u8
-#EXTINF:-1 station-id="awb_76f65f0d8e6fdd8168f7" stream-id="aws_9f574f9af33046dcfe64" codec="unknown" bitrate="0",辽宁资讯广播（HLS）
+#EXTINF:-1 station-id="awb_76f65f0d8e6fdd8168f7" stream-id="aws_9f574f9af33046dcfe64" codec="aac,h.264" bitrate="0",辽宁资讯广播（HLS）
 https://ls-hw.qtfm.cn/live/5022018/64k.m3u8
 #EXTINF:-1 station-id="awb_76f65f0d8e6fdd8168f7" stream-id="aws_cb38ff8e78c4e8b92201" codec="aac" bitrate="0",辽宁资讯广播（HLS）
 https://ls-hw.qtfm.cn/live/5022018/64k.m3u8?format=aac

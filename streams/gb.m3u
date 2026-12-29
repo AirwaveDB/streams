@@ -217,7 +217,7 @@ http://streaming04.liveboxstream.uk:8051/;
 https://streaming.live365.com/b05055_128mp3
 #EXTINF:-1 station-id="awb_c83bea688f3b28ca38a0" stream-id="aws_9a0bd581b40a7f48d021" codec="aac+" bitrate="48",Absolute Classic Rock
 https://stream-ar.hellorayo.co.uk/absoluteclassicrock.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
-#EXTINF:-1 station-id="awb_c83bea688f3b28ca38a0" stream-id="aws_87db513f16bd264c8573" codec="aac" bitrate="127",Absolute Classic Rock
+#EXTINF:-1 station-id="awb_c83bea688f3b28ca38a0" stream-id="aws_87db513f16bd264c8573" codec="aac" bitrate="128",Absolute Classic Rock
 https://stream-ar.hellorayo.co.uk/absoluteclassicrockhigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_6e93ca9e31dc66823c9c" stream-id="aws_c5f371fd51c52326c442" codec="aac" bitrate="128",Absolute Radio
 http://stream-ar.planetradio.co.uk/absoluteradiohigh.aac??direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true%20#EXTINF:0,Absolute%2080s
@@ -227,9 +227,9 @@ https://stream-ar.hellorayo.co.uk/absoluteradio.aac?aw_0_1st.skey=1602676850&dir
 https://stream-ar.hellorayo.co.uk/absolute00shigh.aac
 #EXTINF:-1 station-id="awb_08383f279b79bb579001" stream-id="aws_1e1526a5665f3f39382a" codec="aac+" bitrate="48",Absolute Radio 10s
 https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=850509090209086
-#EXTINF:-1 station-id="awb_77ded113ce9aa5c10480" stream-id="aws_f0b5c3ba71dc808a1186" codec="aac" bitrate="127",Absolute Radio 10s
+#EXTINF:-1 station-id="awb_77ded113ce9aa5c10480" stream-id="aws_f0b5c3ba71dc808a1186" codec="aac" bitrate="128",Absolute Radio 10s
 https://stream-ar.hellorayo.co.uk/absolute10shigh.aac?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 station-id="awb_f02739cbe72ab5826094" stream-id="aws_905580db8a065c86df98" codec="aac" bitrate="127",Absolute Radio 70s
+#EXTINF:-1 station-id="awb_f02739cbe72ab5826094" stream-id="aws_905580db8a065c86df98" codec="aac" bitrate="128",Absolute Radio 70s
 https://stream-ar.hellorayo.co.uk/absolute70shigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_b7d98e34a0051616b399" stream-id="aws_7c221813b6a46b155779" codec="aac" bitrate="128",Absolute Radio 80s
 http://stream-ar.planetradio.co.uk/absolute80shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
@@ -803,6 +803,8 @@ https://bewaretheradio.out.airtime.pro/bewaretheradio_a
 https://stream.beyondradio.co.uk/listen/web/high?_=983324
 #EXTINF:-1 station-id="awb_3717c44e4afc1d4da771" stream-id="aws_03c839c04beeb124096e" codec="aac" bitrate="192",Beyond Radio
 https://stream.beyondradio.co.uk/radio/8000/high
+#EXTINF:-1 station-id="awb_77c6f1d2c9c6bfc4c77d" stream-id="aws_a1b4041af36a7c4549a8" codec="mp3" bitrate="192",Beyond2050 Sound FM
+https://azura1.broadcast247.co.uk/listen/beyond2050/radio.mp3
 #EXTINF:-1 station-id="awb_6d976207f7d42e72bcc8" stream-id="aws_b14690aac900552fd6f6" codec="mp3" bitrate="128",BFBS 2
 http://icy-e-05-gos.sharp-stream.com/ssvcbfbs2.mp3
 #EXTINF:-1 station-id="awb_fe1755f57141f2506fa4" stream-id="aws_d35222564f96179add99" codec="aac+" bitrate="64",BFBS Aldershot
@@ -1279,8 +1281,6 @@ https://solid24.streamupsolutions.com/proxy/agtzpadc/stream
 https://listen-chriscountry.sharp-stream.com/chriscountry.mp3
 #EXTINF:-1 station-id="awb_2d599b9da1ca90e00e07" stream-id="aws_dbc09979f13602ba6bdc" codec="mp3" bitrate="128",Coventry Hospital Radio
 https://eu9.fastcast4u.com/proxy/coventry?mp=%2F1&fbclid=IwAR0muK0HBmdQufrVbYCQFMi_qf88GlMEtH5VrwToZjqBVXi5qKuWISWyOnU
-#EXTINF:-1 station-id="awb_d967dcbd1f3996b23ccf" stream-id="aws_5c9bb617fdd01e4cc328" codec="aac+" bitrate="128",CowPunk Radio
-https://admin.redstar.stream:2020/stream/247
 #EXTINF:-1 station-id="awb_58c279210c0b2ed60fbf" stream-id="aws_519b63a81dc869c2827f" codec="aac+" bitrate="128",CPR FM (DAB)
 http://streams.anytek.co.uk:8345/live
 #EXTINF:-1 station-id="awb_1af6665398cb302d7159" stream-id="aws_2bd55be8c39712451467" codec="aac+" bitrate="128",CPR FM (FM)
@@ -3063,7 +3063,7 @@ https://stream3.themediasite.co.uk:8130/stream
 https://halo.streamerr.co/listen/jason_farley_radio/radio.mp3
 #EXTINF:-1 station-id="awb_8d5635a91168dff9e265" stream-id="aws_eeba34134e13a9d8ba6f" codec="mp3" bitrate="128",JAZZ & CHILL
 http://salalondon.ddns.net:8002/;.m3u
-#EXTINF:-1 station-id="awb_ff8249b0c60115cee776" stream-id="aws_cef03a4ca8e13f1545b3" codec="aac" bitrate="127",Jazz FM
+#EXTINF:-1 station-id="awb_ff8249b0c60115cee776" stream-id="aws_cef03a4ca8e13f1545b3" codec="aac" bitrate="128",Jazz FM
 https://stream-al.hellorayo.co.uk/jazzhigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_c49a21c89af709269036" stream-id="aws_a9259fc3817f2fe27789" codec="mp3" bitrate="256",Jazz London Radio
 http://radio.canstream.co.uk:8075/live.mp3
@@ -3437,7 +3437,7 @@ http://media-ice.nkpa.co.uk:8018/high
 https://stream-mz.hellorayo.co.uk/magicchristmas.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
 #EXTINF:-1 station-id="awb_757393ec119488517a34" stream-id="aws_c8f0b7e97b1088353bef" codec="aac+" bitrate="48",Magic Classical
 https://stream-mz.hellorayo.co.uk/scala.aac
-#EXTINF:-1 station-id="awb_757393ec119488517a34" stream-id="aws_1d510c553f2c63b30709" codec="aac" bitrate="127",Magic Classical
+#EXTINF:-1 station-id="awb_757393ec119488517a34" stream-id="aws_1d510c553f2c63b30709" codec="aac" bitrate="128",Magic Classical
 https://stream-mz.hellorayo.co.uk/scalahigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 station-id="awb_7307d205d255981aad82" stream-id="aws_726280aa85c95eafd6be" codec="mp3" bitrate="112",Magic Musicals
 https://stream-mz.hellorayo.co.uk/magicmusicals.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
@@ -3697,8 +3697,6 @@ https://engine.sleradiogroup.com/stream/neon-drive
 https://live.flashbackcentral.co.uk/radio/8050/radio.mp3
 #EXTINF:-1 station-id="awb_b57484a31828b3c67c28" stream-id="aws_12ba2b030cc9527e8931" codec="mp3" bitrate="128",Neon Radio - 80s & 90s Pop & Dance
 https://live.flashbackcentral.co.uk/radio/8050/tunein.mp3
-#EXTINF:-1 station-id="awb_786332254863d3d8f74b" stream-id="aws_bfca77d01945bee7eb37" codec="aac" bitrate="0",Nerve Radio BU
-https://api.nervemedia.org.uk/v1/live/stream?t=1797250
 #EXTINF:-1 station-id="awb_8bf1ef73cb8ffe6eea9b" stream-id="aws_818bd29ff23fdd57d55d" codec="mp3" bitrate="256",NetFM
 https://stream.aiir.com/xao4bpifqzruv?_=752938
 #EXTINF:-1 station-id="awb_222d4d56347f81ec04ec" stream-id="aws_3dc5edc884745049547d" codec="mp3" bitrate="128",Netil Radio

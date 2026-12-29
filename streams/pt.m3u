@@ -51,7 +51,7 @@ http://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
 #EXTINF:-1 station-id="awb_86f02609910a703fc5c1" stream-id="aws_b06a2e55b9aeaa2683db" codec="aac" bitrate="169",Antena 1 (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8?DVR
-#EXTINF:-1 station-id="awb_037cf23a7b59bc3b0690" stream-id="aws_28c53f6a5ea16c09e363" codec="aac" bitrate="187",Antena 1 Açores (Portugal)
+#EXTINF:-1 station-id="awb_037cf23a7b59bc3b0690" stream-id="aws_28c53f6a5ea16c09e363" codec="aac" bitrate="182",Antena 1 Açores (Portugal)
 https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
 #EXTINF:-1 station-id="awb_385a9d8254148d66fb6f" stream-id="aws_f73e39c5b467019e3517" codec="mp3" bitrate="0",Antena 1 Fado
 http://radiocast.rtp.pt/antena1fado80a.mp3
@@ -259,6 +259,8 @@ https://s9.yesstreaming.net:9029/
 https://radio.streemlion.com:4515/stream
 #EXTINF:-1 station-id="awb_8c47d82a52cc83d079a9" stream-id="aws_cce45995823e4dfd1af8" codec="mp3" bitrate="192",MSFS Radio
 https://radio.msfsradio.com/listen/msfs/radio.mp3
+#EXTINF:-1 station-id="awb_26241ba33ef12d8d64c1" stream-id="aws_b7b5e0bd0642af5281b7" codec="ogg" bitrate="0",nigga.pt - Alt
+https://nigga.pt/alt.ogg
 #EXTINF:-1 station-id="awb_326b45d641453d9f80cd" stream-id="aws_2e0fead993a709f6cc2a" codec="ogg" bitrate="0",nigga.pt (chill)
 https://nigga.pt/chill.ogg
 #EXTINF:-1 station-id="awb_c4a6aba455fd16b79a5d" stream-id="aws_adb7e7c6be7c3b11bda0" codec="ogg" bitrate="0",nigga.pt (party)
@@ -271,6 +273,8 @@ https://servidor.noite.pt:9002/stream
 https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171
 #EXTINF:-1 station-id="awb_df24e704db54d663b314" stream-id="aws_5e31185ab8cae4f88910" codec="mp3" bitrate="128",novecinco3cinco
 https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171
+#EXTINF:-1 station-id="awb_5b4b309a10f66b5f9b90" stream-id="aws_70c3598e9c8e61606ffb" codec="mp3" bitrate="96",NOX ASTRA RADIO
+https://eu1.fastcast4u.com/proxy/noxastra/stream
 #EXTINF:-1 station-id="awb_9b71b80589f6c8148195" stream-id="aws_9505efea27c5bc5d41e9" codec="mp3" bitrate="128",NTR - Network Radio
 https://is.ntradio.pt/ntr
 #EXTINF:-1 station-id="awb_6d62907fbf34a1ff0996" stream-id="aws_803b108a56f05dc8dc1a" codec="mp3" bitrate="128",NWOBHM
@@ -397,8 +401,6 @@ https://servidor30-4.brlogic.com:7398/live?source=website
 https://usa15.fastcast4u.com/proxy/radioblog?mp=%2F1
 #EXTINF:-1 station-id="awb_7b86add7fa78ce6a697c" stream-id="aws_52778f570597e1c0a9d0" codec="mp3" bitrate="128",Rádio Bonfim 104.9
 https://stream2.soundflux.eu/8438/stream
-#EXTINF:-1 station-id="awb_26bffecdac99d761a1aa" stream-id="aws_53cdb797598bba48af60" codec="mp3" bitrate="128",Rádio Borba 93.8
-https://centova.radio.com.pt/proxy/578?mp=/stream
 #EXTINF:-1 station-id="awb_4900011e3d0d87ac2b67" stream-id="aws_0300c40ef012b9532da9" codec="aac" bitrate="64",Rádio Botareu
 https://nl.digitalrm.pt:8238/stream
 #EXTINF:-1 station-id="awb_fea5de5718015a3265ad" stream-id="aws_4c9ba984d13599b6e10f" codec="mp3" bitrate="192",Rádio Botaréu
@@ -509,6 +511,8 @@ http://centova.radio.com.pt:8467/;
 https://centova.radio.com.pt/proxy/467?mp=%2Fstream
 #EXTINF:-1 station-id="awb_98c568e0ba784f2e9637" stream-id="aws_e5395f1dc8e5ba8ccb6a" codec="mp3" bitrate="128",Rádio Cova da Beira
 https://centova.radios.pt/proxy/467?mp=/stream/;
+#EXTINF:-1 station-id="awb_766d11a1843c63ccc185" stream-id="aws_8aeec11bb4cf717fe5bf" codec="mp3" bitrate="128",Rádio de São Miguel 93.4
+https://nl.digitalrm.pt:8140/stream
 #EXTINF:-1 station-id="awb_fc86b18fd9a4fc1f06f5" stream-id="aws_66e296d2bdf5e5bf92c7" codec="mp3" bitrate="128",Radio Despertar
 https://stream.zeno.fm/fx5n4m0xkwzuv
 #EXTINF:-1 station-id="awb_a28f9fd7dd474ea3d6ed" stream-id="aws_2ebee06451af65ef6bc7" codec="mp3" bitrate="128",Rádio do Concelho de Mafra
@@ -863,6 +867,8 @@ https://stream.zeno.fm/wpx5kqbbnf9uv
 https://centova.radios.pt/proxy/495?mp=/stream
 #EXTINF:-1 station-id="awb_a4a595a371037fdedc3a" stream-id="aws_ac6cda0ecbe85fa0f1ba" codec="mp3" bitrate="128",Radio Super Mundo Paulo Pintao
 https://stream.zeno.fm/xg9rr7rc445vv
+#EXTINF:-1 station-id="awb_5a41aaa15bdf58f068bc" stream-id="aws_2e35bce83fad787c0328" codec="aac" bitrate="96",Rádio Surpresa
+https://stream.zeno.fm/plbns1nfuhavv
 #EXTINF:-1 station-id="awb_aae0837df1d2dcbf311c" stream-id="aws_c2fa81dc1b310bca75ee" codec="mp3" bitrate="128",Rádio Tágide
 https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3
 #EXTINF:-1 station-id="awb_aae0837df1d2dcbf311c" stream-id="aws_8941cd8ceb13a1a5e2f8" codec="mp3" bitrate="80",Rádio Tágide
@@ -875,6 +881,8 @@ https://nl.digitalrm.pt:8046/stream
 https://stm1.voxhd.com.br:9094/stream
 #EXTINF:-1 station-id="awb_24b9e4c0c40e14f4a99f" stream-id="aws_189b7d1a29c11f39567d" codec="mp3" bitrate="128",Rádio Terra Nova
 http://centova.radio.com.pt:9404/;
+#EXTINF:-1 station-id="awb_61c9acb7eb4d60812486" stream-id="aws_d3d9c3142fa558f04d03" codec="aac" bitrate="96",RÁDIO THE MIC 707
+https://cp-1.owh.radio.br/listen/owh_s35813/radio-mp3
 #EXTINF:-1 station-id="awb_6fc4c3e663a99623a98a" stream-id="aws_f75fb6caa0f4bc25c11a" codec="mp3" bitrate="96",Rádio TM TUCAMAYA
 https://usa6.fastcast4u.com/proxy/tmtucamaya/stream
 #EXTINF:-1 station-id="awb_9ffca4950fd1e4b1f246" stream-id="aws_c626f786457f2e604d0c" codec="mp3" bitrate="192",Rádio Toca a Dançar

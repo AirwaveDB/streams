@@ -569,6 +569,8 @@ https://stream.openbroadcast.ch/16bit.flac
 http://stream.openbroadcast.ch/256.mp3
 #EXTINF:-1 station-id="awb_e08ebe7503e5d2536e51" stream-id="aws_e0b5b2b1d4a403e44d68" codec="mp3" bitrate="128",Option Musique
 http://stream.srg-ssr.ch/m/option-musique/mp3_128
+#EXTINF:-1 station-id="awb_9ae0c0321ab9f8984293" stream-id="aws_d43146cd1c20eac36138" codec="mp3" bitrate="128",Ourradio
+https://c20.radioboss.fm:8761/stream
 #EXTINF:-1 station-id="awb_42fbbf16cb1fe41cc330" stream-id="aws_5467740636171e81dc62" codec="mp3" bitrate="192",Photeo Bistro, Food & Wine FM
 https://photeo.fm/api/stream/photeo-bistro.mp3
 #EXTINF:-1 station-id="awb_adcc36001eb861f9bfb8" stream-id="aws_d1daea9904bf6c404ae2" codec="unknown" bitrate="0",Photeo Chill, Lo-Fi & Classical FM
@@ -1043,7 +1045,7 @@ https://stream.laut.fm/radiosummernight
 https://radio.sunriseradio.ch/listen/radio_sunrise_swiss/radio.mp3
 #EXTINF:-1 station-id="awb_5eb3c6033c2b7e696b91" stream-id="aws_56e2162430fab95ec5dc" codec="mp3" bitrate="128",Radio Svizzera Classica
 http://stream.srg-ssr.ch/m/rsc_it/mp3_128
-#EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_ae9ab0526f47430a7a19" codec="aac" bitrate="96",Radio Swiss Classic
+#EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_ae9ab0526f47430a7a19" codec="aac" bitrate="88",Radio Swiss Classic
 http://stream.srg-ssr.ch/m/rsc_de/aacp_32
 #EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_310e33035952f8d5f8b9" codec="aac" bitrate="88",Radio Swiss Classic
 http://stream.srg-ssr.ch/m/rsc_de/aacp_96
@@ -1153,6 +1155,8 @@ https://radionetplus.ice.infomaniak.ch/radionetplus-high.mp3
 http://radio12.pro-fhi.net/radio/9136/stream
 #EXTINF:-1 station-id="awb_17ecdb1901ac9d897882" stream-id="aws_f9537cdca2c603f687b0" codec="mp3" bitrate="128",Radioswiss
 http://stream.laut.fm/radioswiss
+#EXTINF:-1 station-id="awb_17ecdb1901ac9d897882" stream-id="aws_b0653c87dec0de005267" codec="mp3" bitrate="128",Radioswiss
+https://stream.laut.fm/radioswiss
 #EXTINF:-1 station-id="awb_6fbf9e7be23b99de20e7" stream-id="aws_a6b294b00fefef2aadde" codec="ogg" bitrate="2000",radiox.ch
 https://mp3.radiox.ch/standard.ogg
 #EXTINF:-1 station-id="awb_203511d3424b8c93ee4e" stream-id="aws_c6aab4dc8d2a975a4db1" codec="mp3" bitrate="128",RBG Gospel Music
