@@ -83,12 +83,14 @@ https://rrr.sz.xlcdn.com/?account=fmbrussel&file=fmb988.mp3&type=live&service=ic
 https://buzzradio.ice.infomaniak.ch/buzzradio-128.mp3?ua=Buzz%20Radio%20-%20audio%20player%201
 #EXTINF:-1 station-id="awb_3972b23fb1af9483ebcd" stream-id="aws_ce1d1c467488e3f08975" codec="mp3" bitrate="128",BX1
 https://bx1radio.ice.infomaniak.ch/bx1radio.mp3?4376
-#EXTINF:-1 station-id="awb_97b6913567145ea736c3" stream-id="aws_94a6f55ab8e6a4937f57" codec="mp3" bitrate="128",BXFM
+#EXTINF:-1 station-id="awb_97b6913567145ea736c3" stream-id="aws_94a6f55ab8e6a4937f57" codec="mp3" bitrate="192",BXFM
 https://bxfmradio.ice.infomaniak.ch/bxfmradio-192.mp3
 #EXTINF:-1 station-id="awb_7adbfbd4e20f7de04409" stream-id="aws_ab445c6cb507c762a7d1" codec="mp3" bitrate="192",c_dance
 http://198.100.145.187:18304/;
 #EXTINF:-1 station-id="awb_6062742c82fbef1a4e0f" stream-id="aws_4bbbedc72620eb46d033" codec="mp3" bitrate="192",c-dance retro
 https://s45.myradiostream.com/:18304/;
+#EXTINF:-1 station-id="awb_8548d504cc8e8f5e548b" stream-id="aws_26a3d0ee7bd8da48655e" codec="aac+" bitrate="96",C-Rap
+https://broadcast.sksgroup.com/kif_mcl_aac
 #EXTINF:-1 station-id="awb_8141e8e3f90b920f552c" stream-id="aws_752209bd8a8854dad892" codec="mp3" bitrate="128",Cabaret del Diavolo
 https://stream.zeno.fm/f9bd6n2k7yzuv
 #EXTINF:-1 station-id="awb_2df7bf9468afec9f85c2" stream-id="aws_0b9be643551ec8db40bf" codec="mp3" bitrate="128",Candie
@@ -197,7 +199,7 @@ https://stream.fmgoud.be/fm-goud-noord-limburg
 https://stream.fmgoud.be/fm-goud-maasland
 #EXTINF:-1 station-id="awb_3b5ab8b14881e2aa9693" stream-id="aws_4ab275762dcb81212ec1" codec="mp3" bitrate="192",FM Goud Tenerife
 https://stream.fmgoud.be/fm-goud-tenerife
-#EXTINF:-1 station-id="awb_8ddd19bac1ce159b9d37" stream-id="aws_13bcc8c02ebb0d13ec1c" codec="aac" bitrate="96",Frequence Eghezee
+#EXTINF:-1 station-id="awb_8ddd19bac1ce159b9d37" stream-id="aws_13bcc8c02ebb0d13ec1c" codec="mp3" bitrate="0",Frequence Eghezee
 http://stream.fr-eghezee.be:8054/FE
 #EXTINF:-1 station-id="awb_218b2ceeb7c95f6730af" stream-id="aws_dd17eb17ba2a10c017fe" codec="mp3" bitrate="192",Fréquence Plus Andenne
 http://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
@@ -295,9 +297,9 @@ https://streams.radio.dpgmedia.cloud/redirect/joe_gold/mp3
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_easy.aac?aw_0_1st.skey=1686378120&aw_0_1st.playerid=site-player
 #EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_4b3c4cf519714e66b29d" codec="mp3" bitrate="128",Joe Lage Landen
 https://icecast-qmusicbe-cdp.triple-it.nl/joe_lage_landen.mp3
-#EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_49b943138edc722ae3c8" codec="aac+" bitrate="95",joe lage landen
+#EXTINF:-1 station-id="awb_514c1118ad21818820a5" stream-id="aws_49b943138edc722ae3c8" codec="aac+" bitrate="96",joe lage landen
 https://streams.radio.dpgmedia.cloud/redirect/joe_lage_landen/aac
-#EXTINF:-1 station-id="awb_74a266983bead203b0bf" stream-id="aws_5b3fdf1fc66ee4390667" codec="aac+" bitrate="95",joe top 2000
+#EXTINF:-1 station-id="awb_74a266983bead203b0bf" stream-id="aws_5b3fdf1fc66ee4390667" codec="aac+" bitrate="96",joe top 2000
 https://streams.radio.dpgmedia.cloud/redirect/top2000/aac
 #EXTINF:-1 station-id="awb_8b72a1815b52c0512b44" stream-id="aws_639a612b3649b9cf288c" codec="mp3" bitrate="192",Jouw Radio
 http://luister.jouwradio.be/
@@ -335,11 +337,11 @@ http://eu1.reliastream.com:8033/;
 https://quincy.torontocast.com:3195/stream
 #EXTINF:-1 station-id="awb_9598627334b12c53bb59" stream-id="aws_6446112450faa8895365" codec="mp3" bitrate="192",La Classica
 http://stream.laclassica.be:8023/stream
-#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_365f7db918f48ca2f40b" codec="aac+" bitrate="64",La Classica
+#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_365f7db918f48ca2f40b" codec="aac+" bitrate="63",La Classica
 http://stream.laclassica.be:8023/stream2
 #EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_f8056aa7dc996d3080bf" codec="mp3" bitrate="192",La Classica
 https://stream.laclassica.be:18023/stream
-#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_faa7661630b941f8c489" codec="aac+" bitrate="63",La Classica
+#EXTINF:-1 station-id="awb_caf84323ade2219a3888" stream-id="aws_faa7661630b941f8c489" codec="aac+" bitrate="64",La Classica
 https://stream.laclassica.be:18023/stream2
 #EXTINF:-1 station-id="awb_ceffcb67271944a53ce7" stream-id="aws_696a51771c3bec3077aa" codec="mp3" bitrate="0",La Première - Bruxelles
 http://radios.rtbf.be/laprem1erebxl-128.mp3
@@ -515,7 +517,7 @@ https://live.radiostudio.be/hfl
 https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/aac
 #EXTINF:-1 station-id="awb_5a78c1b2000a5bfd2da4" stream-id="aws_c9fbb1a85ded7858baba" codec="mp3" bitrate="128",Q-Allstars
 https://streams.radio.dpgmedia.cloud/redirect/qbe_allstars/mp3
-#EXTINF:-1 station-id="awb_410ea4c2981409342698" stream-id="aws_23e0b231b2fff6634830" codec="aac+" bitrate="96",Q-Foute Radio
+#EXTINF:-1 station-id="awb_410ea4c2981409342698" stream-id="aws_23e0b231b2fff6634830" codec="aac+" bitrate="95",Q-Foute Radio
 https://icecast-qmusicbe-cdp.triple-it.nl/q-foute-radio.aac?aw_0_1st.skey=1691506785&aw_0_1st.playerid=site-player
 #EXTINF:-1 station-id="awb_410ea4c2981409342698" stream-id="aws_b8fc621f88385d0d86df" codec="mp3" bitrate="128",Q-Foute Radio
 https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3
@@ -689,6 +691,8 @@ http://radiolichtaartaac.beheerstream.nl:8108/stream
 https://stream.laut.fm/radiolimbel
 #EXTINF:-1 station-id="awb_4311f63d8560b12c2dac" stream-id="aws_3a5b1f257b8fc900a230" codec="unknown" bitrate="0",Radio Lorali
 https://lorali.beheerstream.nl/cp/links.php?p=8014&m=pls
+#EXTINF:-1 station-id="awb_9d84b9cf0f2001ba0fca" stream-id="aws_5026a9deec74e79b86bd" codec="mp3" bitrate="192",Radio Lorali Limburg
+https://lorali.beheerstream.nl/8014/stream
 #EXTINF:-1 station-id="awb_4a710d2305f6ab69dcee" stream-id="aws_380118ac3d4ed5898e59" codec="mp3" bitrate="320",Radio LRL
 https://s2.ssl-stream.com/radio/8070/live.mp3
 #EXTINF:-1 station-id="awb_083a73c86b71c4664a6f" stream-id="aws_cf06e1ab3c9d484e274f" codec="mp3" bitrate="160",Radio Ludo
@@ -1207,7 +1211,7 @@ https://a3.asurahosting.com:7370/radio.mp3
 https://zyrmuuzd.beheerstream.nl:8048/stream
 #EXTINF:-1 station-id="awb_e2635908b154dd85b4ec" stream-id="aws_d9e56e49eb931e9eebff" codec="mp3" bitrate="128",Willy
 https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3
-#EXTINF:-1 station-id="awb_48c603ea044e9559d929" stream-id="aws_67fabf10a6dbd08f95d6" codec="aac+" bitrate="95",Willy - aac
+#EXTINF:-1 station-id="awb_48c603ea044e9559d929" stream-id="aws_67fabf10a6dbd08f95d6" codec="aac+" bitrate="96",Willy - aac
 https://streams.radio.dpgmedia.cloud/redirect/willy_be/aac
 #EXTINF:-1 station-id="awb_106021ee271ebbc21aa4" stream-id="aws_f8e5f869fb9b2ffd218a" codec="aac+" bitrate="96",Willy Class X
 https://icecast-qmusicbe-cdp.triple-it.nl/willy-class-x.aac

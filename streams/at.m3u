@@ -141,6 +141,8 @@ https://frontend.streams.arabella.at/arabella-tiamo
 https://frontend.streams.arabella.at/arabella-tiamo/stream/mp3?aggregator=arabella-playlistfile
 #EXTINF:-1 station-id="awb_45ed99d43d044efe43ee" stream-id="aws_6b0c3bbd56eb0992347e" codec="aac" bitrate="0",Arabella wien
 https://frontend.streams.arabella.at/arabella-wien?aggregator=arabella-playlistfile
+#EXTINF:-1 station-id="awb_efb0a7aca8ed8989131c" stream-id="aws_f813990489875addd899" codec="mp3" bitrate="128",Arabella Wiener Schmäh
+https://frontend.streams.arabella.at/arabella-wien/stream/mp3
 #EXTINF:-1 station-id="awb_6d38e206db5fe0d4e806" stream-id="aws_6b51a4ae76acf8ceb614" codec="mp3" bitrate="128",ARBÖ Verkehrsradio
 http://live.datamatix.at:8022/
 #EXTINF:-1 station-id="awb_aae72f5c23bea599ff9d" stream-id="aws_a04b1121cbca0cb1cb7f" codec="aac" bitrate="0",Atnnene sSterewich
@@ -549,8 +551,6 @@ https://pottenhofen.stream.laut.fm/pottenhofen
 https://www.powerfm.org:8443/powerfm.mp3
 #EXTINF:-1 station-id="awb_cc7c9880d905186cb37a" stream-id="aws_7f14b5fa281878acd4db" codec="mp3" bitrate="192",Proton - das freie Radio
 https://radioproton.at:8443/proton
-#EXTINF:-1 station-id="awb_5e05f6480e712c1602dc" stream-id="aws_b298f90f4650f7a2ba73" codec="mp3" bitrate="128",Purzelradio
-https://s5.radio.co/sa760ba7af/listen
 #EXTINF:-1 station-id="awb_3ad4378be5613a8f2cc0" stream-id="aws_ab768e1b18393d149d03" codec="aac" bitrate="0",Radi
 https://edge22.streamonkey.net/oe24-live
 #EXTINF:-1 station-id="awb_b6aa55b7fa094da7c293" stream-id="aws_eb90aaaf6594cb655db6" codec="mp3" bitrate="192",Radino - Mein Kinderradio Wien 103,2
@@ -673,7 +673,7 @@ http://rs2.stream24.org:8120/stream
 https://secureonair.krone.at/rwr.aac
 #EXTINF:-1 station-id="awb_8253dbb046cd6ac2fcfb" stream-id="aws_f8eef5ec0f825ab31070" codec="mp3" bitrate="320",Radio Rudina
 https://azuracast.datea.services:8000/radio.mp3
-#EXTINF:-1 station-id="awb_38236f4e1354e282975e" stream-id="aws_79d94404e77cceb56ff6" codec="mp3" bitrate="192",Radio SOL international
+#EXTINF:-1 station-id="awb_38236f4e1354e282975e" stream-id="aws_79d94404e77cceb56ff6" codec="aac" bitrate="192",Radio SOL international
 https://stream.radiosol.at/webstream
 #EXTINF:-1 station-id="awb_6c5b0f79e6bd1f12a245" stream-id="aws_d7fb7d250c27ea8379f1" codec="mp3" bitrate="192",Radio Steiermark
 https://orf-live.ors-shoutcast.at/stm-q2a
@@ -875,7 +875,7 @@ https://uptheirons.stream.laut.fm/up_the_irons?pl=m3u&t302=2026-08-22_03-05-46&u
 https://s3.radio.co/sc19fd04dc/listen
 #EXTINF:-1 station-id="awb_529a3543f904230140b8" stream-id="aws_600157f757de787e0dc2" codec="mp3" bitrate="128",VillachFM
 https://villachfm.stream.laut.fm/villachfm
-#EXTINF:-1 station-id="awb_79f5eadeeb41ab5a2501" stream-id="aws_5e4e0c7614de82bba243" codec="aac+" bitrate="144",Viyana FM
+#EXTINF:-1 station-id="awb_79f5eadeeb41ab5a2501" stream-id="aws_5e4e0c7614de82bba243" codec="aac+" bitrate="128",Viyana FM
 https://radyo.viyanafm.at/1453/stream
 #EXTINF:-1 station-id="awb_22e854d543eeee6d68f0" stream-id="aws_844bc0792dd9f6a6a599" codec="aac" bitrate="128",ViyanaFM
 https://radyo.viyanafm.at/1453/stream

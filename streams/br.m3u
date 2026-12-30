@@ -29,8 +29,6 @@ https://ice.fabricahost.com.br/1057anapolis?1744807879795
 https://stream3.svrdedicado.org/8016/stream
 #EXTINF:-1 station-id="awb_7ef34ed3e4469077b6e3" stream-id="aws_c09b43c7a4b001d17a91" codec="aac" bitrate="48",107 FM Tatuí
 https://f108.fabricahost.com.br/107fm?f=1787352719N01M0K8C84MSTV2D3Z1X9E8VYR0&tid=01M0K8C84M507PABEHMG7GZ8ZW
-#EXTINF:-1 station-id="awb_7ef34ed3e4469077b6e3" stream-id="aws_508cbbfc2cb8577b4bc8" codec="aac" bitrate="48",107 FM Tatuí
-https://ice.fabricahost.com.br/107fm
 #EXTINF:-1 station-id="awb_902b7649c6fbbaa784c3" stream-id="aws_4e0d2601e862dd5dbb98" codec="aac" bitrate="32",107.5 simplesmente diferente
 https://cast2.youngtech.radio.br/radio/8290/radio
 #EXTINF:-1 station-id="awb_b8c5f276e22629da2896" stream-id="aws_f97cb387f6ac769fc4ea" codec="mp3" bitrate="128",1155doET
@@ -157,6 +155,8 @@ https://radio901.webnimbus.cloud/radioalpha/icecast.audio
 https://radio01.zas.media/8006/stream
 #EXTINF:-1 station-id="awb_0912570692425a2d398f" stream-id="aws_a5bde5d9337815cd7fae" codec="aac+" bitrate="96",Alpha MPB
 https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac
+#EXTINF:-1 station-id="awb_c51bc60f20d94f48070d" stream-id="aws_bc90f480c9dbb144f96e" codec="mp3" bitrate="0",Alta Sintonia
+https://www.altasintonia.com.br/stream
 #EXTINF:-1 station-id="awb_76a17ea3aeaaed6f7161" stream-id="aws_5864e21af6781b2e4a07" codec="mp3" bitrate="128",Alternativa Educadora FM HD - Baixio CE
 http://radio.saopaulo01.com.br:8050/stream
 #EXTINF:-1 station-id="awb_74eea63de077e6eea4b7" stream-id="aws_a19ef2e53f89966a8328" codec="mp3" bitrate="128",Alternativa FM 87.9
@@ -363,6 +363,8 @@ https://stm3.xcast.com.br:8178/stream
 http://sbr1.uppcast.info:9822/stream
 #EXTINF:-1 station-id="awb_fccba9e4f43fcf4b34c2" stream-id="aws_942ca09e92eda62506aa" codec="mp3" bitrate="128",BestRadio Brasil
 https://best.viaflux.com/listen/bestradio_brasil_public/1
+#EXTINF:-1 station-id="awb_6554ed87effb4de8fc90" stream-id="aws_24350619ef0e20c61e29" codec="aac+" bitrate="128",Bezerros FM
+https://sv10.hdradios.net:8616/stream
 #EXTINF:-1 station-id="awb_fb4b22624e0166c07f26" stream-id="aws_e1b0b15fb471a4b13fef" codec="aac+" bitrate="128",BH FM 102,1 MHz ZYC690 (Belo Horizonte - MG)
 https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac
 #EXTINF:-1 station-id="awb_5fb86d9c48d42404865f" stream-id="aws_ced3d822f345647f21e4" codec="mp3" bitrate="128",BH Gospel
@@ -451,7 +453,7 @@ https://cast4.audiostream.com.br:2656/mp3
 https://noar.capinzalfm.com.br/capinzalfm.mp3
 #EXTINF:-1 station-id="awb_61eb456cfc02f63f8911" stream-id="aws_39073566ae08a03fbdfe" codec="mp3" bitrate="256",Capital
 https://stream.radionanet.com/radio/8000/capital
-#EXTINF:-1 station-id="awb_8d858c929889ca85ce84" stream-id="aws_05d0488f12593ae324eb" codec="aac+" bitrate="128",Capital 95 - Campo Grande
+#EXTINF:-1 station-id="awb_8d858c929889ca85ce84" stream-id="aws_05d0488f12593ae324eb" codec="aac+" bitrate="96",Capital 95 - Campo Grande
 https://stm1.srvif.com:7908/stream
 #EXTINF:-1 station-id="awb_2fed6ba3ac14b33f3a13" stream-id="aws_ca3f8a27e397d8fcdf22" codec="mp3" bitrate="128",Capital do Papel Fm - Telêmaco Borba PR
 https://live.paineldj.com.br/proxy/capitaldopapelpr?mp=/stream
@@ -469,7 +471,7 @@ https://stream1.svrdedicado.org/8296/stream?1645883152013=
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_BHAAC.aac
 #EXTINF:-1 station-id="awb_2bd80f792c0763c86e65" stream-id="aws_014c58a42e826c39b6da" codec="aac+" bitrate="32",CBN 104,5 FM Maceió
 http://v3.directradios.com:8229/stream
-#EXTINF:-1 station-id="awb_e08c4ce256f0e1c2599a" stream-id="aws_d6f9142fc98b5180b59e" codec="aac" bitrate="319",CBN Caruaru
+#EXTINF:-1 station-id="awb_e08c4ce256f0e1c2599a" stream-id="aws_d6f9142fc98b5180b59e" codec="aac,h.264" bitrate="2471",CBN Caruaru
 https://video05.logicahost.com.br/cbnradio/cbnradio/playlist.m3u8
 #EXTINF:-1 station-id="awb_c5b61be0693bab0f373a" stream-id="aws_da6298878fd19cc4d35a" codec="aac" bitrate="48",CBN Curitiba
 https://ice.fabricahost.com.br/cbncuritiba
@@ -479,7 +481,7 @@ https://26673.live.streamtheworld.com/CBN_FLOAAC.aac
 http://stm10.conectastm.com:8276/stream
 #EXTINF:-1 station-id="awb_8c7bc6c7c6425cf00276" stream-id="aws_69c5ab7444cbb23cdeb7" codec="aac+" bitrate="32",CBN Maceió
 https://directradios.net/proxy/cbn?mp=%2Fstream&1732631369514=
-#EXTINF:-1 station-id="awb_3440cd32c772511b13f1" stream-id="aws_6b0d8f448ed0ae7da53b" codec="aac" bitrate="3585",CBN Recife
+#EXTINF:-1 station-id="awb_3440cd32c772511b13f1" stream-id="aws_6b0d8f448ed0ae7da53b" codec="aac" bitrate="321",CBN Recife
 https://video09.logicahost.com.br/cbnrecife/cbnrecife/playlist.m3u8
 #EXTINF:-1 station-id="awb_17da8c6ab164c402ed35" stream-id="aws_af600b8dab5dd5031f4a" codec="aac+" bitrate="128",CBN Rio de Janeiro 92.5 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJ_ADP.m3u8
@@ -507,11 +509,13 @@ https://radiosnet.site/stream/centrosulfm
 https://radiosnet.site/stream/cerradoradiopop
 #EXTINF:-1 station-id="awb_cd092393d27cd03b0f0a" stream-id="aws_192f19b7838c382f659f" codec="aac" bitrate="64",Chamamento FM
 https://5a2b083e9f360.streamlock.net/chamamento/chamamento.stream/playlist.m3u8
+#EXTINF:-1 station-id="awb_1e03cfcbe78b5eec9657" stream-id="aws_6f506b84cdcc4425e3aa" codec="mp3" bitrate="128",Charme Soul
+https://centova2.ipstm.net:2199/proxy/charme/stream
 #EXTINF:-1 station-id="awb_2b4c381a08473ba68b9b" stream-id="aws_ebea2529437be2bd6dd2" codec="aac" bitrate="64",Cia FM
 https://ice.fabricahost.com.br/ciafm
 #EXTINF:-1 station-id="awb_c9373ac3866509f608e0" stream-id="aws_cd704fed2d866d62e84e" codec="aac+" bitrate="128",CIDADE 87,9 FM
 https://live.virtualcast.com.br/cidadecamposgerais
-#EXTINF:-1 station-id="awb_86281af142e6994b6b4d" stream-id="aws_14abe3f9bae52f05861d" codec="aac" bitrate="128",Cidade 97 - Campo Grande
+#EXTINF:-1 station-id="awb_86281af142e6994b6b4d" stream-id="aws_14abe3f9bae52f05861d" codec="mp3" bitrate="128",Cidade 97 - Campo Grande
 https://radio.megadj.com.br/listen/cidade97/radio.mp3
 #EXTINF:-1 station-id="awb_be011739b749ff998f96" stream-id="aws_72e198c95c87039a771a" codec="aac" bitrate="128",Cidade 99.1
 https://streaming.livespanel.com:9910/stream
@@ -613,7 +617,7 @@ https://player.conectastreaming.com/proxy/26142
 https://cp-1.owh.radio.br/listen/owh_s34052/radio-mp3
 #EXTINF:-1 station-id="awb_680bb797283e0b3a9a13" stream-id="aws_2a59a6c1ea21c2e14e76" codec="aac" bitrate="64",Correio FM Correio FM Campina Grande
 https://e-spo-106.fabricahost.com.br/98campinagrande?f=1787370738N01M0KSJ4K42PESWXSXPB70EDM9&tid=01M0KSJ4K4KHXWCHENK19GHDF4
-#EXTINF:-1 station-id="awb_92d5f2232067b9530a41" stream-id="aws_0ed80bb47161fb41e5a8" codec="aac" bitrate="160",Costa Azul FM
+#EXTINF:-1 station-id="awb_92d5f2232067b9530a41" stream-id="aws_0ed80bb47161fb41e5a8" codec="aac" bitrate="128",Costa Azul FM
 https://cast2.hoost.com.br:8490/stream
 #EXTINF:-1 station-id="awb_a5eb135a32f61d096a25" stream-id="aws_e622935ad9f0ced98352" codec="mp3" bitrate="64",Costa Sul
 https://costasulfm.acessaradios.com.br/live
@@ -759,12 +763,12 @@ http://stm3.srvif.com:8054/stream
 https://stm7.conectastreaming.com:8476/stream
 #EXTINF:-1 station-id="awb_bd1c570211bafe481b59" stream-id="aws_ec861cf571e9fd2e1ba9" codec="mp3" bitrate="192",Espacial FM - Pará de Minas 105.5 FM
 http://paineldj4.com.br:8300/stream.mp3?type=.mp3
-#EXTINF:-1 station-id="awb_f5981e329ed1b51d3e71" stream-id="aws_ef2ce0f596a9830d0ba9" codec="aac" bitrate="96",ESPAÇO ÊXTASE
-https://cp-1.owh.radio.br/listen/owh_s35409/radio-mp3
 #EXTINF:-1 station-id="awb_b496ed9d5bb4e1c7e848" stream-id="aws_5a3634312bbf50c755ae" codec="mp3" bitrate="64",Espiritismo BH
 http://paineldj4.com.br:8047/stream
 #EXTINF:-1 station-id="awb_eed781b6cae242916e6d" stream-id="aws_4acf4836445d97a717ee" codec="mp3" bitrate="128",Espirito Santo FM
 https://sonicpanel.oficialserver.com/8324/stream
+#EXTINF:-1 station-id="awb_b51bad7b405d8530bd4a" stream-id="aws_563b76ab79b6b24f2014" codec="mp3" bitrate="128",Estação Flashback
+https://centova2.ipstm.net:2199/proxy/flashback/stream
 #EXTINF:-1 station-id="awb_e6980978e1baceb8efe8" stream-id="aws_2ff7917ae785c1a9a66f" codec="aac" bitrate="32",Estação Leme
 https://str.7br.com.br/listen/estacaoleme/stream
 #EXTINF:-1 station-id="awb_8655a799a404a9677fe4" stream-id="aws_a9ed74a0d9386117a405" codec="aac" bitrate="128",Estação Missionária
@@ -849,6 +853,8 @@ http://cast4.audiostream.com.br:8663/mp3
 https://sws.onradio.biz:9972/stream
 #EXTINF:-1 station-id="awb_b9d86b933a4192142276" stream-id="aws_f95aa2b581d90ff7ad2d" codec="aac" bitrate="48",FM Vale Verde
 https://f108.fabricahost.com.br/fmvaleverde?f=1787363181N01M0KJBGEA2MW8RZ0D1SNJQJXA&tid=01M0KJBGEA25HY8T0M5FP3122K
+#EXTINF:-1 station-id="awb_b9d86b933a4192142276" stream-id="aws_78732a9245b9ef19487d" codec="aac" bitrate="48",FM Vale Verde
+https://ice.fabricahost.com.br/fmvaleverde
 #EXTINF:-1 station-id="awb_488fbd88404e85b26261" stream-id="aws_d193819be470fda4a51e" codec="aac+" bitrate="64",FM Verdade 98,7
 https://stm23.xcast.com.br:11038/stream
 #EXTINF:-1 station-id="awb_63a7a1d208bb03b994f7" stream-id="aws_322a157fd8c8267e3e24" codec="aac" bitrate="96",FM Verde Vale
@@ -877,7 +883,7 @@ https://26643.live.streamtheworld.com/FRANCESFM_MACAAC.aac?dist=RadiosNet
 https://srv9.ipstm.net:1528/;%22%3E%3C/audio%3E
 #EXTINF:-1 station-id="awb_910e21d7c3af50627f98" stream-id="aws_4f9256fb571a4fe4470b" codec="mp3" bitrate="224",FRC Fofinho Rock Club Web Radio
 https://foreverinrock.radioca.st/stream
-#EXTINF:-1 station-id="awb_6f18fb83c8d40aa6cee1" stream-id="aws_952524132cd05a4b6890" codec="aac+" bitrate="64",Freestyle Beat
+#EXTINF:-1 station-id="awb_6f18fb83c8d40aa6cee1" stream-id="aws_952524132cd05a4b6890" codec="aac+" bitrate="128",Freestyle Beat
 https://cast3.midiazdx.com.br:7232/stream
 #EXTINF:-1 station-id="awb_9ea3d898c3c64796314b" stream-id="aws_4c6cf88dc426f2ba1818" codec="mp3" bitrate="128",Freestyle Brasil
 https://centova2.ipstm.net/proxy/svyglwqk/;
@@ -899,6 +905,8 @@ https://radiosnet.site/stream/radiofunkgospel
 https://centova57.instainternet.com/proxy/garimpo?mp=%2Fstream
 #EXTINF:-1 station-id="awb_29041bfb2eb17111fd66" stream-id="aws_fffd8154f3facf25d8ac" codec="aac" bitrate="0",Gaúcha Serra
 https://liverdgauserra.rbsdirect.com.br/primary/gau_serra.sdp/chunklist_b32baa2b-bdde-45e8-bf11-b64cac697b0a.m3u8
+#EXTINF:-1 station-id="awb_f89866ae8964406f79d1" stream-id="aws_89e282bbd9bbdb9814e5" codec="mp3" bitrate="128",Gauchinha FM
+https://s46.maxcast.com.br:9113/live
 #EXTINF:-1 station-id="awb_f9cd36f565bfb92a1a06" stream-id="aws_da1a38930cccb1dda6df" codec="aac" bitrate="64",Gay FM Brasil
 https://gayfmbr.mooo.com/listen/gay_fm_br/radio.mp3
 #EXTINF:-1 station-id="awb_555b5724722cc5c05326" stream-id="aws_17a61bae8f1e92cf0d99" codec="aac+" bitrate="64",Gazeta
@@ -909,7 +917,7 @@ https://radio.gazetaanapolis.fm.br/listen/on_line/mp3-high?1744807592276
 https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_LINHARESAAC.aac?dist=web
 #EXTINF:-1 station-id="awb_3f78ac0bf54114615956" stream-id="aws_2b337c124eb910f0c457" codec="mp3" bitrate="0",Gazeta FM SP
 https://static.gazetafm.com.br/uploads/2025/06/01.-ME-AMA-OU-ME-LARGA.mp3
-#EXTINF:-1 station-id="awb_9685abfe1c9208d64ec7" stream-id="aws_52f79e404476d3b8dff9" codec="mp3" bitrate="64",Geografia Rock 2
+#EXTINF:-1 station-id="awb_9685abfe1c9208d64ec7" stream-id="aws_52f79e404476d3b8dff9" codec="mp3" bitrate="128",Geografia Rock 2
 https://stream.zeno.fm/63kdg03m2uhvv
 #EXTINF:-1 station-id="awb_1cc024e4524f17c615ad" stream-id="aws_bb0d6a3a9ef59c653378" codec="aac" bitrate="128",Geração Samba e Pagode
 https://stream.geracaoradios.com.br/listen/samba/radio
@@ -945,11 +953,13 @@ https://centova.svdns.com.br:19418/stream2
 https://stream3.svrdedicado.org/8070/stream
 #EXTINF:-1 station-id="awb_6ec56c90866d745583b6" stream-id="aws_f8278b42361e693c8dcb" codec="mp3" bitrate="64",GOSPEL FM 90.1FM
 https://shoutcast2.s12.com.br:16002/;stream.nsv&type=mp3
+#EXTINF:-1 station-id="awb_1165f32945ff092e31ac" stream-id="aws_34217e4151c4a3f45a95" codec="mp3" bitrate="128",Gospel Max
+https://centova2.ipstm.net:2199/proxy/gospel10/stream
 #EXTINF:-1 station-id="awb_65a333f8f8a97ffa5092" stream-id="aws_7330b0ff44b36688106e" codec="mp3" bitrate="112",GOSPEL TEN
 https://stream.zeno.fm/mp6haue1zf9uv
 #EXTINF:-1 station-id="awb_d4a16b2f16e6ce39de80" stream-id="aws_cfead5150d73f1eb9eef" codec="aac" bitrate="128",Grande Rio FM
 https://streaming.livespanel.com:21007/granderiofm
-#EXTINF:-1 station-id="awb_7986e5f1a9d655147d12" stream-id="aws_140e5e9fb7ee69d5078b" codec="aac" bitrate="128",Grande Rio FM 99,1 Penedo
+#EXTINF:-1 station-id="awb_7986e5f1a9d655147d12" stream-id="aws_140e5e9fb7ee69d5078b" codec="aac" bitrate="96",Grande Rio FM 99,1 Penedo
 https://hts07.brascast.com:10708/live
 #EXTINF:-1 station-id="awb_1e72a79c491f319ba1b1" stream-id="aws_b246352b90d3e673af71" codec="aac" bitrate="48",Grauna FM 95,5
 https://ice.fabricahost.com.br/graunafm
@@ -971,6 +981,8 @@ https://radio.stmsrv.com:8464/stream
 https://s44.maxcast.com.br:8255/live
 #EXTINF:-1 station-id="awb_ca0767c704fe49c6c7be" stream-id="aws_9847c2b6ca6fc98cf962" codec="aac" bitrate="64",Hortêncio FM
 https://8798.brasilstream.com.br/stream
+#EXTINF:-1 station-id="awb_97b4a9ee8ba279638c8e" stream-id="aws_0967c4b0bd6c58eea8d0" codec="mp3" bitrate="128",Hosana
+https://centova2.ipstm.net:2199/proxy/hosana/stream
 #EXTINF:-1 station-id="awb_0c88198c4495dae7b3f8" stream-id="aws_cd9891c23ddc03e0a20d" codec="mp3" bitrate="128",Hot Mix 94.9 FM
 https://stm17.xcast.com.br:10908/stream?type=http
 #EXTINF:-1 station-id="awb_03964739177042988d04" stream-id="aws_abdc2800f92f8aae8872" codec="aac+" bitrate="32",Hot107
@@ -1073,12 +1085,12 @@ https://srv.andradedeveloper.net/listen/jamilwebradio/radio.mp3
 https://stream.zeno.fm/tymbvjlf5atuv
 #EXTINF:-1 station-id="awb_d93c702a48662a9d45d8" stream-id="aws_c95f4c550374011cb558" codec="aac" bitrate="48",Jaraguá FM 101.3
 http://cast.hoost.com.br:9701/stream
-#EXTINF:-1 station-id="awb_0ce3f55f69644eade3b6" stream-id="aws_6830c19c55f0ac066f60" codec="aac" bitrate="64",Jazz Medley Webradio
+#EXTINF:-1 station-id="awb_0ce3f55f69644eade3b6" stream-id="aws_6830c19c55f0ac066f60" codec="aac+" bitrate="64",Jazz Medley Webradio
 http://server01.ouvir.radio.br:8006/stream
 #EXTINF:-1 station-id="awb_8c35ae181a43f8ce2389" stream-id="aws_25efdecce850a84d0039" codec="aac+" bitrate="40",JB FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
 #EXTINF:-1 station-id="awb_8c35ae181a43f8ce2389" stream-id="aws_db9d790550a89fa20c74" codec="aac+" bitrate="48",JB.FM
-http://27363.live.streamtheworld.com/JBFMAAC_SC
+http://24373.live.streamtheworld.com/JBFMAAC_SC
 #EXTINF:-1 station-id="awb_e39e451e2800939ccdc0" stream-id="aws_1159e1d64871d690fa05" codec="mp3" bitrate="128",Jean Majolo Player
 http://jeanmajolo.com.br:8000/radio
 #EXTINF:-1 station-id="awb_dda48a99c7ee61eb6b03" stream-id="aws_d318df5286d7051be43a" codec="mp3" bitrate="128",Joli Bossa & Jazz
@@ -1113,6 +1125,8 @@ https://cast4.audiostream.com.br:20004/jp95
 http://shout35.crossradio.com.br:8012/
 #EXTINF:-1 station-id="awb_e378729c3e29031f8d6b" stream-id="aws_1e1ec952379f917f7ddd" codec="aac+" bitrate="128",Jovem Pan Aracaju 88,7 FM
 https://8060.brasilstream.com.br/stream
+#EXTINF:-1 station-id="awb_937c2a6ef25137828ea6" stream-id="aws_7fac02d7b1614501c4de" codec="aac+" bitrate="64",Jovem Pan Barra Bonita FM
+https://cc6.streammaximum.com/proxy/stream1243/stream
 #EXTINF:-1 station-id="awb_ec06e7fd6ea1dfff1ac3" stream-id="aws_ff15999c7d0cc2fee945" codec="mp3" bitrate="128",Jovem Pan BH
 https://8062.brasilstream.com.br/mp3
 #EXTINF:-1 station-id="awb_ec06e7fd6ea1dfff1ac3" stream-id="aws_78ea799cc03840783a04" codec="aac" bitrate="64",Jovem Pan BH
@@ -1165,8 +1179,6 @@ http://centova6.ciclanohost.com.br:9256/
 https://stream.zeno.fm/43860g0v0uhvv
 #EXTINF:-1 station-id="awb_1fba313e5732fe544602" stream-id="aws_cde824c03ac8c149e731" codec="aac" bitrate="96",Jovem pan são jose dos campos
 https://r15.ciclano.io/proxy/radiomu1/stream
-#EXTINF:-1 station-id="awb_57030ec28e7e9a168cff" stream-id="aws_180bb5511ccfdfa7a6df" codec="mp3" bitrate="128",Kacopi Web Rádio
-https://radio.kacopi.com.br/radio
 #EXTINF:-1 station-id="awb_ffda63abc391eb002eb5" stream-id="aws_4637d7598eb7024eedc0" codec="mp3" bitrate="192",Karachi FM
 https://cast5.asurahosting.com/proxy/imran/stream
 #EXTINF:-1 station-id="awb_cc9198a3e7bbfa5f295c" stream-id="aws_93659ac2fc13b7105d3f" codec="mp3" bitrate="320",KAZA FM
@@ -1183,8 +1195,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM_A
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFMAAC.aac?1655609055880
 #EXTINF:-1 station-id="awb_808305fed12c5615aff4" stream-id="aws_063cfbd006fba0c8fc39" codec="aac" bitrate="96",KVOX Digital
 https://painel.srvgarcia.info/listen/kvox/stream
-#EXTINF:-1 station-id="awb_b628187f377667f36fde" stream-id="aws_ca2fc34f582709a620cd" codec="mp3" bitrate="128",KWR - Kacopi Web Radiio
-https://radio.kacopi.com.br/radio
 #EXTINF:-1 station-id="awb_cf5480c5f6f56f4232c1" stream-id="aws_a6df47bf1e57099c8fb1" codec="mp3" bitrate="96",La Sorella FM
 https://r6.ciclano.io/proxy/clic90/stream41330
 #EXTINF:-1 station-id="awb_2252a5f52f03da494086" stream-id="aws_f275a054bcb178ecd518" codec="aac" bitrate="64",LASER 93.3
@@ -1200,7 +1210,7 @@ https://s09.maxcast.com.br:8122/live
 #EXTINF:-1 station-id="awb_57f146e564b3eb804976" stream-id="aws_4126556c72fe0f9033cb" codec="mp3" bitrate="96",Liberdade (Porto Alegre)
 http://cast4.audiostream.com.br:8655/mp3
 #EXTINF:-1 station-id="awb_3b3c3aef849564357ce8" stream-id="aws_801c93f551fa9507014f" codec="aac" bitrate="128",Liberdade 92.9 (Belo Horizonte - MG)
-http://srv14.brasilstream.com.br:8335/stream
+http://srv15.brasilstream.com.br:8335/stream
 #EXTINF:-1 station-id="awb_8c8fa7d6b8747ad28681" stream-id="aws_de12fefdd2d6bd2eb727" codec="aac,h.264" bitrate="0",Liberdade101
 https://stmv1.srvstm.com/jorge5119/jorge5119/playlist.m3u8
 #EXTINF:-1 station-id="awb_e96e9a32bc0d31ca563e" stream-id="aws_0a156fda899d730e4962" codec="aac+" bitrate="128",Líder FM miraguai
@@ -1253,7 +1263,7 @@ https://stream.zeno.fm/z6w4zbvs4a0uv
 https://centova2.svdns.com.br:20029/stream
 #EXTINF:-1 station-id="awb_78f922f72e4f712d251b" stream-id="aws_e46645c7a62d9c49653b" codec="mp3" bitrate="320",MAGIC BOXX RADIO
 https://radio.mboxxradio.com/listen/magic-boxx-radio/radio.mp3
-#EXTINF:-1 station-id="awb_93f71fed57428d6cd095" stream-id="aws_e04f7c8543ab8a9cb6f0" codec="aac+" bitrate="64",Maior Amor
+#EXTINF:-1 station-id="awb_93f71fed57428d6cd095" stream-id="aws_e04f7c8543ab8a9cb6f0" codec="aac+" bitrate="96",Maior Amor
 https://tgaurl.com.br/maioramor
 #EXTINF:-1 station-id="awb_666826151948d6dd5d37" stream-id="aws_a50f25f8b051cc730b7e" codec="ogg" bitrate="0",MAIS EXTRA HD
 https://ec5.yesstreaming.net:1740/stream
@@ -1393,10 +1403,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_POAAAC.a
 https://virtues.live:8184/stream
 #EXTINF:-1 station-id="awb_09fe16a3734ab9201266" stream-id="aws_0c678bfa856f8af5e960" codec="mp3" bitrate="128",Mix Fm Teresina
 https://webradio.amsolution.com.br/radio/8080/mix
+#EXTINF:-1 station-id="awb_1803d7e6227c6604d288" stream-id="aws_bb279de4a4214baedec8" codec="aac+" bitrate="48",Mix Rio 102.1 Rio de Janeiro, RJ
+http://24233.live.streamtheworld.com/MIXRIOAAC_SC
 #EXTINF:-1 station-id="awb_1803d7e6227c6604d288" stream-id="aws_4b7ef44946166200f0a1" codec="aac+" bitrate="48",Mix Rio 102.1 Rio de Janeiro, RJ
 http://26563.live.streamtheworld.com:3690/MIXRIOAAC_SC
-#EXTINF:-1 station-id="awb_1803d7e6227c6604d288" stream-id="aws_bb279de4a4214baedec8" codec="aac+" bitrate="48",Mix Rio 102.1 Rio de Janeiro, RJ
-http://27443.live.streamtheworld.com/MIXRIOAAC_SC
 #EXTINF:-1 station-id="awb_86d298a89e8985b33855" stream-id="aws_1a7ff56a2e23b3c6195c" codec="aac+" bitrate="64",MIX São Paulo
 https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac?dist=mix-web-player-radio-ao-vivo&934992.6600449783
 #EXTINF:-1 station-id="awb_cebd8165bb79e6bb82a8" stream-id="aws_56792502a9e7540b056e" codec="aac" bitrate="128",MIX80
@@ -1521,16 +1531,12 @@ https://8498.brasilstream.com.br/stream?origem=site&t=1794697394401
 https://stream.zeno.fm/cy6ivwjhcbfuv
 #EXTINF:-1 station-id="awb_9bab2d7d4eebc69f1ba3" stream-id="aws_302e06cf2459d13438a2" codec="mp3" bitrate="128",Nova Áudio Rock
 https://stream.zeno.fm/dzoltuwg0sntv
-#EXTINF:-1 station-id="awb_efba3540f419af89c096" stream-id="aws_7f4879c371c051fd5d02" codec="aac+" bitrate="48",Nova Brasil 106,5 FM Maceió
-https://26643.live.streamtheworld.com/NOVABRASIL_MACAAC.aac?dist=RadiosNet
-#EXTINF:-1 station-id="awb_1b4e30ad35218aa784e4" stream-id="aws_0750c41867690ec1f541" codec="aac+" bitrate="48",Nova Brasil FM - Maceió
-https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_MACAAC.aac
 #EXTINF:-1 station-id="awb_ca49643883b589a2c67f" stream-id="aws_da1ef55fee62ea6a5199" codec="aac+" bitrate="64",Nova Brasil FM 93.5 Aracaju
 http://27323.live.streamtheworld.com/NOVABRASIL_ARACAJUAAC_SC
 #EXTINF:-1 station-id="awb_f1f690d3e965a851e79f" stream-id="aws_22bf5d5ce2d161092183" codec="aac+" bitrate="48",Nova Brasil FM Brasília, DF (ZYC476, 97,5 MHz)
-http://24493.live.streamtheworld.com/NOVABRASIL_BSBAAC_SC
+http://24273.live.streamtheworld.com/NOVABRASIL_BSBAAC_SC
 #EXTINF:-1 station-id="awb_1bd022093ba06e0496f4" stream-id="aws_c486e074d05bb05815f9" codec="aac+" bitrate="48",Nova Brasil FM Recife (ZYD241, 94,3 MHz FM)
-http://27573.live.streamtheworld.com/NOVABRASIL_RECAAC_SC
+http://26663.live.streamtheworld.com/NOVABRASIL_RECAAC_SC
 #EXTINF:-1 station-id="awb_778ebf37c42cc044eb72" stream-id="aws_3258818b88bc75e3d0b2" codec="aac+" bitrate="48",Nova Brasil FM Salvador
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SSAAAC.aac?dist=cadena-app
 #EXTINF:-1 station-id="awb_778ebf37c42cc044eb72" stream-id="aws_2e9100910b6ba70ae812" codec="mp3" bitrate="128",Nova Brasil FM Salvador
@@ -1633,10 +1639,6 @@ https://ec5.yesstreaming.net:1360/stream
 https://mais-tuner-replay-production.up.railway.app/live/p7
 #EXTINF:-1 station-id="awb_44f4d548784ff49f0e7a" stream-id="aws_d55a6cf5ce3509320936" codec="aac" bitrate="135",P8 The Anthemz
 https://mais-tuner-replay-production.up.railway.app/live/p8anthemz
-#EXTINF:-1 station-id="awb_210a6d531e0d25de6582" stream-id="aws_534b5edd6e9b487012e2" codec="aac" bitrate="64",P8 The Anthemz Goiânia
-https://stream.zeno.fm/u95ve61rmm0uv
-#EXTINF:-1 station-id="awb_39b51f64b82633399db8" stream-id="aws_a6c3b59df821444cf458" codec="aac" bitrate="135",P8 The Anthemz Rio Branco
-https://mais-tuner-replay-production.up.railway.app/live/p8riobranco
 #EXTINF:-1 station-id="awb_0498224be56a51a4d669" stream-id="aws_1a2c88764ffdc0f4f733" codec="mp3" bitrate="128",Pagode pra Valer
 https://stm15.xcast.com.br:12534/;
 #EXTINF:-1 station-id="awb_db94686c009076383072" stream-id="aws_9e5020a7f223151853f8" codec="mp3" bitrate="128",Painel News
@@ -1727,11 +1729,13 @@ https://stream.zenolive.com/92ptm8uua2zuv.aac
 http://streaming01.hstbr.net:8206/live
 #EXTINF:-1 station-id="awb_77dc4d705d57ab4cc1ea" stream-id="aws_7faeda12c6f3c034f2c0" codec="mp3" bitrate="128",Portal da Tradição
 https://servidor18-3.brlogic.com:8486/live?source=website
+#EXTINF:-1 station-id="awb_06133c2084b8b2fa3fbc" stream-id="aws_df6360dc9a2215acafe3" codec="mp3" bitrate="128",Portaria
+https://centova2.ipstm.net:2199/proxy/portaria/stream
 #EXTINF:-1 station-id="awb_63b8a577398bbbecf128" stream-id="aws_ea3129deb5f5e45068e1" codec="aac+" bitrate="320",Porto Uniao FM 87,9
 https://stm4.xcast.com.br:12006/stream
 #EXTINF:-1 station-id="awb_a8ec22883453de357264" stream-id="aws_d6919e839255ad218abf" codec="mp3" bitrate="96",Positividade FM
 https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC
-#EXTINF:-1 station-id="awb_87d6c2e0c95fdc205168" stream-id="aws_257c04cc6dd674dee592" codec="aac+" bitrate="104",Power Web Radio
+#EXTINF:-1 station-id="awb_87d6c2e0c95fdc205168" stream-id="aws_257c04cc6dd674dee592" codec="aac+" bitrate="96",Power Web Radio
 https://live9.livemus.com.br:27460/stream
 #EXTINF:-1 station-id="awb_9d4414d3c468f690c438" stream-id="aws_e319c2a14c6d006a2b8b" codec="mp3" bitrate="0",PRAIA RADIO
 https://derlei-bots.vanderlei-higinno2.chatgpt.site/api/listen/5123766949cc45409758c4825d9f82e0/radio.mp3
@@ -1893,8 +1897,6 @@ https://stream-152.zeno.fm/2sjailcvap5vv
 https://stream-152.zeno.fm/2sjailcvap5vv?zs=GOuhZDBZQhqcmSc7sA75YQ
 #EXTINF:-1 station-id="awb_8b98c61e595ed2e7ac99" stream-id="aws_d2ce08889c29c9a6dc4a" codec="aac" bitrate="128",Rádio Adora Top
 https://radiosnet.site/stream/radioadoratop
-#EXTINF:-1 station-id="awb_dc934f29a1b5fc678eef" stream-id="aws_ea1c15a4ffa17cbf5451" codec="mp3" bitrate="320",Rádio Adora+
-https://stm2.sradios.com.br:7058/stream
 #EXTINF:-1 station-id="awb_279dca4a74f86bb57da1" stream-id="aws_8b23009453a183219c22" codec="aac" bitrate="64",Rádio Adorai Alto Vale
 https://hts02.brascast.com:8682/stream
 #EXTINF:-1 station-id="awb_0ad7946fb1318e9a3280" stream-id="aws_f28ab7a69b2997bb43b7" codec="aac" bitrate="64",Rádio Advento
@@ -1979,6 +1981,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADA
 https://stm25.xcast.com.br:9524/stream
 #EXTINF:-1 station-id="awb_909fe27499e8f7fc0694" stream-id="aws_ee13a1b49c264c38b0f3" codec="aac" bitrate="128",Rádio Alvorada Gospel
 https://radiosnet.site/stream/radioalvoradagospel
+#EXTINF:-1 station-id="awb_9a29690c6aeac01b0eef" stream-id="aws_b4f592227bfcb628ecd3" codec="aac+" bitrate="64",Rádio AM News
+https://stm17.painelcast.com:7442/stream
 #EXTINF:-1 station-id="awb_b1674aef8a8a37d0e025" stream-id="aws_6dfd94a605516af11f38" codec="mp3" bitrate="96",Rádio Amado Batista
 https://stream-282.surfernetwork.com/aeab6tt0yqruv
 #EXTINF:-1 station-id="awb_5fa0857f0e7ec8763c75" stream-id="aws_12cfb12dbaec20a1acfc" codec="aac+" bitrate="32",Rádio Amazonas Amapa
@@ -2173,7 +2177,7 @@ https://srv3.soundstream.com.br/listen/radiobizz/live?1756361146947=
 https://s12.maxcast.com.br:8086/live
 #EXTINF:-1 station-id="awb_51ecbea5efa465da54de" stream-id="aws_f6420520fb31564ad612" codec="aac" bitrate="128",Rádio Black Chic
 https://s42.maxcast.com.br:8324/live
-#EXTINF:-1 station-id="awb_755bfbccb8ec2b2b270a" stream-id="aws_08edd92e7ff67f0d2310" codec="aac+" bitrate="64",Rádio Black Finesse
+#EXTINF:-1 station-id="awb_755bfbccb8ec2b2b270a" stream-id="aws_08edd92e7ff67f0d2310" codec="aac" bitrate="64",Rádio Black Finesse
 https://servidor36.brlogic.com:8446/live
 #EXTINF:-1 station-id="awb_95feac53947583b48b73" stream-id="aws_09720c4de0cf05c77980" codec="mp3" bitrate="128",Radio Black FM
 https://servidor35-5.brlogic.com:8470/live
@@ -2275,6 +2279,8 @@ https://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
 http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
 #EXTINF:-1 station-id="awb_6c21922fc6f6b526537b" stream-id="aws_59d5cb61879ee168f751" codec="aac+" bitrate="0",Rádio Câmara de Salvador
 https://play.radio.br:8089/cms/cms/icecast.audio
+#EXTINF:-1 station-id="awb_2b7b7954faeaf86005a4" stream-id="aws_628e28e62b361903988b" codec="mp3" bitrate="128",Rádio Cambirela - Virtual,mas real.
+https://stm1.srvif.com:7244/stream
 #EXTINF:-1 station-id="awb_c2d595a861ef415d6be2" stream-id="aws_e6d2b74390240356f1b8" codec="aac" bitrate="64",Rádio Cambuca FM
 https://sonicpanel.oficialserver.com/8038/stream
 #EXTINF:-1 station-id="awb_afceca0a72864127936b" stream-id="aws_3334a0cd5a3530ac74db" codec="aac" bitrate="128",Rádio Cametá Gospel
@@ -2315,8 +2321,6 @@ http://stm16.xcast.com.br:7208/;
 https://radiosnet.site/stream/radiocapitalgospel
 #EXTINF:-1 station-id="awb_37d9edf4988a62c2d7b5" stream-id="aws_8c3b1c7351c6e7b33754" codec="mp3" bitrate="128",Rádio Capital Rio
 https://stream3.svrdedicado.org/8040/stream
-#EXTINF:-1 station-id="awb_5b3a784c7b0b95676d5c" stream-id="aws_e11c1a8773a97c82081b" codec="mp3" bitrate="64",Rádio Carioca Futebol
-https://stm23.srvaudio.com.br:9456/
 #EXTINF:-1 station-id="awb_f91965f236dd7a1688a9" stream-id="aws_d61dbc2ea5a0b6820240" codec="mp3" bitrate="128",Rádio Carismas Teresina
 https://player.voxtreamhd.com.br/proxy/8728/type=mp3
 #EXTINF:-1 station-id="awb_886dae218aa758c32eb7" stream-id="aws_c7927e4e47b45925faf7" codec="aac+" bitrate="128",Radio Carolina FM
@@ -2353,7 +2357,7 @@ https://radiocbs.vanderson.net.br/streamcbs
 https://9595.brasilstream.com.br/stream
 #EXTINF:-1 station-id="awb_fb5d86a9d272bf184b75" stream-id="aws_63624936a7cc122595eb" codec="aac" bitrate="96",Radio CDL FM
 https://9595.brasilstream.com.br/stream?identifica=6604881056089703000
-#EXTINF:-1 station-id="awb_c8d1fd53cea043fb3493" stream-id="aws_f5888f1d693a48e5aabc" codec="mp3" bitrate="0",Rádio CEADEP
+#EXTINF:-1 station-id="awb_c8d1fd53cea043fb3493" stream-id="aws_f5888f1d693a48e5aabc" codec="aac" bitrate="128",Rádio CEADEP
 https://radiosnet.site/stream/radioceadep
 #EXTINF:-1 station-id="awb_b77118f81daf2e3ba295" stream-id="aws_226a83e0a8abcbe40572" codec="mp3" bitrate="96",Rádio Celeste
 https://servidor15-4.brlogic.com:7072/live
@@ -2443,6 +2447,8 @@ https://centova2.svdns.com.br:20025/
 https://stm11.painelcast.com:7530/stream
 #EXTINF:-1 station-id="awb_60e5c809c376121467ed" stream-id="aws_952b0b5d2379fd32c03c" codec="aac+" bitrate="64",Rádio Classicos Sertanejos
 https://player.streaminghd.net.br/ssl.php?p=11554&s=stm1
+#EXTINF:-1 station-id="awb_ef637627016db4bdba01" stream-id="aws_0d466a99053c68df67ea" codec="aac" bitrate="128",Rádio Clécio FM
+https://stream.zeno.fm/h4ce56t8p4yvv
 #EXTINF:-1 station-id="awb_c0eb50dcab5b493ef461" stream-id="aws_945c7010d434d0d40e2a" codec="mp3" bitrate="128",Rádio Click 106.5 FM
 https://8535.brasilstream.com.br/stream
 #EXTINF:-1 station-id="awb_14030d5855dff64f7c9f" stream-id="aws_ad185096d09230851d2b" codec="aac" bitrate="128",Radio Click Gospel
@@ -2487,7 +2493,7 @@ https://stm04.virtualcast.com.br:8024/colmeiamaringa?1771884660703
 https://ice.fabricahost.com.br/colmeiaam
 #EXTINF:-1 station-id="awb_f262147c597ae942c88c" stream-id="aws_aeb3cfbb5e573569d76d" codec="aac+" bitrate="128",Rádio Cometa Super Hits
 https://live8.livemus.com.br:27120/
-#EXTINF:-1 station-id="awb_bddcd136746c67926146" stream-id="aws_3110c194143aa247c0b6" codec="aac+" bitrate="88",Radio Comunidade FM
+#EXTINF:-1 station-id="awb_bddcd136746c67926146" stream-id="aws_3110c194143aa247c0b6" codec="aac+" bitrate="96",Radio Comunidade FM
 https://04.painelstreaming.com.br:27086/
 #EXTINF:-1 station-id="awb_995d861b3199bc0987e1" stream-id="aws_e1829b7d3b1d3f1c6a1a" codec="mp3" bitrate="96",Radio comunidade web
 https://stream-153.zeno.fm/frw8951ckwntv
@@ -2495,7 +2501,7 @@ https://stream-153.zeno.fm/frw8951ckwntv
 https://fm.radioaconchego.org/
 #EXTINF:-1 station-id="awb_3f9fc1d7caecf0a48b0d" stream-id="aws_390f6656fbbd6f072cd0" codec="aac" bitrate="32",Rádio COMUNITARIA FM
 https://servidor22-4.brlogic.com:8716/live
-#EXTINF:-1 station-id="awb_9091bd492d71f1f26ebd" stream-id="aws_978b12e7faf4d648e6d9" codec="unknown" bitrate="250",Rádio Comunitária FM Cidade
+#EXTINF:-1 station-id="awb_9091bd492d71f1f26ebd" stream-id="aws_978b12e7faf4d648e6d9" codec="aac" bitrate="65",Rádio Comunitária FM Cidade
 https://5a57bda70564a.streamlock.net/fmcidadepbhd/fmcidadepbhd.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_5f174301d3d27e6688ba" stream-id="aws_d97911e350fa8e8ab81a" codec="mp3" bitrate="80",Rádio Comunitária Santa Cruz 105.9 FM
 http://paineldj.com.br:9218/stream
@@ -2687,8 +2693,6 @@ https://sonicpanel.oficialserver.com/8314/stream
 https://stream1.svrdedicado.org/8250/stream
 #EXTINF:-1 station-id="awb_6c1b01b143ed41928d20" stream-id="aws_cfab75ad382100300a62" codec="mp3" bitrate="192",Rádio Drops
 https://radio.sum.api.br/listen/radio_drops/radio.mp3
-#EXTINF:-1 station-id="awb_6c1b01b143ed41928d20" stream-id="aws_1b1aad7e52a9192cb191" codec="mp3" bitrate="0",Rádio Drops
-https://stream.radiojar.com/ygz2ha63w2quv
 #EXTINF:-1 station-id="awb_7989ef3c4a23644b5594" stream-id="aws_525a167ea2506aacee38" codec="aac+" bitrate="128",Radio DuBalacobaco
 https://stream1.radiodubalacobaco.com.br/mobile
 #EXTINF:-1 station-id="awb_2a27ae32c4db3da711d7" stream-id="aws_97aa1e55406dbc135e38" codec="aac+" bitrate="104",Rádio Duka
@@ -2697,11 +2701,13 @@ https://player.voxhd.com.br/proxy/7726/stream
 https://radio02.zas.media/proxy/imprensa/stream
 #EXTINF:-1 station-id="awb_966a9c11db5eecef241a" stream-id="aws_02bcd2cde433f43ee30f" codec="aac" bitrate="64",Radio Ecletica FV
 https://stream.zeno.fm/9hkkr2y4b0quv
+#EXTINF:-1 station-id="awb_f92d1fcbbfcac39a75e4" stream-id="aws_09de5c16f51a4cc97870" codec="mp3" bitrate="64",Rádio Ecológica FM 98,7 Mhz (São João Del Rei - MG)
+https://server06.srvsh.com.br:7440/stream
 #EXTINF:-1 station-id="awb_21bbcfc708b506c9a12c" stream-id="aws_bcc85bde2d8a41206c19" codec="mp3" bitrate="128",Rádio Ed Tudo Um Pouco
 https://stm6.voxhd.com.br:8704/
 #EXTINF:-1 station-id="awb_ec04e73019c91f718ca3" stream-id="aws_899bf6438c9063dae76e" codec="aac+" bitrate="128",Rádio EDM
 https://stm16.xcast.com.br:7454/
-#EXTINF:-1 station-id="awb_3e49feb81a2e0b315fdb" stream-id="aws_b3b0e6660fe85b411143" codec="aac+" bitrate="160",Rádio Educacao Rural
+#EXTINF:-1 station-id="awb_3e49feb81a2e0b315fdb" stream-id="aws_b3b0e6660fe85b411143" codec="aac+" bitrate="224",Rádio Educacao Rural
 https://stream.jmhost.com.br/radio/8340/stream/1
 #EXTINF:-1 station-id="awb_986cef0d3b58a6b4a39c" stream-id="aws_610f5fa1c1a774c666c9" codec="aac" bitrate="128",Radio Educadora 88.5 FM - Conceicao do Jacuipe
 http://45.179.90.65:9100/stream
@@ -2777,14 +2783,14 @@ https://radiosnet.site/stream/radioestacaogospeloficial
 https://radiosnet.site/stream/radioestacaogospel
 #EXTINF:-1 station-id="awb_4f54f0d1613e1e717d04" stream-id="aws_821760f6af16df59280c" codec="aac" bitrate="128",Rádio Estação Pop
 https://s46.maxcast.com.br:8026/live?1771884575757
-#EXTINF:-1 station-id="awb_4924875d3bd8c40b6b59" stream-id="aws_51ddfe19e1ca8b0a46dd" codec="aac+" bitrate="32",Rádio Estação Reggae
-http://13.stmip.in:27472/
 #EXTINF:-1 station-id="awb_a9e6c546c8b0d43f0694" stream-id="aws_87712a4ca967648b5ef1" codec="mp3" bitrate="128",Rádio Estádio
 https://stm5.painelcast.com:7556/stream
 #EXTINF:-1 station-id="awb_a342dfb9ec362fdb109f" stream-id="aws_3cb5c0ed3e17d8e0a7b9" codec="aac" bitrate="128",Rádio Estância FM São Lourenço MG
 https://r13.ciclano.io/proxy/radioes1/stream?1784414437274
 #EXTINF:-1 station-id="awb_598c94c34caf832d0356" stream-id="aws_b7e9442083691422fb53" codec="aac" bitrate="128",Rádio Estereosom FM
 https://ice.fabricahost.com.br/estereosom
+#EXTINF:-1 station-id="awb_859a0472bcabf1991a21" stream-id="aws_e1ac9bd4e7259b06ee77" codec="mp3" bitrate="80",Radio Estilo Leblon
+http://198.58.98.83:8193/stream
 #EXTINF:-1 station-id="awb_8b8b2728283d06226db7" stream-id="aws_63714704672417333a7c" codec="aac" bitrate="128",Rádio Estilo Mix
 https://radiosnet.site/stream/radioestilomix
 #EXTINF:-1 station-id="awb_c99cab618861756d9bd4" stream-id="aws_d53afd67740b09223975" codec="mp3" bitrate="96",Rádio Estoica
@@ -2847,6 +2853,8 @@ https://stream.zeno.fm/srvff6a6aa9uv
 https://stream2.svrdedicado.org/8168/stream
 #EXTINF:-1 station-id="awb_5ed82a28ddd81e8d36b7" stream-id="aws_3b3a046a40e9cba05fed" codec="mp3" bitrate="128",Rádio FM 93.1
 https://player.conectastreaming.com/proxy/6708
+#EXTINF:-1 station-id="awb_5b22c1d25ec7b2b8e999" stream-id="aws_e6a4d4cecb2ecf57419e" codec="aac" bitrate="64",Rádio FM 95
+https://ice.fabricahost.com.br/radio95fm
 #EXTINF:-1 station-id="awb_0aac58db6b959468f1f9" stream-id="aws_c2d0e4a506d1be480c67" codec="aac+" bitrate="128",Rádio FM 97
 https://radio.saopaulo01.com.br/8164/stream
 #EXTINF:-1 station-id="awb_1f50fdea9bcd516a6e4f" stream-id="aws_67a7d7cf245215fcf8a3" codec="aac" bitrate="128",Rádio FM 99
@@ -2907,7 +2915,7 @@ https://radiosnet.site/stream/radiofronteirasgospel
 https://8549.brasilstream.com.br/stream
 #EXTINF:-1 station-id="awb_af9e6f0786c7845daedf" stream-id="aws_4eaba4419328eed2cbad" codec="mp3" bitrate="128",RADIO FUNK DIGITAL SP
 https://stream.zeno.fm/0o2cavmaejnvv
-#EXTINF:-1 station-id="awb_078b1c7e3889792763e2" stream-id="aws_c81eff26b6f5c6bfe49d" codec="mp3" bitrate="128",Rádio Furacão 2000
+#EXTINF:-1 station-id="awb_078b1c7e3889792763e2" stream-id="aws_c81eff26b6f5c6bfe49d" codec="mp3" bitrate="192",Rádio Furacão 2000
 https://servidor24-1.brlogic.com:7516/live?source=website
 #EXTINF:-1 station-id="awb_632cb245a03e3ce1625c" stream-id="aws_230d8635151f244d5a19" codec="mp3" bitrate="128",Radio Fut Music
 http://stm4.voxhd.com.br:7086/
@@ -3029,7 +3037,7 @@ https://stm4.xcast.com.br:6858/stream
 https://sonicpanel.oficialserver.com:7004/;stream.nsv&type=ac+
 #EXTINF:-1 station-id="awb_c0d400866875a0c56e20" stream-id="aws_0137b80a000bb4b53bc1" codec="aac" bitrate="128",Rádio Grapiúna Rock
 https://s17.maxcast.com.br:8683/live
-#EXTINF:-1 station-id="awb_8c38e401ebd96b502b7d" stream-id="aws_dbfb9f588132753d4e6d" codec="aac+" bitrate="104",Rádio Gravatá FM
+#EXTINF:-1 station-id="awb_8c38e401ebd96b502b7d" stream-id="aws_dbfb9f588132753d4e6d" codec="aac+" bitrate="96",Rádio Gravatá FM
 https://s01.taaqui.org:8870/
 #EXTINF:-1 station-id="awb_6a2059b49644182953b2" stream-id="aws_f7d62ac7806327b64dd0" codec="mp3" bitrate="128",Rádio Graviola
 http://servidor30.brlogic.com:8262/live
@@ -3075,7 +3083,7 @@ https://stm1.srvif.com:13938/stream
 https://radiosnet.site/stream/reliquiasgospel
 #EXTINF:-1 station-id="awb_999e9637b325699c8129" stream-id="aws_479fa7c548a3f74c08d1" codec="aac+" bitrate="128",Rádio Hits 106.9 FM
 https://wz7.servidoresbrasil.com:9984/stream?1771864365030
-#EXTINF:-1 station-id="awb_4272bd495e2decaa7fbf" stream-id="aws_8d7699f1b14b7329a8d6" codec="mp3" bitrate="64",Rádio Hits 87.9 FM
+#EXTINF:-1 station-id="awb_4272bd495e2decaa7fbf" stream-id="aws_8d7699f1b14b7329a8d6" codec="aac+" bitrate="128",Rádio Hits 87.9 FM
 https://stm24.srvaudio.com.br:10082/stream?1771863883280
 #EXTINF:-1 station-id="awb_5b803cc72d1c92a34ade" stream-id="aws_f5017e39a52d5afbb024" codec="aac" bitrate="128",Rádio Hits Marcantes
 https://radiosnet.site/stream/radiohitsmarcantes
@@ -3099,7 +3107,7 @@ https://servidor39.brlogic.com:8624/live
 https://shit-is-merda.stream.laut.fm/shit-is-merda
 #EXTINF:-1 station-id="awb_7a05ecc6114cf6389bc5" stream-id="aws_42eba7d559faddee15a9" codec="mp3" bitrate="48",Rádio Iberaba
 https://servidor26-3.brlogic.com:8004/live?source=website
-#EXTINF:-1 station-id="awb_e92b75ea15fc6a4cafd8" stream-id="aws_33430bef7475f6318485" codec="aac" bitrate="128",Rádio Ibituruna FM
+#EXTINF:-1 station-id="awb_e92b75ea15fc6a4cafd8" stream-id="aws_33430bef7475f6318485" codec="aac" bitrate="135",Rádio Ibituruna FM
 https://5a2b083e9f360.streamlock.net/ibiturunafm/ibiturunafm.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_eba90607522eb7de28db" stream-id="aws_19cea1cd2c6f06e5dd1a" codec="mp3" bitrate="112",Radio Ilha FM 107,1
 https://casthttps.suaradionanet.net/13325/stream
@@ -3189,11 +3197,15 @@ https://s03.transmissaodigital.com:6772/stream
 https://cast4.hoost.com.br:20010/stream
 #EXTINF:-1 station-id="awb_640f58ac7da71fcf3c20" stream-id="aws_c3dc37839a049b5017f7" codec="unknown" bitrate="0",Radio Jandaia
 https://euroticast.com/play.php?play=8444&player=winamp
+#EXTINF:-1 station-id="awb_1038bb50272f19cc6312" stream-id="aws_d63c72f667e9246f5919" codec="aac" bitrate="128",Rádio jangadeiro 88,9 FM
+https://stream.zeno.fm/xuh02vfzurhvv
+#EXTINF:-1 station-id="awb_1038bb50272f19cc6312" stream-id="aws_b495a4bcc2378b8ba927" codec="aac" bitrate="128",Rádio Jangadeiro 88.9 FM
+https://stream-173.zeno.fm/xuh02vfzurhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dWgwMnZmenVyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkJHc3RGbW5SUmtHcGZRaU1BeWYwQVEiLCJpYXQiOjE3MzIzMTc5ODQsImV4cCI6MTczMjMxODA0NH0.hliqQ3jfax1Meam5u3WqqW_DM-nDoS3rj-ZgxCB4b0M
 #EXTINF:-1 station-id="awb_c7744d17655aca59c878" stream-id="aws_d96a4eda02366d011b11" codec="aac" bitrate="48",Rádio Jaraguá 101.3 FM
 https://wz7.servidoresbrasil.com:8066/stream?1771932661160
 #EXTINF:-1 station-id="awb_0b69bc6f36dc09e99d9e" stream-id="aws_8af01bc2496d27a2bfea" codec="mp3" bitrate="128",Radio Jauense
 https://s38.maxcast.com.br:8091/live
-#EXTINF:-1 station-id="awb_7e3c7d05207705206772" stream-id="aws_3c463e63c1ca020f8306" codec="aac" bitrate="64",Radio Jazz Medley
+#EXTINF:-1 station-id="awb_7e3c7d05207705206772" stream-id="aws_3c463e63c1ca020f8306" codec="aac+" bitrate="64",Radio Jazz Medley
 https://server01.ouvir.radio.br:8006/stream
 #EXTINF:-1 station-id="awb_da84b34330325be33596" stream-id="aws_4ed0cc857b6d2ae561cc" codec="aac+" bitrate="48",Rádio JB FM 99.9
 https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401
@@ -3229,6 +3241,8 @@ https://player-ne10-radiojornal-caruaru-audio-web.stream.uol.com.br/live/radiojo
 https://str1.streamhostpg.com.br:8124/stream
 #EXTINF:-1 station-id="awb_904f56635448ee5cc7b3" stream-id="aws_93f50b7171a0f64ccbf4" codec="aac+" bitrate="96",Rádio Jornal 91.3 FM
 https://str1.streamhostpg.com.br:8124/stream?1771879202034
+#EXTINF:-1 station-id="awb_27bf8531875caf50d8d5" stream-id="aws_bb7479654112bc671040" codec="aac,h.264" bitrate="0",Rádio Jornal de Recife 90.3 FM
+https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
 #EXTINF:-1 station-id="awb_e2f1d66ce3a34271edf5" stream-id="aws_c7720d01dba2727b6545" codec="aac+" bitrate="96",Rádio Jornal Ponto
 https://stream.hospedandosites.com.br/8072/stream
 #EXTINF:-1 station-id="awb_da59ebf9da0935e4b807" stream-id="aws_88d0f9201589cd7be46b" codec="mp3" bitrate="128",Rádio Jovem 98
@@ -3257,6 +3271,8 @@ https://sslstream.webradioevolution.com.br/radio/8010/aac
 https://radiosnet.site/stream/radiojuazeirogospel
 #EXTINF:-1 station-id="awb_cf1f49bdccf920405178" stream-id="aws_5586d37f3a6f87487a46" codec="mp3" bitrate="128",Rádio Junto e Misturado
 https://centova2.ipstm.net/proxy/webradiojunto/stream
+#EXTINF:-1 station-id="awb_aae0634b49076e140e7c" stream-id="aws_d1da6bc82ff73d308372" codec="aac+" bitrate="48",Rádio Justiça 104.7 FM
+https://server01.ouvir.radio.br:8036/stream
 #EXTINF:-1 station-id="awb_67381e7d52a20bb43255" stream-id="aws_ee6ace059e14fe493e09" codec="aac" bitrate="128",Rádio Juventude
 https://5a57bda70564a.streamlock.net/juventudefm/juventudefm.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_e5e60be0524c4f5329c8" stream-id="aws_2763cc504796cac5b0c2" codec="aac" bitrate="128",Rádio Kairós
@@ -3317,6 +3333,8 @@ https://stm15.srvstm.com:13696/stream
 https://radiosnet.site/stream/radioliberdadegospel
 #EXTINF:-1 station-id="awb_4340fea0460a2d93a518" stream-id="aws_3da842a9609bb13c11e7" codec="aac+" bitrate="128",Radio Libertadora
 https://stm12.pluscast.com.br:7222//;stream.mp3
+#EXTINF:-1 station-id="awb_f5b99baad0d3bbdfa39f" stream-id="aws_453957ebf2616ec10bdf" codec="mp3" bitrate="128",Rádio Líder 87,9 FM
+https://9182.brasilstream.com.br/stream
 #EXTINF:-1 station-id="awb_9b031afa37bc565b4397" stream-id="aws_0c8daa3c41872940ea2a" codec="aac+" bitrate="32",Radio Lider FM
 http://r11.ciclano.io:9047/stream
 #EXTINF:-1 station-id="awb_cd5816da37d56a4fe498" stream-id="aws_cfa8a3e9591dd3288a9c" codec="mp3" bitrate="128",Rádio Líder FM 100.5
@@ -3415,6 +3433,8 @@ https://virtues.live:8168/stream
 https://radiosnet.site/stream/radiomaisgospel
 #EXTINF:-1 station-id="awb_6b5b9f244df8b1b751c5" stream-id="aws_870503b2433f2e6332a8" codec="mp3" bitrate="128",Rádio Mais Music
 https://srv.radiomaismusic.com.br/listen/radio_recordar/radio.mp3
+#EXTINF:-1 station-id="awb_236c0088e55a37b0d92d" stream-id="aws_b809f3a3fb29209ac76e" codec="aac" bitrate="128",Rádio Mais Poconé
+https://stream03.dghost.com.br:8410/stream?_ic2=1783808616614
 #EXTINF:-1 station-id="awb_5ea135e96012c27cee5c" stream-id="aws_b19c0538bf05e859ceee" codec="aac" bitrate="96",Rádio Mais Recife
 https://live8.livemus.com.br:27584/stream
 #EXTINF:-1 station-id="awb_3d07841027db84c49074" stream-id="aws_7f4f3ccb27f79784e232" codec="aac" bitrate="128",Rádio Maná do Céu
@@ -3425,8 +3445,6 @@ https://s01.taaqui.org:9928/live
 https://radio.saopaulo01.com.br/8024/stream
 #EXTINF:-1 station-id="awb_b17ad93ce9a18357b419" stream-id="aws_3f9b6c307abf1cce8ecc" codec="aac" bitrate="64",Rádio Manawa
 http://161.97.82.133:8000/radio.mp3
-#EXTINF:-1 station-id="awb_1092295555c0abcbd1f6" stream-id="aws_1ead5fde395f49c05d6b" codec="aac+" bitrate="64",Rádio Mandacaru FM
-http://euroticast5.euroti.com.br:8128/stream
 #EXTINF:-1 station-id="awb_da388d4d9a26ffcaa29f" stream-id="aws_f5f5e7c06e40e0e05005" codec="mp3" bitrate="64",Rádio Mandela Digital
 https://stream.zeno.fm/sxqqgnqpn3quv
 #EXTINF:-1 station-id="awb_32b62cf65885d03d4d81" stream-id="aws_2a7079d45599cc0bb046" codec="aac" bitrate="96",Radio Mandu Ladino
@@ -3443,7 +3461,7 @@ https://servidor29-2.brlogic.com:8578/live
 https://servidor20-4.brlogic.com:8582/live
 #EXTINF:-1 station-id="awb_111d749c4b692a17a660" stream-id="aws_47e201b83cb36eea365b" codec="aac+" bitrate="64",Rádio Marabá FM 93,9
 https://rvn01.painelstream.net:9274/
-#EXTINF:-1 station-id="awb_903530b59a5b2c98fbd5" stream-id="aws_52b3439102a7cefaf918" codec="aac+" bitrate="67",Rádio Maracai Fm
+#EXTINF:-1 station-id="awb_903530b59a5b2c98fbd5" stream-id="aws_52b3439102a7cefaf918" codec="aac+" bitrate="64",Rádio Maracai Fm
 https://9165.brasilstream.com.br/stream
 #EXTINF:-1 station-id="awb_ed52fae2a631adb7d2b8" stream-id="aws_e88e1f502b7453c41064" codec="mp3" bitrate="96",Rádio Marajá AM 660 kHz - RFC -
 https://servidor28-1.brlogic.com:8028/live
@@ -3505,7 +3523,7 @@ https://play.audiopromax.com/listen/mega94cg/live
 https://live.virtualcast.com.br/megasananduva
 #EXTINF:-1 station-id="awb_ae3e6cfd196a8bb125da" stream-id="aws_9f17d89cddc4d07f1de8" codec="aac+" bitrate="128",Rádio Mega FM Sananduva
 https://stm01.virtualcast.com.br:8312/megasananduva
-#EXTINF:-1 station-id="awb_9ff7115cbff947c49cff" stream-id="aws_570f60720753e8184226" codec="aac+" bitrate="104",Rádio Mega Gospel
+#EXTINF:-1 station-id="awb_9ff7115cbff947c49cff" stream-id="aws_570f60720753e8184226" codec="aac+" bitrate="96",Rádio Mega Gospel
 https://player.painelmegahost.com.br/proxy/7004
 #EXTINF:-1 station-id="awb_a95c2965e2a7800e49cd" stream-id="aws_95dc41df7ef4ea865448" codec="mp3" bitrate="128",Rádio Mega Rio
 https://servidor36.brlogic.com:8300/live?type=.mp3
@@ -3607,6 +3625,8 @@ http://stm1.matutos.com.br:11356/stream
 https://stream.zeno.fm/q5k62gf0pp8uv
 #EXTINF:-1 station-id="awb_537557538f97bc0cdaac" stream-id="aws_5858b15c914bcb626bab" codec="aac" bitrate="128",Rádio Módulo
 https://8086.brasilstream.com.br/stream
+#EXTINF:-1 station-id="awb_210d92b1753b2af21156" stream-id="aws_8302b96e5add85f4b614" codec="mp3" bitrate="128",Rádio Monte Alegre FM
+https://player.srvsh.com.br/proxy/8260
 #EXTINF:-1 station-id="awb_4bd7229c939de8a5bab7" stream-id="aws_0080848c6c369867e581" codec="aac+" bitrate="128",Rádio Monte FM
 https://8020.brasilstream.com.br/stream
 #EXTINF:-1 station-id="awb_9b26bc4d8ededfcd6382" stream-id="aws_ffe959ad32630ab635d1" codec="aac+" bitrate="64",Radio Monte Sinai
@@ -3727,6 +3747,8 @@ https://stm24.xcast.com.br:11928/stream
 https://usa6.fastcast4u.com/proxy/noticiasdopara?mp=/stream
 #EXTINF:-1 station-id="awb_3dd4db3e292e80a21683" stream-id="aws_df78d1d49889d38eba2f" codec="mp3" bitrate="128",Rádio Notícias Já
 https://stream.zeno.fm/5e3h0ww6wqruv
+#EXTINF:-1 station-id="awb_a4f4540fc271d2e748d9" stream-id="aws_fe132175752aa0afec9b" codec="aac" bitrate="48",Rádio Notícias Tatuí - 98,3 FM
+https://ice.fabricahost.com.br/radionoticias
 #EXTINF:-1 station-id="awb_d71d300e5d4fef67b7b0" stream-id="aws_14c3db52699bf18cdd57" codec="aac" bitrate="128",Radio Nova Bq
 https://azura3.servercast.com.br/listen/radio_nova_bq/radio.mp3
 #EXTINF:-1 station-id="awb_2fdea5f9e94ed9a409a4" stream-id="aws_f86ccd3907c44836171c" codec="aac" bitrate="64",RADIO NOVA DE TABATINGA
@@ -3749,7 +3771,7 @@ https://player.g2play.com.br/proxy/27362
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_CAMPINASAAC.aac
 #EXTINF:-1 station-id="awb_7d63e78120a4f25cfa71" stream-id="aws_06adba9dbde0235e6f21" codec="mp3" bitrate="128",Radio Nova FM Nova Canaã
 http://stream.splug.com.br:8000/Radio136
-#EXTINF:-1 station-id="awb_8a7a11d9b1da2d228314" stream-id="aws_4e5bedaa9a0d7f3dfe1a" codec="aac+" bitrate="72",Rádio Nova FT
+#EXTINF:-1 station-id="awb_8a7a11d9b1da2d228314" stream-id="aws_4e5bedaa9a0d7f3dfe1a" codec="aac+" bitrate="64",Rádio Nova FT
 https://stma2.pluscast.net.br:7056/stream
 #EXTINF:-1 station-id="awb_c1ffb8ac93c7d2d8201c" stream-id="aws_2458b39f855752abdb0d" codec="aac" bitrate="64",Rádio Nova Geração FM
 https://virtues.live:8138/stream?1771933686426
@@ -3819,6 +3841,8 @@ https://painelstream.net/player-ssl/s01/8466
 https://ice.fabricahost.com.br/ondasulfm
 #EXTINF:-1 station-id="awb_a78445cf541fd47ccae8" stream-id="aws_f5e3da3aeddd9d35d875" codec="aac+" bitrate="48",Rádio Ondas
 https://ondasfm.streams.com.br/stream
+#EXTINF:-1 station-id="awb_564c96867456a72721ba" stream-id="aws_cd34886c7d3f06e4cda4" codec="aac+" bitrate="320",Rádio Opa 91.3 FM
+http://radio02.logicahost.com.br:8082/stream
 #EXTINF:-1 station-id="awb_df5edd2be366bce729aa" stream-id="aws_f5a950cbb7238e90a24e" codec="mp3" bitrate="128",Rádio Orbital Light FM Stereo
 https://stm27.xcast.com.br:7690/stream
 #EXTINF:-1 station-id="awb_330355016b2aa699100c" stream-id="aws_696e116ae2639b3aba1e" codec="mp3" bitrate="128",Rádio Orgulho de Você
@@ -3857,6 +3881,8 @@ https://radiosnet.site/stream/radiopaquetagospel
 https://radiosnet.site/stream/radioparagospel
 #EXTINF:-1 station-id="awb_22db7e8cfd8ec3356d3c" stream-id="aws_79bd46e128dd8c9c8d95" codec="aac" bitrate="128",Rádio Paraguaçu Gospel
 https://radiosnet.site/stream/radioparaguacugospel
+#EXTINF:-1 station-id="awb_28500d7d617dfa7e2725" stream-id="aws_b4d464cce0494ce0eeb2" codec="aac+" bitrate="64",Rádio Paraíso FM
+https://sonicpanel.oficialserver.com/8112/stream
 #EXTINF:-1 station-id="awb_7909297b759ecd89db3b" stream-id="aws_ea80c7ec655f261daccf" codec="mp3" bitrate="128",Rádio Paraitinga 105.9 FM
 https://radio02.kingcast.com.br:7210/stream
 #EXTINF:-1 station-id="awb_e2973ea82a6f5b0180e1" stream-id="aws_fd27408c8a241a4a10e7" codec="aac" bitrate="128",Rádio Parambu Gospel
@@ -3915,8 +3941,6 @@ https://radiosnet.site/stream/radiopimenteirasgospel
 https://usa3.fastcast4u.com/proxy/djandersonpira?mp=/stream
 #EXTINF:-1 station-id="awb_659dc94b68bc108b2fb0" stream-id="aws_221cbd62d1025dd009c2" codec="aac" bitrate="128",Rádio Pirambu Gospel
 https://radiosnet.site/stream/radiopirambugospel
-#EXTINF:-1 station-id="awb_f6463412ece736ded013" stream-id="aws_70fb7e6c34a401ec3dd1" codec="mp3" bitrate="96",Rádio Pirapetinga AM
-https://player.srvsh.com.br/proxy/7396
 #EXTINF:-1 station-id="awb_c8e67254622837e1c7bc" stream-id="aws_78091a3fae379ff56610" codec="aac" bitrate="78",Rádio Pitanga
 https://5a57bda70564a.streamlock.net/pitanga/pitanga.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_b42db4e8b8183e56dc2e" stream-id="aws_db7acede09cc51eb7a44" codec="mp3" bitrate="128",Rádio Planalto 105.9 FM
@@ -4025,6 +4049,8 @@ https://player.voxhd.com.br/proxy/7678
 https://s39.maxcast.com.br:8072/live
 #EXTINF:-1 station-id="awb_e3051a775b07e179eeff" stream-id="aws_c96cb285357d42300132" codec="mp3" bitrate="128",Radio Putzgrila
 https://stream.ouveai.com.br/proxy/putzgrila?mp=/stream
+#EXTINF:-1 station-id="awb_3da99d0b6ff2cc1c10fd" stream-id="aws_7216afbd674c869cbecb" codec="aac" bitrate="64",Rádio Q FM 97.9 MHz 9 (Viçosa - MG)
+http://wz6.dnip.com.br/lfm979/lfm979.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_07066f739ffc9331c59d" stream-id="aws_65811109c63defdb7ec0" codec="mp3" bitrate="320",RÁDIO QUARTA ROCK / SIAPOPMUSIC
 https://jpradios.com.br/stream/radio-quarta-rock-siapopmusic
 #EXTINF:-1 station-id="awb_233e14d6e8bdc8be43b1" stream-id="aws_21d9aee9d341a16fb54b" codec="aac" bitrate="128",Rádio Querência 89.7 FM
@@ -4057,8 +4083,6 @@ https://9085.brasilstream.com.br/stream
 https://live.paineldj.com.br/proxy/rcvale?mp=%2Fstream
 #EXTINF:-1 station-id="awb_2086a4d28bdd2c43f84a" stream-id="aws_adb3177fb20b0f3404f9" codec="aac+" bitrate="64",Radio RCK+
 https://stm1.colossocastpro.com.br:7064/stream
-#EXTINF:-1 station-id="awb_421b2fcbbda17db13c50" stream-id="aws_de39cefb983f231df249" codec="aac+" bitrate="64",Rádio Real FM 93.9
-https://centova2.svdns.com.br:20077/stream
 #EXTINF:-1 station-id="awb_dbb56e75857fb5c75481" stream-id="aws_9aa9a9c2ef7fbb204412" codec="mp3" bitrate="128",Rádio Realerock
 https://stream.zeno.fm/ghltozabxo9tv
 #EXTINF:-1 station-id="awb_369e29525bc74a208ea0" stream-id="aws_06a878aff16721f30d9b" codec="mp3" bitrate="128",Rádio Recife FM
@@ -4097,8 +4121,6 @@ http://streaming03.hstbr.net:8136/live
 https://stream.zeno.fm/v1rt509f84zuv
 #EXTINF:-1 station-id="awb_05d5cdcf4f50454dd69e" stream-id="aws_ef5a8001ed5e26e0185d" codec="mp3" bitrate="128",Rádio Reggae Master
 https://stream.zeno.fm/cwadn03gup8uv
-#EXTINF:-1 station-id="awb_cec24930b96a6f4c6e3f" stream-id="aws_eb37755c556efb258d10" codec="aac" bitrate="64",Rádio Reggae Rasta
-https://painel.onlineradios.com.br/listen/radio_reggae_rasta/1
 #EXTINF:-1 station-id="awb_e90f71477b6356884e1d" stream-id="aws_2d7e079744709c3da5e5" codec="aac" bitrate="128",Rádio Reggae10
 https://s43.maxcast.com.br:8462/live
 #EXTINF:-1 station-id="awb_b34d7659ba11617c76cd" stream-id="aws_334f978215257a3def38" codec="mp3" bitrate="128",Rádio Regional 1300 AM
@@ -4119,7 +4141,7 @@ https://s1.reliastream.com/proxy/radioret?mp=/stream:8076/
 https://servidor30-3.brlogic.com:8026/live
 #EXTINF:-1 station-id="awb_f0e038fcca66aefdea0c" stream-id="aws_2744bc493c6f3f1981de" codec="mp3" bitrate="128",Radio Retrô Brasil
 http://s1.reliastream.com/proxy/radioret?mp=/stream:8076/;
-#EXTINF:-1 station-id="awb_108416e0c898fdb566c2" stream-id="aws_5e340c6f0fe4dbba2adb" codec="mp3" bitrate="128",Radio Retroativa
+#EXTINF:-1 station-id="awb_108416e0c898fdb566c2" stream-id="aws_5e340c6f0fe4dbba2adb" codec="mp3" bitrate="112",Radio Retroativa
 https://stream.radioretroativa.com/radio
 #EXTINF:-1 station-id="awb_f134fa7f3315d6f337e5" stream-id="aws_1d2f10c89ec618902107" codec="aac" bitrate="128",Rádio Review Gospel
 https://radiosnet.site/stream/radioreviewgospel
@@ -4151,6 +4173,8 @@ https://stm1.stmsrv.com:8292/stream
 https://live.paineldj.com.br/proxy/rockmaster?mp=%2Fstream
 #EXTINF:-1 station-id="awb_b65641e10df003dab5ff" stream-id="aws_9123c1b22c25de28539c" codec="mp3" bitrate="128",Rádio Rocket 977
 https://8817.brasilstream.com.br/stream?cc=1650480255064
+#EXTINF:-1 station-id="awb_b24e9b9f2d9b0dc0b9ec" stream-id="aws_19a8e9abba9965bbf2e0" codec="mp3" bitrate="48",Radio RockGalo
+https://player.srvsh.com.br/proxy/6774
 #EXTINF:-1 station-id="awb_1fed81fe6408d2d92724" stream-id="aws_24fa8762a4f7d0b6c52e" codec="aac+" bitrate="64",Rádio Rodeio Fm
 http://stm5.voxtreaming.com.br:6766/
 #EXTINF:-1 station-id="awb_5b7169882e92a89148de" stream-id="aws_01c4d071f7af3fbac2ca" codec="mp3" bitrate="128",Rádio Rondonopolis FM
@@ -4181,6 +4205,8 @@ https://radio.serradosul.com.br/listen/serra_do_sul_/live
 https://sv11.hdradios.net:8092/steam
 #EXTINF:-1 station-id="awb_7b25109c3e79576ea7b6" stream-id="aws_8b48007419a65721bffc" codec="mp3" bitrate="320",Rádio Sabiá FM 92.1 Coité
 http://stm18.xcast.com.br:11414/stream
+#EXTINF:-1 station-id="awb_dd668193fc6ec8784248" stream-id="aws_fd9cf003635e3cbdac5f" codec="aac+" bitrate="96",Rádio Sagrado Corações FM
+https://player.voxhd.com.br/proxy/8272
 #EXTINF:-1 station-id="awb_ba6fdf3a21bb88583b03" stream-id="aws_b05b8cf33691244fb402" codec="aac" bitrate="128",Rádio Salvaterra Gospel
 https://radiosnet.site/stream/radiosalvaterra
 #EXTINF:-1 station-id="awb_cb9bee82aa17db8e3fdf" stream-id="aws_5d38649b2312c1f08ce8" codec="aac+" bitrate="64",Rádio Sant'Ana
@@ -4195,7 +4221,7 @@ https://cast.youngtech.radio.br/listen/santa_cruz/radio
 https://radiosnet.site/stream/radiosantacruzgospel
 #EXTINF:-1 station-id="awb_b3b86112f5d33ab2cb79" stream-id="aws_077e6ca7a7af9f5dfebc" codec="aac+" bitrate="64",Rádio Santa Fé do Sul
 http://stm12.painelcast.com:7480/
-#EXTINF:-1 station-id="awb_69efecf8c462e12ea7f5" stream-id="aws_c960c98746dba8d595ca" codec="aac" bitrate="703",Rádio Santo Amaro FM
+#EXTINF:-1 station-id="awb_69efecf8c462e12ea7f5" stream-id="aws_c960c98746dba8d595ca" codec="aac" bitrate="803",Rádio Santo Amaro FM
 https://a.cdni.live/radiomultimidia/radiomultimidia/playlist.m3u8
 #EXTINF:-1 station-id="awb_c256b9d4605c27b253fe" stream-id="aws_16f60057f243ca48f7e4" codec="aac" bitrate="32",Rádio São Bento FM - RSB 90.3
 https://cast2.youngtech.radio.br/listen/saobento903fm/radio
@@ -4207,6 +4233,8 @@ https://5a2b083e9f360.streamlock.net/rbatista/rbatista.stream/playlist.m3u8
 https://stream1.svrdedicado.org/8080/stream
 #EXTINF:-1 station-id="awb_5e935c8ed983d89819bf" stream-id="aws_f68c4dea080ee4c71dd5" codec="aac" bitrate="64",Rádio São Roque - 103.9 FM
 https://r18.ciclano.io/proxy/saoroque/stream
+#EXTINF:-1 station-id="awb_ba3c74ce007486d13e1f" stream-id="aws_4cb0700afe3c1d72da86" codec="aac+" bitrate="64",Rádio Sarcófago Web
+http://stm17.painelcast.com:7442/stream
 #EXTINF:-1 station-id="awb_08a36dd8380c5b00cf00" stream-id="aws_5229f3feed1080ac7eff" codec="aac" bitrate="64",Radio Saudade 99.7 FM
 https://stream.cadena.com.br/saudadefm-santossp?dist=radios.com.br-santos
 #EXTINF:-1 station-id="awb_5c515ff2a01a52d91a9c" stream-id="aws_53bbf4acd91b911d441e" codec="mp3" bitrate="128",Rádio Saudade Anapolis
@@ -4223,7 +4251,7 @@ https://servidor34-5.brlogic.com:7390/live
 https://s02.taaqui.org:9004/live
 #EXTINF:-1 station-id="awb_bf50b22a143cb180c478" stream-id="aws_cd66c9a21be2ca6f8042" codec="mp3" bitrate="0",Rádio SC Hoje
 https://radio.schoje.news/schoje
-#EXTINF:-1 station-id="awb_7567eadbebaa526d71d3" stream-id="aws_e0dd96b44477951a5c8b" codec="mp3" bitrate="128",Rádio Scalla Instrumental São Paulo / SP - Brasil
+#EXTINF:-1 station-id="awb_7567eadbebaa526d71d3" stream-id="aws_e0dd96b44477951a5c8b" codec="mp3" bitrate="192",Rádio Scalla Instrumental São Paulo / SP - Brasil
 https://s01.svrdedicado.org:6782/stream
 #EXTINF:-1 station-id="awb_6c4265cd35bfc4290c9d" stream-id="aws_1d6befcf9718f87adc0c" codec="mp3" bitrate="128",Rádio SDS
 https://radiosds.jmvstream.com/stream
@@ -4269,8 +4297,6 @@ https://radiosertanejatop.stream.laut.fm/radiosertanejatop?1771935991274
 https://s10.w3bserver.com/radio/8130//radio.mp3
 #EXTINF:-1 station-id="awb_f999c6bfc52b8ad5a8f7" stream-id="aws_9db670936a404f9274c0" codec="aac" bitrate="128",Rádio Sertanejo Gospel
 https://radiosnet.site/stream/sertanejogospel
-#EXTINF:-1 station-id="awb_0fdd1c413d93ef4c3d83" stream-id="aws_619ae959af1a5b2802bd" codec="aac+" bitrate="128",Rádio Sertanejo Play
-https://stm2.streaminghd.net.br:7318/stream
 #EXTINF:-1 station-id="awb_81263c7d4836569862c9" stream-id="aws_ff25fa023e087f342319" codec="aac" bitrate="128",Rádio Sertão Gospel
 https://radiosnet.site/stream/radiosertaogospel
 #EXTINF:-1 station-id="awb_ef6f13294fe98fa7bbca" stream-id="aws_5aa1eb7a90ac509317c3" codec="mp3" bitrate="128",Rádio Sete Colinas FM
@@ -4569,8 +4595,6 @@ https://servidor21.brlogic.com:7712/live
 https://radio.saopaulo01.com.br:7002/stream
 #EXTINF:-1 station-id="awb_a175410dc9bb6bcf0e5c" stream-id="aws_c31bebf8be944609ca3e" codec="aac+" bitrate="64",Rádio Umari FM
 https://s01.transmissaodigital.com:7488/
-#EXTINF:-1 station-id="awb_15026e35fbe01a1e6a0b" stream-id="aws_4e90e8b2758226486a71" codec="aac" bitrate="128",Rádio UNAERP
-https://rrdns-unaerp.webnow.com.br/unaerp.aac
 #EXTINF:-1 station-id="awb_4c2d6a4cc6ee71fd0249" stream-id="aws_9a2473d7a08c701c1de7" codec="aac" bitrate="128",Rádio Unesp FM 105,7
 https://audio.tv.unesp.br/unespfm
 #EXTINF:-1 station-id="awb_3d860aecebc2fb850afc" stream-id="aws_fc65349de00fa429da30" codec="mp3" bitrate="128",Rádio União FM 104,9 Mauriti
@@ -4587,8 +4611,6 @@ https://servidor16-5.brlogic.com:7064/live
 http://wz4.dnip.com.br/fmunitau/fmunitau.stream/chunklist_w798344957.m3u8
 #EXTINF:-1 station-id="awb_80c323208eb7864f856a" stream-id="aws_fa77d68aa30f7d68558d" codec="mp3" bitrate="0",Rádio Univates 95.1 FM
 https://radio-nginx.univates.br/stream.m3u8
-#EXTINF:-1 station-id="awb_42ca5b158b1c0503dcac" stream-id="aws_1de2119f8d58ff0ed464" codec="aac+" bitrate="32",Rádio Universidade (1.160 KHz - Pelotas)
-http://suaradio2.dyndns.ws:8098/stream
 #EXTINF:-1 station-id="awb_63061ade3a36a2e9722b" stream-id="aws_d2dc7acc4c0815535f42" codec="aac+" bitrate="64",Rádio Universidade 105.1 FM
 https://stm20.srvstm.com:7264/;?type=https&nocache=1
 #EXTINF:-1 station-id="awb_1eb0608a898e74d72044" stream-id="aws_d3e302733bbe5a2c33e3" codec="mp3" bitrate="0",Radio Universitária de Roraima
@@ -4655,11 +4677,11 @@ https://ice.fabricahost.com.br/verdeolivaresende
 https://ice.fabricahost.com.br/verdeoliva3cor
 #EXTINF:-1 station-id="awb_53fd290b47f8099bad95" stream-id="aws_e11ad80a138cf4c47ccd" codec="aac" bitrate="64",Radio Verde Vida
 https://srv.radioverdevida.com.br/listen/rvv/normal
-#EXTINF:-1 station-id="awb_b033edd4969ae4505a3b" stream-id="aws_d4d3976dc9b647e16955" codec="aac+" bitrate="2",Rádio Verdes Campos FM
+#EXTINF:-1 station-id="awb_b033edd4969ae4505a3b" stream-id="aws_d4d3976dc9b647e16955" codec="aac+" bitrate="128",Rádio Verdes Campos FM
 https://player.rpmhost.com.br/proxy/8094
 #EXTINF:-1 station-id="awb_6e70c5f4148257a99527" stream-id="aws_4a8a51ce758991a50295" codec="mp3" bitrate="128",Rádio Verdinha 92.5 FM
 https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
-#EXTINF:-1 station-id="awb_6e70c5f4148257a99527" stream-id="aws_81116026987eb1c18c00" codec="mp3" bitrate="0",Rádio Verdinha 92.5 FM
+#EXTINF:-1 station-id="awb_6e70c5f4148257a99527" stream-id="aws_81116026987eb1c18c00" codec="unknown" bitrate="0",Rádio Verdinha 92.5 FM
 https://jvcs2dtro0.zoeweb.tv/z18-live/stream/chunklist.m3u8
 #EXTINF:-1 station-id="awb_37dd3dc2a349383607c6" stream-id="aws_8200f4805096bf0c9eb1" codec="aac" bitrate="48",Rádio Vertentes FM
 https://5a2b083e9f360.streamlock.net/vertentesfm/vertentesfm.stream/playlist.m3u8
@@ -4985,6 +5007,8 @@ https://stream.sertanejoradio.com.br/listen/sertanejoradio/live
 https://1.stmip.net/sertaofm/stream
 #EXTINF:-1 station-id="awb_41a3204887bb479d25f0" stream-id="aws_ef0b72150a51ade577bb" codec="aac" bitrate="128",Sete Colinas FM 101.7
 https://8300.brasilstream.com.br/stream
+#EXTINF:-1 station-id="awb_6a236d0408e6156a876d" stream-id="aws_ba4597844fcc1b66f372" codec="mp3" bitrate="96",Shivas Rádio Online
+https://cp-1.owh.radio.br/listen/shivasradio/radio-mp3
 #EXTINF:-1 station-id="awb_28d6837aad83514c70e5" stream-id="aws_b38e1b3b220e8a7043a2" codec="mp3" bitrate="320",Shock box
 https://r6.ciclano.io/proxy/jmarcond/stream
 #EXTINF:-1 station-id="awb_423b3b23ca38bacd2f54" stream-id="aws_8837454dc75c4b5d08ae" codec="mp3" bitrate="320",SidechainFM
@@ -5067,6 +5091,8 @@ http://euroticast5.euroti.com.br:8004/
 https://stream.zeno.fm/qse2n9hcfc9uv
 #EXTINF:-1 station-id="awb_bb7b3720265dad0ea179" stream-id="aws_f4524d0446977b8a96d7" codec="aac" bitrate="128",Sua Web Rádio
 https://radiosnet.site/stream/suawebradio
+#EXTINF:-1 station-id="awb_02e5c1433139dadef85a" stream-id="aws_93b3b3f07686bc7718f4" codec="aac+" bitrate="128",sucesso fm 101,5
+https://radio02.logicahost.com.br:7035/stream
 #EXTINF:-1 station-id="awb_e66c0987cfca15bb3c52" stream-id="aws_b9e20d943624f64d38f1" codec="mp3" bitrate="128",Sucesso FM 88,3
 https://servidor36.brlogic.com:8300/live?1696916321806
 #EXTINF:-1 station-id="awb_61145ced5679b3232528" stream-id="aws_36d449ea62670d5d349b" codec="mp3" bitrate="128",Sucesso FM 93.1
@@ -5109,7 +5135,7 @@ https://9790.brasilstream.com.br/stream
 https://radio.sweetmelodies.tk:8000/stream/1/
 #EXTINF:-1 station-id="awb_9f3f0ec51dd8fcc88ff8" stream-id="aws_14db054a408cb09f2bf0" codec="aac+" bitrate="128",Tabajara FM 105,5 Mhz
 https://stm2.xcast.com.br:7524/stream
-#EXTINF:-1 station-id="awb_bbcfe918b79c0f50a871" stream-id="aws_b91bbc6f663c71b79337" codec="mp3" bitrate="128",Taruhnmf
+#EXTINF:-1 station-id="awb_bbcfe918b79c0f50a871" stream-id="aws_b91bbc6f663c71b79337" codec="aac+" bitrate="128",Taruhnmf
 https://s16.maxcast.com.br:8918/live?id=234457934046
 #EXTINF:-1 station-id="awb_b5dbed0c64b826b3cd72" stream-id="aws_791c8039a42dfbfb41b0" codec="mp3" bitrate="128",Techno Vibe Fm
 https://stream.zeno.fm/mnptc3djbrzuv
@@ -5163,6 +5189,8 @@ https://stream.zeno.fm/k9gy85cgwy8uv
 https://radiosnet.site/stream/radiotopgospel
 #EXTINF:-1 station-id="awb_f61f2f94d0188b940c3d" stream-id="aws_396579882c18f43840e2" codec="aac" bitrate="128",Top Mais Web Rádio
 https://hts09.brascast.com:13158/live
+#EXTINF:-1 station-id="awb_cefcd8ff461added6ff9" stream-id="aws_e22b82312bedaa09e5a4" codec="mp3" bitrate="128",Top Max
+https://centova2.ipstm.net:2199/proxy/topmax/stream
 #EXTINF:-1 station-id="awb_9635eb57670d41227c56" stream-id="aws_20c6055236a58a4890c9" codec="mp3" bitrate="96",TOP POP WEB RÁDIO - A Estação Das Melhores Músicas
 http://usa3.fastcast4u.com:1932/stream?type=http&nocache=4
 #EXTINF:-1 station-id="awb_05e8f7264c14325159ce" stream-id="aws_ab40775acd58906cd111" codec="mp3" bitrate="96",TOP-POP WEB RÁDIO - JD33 ONE PRODUTION
@@ -5243,6 +5271,8 @@ https://streaming.speedrs.com.br/radio/8020/universal
 https://radio.universalhealthradio.org/uhr-pt.mp3
 #EXTINF:-1 station-id="awb_1b2cb392a21e42a9541d" stream-id="aws_2244abdf01e891008019" codec="aac+" bitrate="64",Universidade de Caxias UCS FM
 http://painel.sintonizar.tv.br:10024/stream
+#EXTINF:-1 station-id="awb_9b65bc41aa53bc68e34e" stream-id="aws_a4ef5145267f41dff696" codec="mp3" bitrate="128",Universidade FM 106,9
+http://s26.maxcast.com.br:8280/live
 #EXTINF:-1 station-id="awb_875d4d36bea24eb5710f" stream-id="aws_8558aa6df9ee2bea331a" codec="mp3" bitrate="128",Universitária FM 102.1
 https://stm3.srvif.com:7726/stream
 #EXTINF:-1 station-id="awb_a5feb91d43f8d147e74c" stream-id="aws_114258d5af6d7207c859" codec="mp3" bitrate="0",Unlimited80s Brasil
@@ -5259,7 +5289,7 @@ https://stream.vagalume.fm/hls/14623883771774082279/aac.m3u8
 https://stream.vagalume.fm/hls/1522261529679510/aac.m3u8
 #EXTINF:-1 station-id="awb_9feaa7926a584a972377" stream-id="aws_13025c2517c86eff7180" codec="aac" bitrate="0",Vagalume.FM - Acústico
 https://stream.vagalume.fm/hls/14634980201914128847/aac.m3u8
-#EXTINF:-1 station-id="awb_bd733389d550566ed90e" stream-id="aws_84bf447ba450d6549add" codec="unknown" bitrate="0",Vagalume.FM - Adrenalina
+#EXTINF:-1 station-id="awb_bd733389d550566ed90e" stream-id="aws_84bf447ba450d6549add" codec="aac" bitrate="0",Vagalume.FM - Adrenalina
 https://stream.vagalume.fm/hls/1523038897499421/aac.m3u8
 #EXTINF:-1 station-id="awb_29edfb7da66840249baf" stream-id="aws_c3467325cdb8d9f16593" codec="aac" bitrate="0",Vagalume.FM - Blues
 https://stream.vagalume.fm/hls/1470154942300080/aac.m3u8
@@ -5267,23 +5297,23 @@ https://stream.vagalume.fm/hls/1470154942300080/aac.m3u8
 https://stream.vagalume.fm/hls/1470154964926375/aac.m3u8
 #EXTINF:-1 station-id="awb_8bea91d3f6fa26eca8d9" stream-id="aws_f27e0f27c9f4fcb48b1e" codec="aac" bitrate="0",Vagalume.FM - Breeze
 https://stream.vagalume.fm/hls/1470679981257760/aac.m3u8
-#EXTINF:-1 station-id="awb_fc495f110eeb97aafe89" stream-id="aws_6c03b056b899a512456e" codec="aac" bitrate="0",Vagalume.FM - Britpop
+#EXTINF:-1 station-id="awb_fc495f110eeb97aafe89" stream-id="aws_6c03b056b899a512456e" codec="unknown" bitrate="0",Vagalume.FM - Britpop
 https://stream.vagalume.fm/hls/1524768774460488/aac.m3u8
 #EXTINF:-1 station-id="awb_44be3dd1180a7f3d4417" stream-id="aws_2f85efedb84d19550ee9" codec="aac" bitrate="0",Vagalume.FM - Carnaval (Clássicos)
 https://stream.vagalume.fm/hls/1470155159402151/aac.m3u8
 #EXTINF:-1 station-id="awb_736c1aca421127898aef" stream-id="aws_8281230e34d2dfd44e29" codec="unknown" bitrate="0",Vagalume.FM - Carnaval 2020 - Skol Beats
 https://stream.vagalume.fm/hls/1487264817696485/aac.m3u8
-#EXTINF:-1 station-id="awb_afdbe925c7e3e61aab93" stream-id="aws_67e457cb0033dfee8ac1" codec="aac" bitrate="0",Vagalume.FM - Chillout Music
+#EXTINF:-1 station-id="awb_afdbe925c7e3e61aab93" stream-id="aws_67e457cb0033dfee8ac1" codec="unknown" bitrate="0",Vagalume.FM - Chillout Music
 https://stream.vagalume.fm/hls/1527177966837363/aac.m3u8
-#EXTINF:-1 station-id="awb_3002d8b9303cec6eb9a7" stream-id="aws_2cb68fad89ec61b46b58" codec="unknown" bitrate="0",Vagalume.FM - Classic R&B
+#EXTINF:-1 station-id="awb_3002d8b9303cec6eb9a7" stream-id="aws_2cb68fad89ec61b46b58" codec="aac" bitrate="0",Vagalume.FM - Classic R&B
 https://stream.vagalume.fm/hls/1467745876337223/aac.m3u8
 #EXTINF:-1 station-id="awb_1654d899b92c21781829" stream-id="aws_c6843d7c6d405478c323" codec="unknown" bitrate="0",Vagalume.FM - Clássicos de Natal
 https://stream.vagalume.fm/hls/1512495299422539/aac.m3u8
 #EXTINF:-1 station-id="awb_b9b5688f119b6bbd9b3d" stream-id="aws_0525b5547573724af286" codec="unknown" bitrate="0",Vagalume.FM - Clima de Copa!
 https://stream.vagalume.fm/hls/1528745033453663/aac.m3u8
-#EXTINF:-1 station-id="awb_2881b8f06979b6312ec4" stream-id="aws_4dd6f6e80a427bb3ec69" codec="aac" bitrate="0",Vagalume.FM - Country Clássicos
+#EXTINF:-1 station-id="awb_2881b8f06979b6312ec4" stream-id="aws_4dd6f6e80a427bb3ec69" codec="unknown" bitrate="0",Vagalume.FM - Country Clássicos
 https://stream.vagalume.fm/hls/1520958056484488/aac.m3u8
-#EXTINF:-1 station-id="awb_54db2a7c1a1a8a5add37" stream-id="aws_36bec328d6d7e0df934f" codec="aac" bitrate="0",Vagalume.FM - Country Hits
+#EXTINF:-1 station-id="awb_54db2a7c1a1a8a5add37" stream-id="aws_36bec328d6d7e0df934f" codec="unknown" bitrate="0",Vagalume.FM - Country Hits
 https://stream.vagalume.fm/hls/1470155128108369/aac.m3u8
 #EXTINF:-1 station-id="awb_4635ba8a658c0cf8ab19" stream-id="aws_5b29bc7780314b3f67a0" codec="aac" bitrate="0",Vagalume.FM - Covers
 https://stream.vagalume.fm/hls/1471296944879557/aac.m3u8
@@ -5293,13 +5323,13 @@ https://stream.vagalume.fm/hls/1470161190169185/aac.m3u8
 https://stream.vagalume.fm/hls/1470426692759789/aac.m3u8
 #EXTINF:-1 station-id="awb_eaeb097af34a14425bc6" stream-id="aws_8568925349b082366f53" codec="aac" bitrate="0",Vagalume.FM - Dia dos Namorados
 https://stream.vagalume.fm/hls/1528233925925603/aac.m3u8
-#EXTINF:-1 station-id="awb_c20a9f5bbc061d21fb60" stream-id="aws_90290ffd53ef733d9332" codec="unknown" bitrate="0",Vagalume.FM - Disco
+#EXTINF:-1 station-id="awb_c20a9f5bbc061d21fb60" stream-id="aws_90290ffd53ef733d9332" codec="aac" bitrate="0",Vagalume.FM - Disco
 https://stream.vagalume.fm/hls/1474491605823572/aac.m3u8
-#EXTINF:-1 station-id="awb_3da779a9a4ccf5ad8f80" stream-id="aws_f64ecebed0bdf7016806" codec="unknown" bitrate="0",Vagalume.FM - Disney Hits
+#EXTINF:-1 station-id="awb_3da779a9a4ccf5ad8f80" stream-id="aws_f64ecebed0bdf7016806" codec="aac" bitrate="0",Vagalume.FM - Disney Hits
 https://stream.vagalume.fm/hls/1520610897818233/aac.m3u8
 #EXTINF:-1 station-id="awb_551b30bb6bfb08b99cb5" stream-id="aws_becb8344bfe96de0c7f5" codec="unknown" bitrate="0",Vagalume.FM - Divas do Sertanejo
 https://stream.vagalume.fm/hls/1520610884317212/aac.m3u8
-#EXTINF:-1 station-id="awb_bd15be38013dcd0e680d" stream-id="aws_d63b1aa1fabe16d6c17a" codec="unknown" bitrate="0",Vagalume.FM - Drag!
+#EXTINF:-1 station-id="awb_bd15be38013dcd0e680d" stream-id="aws_d63b1aa1fabe16d6c17a" codec="aac" bitrate="0",Vagalume.FM - Drag!
 https://stream.vagalume.fm/hls/1527618221411704/aac.m3u8
 #EXTINF:-1 station-id="awb_42587803da8afad484b1" stream-id="aws_5677bc8fd4689fd53091" codec="aac" bitrate="0",Vagalume.FM - Eletrônica
 https://stream.vagalume.fm/hls/146411300413492499/aac.m3u8
@@ -5313,17 +5343,17 @@ https://stream.vagalume.fm/hls/1694718144598267/aac.m3u8
 https://stream.vagalume.fm/hls/1474482422796242/aac.m3u8
 #EXTINF:-1 station-id="awb_d93fe9f44fa86bb5bc61" stream-id="aws_9d147ec33bef4a3eb8a1" codec="aac" bitrate="0",Vagalume.FM - Festa de Ano Novo
 https://stream.vagalume.fm/hls/1482937761512611/aac.m3u8
-#EXTINF:-1 station-id="awb_e9a218e46b2e7d9d70c5" stream-id="aws_66e37c01eaaab4e4f5ac" codec="unknown" bitrate="0",Vagalume.FM - Festa de Ano Novo 2017
+#EXTINF:-1 station-id="awb_e9a218e46b2e7d9d70c5" stream-id="aws_66e37c01eaaab4e4f5ac" codec="aac" bitrate="0",Vagalume.FM - Festa de Ano Novo 2017
 https://stream.vagalume.fm/hls/1514401831294954/aac.m3u8
 #EXTINF:-1 station-id="awb_c3b313e91a6d08bcf6e8" stream-id="aws_1c269c0f087acaf14573" codec="unknown" bitrate="0",Vagalume.FM - Festa de Criança - Internacional
 https://stream.vagalume.fm/hls/1491501256193510/aac.m3u8
 #EXTINF:-1 station-id="awb_f272617ae7f233ef1dd2" stream-id="aws_8bd393ca4de9a6406646" codec="aac" bitrate="0",Vagalume.FM - Festa de Formatura
 https://stream.vagalume.fm/hls/1477328157403419/aac.m3u8
-#EXTINF:-1 station-id="awb_f67174815aa17c4b8157" stream-id="aws_9313a98f4c4f57a47d48" codec="unknown" bitrate="0",Vagalume.FM - Flashback
+#EXTINF:-1 station-id="awb_f67174815aa17c4b8157" stream-id="aws_9313a98f4c4f57a47d48" codec="aac" bitrate="0",Vagalume.FM - Flashback
 https://stream.vagalume.fm/hls/1466093644316377539/aac.m3u8
 #EXTINF:-1 station-id="awb_351588274225990d4279" stream-id="aws_ae1f268cc9390ad14973" codec="aac" bitrate="0",Vagalume.FM - Flashback Brasil
 https://stream.vagalume.fm/hls/151742478997108/aac.m3u8
-#EXTINF:-1 station-id="awb_b3f4bdb05cdea7db98c0" stream-id="aws_f34ed9152a521158ec66" codec="aac" bitrate="0",Vagalume.FM - Foca no Estudo
+#EXTINF:-1 station-id="awb_b3f4bdb05cdea7db98c0" stream-id="aws_f34ed9152a521158ec66" codec="unknown" bitrate="0",Vagalume.FM - Foca no Estudo
 https://stream.vagalume.fm/hls/1523543144368951/aac.m3u8
 #EXTINF:-1 station-id="awb_4e1bcc69db445b154369" stream-id="aws_544bb3757bb30270efc2" codec="aac" bitrate="0",Vagalume.FM - Folk
 https://stream.vagalume.fm/hls/1470155259220668/aac.m3u8
@@ -5339,7 +5369,7 @@ https://stream.vagalume.fm/hls/1470245767122628/aac.m3u8
 https://stream.vagalume.fm/hls/1484590662935344/aac.m3u8
 #EXTINF:-1 station-id="awb_3055d079c3d824ae61ca" stream-id="aws_7f21f348dd08a9ede113" codec="aac" bitrate="0",Vagalume.FM - Halloween
 https://stream.vagalume.fm/hls/1477074894405450/aac.m3u8
-#EXTINF:-1 station-id="awb_929b5e7273b805839b61" stream-id="aws_585cfcb7a94e4e1644a6" codec="aac" bitrate="0",Vagalume.FM - Hard Rock
+#EXTINF:-1 station-id="awb_929b5e7273b805839b61" stream-id="aws_585cfcb7a94e4e1644a6" codec="unknown" bitrate="0",Vagalume.FM - Hard Rock
 https://stream.vagalume.fm/hls/1521216096352408/aac.m3u8
 #EXTINF:-1 station-id="awb_43d41f5a8cafefe593f6" stream-id="aws_de95ac375eb8d751c91e" codec="aac" bitrate="0",Vagalume.FM - Hardcore & Metalcore
 https://stream.vagalume.fm/hls/1474034184429476/aac.m3u8
@@ -5365,7 +5395,7 @@ https://stream.vagalume.fm/hls/14635148092037245616/aac.m3u8
 https://stream.vagalume.fm/hls/1520610873192520/aac.m3u8
 #EXTINF:-1 station-id="awb_52cd3425484c0fa3270c" stream-id="aws_7e2758ebe117a5232ba3" codec="aac" bitrate="0",Vagalume.FM - K-Pop
 https://stream.vagalume.fm/hls/14660048951600695455/aac.m3u8
-#EXTINF:-1 station-id="awb_c36770e499907d36e596" stream-id="aws_e755bb1e24a810a0478e" codec="aac" bitrate="0",Vagalume.FM - Lançamentos
+#EXTINF:-1 station-id="awb_c36770e499907d36e596" stream-id="aws_e755bb1e24a810a0478e" codec="unknown" bitrate="0",Vagalume.FM - Lançamentos
 https://stream.vagalume.fm/hls/1476469524740247/aac.m3u8
 #EXTINF:-1 station-id="awb_b4a8c77357b6f8af53c6" stream-id="aws_34915ae6fa995ac05fc6" codec="aac" bitrate="0",Vagalume.FM - Latina
 https://stream.vagalume.fm/hls/1478199774246251/aac.m3u8
@@ -5373,17 +5403,17 @@ https://stream.vagalume.fm/hls/1478199774246251/aac.m3u8
 https://stream.vagalume.fm/hls/1521491976152594/aac.m3u8
 #EXTINF:-1 station-id="awb_3bd3c59a755dbaec1f8e" stream-id="aws_9ddaae4cf63f5008a3f1" codec="aac" bitrate="0",Vagalume.FM - Light
 https://stream.vagalume.fm/hls/1465325318422939937/aac.m3u8
-#EXTINF:-1 station-id="awb_e8897967962fae6c83dd" stream-id="aws_ca6fb9344752c08532f0" codec="aac" bitrate="0",Vagalume.FM - Liv
+#EXTINF:-1 station-id="awb_e8897967962fae6c83dd" stream-id="aws_ca6fb9344752c08532f0" codec="unknown" bitrate="0",Vagalume.FM - Liv
 https://stream.vagalume.fm/hls/1519409864627543/aac.m3u8
 #EXTINF:-1 station-id="awb_3e428c69f2af076b1353" stream-id="aws_8d77677556a2ce0d7eaa" codec="aac" bitrate="0",Vagalume.FM - Lo-fi Beats
 https://stream.vagalume.fm/hls/1528731664462844/aac.m3u8
-#EXTINF:-1 station-id="awb_d5ba24adc7498f05d562" stream-id="aws_2840923e4892c6591aa2" codec="aac" bitrate="0",Vagalume.FM - Lollapalooza Brasil 2017
+#EXTINF:-1 station-id="awb_d5ba24adc7498f05d562" stream-id="aws_2840923e4892c6591aa2" codec="unknown" bitrate="0",Vagalume.FM - Lollapalooza Brasil 2017
 https://stream.vagalume.fm/hls/1489431633302472/aac.m3u8
-#EXTINF:-1 station-id="awb_01da7428008101a0fa71" stream-id="aws_9a7d010b18597eeb5c69" codec="aac" bitrate="0",Vagalume.FM - Lollapalooza Brasil 2018
+#EXTINF:-1 station-id="awb_01da7428008101a0fa71" stream-id="aws_9a7d010b18597eeb5c69" codec="unknown" bitrate="0",Vagalume.FM - Lollapalooza Brasil 2018
 https://stream.vagalume.fm/hls/1519940414228077/aac.m3u8
 #EXTINF:-1 station-id="awb_3c04280f46c7024b3722" stream-id="aws_11746ca549839157ef9e" codec="aac" bitrate="0",Vagalume.FM - Love Mixtape
 https://stream.vagalume.fm/hls/1474916798454831/aac.m3u8
-#EXTINF:-1 station-id="awb_aaf17adf22f9a40f8b0e" stream-id="aws_89316564ae4a9e3dc9ba" codec="aac" bitrate="0",Vagalume.FM - Made In Brasil
+#EXTINF:-1 station-id="awb_aaf17adf22f9a40f8b0e" stream-id="aws_89316564ae4a9e3dc9ba" codec="unknown" bitrate="0",Vagalume.FM - Made In Brasil
 https://stream.vagalume.fm/hls/1475171877276322/aac.m3u8
 #EXTINF:-1 station-id="awb_6076bc03aef6a619626d" stream-id="aws_1fb61c8bdc07f92687de" codec="aac" bitrate="0",Vagalume.FM - Metal Sinfônico
 https://stream.vagalume.fm/hls/1477592024431906/aac.m3u8
@@ -5391,7 +5421,7 @@ https://stream.vagalume.fm/hls/1477592024431906/aac.m3u8
 https://stream.vagalume.fm/hls/1522179349368851/aac.m3u8
 #EXTINF:-1 station-id="awb_6d39971914d1b9824284" stream-id="aws_30f852ed156f08f8cc89" codec="aac" bitrate="0",Vagalume.FM - MPB
 https://stream.vagalume.fm/hls/1470154983100588/aac.m3u8
-#EXTINF:-1 station-id="awb_72d03fcbc800169fa7d5" stream-id="aws_c13ad060922f20365fef" codec="aac" bitrate="0",Vagalume.FM - MTV MIAW 2018
+#EXTINF:-1 station-id="awb_72d03fcbc800169fa7d5" stream-id="aws_c13ad060922f20365fef" codec="unknown" bitrate="0",Vagalume.FM - MTV MIAW 2018
 https://stream.vagalume.fm/hls/1523303095223467/aac.m3u8
 #EXTINF:-1 station-id="awb_e0c34f4f6393cd4cb107" stream-id="aws_843a8e018cc1961cae63" codec="aac" bitrate="0",Vagalume.FM - Música Eletrônica Brasileira
 https://stream.vagalume.fm/hls/152911357157777/aac.m3u8
@@ -5403,7 +5433,7 @@ https://stream.vagalume.fm/hls/1520884616242465/aac.m3u8
 https://stream.vagalume.fm/hls/1487701935336993/aac.m3u8
 #EXTINF:-1 station-id="awb_4ac9e239eb03db065f94" stream-id="aws_2255655a22540c119f60" codec="aac" bitrate="0",Vagalume.FM - Músicas que fizeram história
 https://stream.vagalume.fm/hls/1477328440623592/aac.m3u8
-#EXTINF:-1 station-id="awb_0548f1dcfede0e132e68" stream-id="aws_1419eb5b6d4363f48935" codec="unknown" bitrate="0",Vagalume.FM - Músicas Virais
+#EXTINF:-1 station-id="awb_0548f1dcfede0e132e68" stream-id="aws_1419eb5b6d4363f48935" codec="aac" bitrate="0",Vagalume.FM - Músicas Virais
 https://stream.vagalume.fm/hls/1520610946872575/aac.m3u8
 #EXTINF:-1 station-id="awb_390fe70eb4bf6ae91ac3" stream-id="aws_5de0c9e1c6fe49a6d2f3" codec="aac" bitrate="0",Vagalume.FM - Natal
 https://stream.vagalume.fm/hls/1478284883245533/aac.m3u8
@@ -5417,25 +5447,25 @@ https://stream.vagalume.fm/hls/1524166942596130/aac.m3u8
 https://stream.vagalume.fm/hls/1554491399247327/aac.m3u8
 #EXTINF:-1 station-id="awb_79cef507fc4b032ee97e" stream-id="aws_0e515b60c0c15cda97c2" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Arctic Monkeys
 https://stream.vagalume.fm/hls/1526052328949111/aac.m3u8
-#EXTINF:-1 station-id="awb_69212a343ca8312af25c" stream-id="aws_ea7da54fed529e6e47b1" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Beyoncé
+#EXTINF:-1 station-id="awb_69212a343ca8312af25c" stream-id="aws_ea7da54fed529e6e47b1" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Beyoncé
 https://stream.vagalume.fm/hls/1524166820939567/aac.m3u8
-#EXTINF:-1 station-id="awb_fed20d945a0e3318edc6" stream-id="aws_c6a9502b3a61cb14e300" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Bob Marley
+#EXTINF:-1 station-id="awb_fed20d945a0e3318edc6" stream-id="aws_c6a9502b3a61cb14e300" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Bob Marley
 https://stream.vagalume.fm/hls/1524167056721891/aac.m3u8
-#EXTINF:-1 station-id="awb_c0450584d02a9bdeecc2" stream-id="aws_46586c541ff7018bdae6" codec="aac" bitrate="0",Vagalume.FM - O Melhor De Bon Jovi
+#EXTINF:-1 station-id="awb_c0450584d02a9bdeecc2" stream-id="aws_46586c541ff7018bdae6" codec="unknown" bitrate="0",Vagalume.FM - O Melhor De Bon Jovi
 https://stream.vagalume.fm/hls/165577643598331/aac.m3u8
 #EXTINF:-1 station-id="awb_8f37e6b1aeb30a0e4337" stream-id="aws_c9149bb4807ae2844c6a" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Bruno Mars
 https://stream.vagalume.fm/hls/149858723873431/aac.m3u8
 #EXTINF:-1 station-id="awb_c68e32ddf9ec0a417983" stream-id="aws_0aa35729a5e9b3b539c3" codec="aac" bitrate="0",Vagalume.FM - O Melhor de BTS
 https://stream.vagalume.fm/hls/1618433870850629/aac.m3u8
-#EXTINF:-1 station-id="awb_fea953bf4ff0e69670fa" stream-id="aws_4ac8d720e0cc13899def" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Charlie Brown Jr.
+#EXTINF:-1 station-id="awb_fea953bf4ff0e69670fa" stream-id="aws_4ac8d720e0cc13899def" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Charlie Brown Jr.
 https://stream.vagalume.fm/hls/1496775483807602/aac.m3u8
 #EXTINF:-1 station-id="awb_e68e639f69b16e37181f" stream-id="aws_29f49c28618914fd3850" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Coldplay
 https://stream.vagalume.fm/hls/1495654405992111/aac.m3u8
-#EXTINF:-1 station-id="awb_c883abc20317d30d8afa" stream-id="aws_7c4fd3eab9042814d432" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Ed Sheeran
+#EXTINF:-1 station-id="awb_c883abc20317d30d8afa" stream-id="aws_7c4fd3eab9042814d432" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Ed Sheeran
 https://stream.vagalume.fm/hls/1495569735124775/aac.m3u8
 #EXTINF:-1 station-id="awb_033f72a82f6364bb95d0" stream-id="aws_facc212c076766bcf0a0" codec="aac" bitrate="0",Vagalume.FM - O Melhor De Eminem
 https://stream.vagalume.fm/hls/1655777517712999/aac.m3u8
-#EXTINF:-1 station-id="awb_9fb2fc5ed6158ba81496" stream-id="aws_1e9ba80da6ba66a589aa" codec="aac" bitrate="0",Vagalume.FM - O melhor de Green Day
+#EXTINF:-1 station-id="awb_9fb2fc5ed6158ba81496" stream-id="aws_1e9ba80da6ba66a589aa" codec="unknown" bitrate="0",Vagalume.FM - O melhor de Green Day
 https://stream.vagalume.fm/hls/1498156439621697/aac.m3u8
 #EXTINF:-1 station-id="awb_9ada449294090c154991" stream-id="aws_bb159a1ed3edad4549f6" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Guns 'N Roses
 https://stream.vagalume.fm/hls/1498674064969547/aac.m3u8
@@ -5449,19 +5479,19 @@ https://stream.vagalume.fm/hls/1495652324424489/aac.m3u8
 https://stream.vagalume.fm/hls/1618433844888212/aac.m3u8
 #EXTINF:-1 station-id="awb_2cec8911eae6da03ccc8" stream-id="aws_a49ebc413328fe06e7ed" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Led Zeppelin
 https://stream.vagalume.fm/hls/1498245335241623/aac.m3u8
-#EXTINF:-1 station-id="awb_6ca7c86717a0fa81d14e" stream-id="aws_5d2494436d0c7442a6b2" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Legião Urbana e Renato Russo
+#EXTINF:-1 station-id="awb_6ca7c86717a0fa81d14e" stream-id="aws_5d2494436d0c7442a6b2" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Legião Urbana e Renato Russo
 https://stream.vagalume.fm/hls/1495571049862105/aac.m3u8
-#EXTINF:-1 station-id="awb_75b2a99bf9892a3e4e69" stream-id="aws_01c1daa1415c3998724e" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Linkin Park
+#EXTINF:-1 station-id="awb_75b2a99bf9892a3e4e69" stream-id="aws_01c1daa1415c3998724e" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Linkin Park
 https://stream.vagalume.fm/hls/1500578866216038/aac.m3u8
-#EXTINF:-1 station-id="awb_aa989f2da41894dcd969" stream-id="aws_9eb2ba6f8f8a6807e0d7" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Madonna
+#EXTINF:-1 station-id="awb_aa989f2da41894dcd969" stream-id="aws_9eb2ba6f8f8a6807e0d7" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Madonna
 https://stream.vagalume.fm/hls/1524166883702216/aac.m3u8
 #EXTINF:-1 station-id="awb_bbd80e1d9e9355d0342b" stream-id="aws_bf0b9102a2587c058ba7" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Maroon 5
 https://stream.vagalume.fm/hls/1524166899459398/aac.m3u8
-#EXTINF:-1 station-id="awb_f7ccf03c90a1d5c1234d" stream-id="aws_e1106c6739baad2be0a2" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Michael Jackson
+#EXTINF:-1 station-id="awb_f7ccf03c90a1d5c1234d" stream-id="aws_e1106c6739baad2be0a2" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Michael Jackson
 https://stream.vagalume.fm/hls/1498504131678502/aac.m3u8
 #EXTINF:-1 station-id="awb_4ad19d0a2b25627536f2" stream-id="aws_9e3104aee2513f2ddc39" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Nirvana
 https://stream.vagalume.fm/hls/1498151997992567/aac.m3u8
-#EXTINF:-1 station-id="awb_00acb6e4cbc9d866c57b" stream-id="aws_43de40b34facc4a1d4ae" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Paramore
+#EXTINF:-1 station-id="awb_00acb6e4cbc9d866c57b" stream-id="aws_43de40b34facc4a1d4ae" codec="unknown" bitrate="0",Vagalume.FM - O Melhor de Paramore
 https://stream.vagalume.fm/hls/1618433830478191/aac.m3u8
 #EXTINF:-1 station-id="awb_3a61f0895a240d240b42" stream-id="aws_23a193121b836233bc41" codec="aac" bitrate="0",Vagalume.FM - O Melhor de Pink Floyd
 https://stream.vagalume.fm/hls/1498583990653093/aac.m3u8
@@ -5481,19 +5511,19 @@ https://stream.vagalume.fm/hls/1618433809265385/aac.m3u8
 https://stream.vagalume.fm/hls/1497301149923842/aac.m3u8
 #EXTINF:-1 station-id="awb_2dec05476ff452ebae08" stream-id="aws_88244e0e35c1ce3e2438" codec="aac" bitrate="0",Vagalume.FM - O Melhor de U2
 https://stream.vagalume.fm/hls/1497039009964147/aac.m3u8
-#EXTINF:-1 station-id="awb_8a5d79501f728de0290d" stream-id="aws_641ab9f6620e44aa0c5b" codec="unknown" bitrate="0",Vagalume.FM - Para Animar
+#EXTINF:-1 station-id="awb_8a5d79501f728de0290d" stream-id="aws_641ab9f6620e44aa0c5b" codec="aac" bitrate="0",Vagalume.FM - Para Animar
 https://stream.vagalume.fm/hls/1529521496416843/aac.m3u8
 #EXTINF:-1 station-id="awb_74b6e62c28e241db771c" stream-id="aws_5330ec7191404a7943b6" codec="aac" bitrate="0",Vagalume.FM - Para Malhar
 https://stream.vagalume.fm/hls/1507143889433932/aac.m3u8
 #EXTINF:-1 station-id="awb_c944acbefde72ffd2f02" stream-id="aws_8b4e7bde73f6b1486008" codec="aac" bitrate="0",Vagalume.FM - Para Trabalhar
 https://stream.vagalume.fm/hls/1489516250733476/aac.m3u8
-#EXTINF:-1 station-id="awb_19ce56deb9cac8ca5d0e" stream-id="aws_158cd9a12bbdd7161945" codec="aac" bitrate="0",Vagalume.FM - Para Viajar
+#EXTINF:-1 station-id="awb_19ce56deb9cac8ca5d0e" stream-id="aws_158cd9a12bbdd7161945" codec="unknown" bitrate="0",Vagalume.FM - Para Viajar
 https://stream.vagalume.fm/hls/1508779923321353/aac.m3u8
-#EXTINF:-1 station-id="awb_2c0dc0ebaa89aeadf453" stream-id="aws_6b0ed4b050d779de6ce3" codec="unknown" bitrate="0",Vagalume.FM - Pop
+#EXTINF:-1 station-id="awb_2c0dc0ebaa89aeadf453" stream-id="aws_6b0ed4b050d779de6ce3" codec="aac" bitrate="0",Vagalume.FM - Pop
 https://stream.vagalume.fm/hls/14660050141766497579/aac.m3u8
 #EXTINF:-1 station-id="awb_6280ae786b538c749112" stream-id="aws_0ce25929c2aabff3c74e" codec="aac" bitrate="0",Vagalume.FM - Pop Anos 90
 https://stream.vagalume.fm/hls/1478022035646498/aac.m3u8
-#EXTINF:-1 station-id="awb_d52c1346a926ca8458e3" stream-id="aws_cf9060ca3941528dc6f1" codec="aac" bitrate="0",Vagalume.FM - Pop Nacional
+#EXTINF:-1 station-id="awb_d52c1346a926ca8458e3" stream-id="aws_cf9060ca3941528dc6f1" codec="unknown" bitrate="0",Vagalume.FM - Pop Nacional
 https://stream.vagalume.fm/hls/1470169276225492/aac.m3u8
 #EXTINF:-1 station-id="awb_ce1b9c534181bd4b625a" stream-id="aws_c4d717818bddd1c2dbdd" codec="aac" bitrate="0",Vagalume.FM - Pop Rock
 https://stream.vagalume.fm/hls/1506975770142563/aac.m3u8
@@ -5523,7 +5553,7 @@ https://stream.vagalume.fm/hls/1482178650187418/aac.m3u8
 https://stream.vagalume.fm/hls/1640854340750015/aac.m3u8
 #EXTINF:-1 station-id="awb_7bf7de8ea1d26d65eed5" stream-id="aws_4c035dfab99c89594ae6" codec="unknown" bitrate="0",Vagalume.FM - Retrospectiva 2022
 https://stream.vagalume.fm/hls/1672069353949387/aac.m3u8
-#EXTINF:-1 station-id="awb_56e226e7b74e34407ee5" stream-id="aws_e39ace6904bd9a1dce7a" codec="aac" bitrate="0",Vagalume.FM - Rock
+#EXTINF:-1 station-id="awb_56e226e7b74e34407ee5" stream-id="aws_e39ace6904bd9a1dce7a" codec="unknown" bitrate="0",Vagalume.FM - Rock
 https://stream.vagalume.fm/hls/1464201608479108132/aac.m3u8
 #EXTINF:-1 station-id="awb_f2d8f00cc9392a921ad7" stream-id="aws_f7e77b1f180c8a09310c" codec="aac" bitrate="0",Vagalume.FM - Rock - Das Raízes ao Progressivo
 https://stream.vagalume.fm/hls/1475867272151401/aac.m3u8
@@ -5531,15 +5561,15 @@ https://stream.vagalume.fm/hls/1475867272151401/aac.m3u8
 https://stream.vagalume.fm/hls/1476127912612917/aac.m3u8
 #EXTINF:-1 station-id="awb_2dc03d4fca4353f634b9" stream-id="aws_928fef1f52dfd62e4092" codec="aac" bitrate="0",Vagalume.FM - Rock Ballads
 https://stream.vagalume.fm/hls/1464720376206867533/aac.m3u8
-#EXTINF:-1 station-id="awb_b5620142fd741eec9ac6" stream-id="aws_1c51d36deac2a6d1a287" codec="aac" bitrate="0",Vagalume.FM - Rock Clássico
+#EXTINF:-1 station-id="awb_b5620142fd741eec9ac6" stream-id="aws_1c51d36deac2a6d1a287" codec="unknown" bitrate="0",Vagalume.FM - Rock Clássico
 https://stream.vagalume.fm/hls/14647977281792658143/aac.m3u8
 #EXTINF:-1 station-id="awb_d42553b5864985d0bc0a" stream-id="aws_43fc013e2aaefddcac1d" codec="aac" bitrate="0",Vagalume.FM - Romântico
 https://stream.vagalume.fm/hls/1470155219129532/aac.m3u8
 #EXTINF:-1 station-id="awb_0452cf2d2ccbd6bfb35a" stream-id="aws_866d0e2cc1556070825b" codec="aac" bitrate="0",Vagalume.FM - Samba e Pagode
 https://stream.vagalume.fm/hls/147015499779090/aac.m3u8
-#EXTINF:-1 station-id="awb_5f26a0d7e785a5cd3d03" stream-id="aws_78dcb38a601499b2abf8" codec="unknown" bitrate="0",Vagalume.FM - Sertanejo Hits
+#EXTINF:-1 station-id="awb_5f26a0d7e785a5cd3d03" stream-id="aws_78dcb38a601499b2abf8" codec="aac" bitrate="0",Vagalume.FM - Sertanejo Hits
 https://stream.vagalume.fm/hls/14619606471054026608/aac.m3u8
-#EXTINF:-1 station-id="awb_4eee7a8635848857aac3" stream-id="aws_e93547cb339171d206cb" codec="aac" bitrate="0",Vagalume.FM - Sertanejo Raiz
+#EXTINF:-1 station-id="awb_4eee7a8635848857aac3" stream-id="aws_e93547cb339171d206cb" codec="unknown" bitrate="0",Vagalume.FM - Sertanejo Raiz
 https://stream.vagalume.fm/hls/1486574587925026/aac.m3u8
 #EXTINF:-1 station-id="awb_71316415a010944b31dd" stream-id="aws_329c59da3f66c0454a30" codec="aac" bitrate="0",Vagalume.FM - Sertanejo Romântico
 https://stream.vagalume.fm/hls/1499715905423293/aac.m3u8
@@ -5549,7 +5579,7 @@ https://stream.vagalume.fm/hls/1529095568377255/aac.m3u8
 https://stream.vagalume.fm/hls/1520623923815366/aac.m3u8
 #EXTINF:-1 station-id="awb_80f5b585260c17e3fbde" stream-id="aws_4931bcda7775ab4dc348" codec="aac" bitrate="0",Vagalume.FM - Summer
 https://stream.vagalume.fm/hls/14649773061696635722/aac.m3u8
-#EXTINF:-1 station-id="awb_35b35a076325ff8168a9" stream-id="aws_a0da828f7f9720715130" codec="unknown" bitrate="0",Vagalume.FM - Surf & Relax
+#EXTINF:-1 station-id="awb_35b35a076325ff8168a9" stream-id="aws_a0da828f7f9720715130" codec="aac" bitrate="0",Vagalume.FM - Surf & Relax
 https://stream.vagalume.fm/hls/1529016796595333/aac.m3u8
 #EXTINF:-1 station-id="awb_4f21000892a45a26d0ee" stream-id="aws_e05bf41a5a895b930fa5" codec="aac" bitrate="0",Vagalume.FM - Temas de séries e desenhos
 https://stream.vagalume.fm/hls/1473105774228701/aac.m3u8
@@ -5685,7 +5715,7 @@ https://stm4.srvstm.com:9716/stream
 https://servidor34-1.brlogic.com:8014/live?source=website
 #EXTINF:-1 station-id="awb_9da204321fefca44c7f9" stream-id="aws_1b53bf4a0454327d832e" codec="aac" bitrate="128",Web Rádio Nossa Terra FM
 https://radiosnet.site/stream/webradionossaterrafm
-#EXTINF:-1 station-id="awb_2be1c7903136a5d22419" stream-id="aws_1a69287d8e621c6b8f38" codec="aac+" bitrate="96",Web Rádio Nova Onda
+#EXTINF:-1 station-id="awb_2be1c7903136a5d22419" stream-id="aws_1a69287d8e621c6b8f38" codec="aac+" bitrate="104",Web Rádio Nova Onda
 https://stm16.voxhd.com.br:8852/stream?1771880722838
 #EXTINF:-1 station-id="awb_091fe81f6fe94b005930" stream-id="aws_e46140eb3120462dca12" codec="mp3" bitrate="64",Web Rádio Onda X
 https://cast5.hoost.com.br:8242/stream
@@ -5715,6 +5745,8 @@ https://servidor29.brlogic.com:7060/live
 https://servidor29-1.brlogic.com:7060/live
 #EXTINF:-1 station-id="awb_4e5237209e41abd474be" stream-id="aws_6d4ff8416c71ac312ae2" codec="aac+" bitrate="64",WEBGIO
 http://servidor34.brlogic.com:8080/live?1583625685800
+#EXTINF:-1 station-id="awb_68ae9cc0efcdcedd5dc9" stream-id="aws_44847bdadf791ac84e08" codec="aac" bitrate="96",WEBRADIO ONDA JOVEM
+https://cp-1.owh.radio.br/listen/owh_s35351/radio-mp3
 #EXTINF:-1 station-id="awb_58a0e856bf8ec7d64545" stream-id="aws_626aacce6834dc4295a5" codec="mp3" bitrate="128",WebRadio Rama
 https://servidor32-5.brlogic.com:8464/live?source=website
 #EXTINF:-1 station-id="awb_9175a74b5a5a0a25f368" stream-id="aws_eb47621f689d59a74580" codec="aac" bitrate="96",WebRadio RedexGospel

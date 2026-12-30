@@ -257,6 +257,8 @@ https://icecast.bredanu.nl/bredanu.aac
 http://str1.hollanddata.eu:8006/;
 #EXTINF:-1 station-id="awb_fa2cc8604504b322a6cf" stream-id="aws_0941e1a4ed97d80f11b3" codec="aac+" bitrate="64",BrightFM Kids
 http://str1.hollanddata.eu:8020/;
+#EXTINF:-1 station-id="awb_51f0c9911b20c2642531" stream-id="aws_2a21355b63d95e594f71" codec="mp3" bitrate="256",Bromsnor Radio
+https://caster05.streampakket.com/proxy/ronald23?mp=/stream
 #EXTINF:-1 station-id="awb_b0b758a294ba2aac1241" stream-id="aws_4bfd7441f9a595bf0add" codec="mp3" bitrate="192",C-Dance
 http://s45.myradiostream.com:18304/
 #EXTINF:-1 station-id="awb_17e7d9d4f84e3708afb3" stream-id="aws_70a14d9e72e6a71bc099" codec="mp3" bitrate="192",C-Dance RETRO
@@ -264,7 +266,7 @@ https://s45.myradiostream.com/18304/;?type=http&nocache=1728303081?0.29796721986
 #EXTINF:-1 station-id="awb_0627fee29672341713ac" stream-id="aws_6a6fb59a4182aede6855" codec="mp3" bitrate="192",Calypso AM 675
 http://178.19.116.3:8016/stream
 #EXTINF:-1 station-id="awb_d388e24ccf20b6177235" stream-id="aws_fc4d57a5e442607ffed0" codec="mp3" bitrate="128",Candelight
-https://28503.live.streamtheworld.com/CANDLELIGHT_SC
+https://22333.live.streamtheworld.com/CANDLELIGHT_SC
 #EXTINF:-1 station-id="awb_207e70f42ff64e4e26d4" stream-id="aws_8e91139bf2a9ee92b2fa" codec="mp3" bitrate="128",Candlelight Radio
 https://candlelight.nl/candlelight.mp3
 #EXTINF:-1 station-id="awb_792e4802bff07a5e7e90" stream-id="aws_da78280412ed2da51974" codec="mp3" bitrate="192",Capital Radio Netherlands
@@ -409,7 +411,7 @@ https://icy.cloudrad.io/0982c41e
 https://onair7.xdevel.com/proxy/xautocloud_xzyu_2675?mp=/;1/
 #EXTINF:-1 station-id="awb_8e9066ac4750acb1603f" stream-id="aws_6b7dff6c5992949a688f" codec="mp3" bitrate="185",Dance Radio Amsterdam
 https://icecast.bytesheep.net/danceradio.mp3
-#EXTINF:-1 station-id="awb_9cf40b07880755201b2d" stream-id="aws_c436eec6b28862a8a81e" codec="mp3" bitrate="192",Dance.FM
+#EXTINF:-1 station-id="awb_9cf40b07880755201b2d" stream-id="aws_c436eec6b28862a8a81e" codec="mp3" bitrate="320",Dance.FM
 https://streams.dancefm.net/mp3
 #EXTINF:-1 station-id="awb_5135c4c047cbcf1edc6c" stream-id="aws_793541c31c87d1e3673a" codec="mp3" bitrate="320",DANCE.FM :: The Beat of Amsterdam ::
 https://streams.dancefm.net/mp3-hq
@@ -522,7 +524,7 @@ https://azuraserv3.live-streams.nl:8040/stream.mp3
 #EXTINF:-1 station-id="awb_9ca0c33e09f99de60739" stream-id="aws_7f93cece1240c7689f03" codec="mp3" bitrate="0",Eemland 1
 https://live.eemland1.nl/radio
 #EXTINF:-1 station-id="awb_1d224db430a4df307a68" stream-id="aws_1cac8c2a20e3529f071f" codec="mp3" bitrate="128",Efteling Kids Radio
-http://29093.live.streamtheworld.com/TLPSTR07_SC
+http://20073.live.streamtheworld.com/TLPSTR07_SC
 #EXTINF:-1 station-id="awb_42c23da79be268ae3063" stream-id="aws_8388d489b7c6f3bed9ee" codec="mp3" bitrate="0",Efteling Kids Radio (nieuw)
 https://media.hostin.live/audio/efteling.mp3?source=eftelingcom
 #EXTINF:-1 station-id="awb_7a64bb53b7d13e00f4cf" stream-id="aws_df0adac304b82a0d891f" codec="mp3" bitrate="320",Epic Prog Radio
@@ -623,7 +625,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/GIRLPOWER.mp3
 http://stream.stream.delivery/gl8media
 #EXTINF:-1 station-id="awb_a9353dde4be2059741c3" stream-id="aws_cbd0e48d69844d82fbd9" codec="mp3" bitrate="320",GlassRock
 http://mscp3.live-streams.nl:8090/stream
-#EXTINF:-1 station-id="awb_a9353dde4be2059741c3" stream-id="aws_a46c0f3d85188253d71e" codec="unknown" bitrate="0",GlassRock
+#EXTINF:-1 station-id="awb_a9353dde4be2059741c3" stream-id="aws_a46c0f3d85188253d71e" codec="mp3" bitrate="320",GlassRock
 https://mscp3.live-streams.nl:8092/stream
 #EXTINF:-1 station-id="awb_ddcd4b72316a8c08d03f" stream-id="aws_75f9008f373f8dc9b8b8" codec="mp3" bitrate="192",Glind Radio
 https://live.glindradio.nl/
@@ -779,6 +781,8 @@ https://solid41.streamupsolutions.com/proxy/toyfkozk?mp=/stream
 https://caster.hosting078.nl:1405/stream
 #EXTINF:-1 station-id="awb_17344f04f414bf724e65" stream-id="aws_beb18b424e25410a3885" codec="mp3" bitrate="320",HollandHitNL
 https://stream.hollandhit.nl/stream1
+#EXTINF:-1 station-id="awb_cc4946c998ed6f8c3cfc" stream-id="aws_fdef8f3043c5c58614b3" codec="mp3" bitrate="320",Hollands Geluid
+https://caster09.streampakket.com/proxy/hxqyvlrr/stream
 #EXTINF:-1 station-id="awb_33eaf118b0e61e7b452d" stream-id="aws_b32f45474faf9dc75bd2" codec="mp3" bitrate="210",Hollands Op Zijn Best
 https://mediaserv33.live-streams.nl:8009/stream
 #EXTINF:-1 station-id="awb_131e8ac2c4088f928ace" stream-id="aws_8f9305c8226ca88233a9" codec="mp3" bitrate="192",Hollands Palet
@@ -1002,27 +1006,27 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/KINK.mp3
 #EXTINF:-1 station-id="awb_c43262caa4c177c3e3fb" stream-id="aws_843808ea2e161ab74d29" codec="aac" bitrate="128",KINK 128k aac
 https://22533.live.streamtheworld.com/KINKAAC_SC
 #EXTINF:-1 station-id="awb_c43262caa4c177c3e3fb" stream-id="aws_117e4eb070d9ac8f1ac5" codec="aac+" bitrate="128",KINK 128k aac
-https://28513.live.streamtheworld.com/KINKAAC_SC
+https://29043.live.streamtheworld.com/KINKAAC_SC
 #EXTINF:-1 station-id="awb_5e672717ffdc7a8298a9" stream-id="aws_a84a94d3884d18cdeb53" codec="mp3" bitrate="192",Kink 192k mp3
-http://29033.live.streamtheworld.com/KINK_SC
+http://25253.live.streamtheworld.com/KINK_SC
 #EXTINF:-1 station-id="awb_3b3fcb845eea9247fada" stream-id="aws_54d312f74c9581923ed0" codec="aac" bitrate="96",KINK 64kbps
 https://22553.live.streamtheworld.com/KINKAAC2_SC
 #EXTINF:-1 station-id="awb_3b3fcb845eea9247fada" stream-id="aws_199ac0997497e471245b" codec="aac+" bitrate="96",KINK 64kbps
-https://28513.live.streamtheworld.com/KINKAAC2_SC
+https://28973.live.streamtheworld.com/KINKAAC2_SC
 #EXTINF:-1 station-id="awb_34425cff27b5dd217e78" stream-id="aws_432b6ff00f9d492b5069" codec="mp3" bitrate="192",Kink 90's
-https://22343.live.streamtheworld.com/KINK_90S_SC
+https://22323.live.streamtheworld.com/KINK_90S_SC
 #EXTINF:-1 station-id="awb_34425cff27b5dd217e78" stream-id="aws_2492a27125f2c7f2f726" codec="mp3" bitrate="192",Kink 90's
 https://25233.live.streamtheworld.com/KINK_90S_SC
 #EXTINF:-1 station-id="awb_c682151263d5176cd22b" stream-id="aws_1745af0ce2ce0a60213e" codec="mp3" bitrate="192",KINK CLASSICS
-http://22713.live.streamtheworld.com/KINK_DNA_SC
+http://28553.live.streamtheworld.com/KINK_DNA_SC
 #EXTINF:-1 station-id="awb_9a5805510d3da44559f9" stream-id="aws_4d795b8e66023e321dde" codec="mp3" bitrate="192",KINK Distortion
 https://22603.live.streamtheworld.com/KINK_DISTORTION_SC
 #EXTINF:-1 station-id="awb_dc15e8b1dc074706fae0" stream-id="aws_01518f2c56bca976b4c6" codec="aac+" bitrate="128",KINK DISTORTION
-https://22613.live.streamtheworld.com/KINK_DISTORTIONAAC_SC
+https://25233.live.streamtheworld.com/KINK_DISTORTIONAAC_SC
 #EXTINF:-1 station-id="awb_9a5805510d3da44559f9" stream-id="aws_e97f4c33376977b07fea" codec="mp3" bitrate="192",KINK Distortion
-https://28973.live.streamtheworld.com/KINK_DISTORTION_SC
+https://28573.live.streamtheworld.com/KINK_DISTORTION_SC
 #EXTINF:-1 station-id="awb_a27f2d7de71f150f9f75" stream-id="aws_cd1e0acbb2a4491486a3" codec="aac+" bitrate="128",KINK DNA
-http://22673.live.streamtheworld.com/KINK_DNAAAC_SC
+http://25243.live.streamtheworld.com/KINK_DNAAAC_SC
 #EXTINF:-1 station-id="awb_1c565b4bb6f5c5923986" stream-id="aws_8b8c920e25d26309e0de" codec="mp3" bitrate="192",KISS FM Netherlands
 https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_FM_NEDERLAND.mp3
 #EXTINF:-1 station-id="awb_2bcf6614dba36f9f7353" stream-id="aws_5e16f49ca3bcc8e5f51a" codec="aac+" bitrate="128",KL85
@@ -1378,7 +1382,7 @@ https://radio.omroepmaasduinen.nl/listen/omroepmaasduinen/radio.mp3
 #EXTINF:-1 station-id="awb_d05bd3f7bcd1cf2f9ce6" stream-id="aws_21d63e0b81cc1bd46f4f" codec="mp3" bitrate="0",Omroep P&M
 http://ms3ic.mx-cd.net/153-661255/Radio_Peel_en_Maas
 #EXTINF:-1 station-id="awb_52ae67bc8498f0d0ad8a" stream-id="aws_eb670f02f6b330ca581c" codec="mp3" bitrate="0",Omroep Tilburg New
-https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798402193&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s119938&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g2748&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cnl&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
+https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798593161&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s119938&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g2748&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cnl&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
 #EXTINF:-1 station-id="awb_a81ce3e9efd1a72d14cc" stream-id="aws_67954e073c1ef94a5978" codec="mp3" bitrate="0",Omroep Venray
 http://icecast.omroepvenray.nl/lov.mp3
 #EXTINF:-1 station-id="awb_e656289fa28556972f1e" stream-id="aws_3a92a2079ea382a413da" codec="mp3" bitrate="0",Omroep Venray Radio
@@ -1573,6 +1577,8 @@ https://a11.asurahosting.com:7110/radio.mp3
 https://media2.hostin.cc/psb.mp3
 #EXTINF:-1 station-id="awb_fe550a610f4578df88ad" stream-id="aws_3b2b444c86491c70ff82" codec="aac" bitrate="128",Pride.Radio
 http://stream.tbmp.nl/listen/pride_dot_radio/prideradiohigh.aac
+#EXTINF:-1 station-id="awb_c84d5e568dd148882d01" stream-id="aws_591f5b7edbfed1d5d6fa" codec="mp3" bitrate="320",Progressieve Rock
+http://progressieverock.nl/luisteren
 #EXTINF:-1 station-id="awb_c84d5e568dd148882d01" stream-id="aws_8e39d1cc38349d8e9a07" codec="ogg" bitrate="0",Progressieve Rock
 https://progressieverock.nl/flac
 #EXTINF:-1 station-id="awb_c84d5e568dd148882d01" stream-id="aws_19d15889413bf7320306" codec="mp3" bitrate="320",Progressieve Rock
@@ -1597,13 +1603,13 @@ http://mscp4.live-streams.nl:8140/flac.ogg
 http://stream.zeno.fm/wfafmjdyhrrvv
 #EXTINF:-1 station-id="awb_268bbb954db065846dd4" stream-id="aws_e106e2e126df5b7d8ae6" codec="aac" bitrate="128",Pyro-Tec Retro
 http://stream.zeno.fm/nqtl8hjdqzxvv
-#EXTINF:-1 station-id="awb_58c9fb3eff47e05a7c4d" stream-id="aws_988e74e92d9871d7adaa" codec="aac+" bitrate="95",Q Musik Top40 NL
+#EXTINF:-1 station-id="awb_58c9fb3eff47e05a7c4d" stream-id="aws_988e74e92d9871d7adaa" codec="aac+" bitrate="96",Q Musik Top40 NL
 https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_top40_high.aac
 #EXTINF:-1 station-id="awb_d090651de79ea794b7c5" stream-id="aws_e0577bc52276f54619de" codec="aac+" bitrate="96",Q-dance Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/Q_DANCEAAC.aac
 #EXTINF:-1 station-id="awb_e6b278e3937f8493dbf2" stream-id="aws_fcf8e5bab77c2ec7b537" codec="mp3" bitrate="192",Q-Dance Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/Q_DANCE.mp3
-#EXTINF:-1 station-id="awb_e14fb0a0751a828dd23e" stream-id="aws_d9f21b3fdae68a8cb8e9" codec="aac+" bitrate="96",Q-Music
+#EXTINF:-1 station-id="awb_e14fb0a0751a828dd23e" stream-id="aws_d9f21b3fdae68a8cb8e9" codec="aac+" bitrate="95",Q-Music
 https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live_high.aac?aw_0_1st.playerId=redirect
 #EXTINF:-1 station-id="awb_8992bd80d2c0e6eacf05" stream-id="aws_2818213679ffacc88cc7" codec="aac+" bitrate="95",Q-Music Limburg
 https://www.mp3streams.nl/zender/qmusic-limburg/stream/49-aac-64
@@ -1611,21 +1617,21 @@ https://www.mp3streams.nl/zender/qmusic-limburg/stream/49-aac-64
 https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live_96.mp3
 #EXTINF:-1 station-id="awb_2953a151fe18bfc80ab3" stream-id="aws_c924b06be0acb9a38dbe" codec="mp3" bitrate="128",Qmusic
 https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live.mp3
-#EXTINF:-1 station-id="awb_2953a151fe18bfc80ab3" stream-id="aws_80d8a53683dde410625f" codec="aac+" bitrate="95",Qmusic
+#EXTINF:-1 station-id="awb_2953a151fe18bfc80ab3" stream-id="aws_80d8a53683dde410625f" codec="aac+" bitrate="96",Qmusic
 https://stream.qmusic.nl/qmusic/aac
 #EXTINF:-1 station-id="awb_d0bfb4f7ded01497335c" stream-id="aws_a68d1b04112d2231a9d9" codec="aac+" bitrate="96",Qmusic 10s
 https://stream.qmusic.nl/10s/aac
-#EXTINF:-1 station-id="awb_65c90fe18ef2fc1f1073" stream-id="aws_2cef12de76491a459079" codec="aac+" bitrate="95",Qmusic 90's & 00's (64k aac)
+#EXTINF:-1 station-id="awb_65c90fe18ef2fc1f1073" stream-id="aws_2cef12de76491a459079" codec="aac+" bitrate="96",Qmusic 90's & 00's (64k aac)
 https://stream.qmusic.nl/90s-00s/aaclow
-#EXTINF:-1 station-id="awb_1e6085d128c296633d47" stream-id="aws_535e316144561c63cad9" codec="aac+" bitrate="95",QMUSIC 90's & 00's (96k aac)
+#EXTINF:-1 station-id="awb_1e6085d128c296633d47" stream-id="aws_535e316144561c63cad9" codec="aac+" bitrate="96",QMUSIC 90's & 00's (96k aac)
 https://stream.qmusic.nl/90s-00s/aachigh
 #EXTINF:-1 station-id="awb_a61955c3e50d43ec2117" stream-id="aws_eab6db3b36b43f9183db" codec="aac+" bitrate="96",Qmusic 90s & 00s
 https://stream.qmusic.nl/90s-00s/aac
-#EXTINF:-1 station-id="awb_633da706d95461c92611" stream-id="aws_ead060e101d0b24636a5" codec="aac+" bitrate="95",Qmusic Foute Uur
+#EXTINF:-1 station-id="awb_633da706d95461c92611" stream-id="aws_ead060e101d0b24636a5" codec="aac+" bitrate="96",Qmusic Foute Uur
 https://stream.qmusic.nl/fouteuur/aac
 #EXTINF:-1 station-id="awb_98e44d7f883b6910ec96" stream-id="aws_f45847d688e6074902c2" codec="mp3" bitrate="96",Qmusic Het Foute Uur
 https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_fouteuur_96.mp3
-#EXTINF:-1 station-id="awb_e0e988df58e761b3f1e7" stream-id="aws_b1e6b716e4f18565a506" codec="aac+" bitrate="95",Qmusic Limburg
+#EXTINF:-1 station-id="awb_e0e988df58e761b3f1e7" stream-id="aws_b1e6b716e4f18565a506" codec="aac+" bitrate="96",Qmusic Limburg
 https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_qlmb_high.aac
 #EXTINF:-1 station-id="awb_400513a3c374773e7560" stream-id="aws_5fb0b41a322b9c90db4f" codec="mp3" bitrate="128",QMUSIC NEDERLAND
 https://stream.qmusic.nl/qmusic/mp3
@@ -1639,7 +1645,7 @@ https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_nonstop_96.mp3
 https://stream.qmusic.nl/nonstop/aac
 #EXTINF:-1 station-id="awb_cc102fd743b2dd61b961" stream-id="aws_bd1b3d712b7c9d99dbb5" codec="aac+" bitrate="96",Qmusic Nonstop
 https://stream.qmusic.nl/nonstop/aachigh
-#EXTINF:-1 station-id="awb_a8260c5552519ca45805" stream-id="aws_b3a083516c0ffa5e2e16" codec="aac+" bitrate="96",Qmusic Summer
+#EXTINF:-1 station-id="awb_a8260c5552519ca45805" stream-id="aws_b3a083516c0ffa5e2e16" codec="aac+" bitrate="95",Qmusic Summer
 https://stream.qmusic.nl/thema/aac
 #EXTINF:-1 station-id="awb_a8260c5552519ca45805" stream-id="aws_0191e42c9767195ecc7f" codec="mp3" bitrate="128",Qmusic Summer
 https://stream.qmusic.nl/thema/mp3
@@ -1666,7 +1672,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR18AAC_SC
 #EXTINF:-1 station-id="awb_3aecb14dc8dc241fbb18" stream-id="aws_73b322336e2dfc0989bc" codec="mp3" bitrate="128",Radio 10 - 90s hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR22_SC
 #EXTINF:-1 station-id="awb_c6db01404ff46bd8c47d" stream-id="aws_2559eb1b04ca3dac9f9f" codec="mp3" bitrate="128",Radio 10 60's & 70's Hits
-http://29023.live.streamtheworld.com/TLPSTR18_SC
+http://28523.live.streamtheworld.com/TLPSTR18_SC
 #EXTINF:-1 station-id="awb_c6db01404ff46bd8c47d" stream-id="aws_57198bfe9460e17c6be0" codec="mp3" bitrate="128",Radio 10 60's & 70's Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR18.mp3
 #EXTINF:-1 station-id="awb_6744650a625a1793f10d" stream-id="aws_f5e2316457ae2856f730" codec="mp3" bitrate="128",Radio 10 80's Hits
@@ -1714,15 +1720,15 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR01aac.m3u
 #EXTINF:-1 station-id="awb_8d679544ea3e75218b52" stream-id="aws_43a56b688769a00f0f43" codec="mp3" bitrate="128",Radio 538 Hitzone
 http://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR11.mp3
 #EXTINF:-1 station-id="awb_c3a630f1e33082332b3e" stream-id="aws_6e9ccfd3862b29514bbe" codec="mp3" bitrate="128",Radio 538 Ibiza
-http://28983.live.streamtheworld.com/TLPSTR19_SC
+http://29033.live.streamtheworld.com/TLPSTR19_SC
 #EXTINF:-1 station-id="awb_bfa821274a6a77d47a8a" stream-id="aws_51b92b66008605038174" codec="mp3" bitrate="128",Radio 538 Nonstop
-http://28553.live.streamtheworld.com/TLPSTR09_SC
+http://22723.live.streamtheworld.com/TLPSTR09_SC
 #EXTINF:-1 station-id="awb_bfa821274a6a77d47a8a" stream-id="aws_05ac4a895185661f0b3b" codec="mp3" bitrate="128",Radio 538 Nonstop
 http://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR09.mp3
 #EXTINF:-1 station-id="awb_07d8d951aa19c208d506" stream-id="aws_e4faed974f40d28fd16a" codec="mp3" bitrate="128",Radio 538 Party
-http://22713.live.streamtheworld.com/TLPSTR16_SC
+http://28973.live.streamtheworld.com/TLPSTR16_SC
 #EXTINF:-1 station-id="awb_0b4273342191e93d5d99" stream-id="aws_60db30df5601c17e9090" codec="mp3" bitrate="128",Radio 538 Verrückte Stunde
-http://28553.live.streamtheworld.com/TLPSTR21_SC
+http://22333.live.streamtheworld.com/TLPSTR21_SC
 #EXTINF:-1 station-id="awb_81f47ed9f8e0f9ae98a3" stream-id="aws_71a8d10c76b45acf462d" codec="mp3" bitrate="320",Radio 794
 https://ats.jammfm.nl:20080/radio794/
 #EXTINF:-1 station-id="awb_0fd5011384408a67bff7" stream-id="aws_51bd7d4d234d3fd9c21c" codec="mp3" bitrate="0",Radio 80
@@ -1771,11 +1777,11 @@ https://stream.radiobnt.nl/radiobnt.mp3
 https://streams.automates.media/radiobnt
 #EXTINF:-1 station-id="awb_455c1c4f1023df645f3d" stream-id="aws_a0f4e0998bc705a1146f" codec="mp3" bitrate="192",Radio Boven IJ
 http://server-67.stream-server.nl:8774/rbij.mp3
-#EXTINF:-1 station-id="awb_aca6f9f068cea1b7d05e" stream-id="aws_39fc8485315bb492a776" codec="mp3" bitrate="192",Radio Calypso
+#EXTINF:-1 station-id="awb_aca6f9f068cea1b7d05e" stream-id="aws_39fc8485315bb492a776" codec="mp3" bitrate="320",Radio Calypso
 http://mcp-1.streampanel.nl:18024/stream
 #EXTINF:-1 station-id="awb_973497fc086138b5bc02" stream-id="aws_d934176c6d0ee3b182dd" codec="aac+" bitrate="64",Radio Calypso 64 kbps AAC Plus Stream
 https://mcp-1.streampanel.nl:8024/mobiel
-#EXTINF:-1 station-id="awb_7a5ad2af1753b120d07b" stream-id="aws_7bbe0edf9ba3f8460d8c" codec="mp3" bitrate="192",Radio Calypso AM 675 khz
+#EXTINF:-1 station-id="awb_7a5ad2af1753b120d07b" stream-id="aws_7bbe0edf9ba3f8460d8c" codec="mp3" bitrate="320",Radio Calypso AM 675 khz
 https://mcp-1.streampanel.nl:8024/stream
 #EXTINF:-1 station-id="awb_e92322c8065ff2edd164" stream-id="aws_31e42e61c18cf6b9c898" codec="mp3" bitrate="128",Radio Candela Mega Classic Hits
 https://c2.radioboss.fm:8487/stream
@@ -1993,7 +1999,7 @@ https://s13.myradiostream.com:42769/listen.mp3
 https://digistreamer.nl:8040/live
 #EXTINF:-1 station-id="awb_b1043ee08311ece50966" stream-id="aws_877da1cfcd23f2bc78cb" codec="mp3" bitrate="192",Radio Seabreeze
 https://live.radioseabreeze.nl/
-#EXTINF:-1 station-id="awb_f59976bc4ec6dc902852" stream-id="aws_50a3e9742f713dd483fe" codec="mp3" bitrate="192",Radio Seagull
+#EXTINF:-1 station-id="awb_f59976bc4ec6dc902852" stream-id="aws_50a3e9742f713dd483fe" codec="mp3" bitrate="128",Radio Seagull
 http://stream.radioseagull.net:8000/seagull
 #EXTINF:-1 station-id="awb_d31f5e5ce3ff5d03b525" stream-id="aws_97d97db7bb109da1726c" codec="mp3" bitrate="0",Radio Son en Breugel
 https://nlpo.stream.vip/breugel/mp3-192/nlpo.stream.vip/
@@ -2009,7 +2015,7 @@ http://radiosputnik.nl:8002/
 http://streaming01.x-6.nl:8000/
 #EXTINF:-1 station-id="awb_bc00b45f32f0d384e687" stream-id="aws_a7728072650f87760fcb" codec="mp3" bitrate="128",Radio Stad Centraal
 https://stream.hostbee.nl:7029/stream
-#EXTINF:-1 station-id="awb_cdd32e51af8a6326ed6d" stream-id="aws_ed9a89643c773ef5c982" codec="mp3" bitrate="256",Radio Stad Den Haag
+#EXTINF:-1 station-id="awb_cdd32e51af8a6326ed6d" stream-id="aws_ed9a89643c773ef5c982" codec="mp3" bitrate="192",Radio Stad Den Haag
 http://94.228.133.3/
 #EXTINF:-1 station-id="awb_cdd32e51af8a6326ed6d" stream-id="aws_321f45afe72d20de10e8" codec="mp3" bitrate="192",Radio Stad Den Haag
 https://stream.radiostaddenhaag.com/stream/1/;
@@ -2071,6 +2077,8 @@ https://origin.streamnerd.nl/worm/worm/icecast.audio
 https://radio.radiozilverdroom.nl/listen/radio_zilverdroom/radio.mp3
 #EXTINF:-1 station-id="awb_567205a9a0fde2e2123a" stream-id="aws_e5d07b4f977b3ad9e2ee" codec="mp3" bitrate="0",Radio ZO-NWS
 https://nlpo.stream.vip/zonws/mp3-192/nlpo/
+#EXTINF:-1 station-id="awb_adfbf889481073bdcaca" stream-id="aws_d0d5f049e44c64e59484" codec="mp3" bitrate="128",Radio Zuyd
+http://radiozuyd.shoutcaststream.com:8199/stream
 #EXTINF:-1 station-id="awb_e6df3c36d513a28ca764" stream-id="aws_0bde5ddc20aee848ba3f" codec="mp3" bitrate="320",Radio-disneyoldambt
 https://azuraserv3.live-streams.nl/listen/radiodisney/radio.mp3
 #EXTINF:-1 station-id="awb_8027e3ea313a426c32f7" stream-id="aws_4cae54ee705c6a69a1d2" codec="mp3" bitrate="320",Radio-Goldenwave
@@ -2139,6 +2147,8 @@ https://azuraserv3.live-streams.nl/listen/rainzfm/radio.mp3
 https://usa1-vn.mixstream.net/:8084/listen.mp3
 #EXTINF:-1 station-id="awb_9d15aee3814747c25e59" stream-id="aws_5193b151f7771c007584" codec="mp3" bitrate="128",Rammel Radio
 https://rammelradio.nl/stream.mp3
+#EXTINF:-1 station-id="awb_ac6256ecc6197116b0b3" stream-id="aws_d7c4f7f83de73ba94f78" codec="aac,h.264" bitrate="0",Rara Radio
+https://58c04fb1d143f.streamlock.net/rararadio/rararadio/chunklist_w697961126.m3u8
 #EXTINF:-1 station-id="awb_89d9a16a686a88be7266" stream-id="aws_cd543546f0e6eb3984a8" codec="mp3" bitrate="128",RARARADIO
 https://streaming.radio.co/s1226d636a/listen
 #EXTINF:-1 station-id="awb_6e2c84c96afec0183c58" stream-id="aws_d670a361ec3bb1e7024e" codec="mp3" bitrate="128",RaZO Amsterdam
@@ -2352,9 +2362,9 @@ https://29043.live.streamtheworld.com/SRGSTR08.mp3
 #EXTINF:-1 station-id="awb_2b594cee3b3af3a64f45" stream-id="aws_2fcb220731f4d42071fa" codec="mp3" bitrate="128",Sky Radio Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR01.mp3?dist=skyradio_web&ttag=talpa_consent:0&gdpr=1&gdpr_consent=BO2svb6O2svb6ADABANLDTAAAAAxKAAA
 #EXTINF:-1 station-id="awb_c6991415ee1fec99cc02" stream-id="aws_b8aa4978dae2b2db6b6f" codec="aac+" bitrate="64",Sky Radio Lounge
-http://28513.live.streamtheworld.com/SRGSTR07AAC_SC
+http://28983.live.streamtheworld.com/SRGSTR07AAC_SC
 #EXTINF:-1 station-id="awb_19c2069baf0b5a329bdf" stream-id="aws_c0dcefbf6f3e0c9d2dc5" codec="aac+" bitrate="64",Sky Radio Lovesongs
-http://29033.live.streamtheworld.com/SRGSTR03AAC_SC
+http://22613.live.streamtheworld.com/SRGSTR03AAC_SC
 #EXTINF:-1 station-id="awb_19c2069baf0b5a329bdf" stream-id="aws_d4dc456d406420047769" codec="aac+" bitrate="64",Sky Radio Lovesongs
 https://25233.live.streamtheworld.com/SRGSTR03AAC.aac?dist=onlineradiobox
 #EXTINF:-1 station-id="awb_67cd5f1c131c77f2a616" stream-id="aws_e784f357dbecff466265" codec="mp3" bitrate="128",Sky Radio Nederland
@@ -2364,7 +2374,7 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR07.mp3
 #EXTINF:-1 station-id="awb_6f5db5bb1d2abf21fa58" stream-id="aws_3e60ecf5a24527334ded" codec="mp3" bitrate="128",Sky Radio Non-Stop
 https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR24.mp3
 #EXTINF:-1 station-id="awb_dfc459fe60d7ff4dab36" stream-id="aws_6e64f4fe8b51288a5d79" codec="aac+" bitrate="64",Sky Radio Smooth Hits
-http://22673.live.streamtheworld.com/SRGSTR15AAC_SC
+http://29003.live.streamtheworld.com/SRGSTR15AAC_SC
 #EXTINF:-1 station-id="awb_1210635f0c71d161212a" stream-id="aws_c7b334ddc9d1f9602cc7" codec="mp3" bitrate="128",Sky Radio Summer Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR28.mp3
 #EXTINF:-1 station-id="awb_27cca0c5b0b1e3b71cb2" stream-id="aws_bc44d05a8eb17a37ff59" codec="mp3" bitrate="128",SkyRadio Christmas
@@ -2425,10 +2435,10 @@ http://soulradio02.live-streams.nl/live
 https://icecast-soulshow-cdp.triple-it.nl/soulshow_128.mp3?ver=402073
 #EXTINF:-1 station-id="awb_b54e38db1c6f53539b5e" stream-id="aws_581baf7f3c7e916d53d2" codec="mp3" bitrate="192",Soulbox Radio
 https://stream.soulboxradio.com/soulbox
-#EXTINF:-1 station-id="awb_1fbaf0d5c85b4e4c121b" stream-id="aws_406196099b2ac56ad485" codec="aac+" bitrate="96",SoulRadio
-https://22723.live.streamtheworld.com/SOULRADIOAAC_SC
 #EXTINF:-1 station-id="awb_1fbaf0d5c85b4e4c121b" stream-id="aws_51c206a2f467d5b4d566" codec="aac" bitrate="96",SoulRadio
 https://28983.live.streamtheworld.com/SOULRADIOAAC_SC
+#EXTINF:-1 station-id="awb_1fbaf0d5c85b4e4c121b" stream-id="aws_406196099b2ac56ad485" codec="aac+" bitrate="96",SoulRadio
+https://29033.live.streamtheworld.com/SOULRADIOAAC_SC
 #EXTINF:-1 station-id="awb_1f72df36dacd48ed49a2" stream-id="aws_1e60978552e9cca179e5" codec="mp3" bitrate="128",Soulshow Radio
 https://icecast-soulshow-cdp.triple-it.nl/soulshow_128.mp3
 #EXTINF:-1 station-id="awb_f1e0036c3f01b37ea787" stream-id="aws_5853c686afd3867a1768" codec="mp3" bitrate="128",Soundtrack Radio Station
@@ -2465,9 +2475,9 @@ https://radiostreams.streekstadcentraal.nl:9443/01
 https://stream.it-facilities.be:9006/stream;
 #EXTINF:-1 station-id="awb_b09514d6d8ba6e85d32b" stream-id="aws_c69a97f58d3706a12219" codec="mp3" bitrate="0",Studio Rheden
 https://picy.studiorhedenlive.nl/str
-#EXTINF:-1 station-id="awb_d4da4a63bd7cd11136c7" stream-id="aws_71b910b3cdea72c9f4d4" codec="mp3" bitrate="128",Studio Twente Power Fm
+#EXTINF:-1 station-id="awb_d4da4a63bd7cd11136c7" stream-id="aws_71b910b3cdea72c9f4d4" codec="mp3" bitrate="192",Studio Twente Power Fm
 http://uk22freenew.listen2myradio.com:22606/
-#EXTINF:-1 station-id="awb_d4da4a63bd7cd11136c7" stream-id="aws_0730f784889f0c736854" codec="mp3" bitrate="128",Studio Twente Power Fm
+#EXTINF:-1 station-id="awb_d4da4a63bd7cd11136c7" stream-id="aws_0730f784889f0c736854" codec="mp3" bitrate="192",Studio Twente Power Fm
 http://uk22freenew.listen2myradio.com:22606/mp3
 #EXTINF:-1 station-id="awb_8dfd1d8506c4a3f3f1b2" stream-id="aws_632d210dd2ff112f11ed" codec="mp3" bitrate="160",Studio040
 https://stream.studio040.nl/studio040.mp3
@@ -2599,8 +2609,6 @@ http://server1.streamgigant.nl:9031/varia192
 https://caster04.streampakket.com/proxy/8018/stream
 #EXTINF:-1 station-id="awb_c9e1113b68043b5b2be3" stream-id="aws_3c9197095c289d9df517" codec="mp3" bitrate="128",vdb-media-platform
 https://stream.vdb-media-platform.nl/stream
-#EXTINF:-1 station-id="awb_18367ac2a311b1c4243e" stream-id="aws_7ff8455647a6d3dcbfaa" codec="mp3" bitrate="0",VEGA 8091 - Otis on the mic (AI-run radio)
-https://fm.lazers.st/vega/live
 #EXTINF:-1 station-id="awb_0881f3728fc0b1ddd6d7" stream-id="aws_c06156706149dbd97cae" codec="mp3" bitrate="320",Veluwe Centraal
 https://caster04.streampakket.com/proxy/8340/stream
 #EXTINF:-1 station-id="awb_77305375f593f97bc34d" stream-id="aws_858e477795c634dc424c" codec="mp3" bitrate="192",Veluwe FM

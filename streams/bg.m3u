@@ -37,7 +37,7 @@ https://radiocp.jump.bg/proxy/stan1?mp=/live
 https://streams.badrockradio.net/national?station=badrock-national
 #EXTINF:-1 station-id="awb_910c621e0dea0c87c654" stream-id="aws_7cd23418d928b2a54e74" codec="aac" bitrate="128",Balkan Radio
 https://home.radionrg.com/listen/balkanradio/radio.mp3
-#EXTINF:-1 station-id="awb_910c621e0dea0c87c654" stream-id="aws_c37f250d564998b81b1a" codec="aac+" bitrate="128",Balkan Radio
+#EXTINF:-1 station-id="awb_910c621e0dea0c87c654" stream-id="aws_c37f250d564998b81b1a" codec="aac" bitrate="128",Balkan Radio
 https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl
 #EXTINF:-1 station-id="awb_352f439bc1c174ef5b00" stream-id="aws_4db2d218adf7288a15dc" codec="mp3" bitrate="192",Bar Friends Pernik
 http://79.98.108.170:8278/autodj
@@ -147,8 +147,6 @@ https://eilo.org/streamer.php?ch=hard
 https://eilo.org/streamer.php?ch=house
 #EXTINF:-1 station-id="awb_85803d9ad3d8467a9ff0" stream-id="aws_ef1a9c46070b045c63ba" codec="mp3" bitrate="128",EILO Jazz, Funk & Soul Radio
 https://eilo.org/streamer.php?ch=jazzfunksoul
-#EXTINF:-1 station-id="awb_b5e923f9c120ae7dd229" stream-id="aws_561a5e9e0b39353d8ebb" codec="mp3" bitrate="128",EILO Mixotic Radio
-https://eilo.org/streamer.php?ch=mixotic
 #EXTINF:-1 station-id="awb_70fc963c5abd9fa7ba1d" stream-id="aws_1eb13158de7adb0f7cbf" codec="mp3" bitrate="128",EILO Psychedelic Radio
 https://eilo.org/streamer.php?ch=psychedelic
 #EXTINF:-1 station-id="awb_33c34455ae0c2dc32edd" stream-id="aws_9b6ea9c886e8f2e19cb6" codec="mp3" bitrate="128",Eilo Radio - Progressive Radio
@@ -367,7 +365,7 @@ http://87.252.182.193:8000/;
 https://online.radiobella.com/listen/radio.bella/radio.mp3
 #EXTINF:-1 station-id="awb_ea974d7232889cdf5450" stream-id="aws_eab75b60c5a88d340227" codec="mp3" bitrate="128",RADIO BGRADIO
 https://play.global.audio/bgradio128
-#EXTINF:-1 station-id="awb_74357cc8cb44ab69422d" stream-id="aws_c66732bb0fb34820caac" codec="aac" bitrate="64",Radio Big Boss
+#EXTINF:-1 station-id="awb_74357cc8cb44ab69422d" stream-id="aws_c66732bb0fb34820caac" codec="aac" bitrate="0",Radio Big Boss
 https://141.147.25.113:8000/radio.mp3
 #EXTINF:-1 station-id="awb_1262ca9199335dfdb701" stream-id="aws_cba7c9c3a6e91e3c9a14" codec="mp3" bitrate="128",Radio Chanove
 http://radio.chanove.com:8000/stream

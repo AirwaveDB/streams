@@ -25,10 +25,16 @@ http://stream.b92.net:7999/radio-b92.mp3
 https://stream.laut.fm/balkan-radio-24-7
 #EXTINF:-1 station-id="awb_e8a8754d4fdd8ca785bd" stream-id="aws_5c06c1c5bbc2c9dcfff5" codec="mp3" bitrate="128",BANKER
 http://banker96-naxinacional.streaming.rs:8540/
+#EXTINF:-1 station-id="awb_ad8b89e3ec395a95b2b6" stream-id="aws_4d2ce64a49630a418fc5" codec="mp3" bitrate="96",BANKER Cafe Radio
+https://bankercafe-naxinacional.streaming.rs:8617/;stream.nsv
+#EXTINF:-1 station-id="awb_077387e0c04c208b9e50" stream-id="aws_9529868eb26d3068755f" codec="mp3" bitrate="64",Bat Radio Batočina
+https://mojaudio.stream/proxy/radiobatocina/stream
 #EXTINF:-1 station-id="awb_a154cee0cb433c56e806" stream-id="aws_80f20258ee3b540be160" codec="mp3" bitrate="256",BB Radio Sombor
 https://mhpanel.mediahosting025.com/radio/8383/;
 #EXTINF:-1 station-id="awb_a49ef4a54401cbdd3931" stream-id="aws_1c0fb01b20a8f6da3435" codec="mp3" bitrate="128",Bege Rege
 https://listen.radioking.com/radio/688296/stream/753003
+#EXTINF:-1 station-id="awb_6eeb19c61ef4438f6d17" stream-id="aws_a597c1b90099e7bb0d2a" codec="mp3" bitrate="128",Bela Crkva
+http://belacrkva32.streaming.rs:8140/
 #EXTINF:-1 station-id="awb_56c226f148b798ee97ba" stream-id="aws_396b13e3a024f671ccda" codec="mp3" bitrate="128",Bravo FM 103.7MHz
 http://91.221.134.252:8002/;*.mp3
 #EXTINF:-1 station-id="awb_e2331c8e867469c8efbe" stream-id="aws_06d25d816b8fc04868f2" codec="mp3" bitrate="128",Bum 018 Radio
@@ -405,7 +411,7 @@ http://stream.radio34.rs:8889/;*.mp3
 http://server4p.com:8002/stream
 #EXTINF:-1 station-id="awb_f4c83a4ade9e8cbd358a" stream-id="aws_85649a18884103bd6274" codec="mp3" bitrate="128",Radio 996FM
 https://radio.en.rs/radio/8000/radio.mp3
-#EXTINF:-1 station-id="awb_714f48b2d3fe1cce4f8e" stream-id="aws_be0129bc814990c2e3f0" codec="mp3" bitrate="96",Radio Abe-dabe
+#EXTINF:-1 station-id="awb_714f48b2d3fe1cce4f8e" stream-id="aws_be0129bc814990c2e3f0" codec="mp3" bitrate="128",Radio Abe-dabe
 https://stream.zeno.fm/gabnrscr2uhvv/;
 #EXTINF:-1 station-id="awb_42c5887f7f1414c00772" stream-id="aws_f184b31ed8f07cccc864" codec="mp3" bitrate="0",Radio Active 104.5 FM Becaj
 https://active96-naxinacional.streaming.rs:8557/
@@ -463,8 +469,6 @@ https://mojaudio.stream/proxy/radiobor/stream
 http://213.239.205.210:8094/stream
 #EXTINF:-1 station-id="awb_9bba246e3b7c550f7c93" stream-id="aws_c5ae525dccade14b58c1" codec="mp3" bitrate="256",Radio Buca
 https://mpc2.mediacp.eu:8282/bucaradio
-#EXTINF:-1 station-id="awb_72cb241dd3f8b854114f" stream-id="aws_a9243354a32fb60b4c26" codec="mp3" bitrate="128",Radio Caribrod
-https://as1.radioserveri.com:8220/radio.mp3
 #EXTINF:-1 station-id="awb_50a76f7c2fe7e9ff80c6" stream-id="aws_56e58abebab9f2a0a13b" codec="mp3" bitrate="128",Radio Cer
 http://stream1.contrateam.com:8040/;
 #EXTINF:-1 station-id="awb_f0f4c05bd7695aa764a6" stream-id="aws_3a35b6c83fd21d9c26b2" codec="mp3" bitrate="128",Radio D
@@ -659,9 +663,9 @@ https://stream.radios.rs:9066/stream
 https://6069699a9e3f3.streamlock.net/asmedia/s_classic/playlist.m3u8
 #EXTINF:-1 station-id="awb_d97608992b50ecdbd01c" stream-id="aws_b5accb52cadc68e11a7e" codec="aac+" bitrate="64",Radio S Classic
 https://stream.radios.rs:9074/stream
-#EXTINF:-1 station-id="awb_a66170113bbe5b8ba7ec" stream-id="aws_2248b1b54ebd4da188c3" codec="aac+" bitrate="32",Radio S Dance
+#EXTINF:-1 station-id="awb_a66170113bbe5b8ba7ec" stream-id="aws_2248b1b54ebd4da188c3" codec="aac+" bitrate="36",Radio S Dance
 https://stream.radios.rs:9014/stream
-#EXTINF:-1 station-id="awb_61f915818736a7f99ca1" stream-id="aws_8513cdd791c13ee0f510" codec="aac+" bitrate="32",Radio S Easy
+#EXTINF:-1 station-id="awb_61f915818736a7f99ca1" stream-id="aws_8513cdd791c13ee0f510" codec="aac+" bitrate="36",Radio S Easy
 https://stream.radios.rs:9044/stream
 #EXTINF:-1 station-id="awb_406946ea2cccf015d431" stream-id="aws_2e74270ef47c87357a81" codec="aac" bitrate="36",Radio S Easy
 https://stream.radios.rs:9044/stream
@@ -677,7 +681,7 @@ https://stream.radios.rs:9068/stream
 https://53be5ef2d13aa.streamlock.net/asmedia/s_jazz/playlist.m3u8
 #EXTINF:-1 station-id="awb_7e96ad689f2125d2a8d7" stream-id="aws_8ffec18acfca8fe1bf05" codec="aac+" bitrate="64",Radio S Jazz
 https://stream.radios.rs:9076/stream
-#EXTINF:-1 station-id="awb_fdd514d47fed234e2fbe" stream-id="aws_a3c0af0d1341d12ed1e1" codec="aac+" bitrate="32",Radio S Južni
+#EXTINF:-1 station-id="awb_fdd514d47fed234e2fbe" stream-id="aws_a3c0af0d1341d12ed1e1" codec="aac+" bitrate="36",Radio S Južni
 https://stream.radios.rs:9038/stream
 #EXTINF:-1 station-id="awb_82ac66410c8f952138af" stream-id="aws_acf42f82eb8d8435b810" codec="aac" bitrate="43",Radio S Kids
 https://53be5ef2d13aa.streamlock.net/asmedia/radio_s_kids/playlist.m3u8
@@ -687,7 +691,7 @@ https://stream.radios.rs:9022/stream
 https://stream.radios.rs:9054/stream
 #EXTINF:-1 station-id="awb_73a0849dd8c9a4d7ceba" stream-id="aws_27ef1918bfd55740e565" codec="aac+" bitrate="64",Radio S Lounge
 https://stream.radios.rs:9062/stream
-#EXTINF:-1 station-id="awb_71bfd4471ecbe79f54db" stream-id="aws_04bbd74f4286faac4bf7" codec="aac+" bitrate="32",Radio S Mix
+#EXTINF:-1 station-id="awb_71bfd4471ecbe79f54db" stream-id="aws_04bbd74f4286faac4bf7" codec="aac+" bitrate="36",Radio S Mix
 https://stream.radios.rs:9010/stream
 #EXTINF:-1 station-id="awb_3eb55d8fa224a2efe970" stream-id="aws_e7ab1a0a32e9294cf0af" codec="aac+" bitrate="64",Radio S Modern Classic
 https://stream.radios.rs:9072/stream
@@ -719,7 +723,7 @@ https://stream.radios.rs:9030/stream
 https://stream.radios.rs:9026/;*.mp3
 #EXTINF:-1 station-id="awb_248e02988a3ac3475877" stream-id="aws_18c177a56bb09ea118ae" codec="aac+" bitrate="64",Radio S Xtra
 https://stream.radios.rs:9026/stream
-#EXTINF:-1 station-id="awb_1acd7d7b2e3299eabc47" stream-id="aws_06f9864f5d840fd1f246" codec="aac+" bitrate="32",Radio S Zavičaj
+#EXTINF:-1 station-id="awb_1acd7d7b2e3299eabc47" stream-id="aws_06f9864f5d840fd1f246" codec="aac+" bitrate="36",Radio S Zavičaj
 https://stream.radios.rs:9040/stream
 #EXTINF:-1 station-id="awb_0e779e53449cf3dae688" stream-id="aws_65bf961a6407c447fd8b" codec="aac" bitrate="0",Radio S1
 http://edge-rs-01.maksnet.tv/asmedia/radios/chunklist_w2049618642.m3u8
@@ -739,7 +743,7 @@ https://53be5ef2d13aa.streamlock.net/asmedia/pingvin/playlist.m3u8
 https://stream.radios.rs:9004/stream
 #EXTINF:-1 station-id="awb_6da10f79cfbb96cef507" stream-id="aws_106d2ae4953043ebb0a1" codec="aac+" bitrate="64",Radio S3 Folk stars
 https://stream.radios.rs:9024/;
-#EXTINF:-1 station-id="awb_3c1b78eaa2b1dafe23a3" stream-id="aws_7fb971f9ee6715beb7ed" codec="aac+" bitrate="32",Radio S3 Južni
+#EXTINF:-1 station-id="awb_3c1b78eaa2b1dafe23a3" stream-id="aws_7fb971f9ee6715beb7ed" codec="aac+" bitrate="36",Radio S3 Južni
 https://stream.radios.rs:9038/;*.mp3
 #EXTINF:-1 station-id="awb_a1f41d94b9eb238d6b56" stream-id="aws_49a6798226d8e40b1f92" codec="aac+" bitrate="64",Radio S3 Narodni
 https://stream.radios.rs:9016/;
@@ -852,7 +856,7 @@ https://live.rtvvrnjackabanja.com/rvb.mp3
 #EXTINF:-1 station-id="awb_4547ad2124efc1ed94dc" stream-id="aws_88e2a1a0adc0eac7ea26" codec="mp3" bitrate="128",Radio Zelengrad - Milwaukee - USA
 http://usa5.fastcast4u.com:16276/;stream.nsv
 #EXTINF:-1 station-id="awb_6703e9402f79a042de4a" stream-id="aws_f85242912ad27d041827" codec="mp3" bitrate="0",RADIO.D59B
-http://n08.radiojar.com/gn6dqzhf9mzuv
+http://n04.radiojar.com/gn6dqzhf9mzuv
 #EXTINF:-1 station-id="awb_ac38d2b43d4b74e65a8f" stream-id="aws_d9be3c78f879d584a355" codec="mp3" bitrate="192",Red radio Beograd
 https://stream.redradio.rs/sid=1
 #EXTINF:-1 station-id="awb_6bd321bece6b796e1f6f" stream-id="aws_abe0db86cb6a2f410657" codec="mp3" bitrate="128",Resavski radio
@@ -877,7 +881,7 @@ https://stream.rsg.rs/relax/
 https://radio.dukahosting.com/8030/stream
 #EXTINF:-1 station-id="awb_8a8674c2fc17c4051bc8" stream-id="aws_ab06f06f450c71150b39" codec="mp3" bitrate="224",RTV - Radio Novi Sad 1
 http://212.200.230.50:1935/rns1/prviprogram/livestream/stream.m3u8
-#EXTINF:-1 station-id="awb_38b16c95921aaefa190d" stream-id="aws_f2e3943ca51dc9a975bd" codec="mp3" bitrate="223",RTV - Radio Novi Sad 2 (Újvidéki Rádió)
+#EXTINF:-1 station-id="awb_38b16c95921aaefa190d" stream-id="aws_f2e3943ca51dc9a975bd" codec="mp3" bitrate="224",RTV - Radio Novi Sad 2 (Újvidéki Rádió)
 http://212.200.230.50:1935/rns2/drugiprogram/livestream/stream.m3u8
 #EXTINF:-1 station-id="awb_53b4c8fad21b4c0ddb6a" stream-id="aws_cc7d4cf43e76c8093c2b" codec="mp3" bitrate="96",RTV - Radio Novi Sad 3
 http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
