@@ -16,7 +16,7 @@
       "d40aeae8-f055-4dde-b488-0c935067e5a4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:56:31Z"
+    "lastCheckedAt": "2026-12-30T20:44:53Z"
   },
   {
     "id": "aws_475a08d3b3d9b4b42e8b",
@@ -25,7 +25,7 @@
     "country": "IS",
     "url": "http://icecast.365net.is:8000/orb80s.aac",
     "codec": "aac+",
-    "bitrate": 131,
+    "bitrate": 129,
     "protocol": "http",
     "hls": false,
     "sources": [
@@ -35,7 +35,7 @@
       "961e9f13-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:19:10Z"
+    "lastCheckedAt": "2026-12-30T21:41:57Z"
   },
   {
     "id": "aws_3175daa1b79f2ad3faa4",
@@ -63,7 +63,7 @@
     "country": "IS",
     "url": "https://icecast.visir.is/orb80s.aac",
     "codec": "aac+",
-    "bitrate": 131,
+    "bitrate": 129,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -73,7 +73,26 @@
       "a097072d-85eb-41a3-80ff-1775bb648457"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:07:07Z"
+    "lastCheckedAt": "2026-12-31T10:34:22Z"
+  },
+  {
+    "id": "aws_5f0decc77352f1ab61eb",
+    "stationId": "awb_83669b310a03e19b4c1a",
+    "name": "80s Bylgjan",
+    "country": "IS",
+    "url": "https://live.visir.is/hls-radio/80s/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 152,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b2253320-4848-4495-9b2c-2b0192ba22da"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
   },
   {
     "id": "aws_f5f2ab8dc1032cd1cb0f",
@@ -111,7 +130,7 @@
       "ca3c392a-584a-4a71-b828-bfbe5b8e2d3b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:26:18Z"
+    "lastCheckedAt": "2026-12-31T08:57:01Z"
   },
   {
     "id": "aws_6df92ebd6d4201d672cf",
@@ -133,13 +152,51 @@
     "lastCheckedAt": "2026-12-30T09:52:40Z"
   },
   {
+    "id": "aws_179151db0051ec581e0a",
+    "stationId": "awb_aee92d309c202b1eb8a2",
+    "name": "Apparatið",
+    "country": "IS",
+    "url": "https://icecast.visir.is/orbApparatid.aac",
+    "codec": "aac+",
+    "bitrate": 129,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f6c2c42e-f1d3-4802-9de0-55cebef2133a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
+    "id": "aws_05585ec9f3af798a47a3",
+    "stationId": "awb_e5d5c0142c1024166b1c",
+    "name": "Bylgjan",
+    "country": "IS",
+    "url": "https://icecast.visir.is/orbbylgjan.aac",
+    "codec": "aac+",
+    "bitrate": 129,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a1913a8a-21a2-41f1-87d7-70db2eb54654"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_c5e0bc35db5eb2230c41",
     "stationId": "awb_b3a99401b0293525112f",
     "name": "Bylgjan 98.9 Reykjavik",
     "country": "IS",
     "url": "http://icecast.365net.is:8000/orbbylgjan.aac",
     "codec": "aac+",
-    "bitrate": 131,
+    "bitrate": 129,
     "protocol": "http",
     "hls": false,
     "sources": [
@@ -149,7 +206,7 @@
       "961d3ec2-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T19:51:19Z"
+    "lastCheckedAt": "2026-12-31T03:40:42Z"
   },
   {
     "id": "aws_8f326c94e7a4c65b5704",
@@ -171,6 +228,25 @@
     "lastCheckedAt": "2026-12-30T07:22:03Z"
   },
   {
+    "id": "aws_340361b92653d0e05913",
+    "stationId": "awb_8fd231d7cf21d9155b20",
+    "name": "Country Bylgjan",
+    "country": "IS",
+    "url": "https://icecast.visir.is/orbFmExtra.aac",
+    "codec": "aac+",
+    "bitrate": 129,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f0c5f552-e8f1-46b5-aa21-0103ce8af743"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_2c9abc5059506398a7d8",
     "stationId": "awb_68b7c157f06cc192775d",
     "name": "Flashback 60s",
@@ -189,7 +265,7 @@
       "IS:flashback-60s"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:51:56Z"
+    "lastCheckedAt": "2026-12-31T01:37:29Z"
   },
   {
     "id": "aws_133df4169a5cb52c36be",
@@ -268,6 +344,25 @@
     "lastCheckedAt": "2026-12-29T18:48:40Z"
   },
   {
+    "id": "aws_9d50d631dd64d0001059",
+    "stationId": "awb_335620a028e426b3f109",
+    "name": "FM Trölli",
+    "country": "IS",
+    "url": "https://hb.trolli.is/;",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a4712983-6214-4175-ba01-17457f1cd09f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_c8f4c3a888d5c35aec1d",
     "stationId": "awb_7743cbfe15f3e4d94397",
     "name": "FM Xtra",
@@ -287,13 +382,32 @@
     "lastCheckedAt": "2026-12-30T04:36:12Z"
   },
   {
+    "id": "aws_d10ec08f3a85a40d1272",
+    "stationId": "awb_442dd229678377d51178",
+    "name": "FM957",
+    "country": "IS",
+    "url": "https://icecast.visir.is/orbFm957.aac",
+    "codec": "aac+",
+    "bitrate": 129,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1fea621e-ac17-4aa7-9a19-3cffd07469ae"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_e90135bd88d9f4754f44",
     "stationId": "awb_7617b9535e010ed6b350",
     "name": "FM957",
     "country": "IS",
     "url": "https://live.visir.is/hls-radio/fm957/playlist.m3u8",
     "codec": "aac",
-    "bitrate": 151,
+    "bitrate": 152,
     "protocol": "https",
     "hls": true,
     "sources": [
@@ -303,7 +417,7 @@
       "2d508523-5f16-4b6d-be58-e2302828f1c8"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:55:59Z"
+    "lastCheckedAt": "2026-12-31T05:12:00Z"
   },
   {
     "id": "aws_acbeb285475c75a3110e",
@@ -327,13 +441,32 @@
     "lastCheckedAt": "2026-12-29T22:20:51Z"
   },
   {
+    "id": "aws_33b326076378e5733e8d",
+    "stationId": "awb_4fd207db848d5305629c",
+    "name": "Gull Bylgjan",
+    "country": "IS",
+    "url": "https://icecast.visir.is/orbGullBylgjan.aac",
+    "codec": "aac+",
+    "bitrate": 129,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e830d6a9-a679-453f-9b28-0fb5717f9fda"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_25ceff678af69cb4d03e",
     "stationId": "awb_5659336e80015b697954",
     "name": "Gull Bylgjan 90.9 Reykjavik",
     "country": "IS",
     "url": "http://icecast.365net.is:8000/orbGullBylgjan.aac",
     "codec": "aac+",
-    "bitrate": 130,
+    "bitrate": 129,
     "protocol": "http",
     "hls": false,
     "sources": [
@@ -343,7 +476,7 @@
       "961a98e2-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:36:27Z"
+    "lastCheckedAt": "2026-12-31T10:49:48Z"
   },
   {
     "id": "aws_a9d8a900b1e6ecf9cc4b",
@@ -352,7 +485,7 @@
     "country": "IS",
     "url": "https://live.visir.is/hls-radio/fmx/playlist.m3u8",
     "codec": "aac",
-    "bitrate": 150,
+    "bitrate": 151,
     "protocol": "https",
     "hls": true,
     "sources": [
@@ -362,7 +495,26 @@
       "93da3cd7-349d-4dee-8bdf-078f65eebe28"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:05:38Z"
+    "lastCheckedAt": "2026-12-31T10:39:29Z"
+  },
+  {
+    "id": "aws_ccdf9fd538c717a36c0b",
+    "stationId": "awb_81ed558649c4f04edd0a",
+    "name": "Íslenska Bylgjan",
+    "country": "IS",
+    "url": "https://live.visir.is/hls-radio/islenska/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 152,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "341777cb-c5ef-4fc7-8a97-b4ed9c670739"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
   },
   {
     "id": "aws_b6b3bd4a0bd4b99b8d70",
@@ -405,6 +557,25 @@
     "lastCheckedAt": "2026-12-29T19:56:02Z"
   },
   {
+    "id": "aws_0804f461ce824dd7298a",
+    "stationId": "awb_2ffd4212401606c1ebbe",
+    "name": "KissFM Xtra",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/fmxtra",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "83017bb5-92f8-4e13-9586-f5e2bc1c1dc2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_95c6172a2e8add9b60b3",
     "stationId": "awb_9d246823d715a24fc1e7",
     "name": "Létt Bylgjan",
@@ -424,13 +595,32 @@
     "lastCheckedAt": "2026-12-30T01:32:58Z"
   },
   {
+    "id": "aws_5a8c16488f9ab3dd124d",
+    "stationId": "awb_4087c8386aa6263fb06a",
+    "name": "Létt Bylgjan",
+    "country": "IS",
+    "url": "https://live.visir.is/hls-radio/lettbylgjan/playlist.m3u8",
+    "codec": "aac",
+    "bitrate": 109,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "947eb657-addf-4ef9-8ce2-664ae091e4dd"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_6d4dd13306c38c8038b6",
     "stationId": "awb_e0605575ca6796b07256",
     "name": "Létt Bylgjan 96.7 FM",
     "country": "IS",
     "url": "https://icecast.visir.is/orbLettBylgjan.aac",
     "codec": "aac+",
-    "bitrate": 98,
+    "bitrate": 97,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -440,7 +630,26 @@
       "251f4b4e-575f-484a-8bab-47e3135d2e5c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:13:57Z"
+    "lastCheckedAt": "2026-12-31T01:32:32Z"
+  },
+  {
+    "id": "aws_49fb93ebd913221520a2",
+    "stationId": "awb_f9a83f3d174395f6bcb5",
+    "name": "Lindin",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/zlindin",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6ff3dbae-eeb7-4eba-93f0-4de1ac39a065"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
   },
   {
     "id": "aws_b964694b95c29f0d8a16",
@@ -497,7 +706,7 @@
       "af6b8259-8e68-48fe-9ee9-5060cba3e1bb"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T14:46:24Z"
+    "lastCheckedAt": "2026-12-30T20:09:27Z"
   },
   {
     "id": "aws_1baa803e9a4cd0530b48",
@@ -554,7 +763,7 @@
       "c7162b90-39e6-45c8-ac30-4901a48f5dc2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T16:54:41Z"
+    "lastCheckedAt": "2026-12-31T07:55:23Z"
   },
   {
     "id": "aws_4d9086059225115d2ed1",
@@ -575,7 +784,7 @@
       "IS:retro"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:46:12Z"
+    "lastCheckedAt": "2026-12-31T00:41:20Z"
   },
   {
     "id": "aws_c956156a5372e11123bc",
@@ -616,6 +825,25 @@
     "lastCheckedAt": "2026-12-30T05:03:30Z"
   },
   {
+    "id": "aws_e8ac3d9abbaa705b7b69",
+    "stationId": "awb_e6c948d444eefed4b11d",
+    "name": "RÚV Rás 1",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/truv1",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b0a87484-5152-47e8-8f66-44d5576a7dfa"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_893d42bd7898fcab9d77",
     "stationId": "awb_7deb5ec6121962d02290",
     "name": "RÚV Rás 2",
@@ -633,6 +861,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T05:08:49Z"
+  },
+  {
+    "id": "aws_18e8456071a3a4534cf5",
+    "stationId": "awb_7deb5ec6121962d02290",
+    "name": "RÚV Rás 2",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/truv2",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e2f92cd6-992d-42a7-b76a-70fa89965535"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
   },
   {
     "id": "aws_2fa6242cbeff7a16e7db",
@@ -654,6 +901,44 @@
     "lastCheckedAt": "2026-12-30T04:45:59Z"
   },
   {
+    "id": "aws_e71f343ef5dd082da944",
+    "stationId": "awb_6840247fab560204e3bb",
+    "name": "RÚV Rondó",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/xrondo",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "01581bec-35ae-4b1d-a6b2-7a04fda04f9b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
+    "id": "aws_bee81297c147549ec0f6",
+    "stationId": "awb_d9cf99464a0c3941320c",
+    "name": "Samstöðin",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/samstodin",
+    "codec": "mp3",
+    "bitrate": 152,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d8ba8ab6-da21-403b-aa8d-1a6664b5d71d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_fa44d1ee5a5b655bc6a5",
     "stationId": "awb_f5bc95c9e169ed236014",
     "name": "Seyðisfjörður Community Radio",
@@ -670,7 +955,26 @@
       "26312cb9-40de-4fa8-bb23-20a742e94d7b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:32:58Z"
+    "lastCheckedAt": "2026-12-31T06:49:14Z"
+  },
+  {
+    "id": "aws_32ffeb61d827c19a90e5",
+    "stationId": "awb_f28102b33364e7fd0f5d",
+    "name": "Suðurland FM",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/tsudurlandfm",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "48b6c4b3-262b-46dd-968d-25af73d3559f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
   },
   {
     "id": "aws_2fff7ed3e89955f8aef6",
@@ -689,7 +993,7 @@
       "9624075b-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:22:03Z"
+    "lastCheckedAt": "2026-12-31T08:31:23Z"
   },
   {
     "id": "aws_61e457fd08640f6a88f1",
@@ -711,6 +1015,25 @@
     "lastCheckedAt": "2026-12-30T09:35:57Z"
   },
   {
+    "id": "aws_6357b8ccb057c72e2323",
+    "stationId": "awb_5ad86e21e449cd17421b",
+    "name": "Útvarp Boðun",
+    "country": "IS",
+    "url": "https://ice-11.spilarinn.is/tbodun",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3ddf483e-2230-4bd5-8345-a173b06c07fd"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
+  },
+  {
     "id": "aws_8bbdbb66b49a78b81b38",
     "stationId": "awb_97face81dcd2c27f7119",
     "name": "Útvarp Saga",
@@ -729,7 +1052,7 @@
       "IS:utvarp-saga"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T20:57:02Z"
+    "lastCheckedAt": "2026-12-31T06:03:06Z"
   },
   {
     "id": "aws_d6a05fada25d9329eef3",
@@ -787,5 +1110,24 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-29T23:15:09Z"
+  },
+  {
+    "id": "aws_e410b0faa1a953f87c63",
+    "stationId": "awb_abd7d1fd79f0032a9189",
+    "name": "X977",
+    "country": "IS",
+    "url": "https://icecast.visir.is/orbXid.aac",
+    "codec": "aac+",
+    "bitrate": 129,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "44cbc984-96c7-49e6-acf1-962655522409"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:36:23Z"
   }
 ]

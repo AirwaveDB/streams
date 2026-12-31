@@ -94,7 +94,7 @@
       "1627a9b4-35dd-455a-97a1-9579bfd75b0c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:27:12Z"
+    "lastCheckedAt": "2026-12-31T06:03:06Z"
   },
   {
     "id": "aws_36864438894327d3f52d",
@@ -114,6 +114,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T09:16:47Z"
+  },
+  {
+    "id": "aws_0649646b3c26e4fba290",
+    "stationId": "awb_4ca79eb2d83d7d1e4206",
+    "name": "MGL Radio 88.3",
+    "country": "MN",
+    "url": "https://s4.ssl-stream.com/listen/mgl_radio/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d71dfa2c-126e-49ee-8cb2-d235b1b59c68"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:28:25Z"
   },
   {
     "id": "aws_41f01193a388ee0623cb",
@@ -151,7 +170,7 @@
       "7fe32b2d-0d7c-47db-ba51-c30e2784e99e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:52:28Z"
+    "lastCheckedAt": "2026-12-30T23:19:54Z"
   },
   {
     "id": "aws_86034ee36e057699d7ff",
@@ -211,6 +230,63 @@
     "lastCheckedAt": "2026-12-30T03:57:31Z"
   },
   {
+    "id": "aws_5b6d2ec3926647edc850",
+    "stationId": "awb_b067618ac22012769957",
+    "name": "Олон улсын радио 92.1 (National Radio)",
+    "country": "MN",
+    "url": "https://nationalradio.mn/live",
+    "codec": "aac",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "57679033-3312-4d85-b166-2c3dfbd319fd"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:28:25Z"
+  },
+  {
+    "id": "aws_d32df1aeb204bf518c3a",
+    "stationId": "awb_4e460bb2f5e65c378c06",
+    "name": "Русское радио Монголия 90.5 (Russkoe Radio)",
+    "country": "MN",
+    "url": "https://myradio24.org/45127",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ee178f79-e469-4d54-8468-daae1eda9737"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:28:25Z"
+  },
+  {
+    "id": "aws_b4311852cee636dae79f",
+    "stationId": "awb_ae7e6aae22a5d61ecf9d",
+    "name": "Хүүхэд радио 107.5 (Huuhed Radio)",
+    "country": "MN",
+    "url": "https://radio1075.online/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "09ba8910-6f04-40df-8301-4a3f8dc8d48e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:28:25Z"
+  },
+  {
     "id": "aws_3c7140a70fe97cc7df5d",
     "stationId": "awb_b4cf9262e17df5039876",
     "name": "内蒙古草原之声 Inner Mongolia Voice of Grassland",
@@ -229,6 +305,6 @@
       "MN:inner-mongolia-voice-of-grassland"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:42:34Z"
+    "lastCheckedAt": "2026-12-30T23:55:37Z"
   }
 ]

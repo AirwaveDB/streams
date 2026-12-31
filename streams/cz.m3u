@@ -53,6 +53,8 @@ https://rozhlas.stream/plzen.mp3
 https://rozhlas.stream/pohoda.mp3
 #EXTINF:-1 station-id="awb_5839ba9ba8067fd24405" stream-id="aws_d3a4d146c7e1163ca3b3" codec="mp3" bitrate="128",Český rozhlas Střední Čechy
 https://rozhlas.stream/region.mp3
+#EXTINF:-1 station-id="awb_ec51aebbf8096c353bb6" stream-id="aws_9c6d149543eeff69b4f0" codec="aac" bitrate="192",Český rozhlas Zlín
+https://rozhlas.stream/zlin_high.aac
 #EXTINF:-1 station-id="awb_896bd2f36d8906fe49e6" stream-id="aws_6fc34021e6ac63007444" codec="mp3" bitrate="128",Chat Rádio
 https://radio.chatujme.cz:8000/chatradio
 #EXTINF:-1 station-id="awb_3b5c9d8a41f43167b334" stream-id="aws_949c4a0d24fdb9296f6c" codec="mp3" bitrate="128",Chat R�dio
@@ -189,6 +191,8 @@ https://ice3.radia.cz/fajn_vibe_128.mp3
 https://backend.fedstrapradio.com:8000/radio.mp3
 #EXTINF:-1 station-id="awb_02a7ca1b7e2a8269384b" stream-id="aws_b8af17e41acb5e165142" codec="mp3" bitrate="256",Flash radio
 http://185.47.222.75:8750/
+#EXTINF:-1 station-id="awb_bfdfd2d42184d021d42c" stream-id="aws_a31653a4bf27d66c6087" codec="mp3" bitrate="128",FRČeska
+https://frceska.stream.laut.fm/frceska
 #EXTINF:-1 station-id="awb_b4a1e455d3fd11bac0b3" stream-id="aws_48ad578e3ad79a778237" codec="mp3" bitrate="128",FRED FILM RADIO
 https://s10.webradio-hosting.com/proxy/fredradiocz/stream/
 #EXTINF:-1 station-id="awb_f1d52e75293a1bf6d404" stream-id="aws_a6b3e3afcf2b499aea9a" codec="mp3" bitrate="64",Free
@@ -309,14 +313,12 @@ http://fr.radio-streamhosting.com:8000/metalheartradio64aac
 https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 #EXTINF:-1 station-id="awb_a312d76fdf63d0156326" stream-id="aws_88b4b4ff4d57fc2be0ea" codec="mp3" bitrate="128",Metalománie
 http://ice.abradio.cz/metalomanie128.mp3
-#EXTINF:-1 station-id="awb_54b3cd8691c0d6de1cec" stream-id="aws_21d890fd7944581e5888" codec="aac,h.264" bitrate="3410",Mňau TV
+#EXTINF:-1 station-id="awb_54b3cd8691c0d6de1cec" stream-id="aws_21d890fd7944581e5888" codec="aac,h.264" bitrate="3658",Mňau TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
 #EXTINF:-1 station-id="awb_b1654c4d37966c6080ee" stream-id="aws_48615e03651cf5c19089" codec="aac" bitrate="0",MOBILE ONE
 https://mobile-one-audio-staging.up.railway.app/live/mobile-one/index.m3u8
 #EXTINF:-1 station-id="awb_b015a03e07989e7b0e19" stream-id="aws_c1f19d9884af533e3702" codec="aac,h.264" bitrate="0",MUSIC BOX CLASSIC
 https://dash2.antik.sk/live/mb_classic/index.m3u8
-#EXTINF:-1 station-id="awb_6f41f2f123c4b556da7f" stream-id="aws_b245a2562cc149f4c536" codec="mp3" bitrate="160",Music Dreamer
-https://icecast9.play.cz/music-dreamer.mp3
 #EXTINF:-1 station-id="awb_bf8b9843d7e50b90f876" stream-id="aws_25d9acf728761d02aa7c" codec="mp3" bitrate="192",Netro Life Radio 100,8 FM
 https://icecast9.play.cz/netro-life-radio.mp3
 #EXTINF:-1 station-id="awb_8847ec2b9f4cba513f45" stream-id="aws_ecfed57243d54214a737" codec="mp3" bitrate="128",no name
@@ -551,6 +553,8 @@ https://icecast8.play.cz/sazava192.mp3
 https://n08.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABikFH4NsAib8tua7OjeefLg
 #EXTINF:-1 station-id="awb_b4e19850d185de381230" stream-id="aws_d672f5ede6832e83d3ed" codec="mp3" bitrate="0",Radio SPIN 96.2 FM
 http://icecast-u2.play.cz:8000/spin128.mp3
+#EXTINF:-1 station-id="awb_3285f7397ad504126f42" stream-id="aws_812b45492d8db99e8fc0" codec="mp3" bitrate="0",Radio Svaboda (Радыё Свабода)
+https://stream.radiojar.com/zv9u3eapn3quv
 #EXTINF:-1 station-id="awb_269702811b0055fc4dbc" stream-id="aws_37ee5676467a752f8d7b" codec="mp3" bitrate="0",Radio Svoboda (ru) (official stream)
 https://stream.radiojar.com/hcrb063nn3quv
 #EXTINF:-1 station-id="awb_24742842c0e7a934b5c2" stream-id="aws_2d9677a64e079ff2d48a" codec="mp3" bitrate="0",Radio Svoboda Rus
@@ -573,6 +577,10 @@ http://icecast2.play.cz/radio1-192.mp3
 http://icecast8.play.cz/radio7-32aac
 #EXTINF:-1 station-id="awb_fc479e56f40d8792f885" stream-id="aws_1d124e8b37de6cc4eda1" codec="mp3" bitrate="0",RadioB
 https://stream.radiojar.com/9nayamd31tzuv
+#EXTINF:-1 station-id="awb_238b50f0ab8d156352f6" stream-id="aws_a7f7beac6eb25ecbb82f" codec="mp3" bitrate="128",Radiogrupstudiokrnov
+https://radiogrupstudiokrnov.stream.laut.fm/radiogrupstudiokrnov
+#EXTINF:-1 station-id="awb_bae4906635991212e81d" stream-id="aws_f18e82c118490c5322a5" codec="mp3" bitrate="0",Radioi Ozodi (RFE/RL Tajik)
+https://stream.radiojar.com/mn1ukbapn3quv
 #EXTINF:-1 station-id="awb_bd1fe8d0b8b6b7a550b1" stream-id="aws_9abcd28bceb868f25e59" codec="mp3" bitrate="128",RadioParty.pl
 https://s2.radioparty.pl:8015/stream
 #EXTINF:-1 station-id="awb_11995096cd68dde23f9f" stream-id="aws_a21c0809187db0359b40" codec="aac+" bitrate="32",Raduo Proglas
@@ -663,6 +671,8 @@ https://stream.wehouseradio.com/stream/2/
 https://stream.wehouseradio.com/stream/3/
 #EXTINF:-1 station-id="awb_5ba1e40eadfc55ac408d" stream-id="aws_ccb97ec1ba7b62d5e164" codec="mp3" bitrate="192",ZUN radio
 https://stream.zunradio.cz/zun3.mp3
+#EXTINF:-1 station-id="awb_4bb5b71f5d17220f2368" stream-id="aws_bd01b177e9d8ed3119d3" codec="mp3" bitrate="128",ZX Music Radio
+http://zxm.cz:8000/zx
 #EXTINF:-1 station-id="awb_a21646c9577a67849006" stream-id="aws_fcd4c8a85d778acb0d09" codec="mp3" bitrate="0",Крым Реалии (rus, ukr) (official stream)
 https://stream.radiojar.com/wm9sntcpn3quv
 #EXTINF:-1 station-id="awb_242eac1df45b3dbafd1a" stream-id="aws_60fef0a3d0011f7b2b7d" codec="aac" bitrate="140",Крым.Реалии

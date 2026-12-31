@@ -77,6 +77,8 @@ http://sx.alhasmedia.com/radio/8220/radio
 https://s7.alhastream.com/radio/8310/radio
 #EXTINF:-1 station-id="awb_17b0a7249e88507df6e5" stream-id="aws_f45b7fedfed18a905cd0" codec="mp3" bitrate="128",Anime FM
 https://animefm.stream.laut.fm/animefm
+#EXTINF:-1 station-id="awb_b6a0b8d866cbef4e8c91" stream-id="aws_1a42d9ba74672ed2b815" codec="mp3" bitrate="128",animez
+https://animez.stream.laut.fm/animez
 #EXTINF:-1 station-id="awb_cd93ffaa3e0eb9f4d792" stream-id="aws_83477a9d7e474b512191" codec="aac" bitrate="48",Antero
 https://a12.siar.us/listen/antero/stream
 #EXTINF:-1 station-id="awb_2d26e80a4afa53496db7" stream-id="aws_7a7f8140210d6d484158" codec="mp3" bitrate="128",ARB FM JAKARTA
@@ -297,6 +299,8 @@ https://c4.siar.us/proxy/goodnewsfm/stream
 https://gothic.stream.laut.fm/gothic
 #EXTINF:-1 station-id="awb_2947d285c215c36c1120" stream-id="aws_2bd4e954d77b0d1df467" codec="mp3" bitrate="128",Gothica
 https://gothica.stream.laut.fm/gothica
+#EXTINF:-1 station-id="awb_6aba9dfa4e74304aefc4" stream-id="aws_a61f3fc943c19497cfaa" codec="mp3" bitrate="256",Grace Alone Radio
+http://u.klikhost.net:8000/gracealone
 #EXTINF:-1 station-id="awb_839a0efcbec9ca8f93ef" stream-id="aws_37accc6470e088f77c5b" codec="mp3" bitrate="128",GS Radio Bali
 https://s7.alhastream.com/radio/8440/radio
 #EXTINF:-1 station-id="awb_9f80cbf0ad0befe44b23" stream-id="aws_d6f9172d88920d00c9f2" codec="aac" bitrate="0",Guns N' Roses
@@ -403,7 +407,7 @@ http://103.246.184.62:1935/noice_jakfm/jakfm/chunklist_w1246572933.m3u8
 http://103.246.184.62:1935/noice_jakfm/jakfm/chunklist.m3u8
 #EXTINF:-1 station-id="awb_03aec5bb273da274f7d7" stream-id="aws_6dc7a65ef5da2d052a48" codec="aac+" bitrate="32",Jak 101 FM
 https://ic2.mari.co.id:8443/jakfm
-#EXTINF:-1 station-id="awb_96e729b1c300eb727b02" stream-id="aws_a6748058d9eed1d6602a" codec="aac" bitrate="42",Jak FM 101
+#EXTINF:-1 station-id="awb_96e729b1c300eb727b02" stream-id="aws_a6748058d9eed1d6602a" codec="aac" bitrate="41",Jak FM 101
 https://wz.mari.co.id:1936/noice_jakfm/jakfm/playlist.m3u8
 #EXTINF:-1 station-id="awb_b7a0778668a1eb3e72e5" stream-id="aws_0d3b92f505fe9239d601" codec="aac" bitrate="48",JAM BICARA
 https://sv3.alhasmedia.com:8240/radio
@@ -601,7 +605,7 @@ https://wz.mari.co.id:1936/web_mostfm/mostfm/playlist.m3u8
 http://103.246.184.62:1935/noice_mostfm/mostfm/chunklist_w118038145.m3u8
 #EXTINF:-1 station-id="awb_f25b41a5223f5da90d58" stream-id="aws_fccec8f6c16017e229b9" codec="aac" bitrate="43",Most Radio FM 105.8 Jakarta
 https://wz.mari.co.id:1936/noice_mostfm/mostfm/playlist.m3u8
-#EXTINF:-1 station-id="awb_429bd795de3b92602cfa" stream-id="aws_e380bf6cdad8ed01c499" codec="mp3" bitrate="192",Move Online Radio
+#EXTINF:-1 station-id="awb_429bd795de3b92602cfa" stream-id="aws_e380bf6cdad8ed01c499" codec="mp3" bitrate="320",Move Online Radio
 https://stream.algotech.co.id/8758/stream
 #EXTINF:-1 station-id="awb_55b0d7964d686deedba8" stream-id="aws_599c1e6a71d146fc1b2b" codec="aac" bitrate="128",MS Tri FM Jakarta
 https://c2.siar.us/listen/mstrifm/live
@@ -725,7 +729,7 @@ https://stream.zeno.fm/yfuatkhygkktv
 https://i.klikhost.com:9620/;
 #EXTINF:-1 station-id="awb_b2b163ac6505f3d3503b" stream-id="aws_28bca8663b609c4bcc07" codec="aac+" bitrate="64",RADIKS FM SEMARANG
 https://i.klikhost.com:9620/stream
-#EXTINF:-1 station-id="awb_3d1c369af8a44b44c69a" stream-id="aws_40c83284f1c64391cf99" codec="mp3" bitrate="320",Radio Adzan FM Bandung
+#EXTINF:-1 station-id="awb_3d1c369af8a44b44c69a" stream-id="aws_40c83284f1c64391cf99" codec="mp3" bitrate="256",Radio Adzan FM Bandung
 https://radioadzanfmbandung.com/streamer
 #EXTINF:-1 station-id="awb_f8d08cb8ab9f836fce4c" stream-id="aws_d0db6a7354169f7b225a" codec="mp3" bitrate="192",RADIO AIRMEN FM 107.9 MHZ
 https://void.idserverhost.com:8024/stream
@@ -905,7 +909,9 @@ https://radioislamindonesia.com/rodja.mp3?_=2
 http://live2.radiorodja.com:8000/;stream.mp3
 #EXTINF:-1 station-id="awb_495aaf6a579a607605d2" stream-id="aws_cee11374ee4daa505193" codec="mp3" bitrate="320",Radio Rona MKB
 https://void.idserverhost.com/8036/stream
-#EXTINF:-1 station-id="awb_68d4d4c74869261136d1" stream-id="aws_ca9a9060e0f1ee2f99f4" codec="aac" bitrate="64",RADIO SALVATOR
+#EXTINF:-1 station-id="awb_bc78f356e6822385b22a" stream-id="aws_e873f770772fce8ee175" codec="aac+" bitrate="128",Radio Sahabat Kehidupan
+http://i.klikhost.com:8246/;rojer.mp3
+#EXTINF:-1 station-id="awb_68d4d4c74869261136d1" stream-id="aws_ca9a9060e0f1ee2f99f4" codec="aac" bitrate="64",Radio Salvator
 https://live.radiosalvator.com/listen/radiosalvator/radiosalvator
 #EXTINF:-1 station-id="awb_b09e8ca0a023ce0aefc8" stream-id="aws_43114e3c4c5042f74f74" codec="aac" bitrate="48",Radio Samhan
 https://a8.siar.us/listen/samhanjakarta/radio.mp3
@@ -1001,6 +1007,10 @@ https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3
 https://stream-node2.rri.co.id/streaming/13/9213/rrikupangpro1.mp3
 #EXTINF:-1 station-id="awb_df4a921d2fe000a12fb2" stream-id="aws_948f2e0bb1559812bb52" codec="aac+" bitrate="128",RRI Pro 1 98.3 FM Tanjungpinang
 https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3
+#EXTINF:-1 station-id="awb_10c40a79c63e7279072a" stream-id="aws_d4a9959d07c40b0835a9" codec="aac+" bitrate="32",RRI Pro 1 Ambon
+https://stream-node2.rri.co.id/streaming/15/9315/rriambonpro1.mp3
+#EXTINF:-1 station-id="awb_72c59fe61adf15a08c0e" stream-id="aws_bb6e51a5442331df860c" codec="aac+" bitrate="64",RRI Pro 1 Banda Aceh 97.7 FM
+https://stream-node2.rri.co.id/streaming/14/9214/rribandaacehpro1.mp3
 #EXTINF:-1 station-id="awb_38cda568a4bba100c522" stream-id="aws_291b55061971f1f234dd" codec="aac+" bitrate="128",RRI Pro 1 Bandung
 https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro1.mp3
 #EXTINF:-1 station-id="awb_f69b1f7ecf4f0ac4a0df" stream-id="aws_38578d845bf1261d6fd7" codec="aac+" bitrate="96",RRI Pro 1 Bogor
@@ -1013,6 +1023,8 @@ https://stream-node0.rri.co.id/streaming/22/9022/rrimakasarpro1.mp3
 https://stream-node1.rri.co.id/streaming/40/9040/rrimanadopro1.mp3
 #EXTINF:-1 station-id="awb_3fda1fc2651e118d7eea" stream-id="aws_60350c43a7a355cbffbe" codec="aac+" bitrate="96",RRI PRO 1 PALEMBANG
 https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro1.mp3
+#EXTINF:-1 station-id="awb_89cf8137caab57b19cd8" stream-id="aws_46b38962a9d17facbbc6" codec="aac+" bitrate="64",RRI Pro 1 Ranai 105.9
+https://stream-node0.rri.co.id/streaming/24/9124/rriranaipro1.mp3
 #EXTINF:-1 station-id="awb_9c7f30fd03cb45505b36" stream-id="aws_f3950a86a4e29ca8a334" codec="aac+" bitrate="64",RRI Pro 1 Sendawar
 https://stream-node1.rri.co.id/streaming/20/9220/rrisendawarpro1.mp3
 #EXTINF:-1 station-id="awb_f7d3e45dfdc9a919f8a9" stream-id="aws_26f7b9221bc03816429e" codec="aac+" bitrate="64",RRI Pro 1 Sungailiat
@@ -1087,7 +1099,7 @@ https://stream.pasopatiradio.com/sadangfm
 https://radio.safasindo.com/listen/radio_safasindo/radio.mp3
 #EXTINF:-1 station-id="awb_2c9d01222b6168036c5d" stream-id="aws_326933075b51ce38dbc3" codec="mp3" bitrate="192",Sananta FM Tegal
 http://i.klikhost.com:8500/;super.mp3
-#EXTINF:-1 station-id="awb_5047ac193afc2f0a7699" stream-id="aws_3cfbc798c5f6aedea11b" codec="mp3" bitrate="320",SB FM Parepare
+#EXTINF:-1 station-id="awb_5047ac193afc2f0a7699" stream-id="aws_3cfbc798c5f6aedea11b" codec="mp3" bitrate="128",SB FM Parepare
 https://stream.zenolive.com/pb3pe7y994zuv
 #EXTINF:-1 station-id="awb_8c2402c62b2c22dffa4c" stream-id="aws_311082ef3c88c8b2b2ce" codec="mp3" bitrate="128",SB FM tembang kenangan
 https://stream.zeno.fm/d16n50mkzhhvv
@@ -1119,7 +1131,7 @@ https://stream.zeno.fm/hbqwwfow5ittv
 https://stream.pcradio.app/SlipKnot-hi
 #EXTINF:-1 station-id="awb_c2ed38e655f1705377c0" stream-id="aws_935d91d9ea923fafa5ff" codec="aac+" bitrate="32",SmartRadio Indonesia
 http://radio.forumcerdas.net:8000/
-#EXTINF:-1 station-id="awb_c2ed38e655f1705377c0" stream-id="aws_cb2ff3e5e3d6cd6d3e50" codec="aac+" bitrate="64",SmartRadio Indonesia
+#EXTINF:-1 station-id="awb_c2ed38e655f1705377c0" stream-id="aws_cb2ff3e5e3d6cd6d3e50" codec="aac+" bitrate="96",SmartRadio Indonesia
 http://radio.forumcerdas.net:8000/;
 #EXTINF:-1 station-id="awb_6c3882b84cd473ad6e55" stream-id="aws_87dc0b3544fd068285d7" codec="mp3" bitrate="128",Sonora 92.0 FM Jakarta
 https://sonora-radio.arenastreaming.com/8130/stream
@@ -1273,6 +1285,8 @@ https://a1.siar.us/listen/urbanradio/stream
 https://s1.gntr.net/listen/utaindo_radio/utaindo-aac
 #EXTINF:-1 station-id="awb_dbdcc481f32bef625e4b" stream-id="aws_172db116db0363d0c6ff" codec="aac" bitrate="48",UTAINDO RADIO
 https://streaming.classynetradio.com/listen/utaindo_radio/utaindo-aac
+#EXTINF:-1 station-id="awb_3bc90fdfe047fe29b0a4" stream-id="aws_86017eb5254883d151eb" codec="aac+" bitrate="64",UTY FM Medari 90.7
+http://utyfmedari.us.myradio.web.id:8000/utyfmedari
 #EXTINF:-1 station-id="awb_53998fbbf54314cc2bd8" stream-id="aws_b53879733a00d7fd0be8" codec="mp3" bitrate="256",V Radio
 http://202.147.199.100:8000/;stream.nsv
 #EXTINF:-1 station-id="awb_96d0da766888bb16fa0e" stream-id="aws_d85016088a420cb60738" codec="mp3" bitrate="256",V Radio - Jakarta
@@ -1317,6 +1331,8 @@ https://securestream.casthost.net:8219/stream
 https://c1.siar.us:9880/stream
 #EXTINF:-1 station-id="awb_0eaaa71186245954f53b" stream-id="aws_6e00ae6a910e7ec93792" codec="mp3" bitrate="192",X Channel Bekasi
 https://stream.xradio.co.id/xchannelbks
+#EXTINF:-1 station-id="awb_8cbded059ea0103e148c" stream-id="aws_ffe210e0f9abc9137579" codec="mp3" bitrate="128",X channel ID
+https://stream.xradio.co.id/xchannelid
 #EXTINF:-1 station-id="awb_063c326a27bde93ac233" stream-id="aws_407172fff57c092ffa09" codec="mp3" bitrate="192",XChannel 93.6 FM
 https://stream.xradio.co.id/xchanneljkt
 #EXTINF:-1 station-id="awb_d0b0aa8052918dbdde89" stream-id="aws_5f2e84fbe61fe175525a" codec="aac+" bitrate="64",YASIKA FM JOGJA

@@ -305,8 +305,6 @@ https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABnZd5-KEAvca0veOv
 https://n23-eu.rcs.revma.com/3zbwnap8b2uvv
 #EXTINF:-1 station-id="awb_263987bcd616714105d5" stream-id="aws_f31c0a432ec6c3124a39" codec="mp3" bitrate="192",Hit Rádió
 https://streamer.radio.co/s47952d7c4/listen
-#EXTINF:-1 station-id="awb_23e9138197208507c580" stream-id="aws_3a89a6dacf224d3061dd" codec="mp3" bitrate="128",Hobby Rádió
-http://www.hobbyradio.hu:8000/hobbyradio.mp3
 #EXTINF:-1 station-id="awb_69b54c543ba6a5ab7fdb" stream-id="aws_16ab9dcd938bc0282a89" codec="mp3" bitrate="256",Hujujuj
 http://radionova.hujujuj.com:8000/main
 #EXTINF:-1 station-id="awb_f8a26041bdbb81ce3929" stream-id="aws_7ee02c3323254a54204c" codec="mp3" bitrate="0",H�r FM
@@ -449,6 +447,8 @@ https://mr-stream.connectmedia.hu/4748/mr7.mp3
 https://mr-stream.connectmedia.hu/4761/dwr.mp3
 #EXTINF:-1 station-id="awb_1570df653cdb46f88c16" stream-id="aws_0887225490c609c04422" codec="mp3" bitrate="128",Mulassunk
 https://stream.zeno.fm/btekhvvwifuuv
+#EXTINF:-1 station-id="awb_050d0a274decf9447e7c" stream-id="aws_d43970ae7fce89dd1c95" codec="mp3" bitrate="128",Music Mind Journey
+http://icy.aweradio.app/musicmindjourne/music
 #EXTINF:-1 station-id="awb_7455a9fced09ffaf1fb5" stream-id="aws_b9b164d09b53f35e6676" codec="mp3" bitrate="128",Mustár Rádió
 http://193.138.125.14:8500/;
 #EXTINF:-1 station-id="awb_349d6878a482a699824a" stream-id="aws_c9278b48016b2bffcebd" codec="aac" bitrate="96",Nemzeti Sport Radio
@@ -483,6 +483,8 @@ https://oxygenmusic.hu:8443/blackmusic_128
 https://oxygenmusic.hu:8443/oxygenclassicrock
 #EXTINF:-1 station-id="awb_cf30d76894c6c45e253b" stream-id="aws_8f71cddcb373de893591" codec="mp3" bitrate="128",Oxygen Classics
 https://oxygenmusic.hu:8443/Classic_128
+#EXTINF:-1 station-id="awb_72d78cf363ad2c0f257a" stream-id="aws_f9d471da883a9be4b4ce" codec="mp3" bitrate="320",Oxygen Fitness
+https://oxygenmusic.hu:8443/oxygenfitness
 #EXTINF:-1 station-id="awb_d0efffa596364a6bba3b" stream-id="aws_07c7f0c4192e8f40ccc8" codec="mp3" bitrate="128",Oxygen Happy
 https://oxygenmusic.hu:8443/oxygenhappy_128
 #EXTINF:-1 station-id="awb_2d24c98f80688d77cd1d" stream-id="aws_70696057a14c66be7c01" codec="mp3" bitrate="320",Oxygen Indie
@@ -611,8 +613,6 @@ http://icast.connectmedia.hu/6121/live.mp3
 https://rdfstream.de/listen/radio_dragon_flame/radio.mp3
 #EXTINF:-1 station-id="awb_00f74fd679b8dc2ce01e" stream-id="aws_83c48e97d916494c7417" codec="mp3" bitrate="192",Radio E
 http://radioe.net:8080/efm_high
-#EXTINF:-1 station-id="awb_a7b2ff719b2f2ad4e52b" stream-id="aws_a785c7d93cc7a84742a0" codec="mp3" bitrate="96",Radio Glitchdom
-https://eu1.fastcast4u.com/proxy/radioglitchdom?mp=/1
 #EXTINF:-1 station-id="awb_bdec5c6e2ed74f87025f" stream-id="aws_772a2b19f68f56815e79" codec="aac" bitrate="96",RADIO GROOVE
 https://s03.diazol.hu:35112/mobil.aac
 #EXTINF:-1 station-id="awb_39f6e601d6cd7bdff1ca" stream-id="aws_29df92b40e9aee827f44" codec="mp3" bitrate="128",Rádió ICE
@@ -639,6 +639,8 @@ https://smile.str.42net.hu/stream/;
 https://s03.diazol.hu:7172/stream
 #EXTINF:-1 station-id="awb_f60201713f0da1ba5d4e" stream-id="aws_727d6bd476cabc5a4e04" codec="mp3" bitrate="128",Rádió Teszmi
 https://radioteszmi.hu/radio
+#EXTINF:-1 station-id="awb_ecd0af03e2ead7b594de" stream-id="aws_d3c38f24cec5f33d4afc" codec="mp3" bitrate="192",Radio Trabigo
+https://radio.trabigo.cloud/listen/pilot1/radio.mp3
 #EXTINF:-1 station-id="awb_9ba68f10c5896e17579f" stream-id="aws_a0c42470ad2af09f8475" codec="mp3" bitrate="128",Radio-D - Jazz
 http://radio-d.hu:8000/jazz
 #EXTINF:-1 station-id="awb_aec0e822ab14ac55d908" stream-id="aws_8fb83ac0a06f2895888a" codec="mp3" bitrate="128",Radio-D - Magyar Nóta
@@ -783,12 +785,20 @@ http://stream.tilos.hu/tilos_32.mp3
 http://stream.tilos.hu:8000/tilos
 #EXTINF:-1 station-id="awb_5d7aeafb7a5e46ed2b55" stream-id="aws_10bd3381f98a287320df" codec="mp3" bitrate="128",Tilos Rádió FM 90.3
 http://stream.tilos.hu/tilos_128.mp3
+#EXTINF:-1 station-id="awb_910f78dd863454ef4081" stream-id="aws_23f73d11e18570576cc6" codec="mp3" bitrate="256",Tilos Rádió Mesék
+http://stream.tilos.hu/mese
+#EXTINF:-1 station-id="awb_d1dcba1720de039d05ab" stream-id="aws_ae0be1e12c76ac284abd" codec="mp3" bitrate="256",Tilos Rádió Okosodj!
+http://stream.tilos.hu/szoveg
 #EXTINF:-1 station-id="awb_f617194cc1e5a02c79d0" stream-id="aws_2be6fa710bfb83f89851" codec="mp3" bitrate="192",TOP FM max
 http://live.topfm.hu:8000/max.mp3
 #EXTINF:-1 station-id="awb_a413b9699dc77633e755" stream-id="aws_f5f26cc7d2573e3754e1" codec="mp3" bitrate="192",TOP FM rádió
 http://live.topfm.hu:8000/radio.mp3
 #EXTINF:-1 station-id="awb_f5e3f9800e11893e974e" stream-id="aws_f9d0ad1b7da6146d6d00" codec="mp3" bitrate="128",Topaz Disco Radio
 https://cast4.asurahosting.com/proxy/zoltan/stream/
+#EXTINF:-1 station-id="awb_6e9f14dcfc80ce9e7966" stream-id="aws_a9e5903123dac445635e" codec="mp3" bitrate="256",Tordas Rádió
+http://stream.tilos.hu:8000/tordas_radio_online
+#EXTINF:-1 station-id="awb_6ef06f5422d1a0d372ae" stream-id="aws_632a477531ffb5d073f6" codec="mp3" bitrate="192",Trabigo Rádió
+https://radio.trabigo.cloud/listen/pilot2/radio.mp3
 #EXTINF:-1 station-id="awb_0a8945cfe93ff5fea914" stream-id="aws_0e3ef131fd6254a34efb" codec="mp3" bitrate="192",Trend FM
 https://radio.trendfm.hu/trendfm_192k
 #EXTINF:-1 station-id="awb_37b9667229fc7adb9a89" stream-id="aws_232b419848f5c044cb03" codec="mp3" bitrate="192",TrendFM 94,2

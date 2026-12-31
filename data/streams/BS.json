@@ -1,5 +1,24 @@
 [
   {
+    "id": "aws_65857d44840778369256",
+    "stationId": "awb_2e31cfaa1ae670c8434a",
+    "name": "100 Jamz 100.3",
+    "country": "BS",
+    "url": "https://ice66.securenetsystems.net/100JAMZ",
+    "codec": "aac+",
+    "bitrate": 32,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "08c26aec-ac7e-4626-88fa-31db9ff24f88"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-30T23:04:48Z"
+  },
+  {
     "id": "aws_efa8f7f8f1383004cd81",
     "stationId": "awb_58e74a2ddccee33d8056",
     "name": "103 The Beat",
@@ -16,7 +35,7 @@
       "4240ed04-41af-4a4c-bca4-419976cb0a67"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:50:02Z"
+    "lastCheckedAt": "2026-12-30T22:22:56Z"
   },
   {
     "id": "aws_b1ca28dc843398b5094c",
@@ -130,7 +149,26 @@
       "50d40505-0930-4068-b96a-4cf5cf0444bc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T19:17:30Z"
+    "lastCheckedAt": "2026-12-30T23:19:54Z"
+  },
+  {
+    "id": "aws_c20e8a2fedba8bbd8ca2",
+    "stationId": "awb_3e006ffe42e9fa79a77d",
+    "name": "Hot 91.7 FM",
+    "country": "BS",
+    "url": "https://ice25.securenetsystems.net/HOT917FM",
+    "codec": "aac",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "97d463cf-a759-4b1b-bf20-bebd8767f32c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-30T23:04:48Z"
   },
   {
     "id": "aws_187a18afddb50c5b3f45",
@@ -152,6 +190,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T00:54:43Z"
+  },
+  {
+    "id": "aws_964ca54822595e23c3ea",
+    "stationId": "awb_b0879d260fd21ac96caa",
+    "name": "KISS FM 96.1",
+    "country": "BS",
+    "url": "https://ice42.securenetsystems.net/96KISSFM",
+    "codec": "aac+",
+    "bitrate": 32,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e5e879eb-dedc-41b0-9b87-af8e381e0c3c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:26:06Z"
   },
   {
     "id": "aws_dd8d3327e5389a1a1a38",
@@ -230,6 +287,25 @@
     "lastCheckedAt": "2026-12-30T10:26:30Z"
   },
   {
+    "id": "aws_2df7a6d52287b6e24e6e",
+    "stationId": "awb_1c8c53cdc6fff4fb8e04",
+    "name": "Star 106.5 FM",
+    "country": "BS",
+    "url": "https://radiostreams.streamcomedia.com:8020/star1065fm",
+    "codec": "mp3",
+    "bitrate": 140,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2eeaa14d-c096-4448-a407-4a927d6e294e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T00:00:41Z"
+  },
+  {
     "id": "aws_1f329a2d55a6d6f5b0f3",
     "stationId": "awb_21df441cb3a1b1f25343",
     "name": "Vogue Play BHS",
@@ -246,6 +322,63 @@
       "86086296-f5a2-418c-a74e-4cff58b7014f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:54:46Z"
+    "lastCheckedAt": "2026-12-30T21:52:15Z"
+  },
+  {
+    "id": "aws_a312e88abe5d580f9e34",
+    "stationId": "awb_e12cee3fb4a1e76c12c1",
+    "name": "ZNS Inspiration 107.9 FM",
+    "country": "BS",
+    "url": "https://radiostreams.streamcomedia.com:8006/zns1079fm",
+    "codec": "mp3",
+    "bitrate": 152,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "19b8b1cd-703e-402a-b0d0-e2df1dc5ae8b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-30T20:39:52Z"
+  },
+  {
+    "id": "aws_1adc09c48412123d40e9",
+    "stationId": "awb_c73fdc68d048fc9acfc9",
+    "name": "ZNS-1 The National Voice 1540/104.5",
+    "country": "BS",
+    "url": "https://radiostreams.streamcomedia.com:8008/zns1540am",
+    "codec": "mp3",
+    "bitrate": 152,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "71292b5f-afa1-438c-aae9-aca60bfae91b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-30T19:03:14Z"
+  },
+  {
+    "id": "aws_a84e0277ad9a2cf555a4",
+    "stationId": "awb_ae592054f961f55cb0a6",
+    "name": "ZNS-3 The Light 810 AM",
+    "country": "BS",
+    "url": "https://radiostreams.streamcomedia.com:8002/zns810am",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "60f7a7d3-675b-4703-b8a4-e30e7ce161cd"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-30T20:14:27Z"
   }
 ]

@@ -18,7 +18,7 @@
       "SV:100-7-stereo"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:48:08Z"
+    "lastCheckedAt": "2026-12-31T08:05:41Z"
   },
   {
     "id": "aws_76ad4c82f8eab0447f3b",
@@ -37,7 +37,7 @@
       "39a2f38b-71e5-4687-ad13-7855476af4b1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:10:42Z"
+    "lastCheckedAt": "2026-12-31T03:35:34Z"
   },
   {
     "id": "aws_26666b0d8ed564aa867a",
@@ -56,7 +56,7 @@
       "114bb937-3c78-4063-afb2-6323737da720"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:38:05Z"
+    "lastCheckedAt": "2026-12-31T07:50:20Z"
   },
   {
     "id": "aws_28158901608689a2a521",
@@ -97,6 +97,25 @@
     "lastCheckedAt": "2026-12-30T04:10:42Z"
   },
   {
+    "id": "aws_c19f6e83bc52408327ee",
+    "stationId": "awb_2360308f566188d98c2a",
+    "name": "503 Radio Zone",
+    "country": "SV",
+    "url": "https://a5.asurahosting.com:8910/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6e2f1afc-c356-4bc7-89dc-f7942e2e1e37"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_f20f53ddf28976aa8773",
     "stationId": "awb_7e8a85d98b70ca545dc7",
     "name": "92.5 Club",
@@ -113,7 +132,26 @@
       "96354704-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:49:34Z"
+    "lastCheckedAt": "2026-12-31T10:34:17Z"
+  },
+  {
+    "id": "aws_693cb7edfe6f4e0368bd",
+    "stationId": "awb_01d6a5cf8f8c5215a917",
+    "name": "94.9 KISS FM",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/8b0u27r3568uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b176fe07-cf6f-4e33-b440-4a8057dd6138"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:25Z"
   },
   {
     "id": "aws_a43f9898e731ac68e48c",
@@ -132,7 +170,7 @@
       "411ec18e-d33c-4be6-a10d-656fcdc494ec"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:04:12Z"
+    "lastCheckedAt": "2026-12-31T05:42:31Z"
   },
   {
     "id": "aws_8b5a3c4d0b09a6ad4738",
@@ -172,7 +210,7 @@
       "SV:aura-fm-99-3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:45:19Z"
+    "lastCheckedAt": "2026-12-31T05:16:55Z"
   },
   {
     "id": "aws_5e0345b935047627e96a",
@@ -194,6 +232,63 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T10:49:11Z"
+  },
+  {
+    "id": "aws_b28fe16a942304341f9f",
+    "stationId": "awb_5f968f4a98d517c09fd6",
+    "name": "Coco FM Hits El Salvador",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/ghszejbcegbuv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fefd6e53-f049-4dd1-899b-03dcea15ff61"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:43:13Z"
+  },
+  {
+    "id": "aws_e68eb2d4059088c5b4ed",
+    "stationId": "awb_29b4c8d2e9f985507bb8",
+    "name": "Cojute Radio",
+    "country": "SV",
+    "url": "https://guri.tepuyserver.net:8078/stream",
+    "codec": "mp3",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5d9503ee-300f-4e46-8e3e-7d4d6aaf107f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_60b617c40644e2af2fb4",
+    "stationId": "awb_1ce0ad34ac6cdee9d0cb",
+    "name": "Colección Musical Solo Recuerdos",
+    "country": "SV",
+    "url": "https://server01.heplayer.com:7116/;type=mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d966ead5-7ce5-40f2-a903-00bf283bd304"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_df6122967037b9c1a0de",
@@ -234,6 +329,25 @@
     "lastCheckedAt": "2026-12-30T04:36:12Z"
   },
   {
+    "id": "aws_aa8d848d6b510067768a",
+    "stationId": "awb_da2e824966547203976e",
+    "name": "Doremix",
+    "country": "SV",
+    "url": "https://media.dominiocreativo.com:8056/doremix",
+    "codec": "mp3",
+    "bitrate": 160,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "77f08274-a862-42ae-99c4-a7ae2d78674a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:37Z"
+  },
+  {
     "id": "aws_24aec5537ca88e4f30c5",
     "stationId": "awb_5ecb61df45cd9ba7e525",
     "name": "DOREMIX 92.5 FM",
@@ -251,6 +365,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-23"
+  },
+  {
+    "id": "aws_058ca604c48cb56d5932",
+    "stationId": "awb_220df8b3609516cbe8a2",
+    "name": "El Salón Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/u09fbrpydy8uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5084c05c-5379-46da-8f37-20c8d4bf7cc3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_af1dcd45ea411830e0d0",
@@ -288,7 +421,7 @@
       "7d3a9710-e4ae-4172-91d8-c15f0bf16ec9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:38:01Z"
+    "lastCheckedAt": "2026-12-31T04:31:06Z"
   },
   {
     "id": "aws_2a7405443d220a591896",
@@ -307,7 +440,7 @@
       "963501d6-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:45:09Z"
+    "lastCheckedAt": "2026-12-31T02:54:41Z"
   },
   {
     "id": "aws_c4440041eb8dba056055",
@@ -327,6 +460,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T04:13:41Z"
+  },
+  {
+    "id": "aws_9df6a6c1b2b8f7e601ca",
+    "stationId": "awb_aee2ad9b8ad75ac67d8e",
+    "name": "Exceed Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/7k10ppa64bhvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "33b6da13-e36c-4bda-831d-cf3f552a15c2"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_55d48f8902c7d8a6c294",
@@ -364,7 +516,7 @@
       "17d6f92b-e2a1-45d0-836d-62f57dd0da45"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:36:27Z"
+    "lastCheckedAt": "2026-12-30T10:58:26Z"
   },
   {
     "id": "aws_5474db5a8f7e766f94df",
@@ -383,7 +535,45 @@
       "963543e3-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:05:05Z"
+    "lastCheckedAt": "2026-12-31T06:44:06Z"
+  },
+  {
+    "id": "aws_660ac5a940aefc6ded2c",
+    "stationId": "awb_67e9d18a3edf9a23b878",
+    "name": "Fuerza503FM",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/nxe3fdm171zuv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "256ff970-546e-4b89-a8eb-db55e4e7d270"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_db9277cd681927b8a853",
+    "stationId": "awb_f04bf814b992494600fd",
+    "name": "Genesis 89.1 FM",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/15bt7pz5708uv",
+    "codec": "mp3",
+    "bitrate": 56,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9b93fc0a-9043-4f51-b645-0efb4ec13934"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:19Z"
   },
   {
     "id": "aws_045a0ff31551cac2333e",
@@ -402,7 +592,45 @@
       "ba095b15-2aae-4f73-89bd-15a27b6251a1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:14:06Z"
+    "lastCheckedAt": "2026-12-30T20:24:41Z"
+  },
+  {
+    "id": "aws_686855364193c12e109b",
+    "stationId": "awb_52534b2ab8ee511e9621",
+    "name": "Imagen Radio El Salvador",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/imagenradiosv/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "beffc745-4c2a-40a5-ac7d-51e0cd745f7b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_6bef5c32cf11b0bcbc70",
+    "stationId": "awb_cebb6cc04ae2e1b9e9d0",
+    "name": "Impac Records Radio",
+    "country": "SV",
+    "url": "https://c7.radioboss.fm:8128/stream",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "15006df5-75db-446e-b6b0-c8bdd248de0b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_b84d7a08f82eef33c157",
@@ -424,6 +652,44 @@
     "lastCheckedAt": "2026-12-30T10:26:30Z"
   },
   {
+    "id": "aws_c4ec30fc74560cc68fbb",
+    "stationId": "awb_510c0617628d8ffa4a5c",
+    "name": "La 503 Online",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/a2x172k0miqvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b982cec8-d6b3-497e-8a24-7cb52f527d16"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:02Z"
+  },
+  {
+    "id": "aws_d0a6111fde721cce98eb",
+    "stationId": "awb_07681f0de1a8549125e8",
+    "name": "La Boom Radio",
+    "country": "SV",
+    "url": "https://c20.radioboss.fm:8354/stream",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a0dc0004-eecc-4123-912e-052c74ffb170"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_188d40d38de41f40c03b",
     "stationId": "awb_d20c460d9bc8dc9e95aa",
     "name": "La Estación de la Palabra",
@@ -440,7 +706,26 @@
       "c32ce225-29d6-45b9-8ed3-686fe0776da9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T18:48:40Z"
+    "lastCheckedAt": "2026-12-31T05:12:00Z"
+  },
+  {
+    "id": "aws_f76565b37c11e04677b8",
+    "stationId": "awb_b90c5c6c8fb43a67033c",
+    "name": "La Guapa 99.7 FM",
+    "country": "SV",
+    "url": "https://streaming.rcs.com.sv/proxy/guapa/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "008af001-d29b-4d0d-91a6-3d3ed3a6d525"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:43:13Z"
   },
   {
     "id": "aws_05cb13f747c5cbe95bf3",
@@ -459,7 +744,45 @@
       "d1894a1b-9c14-41ee-a5a6-a0815d3bc590"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T19:49:07Z"
+    "lastCheckedAt": "2026-12-31T07:14:40Z"
+  },
+  {
+    "id": "aws_8b9166b7910d7e3616aa",
+    "stationId": "awb_25aa2b7232c940cc2a24",
+    "name": "La Más Perrona",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/2hfxnd7rqfhvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "cb04815d-0bad-4cf4-acf5-d57d2bbef65d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_5abb050852336023971b",
+    "stationId": "awb_97969b2002edeab82f0b",
+    "name": "La Mega 95.3 FM",
+    "country": "SV",
+    "url": "https://c18.radioboss.fm:18191/stream",
+    "codec": "mp3",
+    "bitrate": 160,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "db8bc50c-f1d0-4fc5-aeb5-05aa98cd964d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:02Z"
   },
   {
     "id": "aws_7cf2452e7f2465986513",
@@ -481,6 +804,25 @@
     "lastCheckedAt": "2026-12-30T02:33:06Z"
   },
   {
+    "id": "aws_2ed4d5599f0d0bd241c8",
+    "stationId": "awb_d57b226129962276b2cd",
+    "name": "La Original",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/vpfebszu1f9uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ef329d51-4a61-437a-b0c1-422fc4182464"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_ed3d220f4564812aa423",
     "stationId": "awb_fffa6d32967c285ebad1",
     "name": "La Pop 98.9",
@@ -497,7 +839,45 @@
       "5268752b-6594-4338-abfb-309ba5b43f95"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T22:54:10Z"
+    "lastCheckedAt": "2026-12-31T08:21:04Z"
+  },
+  {
+    "id": "aws_44212e1ad978084a3e26",
+    "stationId": "awb_96dbf4ab30573610b2cc",
+    "name": "La Pregonera SV",
+    "country": "SV",
+    "url": "https://as100.globalhost1.com/8122/stream",
+    "codec": "mp3",
+    "bitrate": 48,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8342de08-bf8d-4b5f-8c62-aa9ea592d56e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_511ad02f60c04a3b18de",
+    "stationId": "awb_be42c36729655e9665bf",
+    "name": "La Radio del Dios Eterno",
+    "country": "SV",
+    "url": "https://radio.cimaspeed.com:8270/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "45a278a5-4863-4528-8266-40afae79a421"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_048aa1242b272c7adda6",
@@ -539,7 +919,64 @@
       "SV:la-urbana-94-9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:04:51Z"
+    "lastCheckedAt": "2026-12-31T01:27:22Z"
+  },
+  {
+    "id": "aws_b10388a359adb9c2a5ea",
+    "stationId": "awb_e80935d14b07340ba71d",
+    "name": "La Voz de La Palabra Que Cambia",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/m74sw0cfe18uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "233ef5c4-81ca-4879-82f3-4b6775ee1e51"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:44Z"
+  },
+  {
+    "id": "aws_a8bd408342d59d476544",
+    "stationId": "awb_e23d0b29278f579c137e",
+    "name": "LVS Radio - La Voz del Sur",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radiolvs/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "82d3e52e-3bc6-47dd-9f9d-ded80137b9cf"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_0276566a8670b26eb887",
+    "stationId": "awb_27ec8efca912abece868",
+    "name": "Malu Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/v803rgh98ehvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "51402f46-5496-4e99-87d6-d4317797de7f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_71f46c63f09c7e90365b",
@@ -558,7 +995,64 @@
       "deb4f618-6f40-473c-938e-d9f2f1b8b75e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:37:48Z"
+    "lastCheckedAt": "2026-12-31T02:13:18Z"
+  },
+  {
+    "id": "aws_c0e117325b178a71ad82",
+    "stationId": "awb_0e93e0f68ccb2913f6ec",
+    "name": "Mi Pachangon Radio",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/mipachangonradio/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ad0d6027-7f93-494c-9bb6-afa2946ddf36"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_5c70a8da7b51c44efd47",
+    "stationId": "awb_ae0897df8e9df1c6b160",
+    "name": "Mia 90.5 FM",
+    "country": "SV",
+    "url": "https://server01.heplayer.com:8142/;",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2ca7fdf6-42ac-4526-8c42-7c3d0ddebf83"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:02Z"
+  },
+  {
+    "id": "aws_ee33e2ae21c5a7fe4ca1",
+    "stationId": "awb_dc02ebea9e6d6a50c4d9",
+    "name": "Ministerio La Palabra Viva",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/8xzxvch8n48uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f59caa7a-d0bf-4241-a442-955cfb13d15f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_898c58a1406034179fa2",
@@ -577,7 +1071,7 @@
       "4e20f7eb-7558-45f2-b2b8-9100942191f0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:11:04Z"
+    "lastCheckedAt": "2026-12-31T06:36:00Z"
   },
   {
     "id": "aws_2cc0fcdc8674e27a5e15",
@@ -596,7 +1090,45 @@
       "0f74357b-ae16-457b-b7c5-1415a3f64f48"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:54:18Z"
+    "lastCheckedAt": "2026-12-31T08:51:56Z"
+  },
+  {
+    "id": "aws_955572d98c83bcab0909",
+    "stationId": "awb_e9fddcc0d4ef47aa40dd",
+    "name": "Noticias Izalco 94.5 FM",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/w1aqrh7bqkhvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8833402b-5ce1-4e80-a5f0-c7b5fa9981b6"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_49d54d21dd3f8b565b36",
+    "stationId": "awb_7230e73e969acd373807",
+    "name": "Oye FM",
+    "country": "SV",
+    "url": "https://laradio.stream/proxy/oyefm/stream",
+    "codec": "aac+",
+    "bitrate": 104,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c607a4c2-f8d7-4098-8248-26f5688f1177"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:37Z"
   },
   {
     "id": "aws_8b184a1d6cfd26e45e7f",
@@ -657,7 +1189,7 @@
       "46f6bb4a-167a-4cf3-89b3-8d29bc607cb1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:52:40Z"
+    "lastCheckedAt": "2026-12-31T07:04:34Z"
   },
   {
     "id": "aws_e70e24b3a86060283f40",
@@ -679,6 +1211,25 @@
     "lastCheckedAt": "2026-12-30T08:07:17Z"
   },
   {
+    "id": "aws_21e5186dd4f87c34a1f7",
+    "stationId": "awb_964cfb6bcd3f5985cfa4",
+    "name": "Pop On The Rocks",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radio_pop_on_the_rocks/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7db6d04f-4651-4d00-9981-8b8386e40de8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:20Z"
+  },
+  {
     "id": "aws_da8ca5be60494f25413b",
     "stationId": "awb_5333c0709bca3c871cd3",
     "name": "Punto 105",
@@ -695,7 +1246,26 @@
       "4630bc19-e408-460f-bf76-aa4113e3483b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:25:33Z"
+    "lastCheckedAt": "2026-12-30T21:26:37Z"
+  },
+  {
+    "id": "aws_5866b86debdc364ad08d",
+    "stationId": "awb_5536b62ae3302c0fc55a",
+    "name": "Que Chaparrita Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/pz5yq17xn0hvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3283b736-d13d-441a-b3f4-796f14b6ee6f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:38Z"
   },
   {
     "id": "aws_76c0fb5a5099d045be2c",
@@ -734,6 +1304,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T01:38:53Z"
+  },
+  {
+    "id": "aws_1d3516823b2b24e85957",
+    "stationId": "awb_0d33fd30236d1e1d034e",
+    "name": "Radio Alerta Final 102.1 FM",
+    "country": "SV",
+    "url": "http://radiocret.net:8024/live",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7b0bd449-f07b-4066-8832-eead4c80c4a7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:02Z"
+  },
+  {
+    "id": "aws_58d364a49b1a0e6cb87f",
+    "stationId": "awb_dfeae477b426cc4ec378",
+    "name": "Radio Asís",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/4tga96nm3p8uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "97effeb9-6bad-43fd-9148-03732dc01223"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_adac54a9cadcd60d6b03",
@@ -775,7 +1383,7 @@
       "SV:radio-bautista"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T23:41:50Z"
+    "lastCheckedAt": "2026-12-31T10:49:48Z"
   },
   {
     "id": "aws_3a86e16c9171807dc366",
@@ -794,7 +1402,7 @@
       "7389dc8b-0992-4a72-a05a-6aa7534dd65e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:19:44Z"
+    "lastCheckedAt": "2026-12-31T03:50:48Z"
   },
   {
     "id": "aws_b622589328e9d3327911",
@@ -818,6 +1426,63 @@
     "lastCheckedAt": "2026-12-30T01:28:43Z"
   },
   {
+    "id": "aws_d9df919a781f944de1a5",
+    "stationId": "awb_0ecbf89bd2c7b0236af8",
+    "name": "Radio Cedros FM",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radio_cedros/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5fbe586e-5cd5-4270-86ad-98c54f68b497"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_f3fad8994b5c6b90e0ca",
+    "stationId": "awb_25c407be227f92188051",
+    "name": "Radio Celestial",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/2wd4wgq0txhvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ed33b4ab-76af-4035-90f9-447f28c351d1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_b63119897bdc7fad076a",
+    "stationId": "awb_55727912956e185c5a81",
+    "name": "Radio Centroamericana",
+    "country": "SV",
+    "url": "http://whsh4u-panel.com:14149/index.html/;",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "675cd65b-6622-46a8-8513-489271f98680"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:25Z"
+  },
+  {
     "id": "aws_6d874bf3e17f4d501fc2",
     "stationId": "awb_2dc8bb7935d5ae8c33f7",
     "name": "Radio Clasica",
@@ -834,7 +1499,26 @@
       "22b8cc20-107c-478f-9684-ad19266635f9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:11:49Z"
+    "lastCheckedAt": "2026-12-31T04:46:16Z"
+  },
+  {
+    "id": "aws_9a80c12b2586a8ff3334",
+    "stationId": "awb_cf8ea42e1a3c28efc8a4",
+    "name": "Radio Compacto",
+    "country": "SV",
+    "url": "https://miestacion.turadioonline.com.ar:8282/;",
+    "codec": "aac+",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "944a12eb-41cd-4a86-8358-45b56c8cbc27"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_0c16ebb42a490e7b64e0",
@@ -843,7 +1527,7 @@
     "country": "SV",
     "url": "https://radiocret.net:8100/stream",
     "codec": "mp3",
-    "bitrate": 128,
+    "bitrate": 96,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -853,7 +1537,26 @@
       "46537a3e-32b7-484e-87bf-d6054a4e1d0c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:16:00Z"
+    "lastCheckedAt": "2026-12-31T05:06:50Z"
+  },
+  {
+    "id": "aws_6cb4907c211dc86f9704",
+    "stationId": "awb_21c248a2686f72309801",
+    "name": "Radio Cristiana Amor Eterno",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/nvek3ko3qn8uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7e8ec688-8103-48a5-bc12-321f05354c7c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:37Z"
   },
   {
     "id": "aws_c326bcf50ca0de2036be",
@@ -875,6 +1578,25 @@
     "lastCheckedAt": "2026-12-30T08:35:54Z"
   },
   {
+    "id": "aws_3e950a3e9bcb28ea4db0",
+    "stationId": "awb_f61a163656141fa03028",
+    "name": "Radio Cristo Salvador",
+    "country": "SV",
+    "url": "http://65.60.45.74:5350//stream",
+    "codec": "mp3",
+    "bitrate": 24,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2b740820-0cac-4643-b115-40045d845c34"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:38Z"
+  },
+  {
     "id": "aws_d940213ced9907e64c87",
     "stationId": "awb_de8bd2b7e1837e7d207e",
     "name": "Radio DJ Internacional",
@@ -894,6 +1616,25 @@
     "lastCheckedAt": "2026-12-30T10:31:34Z"
   },
   {
+    "id": "aws_61eb23d06d88bab01ba3",
+    "stationId": "awb_8c3e0034b75eeee70b62",
+    "name": "Radio ECO El Salvador",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radio_eco_el_salvador/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c6dfdc5f-e425-4f5a-945c-16c0a0a4f324"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:38Z"
+  },
+  {
     "id": "aws_65aca5fd4baf01cada70",
     "stationId": "awb_f09c377d991491cc1c1c",
     "name": "Radio El Buen Pastor",
@@ -910,7 +1651,7 @@
       "79201232-dde2-46f4-8a8e-2e295668f519"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:38:45Z"
+    "lastCheckedAt": "2026-12-30T21:31:47Z"
   },
   {
     "id": "aws_0b27ae3308120137d1b1",
@@ -931,7 +1672,7 @@
       "bdbefe7d-67fb-4841-a4a2-f97ae9df3123"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:29:42Z"
+    "lastCheckedAt": "2026-12-31T01:47:43Z"
   },
   {
     "id": "aws_87f3788b9633d317020c",
@@ -972,6 +1713,44 @@
     "lastCheckedAt": "2026-12-30T01:06:42Z"
   },
   {
+    "id": "aws_271aa85162e53cc08123",
+    "stationId": "awb_ff9d7238250af53b6078",
+    "name": "Radio Elohim",
+    "country": "SV",
+    "url": "https://panel.yupistream.com/proxy/yselohim/stream",
+    "codec": "aac+",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fffb9da4-a875-4d8f-b1b0-a4578fb6f302"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:38Z"
+  },
+  {
+    "id": "aws_ba9fcbc4e9962c6db99f",
+    "stationId": "awb_7cc4f0192e98290e6a2f",
+    "name": "Radio Emiliani",
+    "country": "SV",
+    "url": "https://cdn4.onstream.audio/proxy/radioemiliani/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "579a15a5-b499-429d-a4d7-55b074df02fc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:43:13Z"
+  },
+  {
     "id": "aws_77e90379476b420eb1ba",
     "stationId": "awb_0f1b575e841b44a3289b",
     "name": "Radio Estereo Vision",
@@ -1010,6 +1789,25 @@
     "lastCheckedAt": "2026-12-30T03:52:24Z"
   },
   {
+    "id": "aws_390639f0bfd4b9b53218",
+    "stationId": "awb_acb826a9b749a955d7f1",
+    "name": "Radio Evangélica Betel",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/hr65wgbagc9uv",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c1b8984e-4b4d-4263-835c-2b26871bad9c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_1441c05359b16a898514",
     "stationId": "awb_18b702a8c9d32a41f53e",
     "name": "Radio Fe",
@@ -1045,7 +1843,7 @@
       "778f1882-6903-45db-b74e-9982ee53779a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:38:53Z"
+    "lastCheckedAt": "2026-12-31T09:53:33Z"
   },
   {
     "id": "aws_b55f5e7f82036cc19ac6",
@@ -1069,13 +1867,32 @@
     "lastCheckedAt": "2026-12-30T08:42:37Z"
   },
   {
+    "id": "aws_aacfd92c12d6629e043e",
+    "stationId": "awb_b309a05d0fb679901ecc",
+    "name": "Radio Fuerza Zacatecoluca",
+    "country": "SV",
+    "url": "https://s22.myradiostream.com/:8212/listen.mp3",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "415e0ed3-ed17-4fab-9c85-31f3fdb21e12"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_68dc3e8e831e157706c8",
     "stationId": "awb_36d06aa2fecdae57ff5c",
     "name": "Radio Izcanal",
     "country": "SV",
     "url": "https://radio02.com:7090/stream",
     "codec": "aac+",
-    "bitrate": 28,
+    "bitrate": 26,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -1085,7 +1902,7 @@
       "8c4be12d-be29-4bb5-a7c0-9ab702632efc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T17:19:15Z"
+    "lastCheckedAt": "2026-12-31T09:53:32Z"
   },
   {
     "id": "aws_09391d9aa752253c0591",
@@ -1105,6 +1922,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T05:56:31Z"
+  },
+  {
+    "id": "aws_c7df7f07086a4b2dd45d",
+    "stationId": "awb_d427cd50f728ccb9c9a9",
+    "name": "Radio Jesús El Camino",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/cjvp5xop2f3vv",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "27ec801f-8962-44cc-9132-6660dd452c27"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:26Z"
+  },
+  {
+    "id": "aws_f7c03a06fb17e8c8e6bd",
+    "stationId": "awb_e2d28cccd68c8714dad5",
+    "name": "Radio JUVI 92.1 FM",
+    "country": "SV",
+    "url": "http://aler.org:8000/juvi",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "http",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "108d8b53-bc26-4b23-95e4-8e677aa0b4fa"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:37Z"
   },
   {
     "id": "aws_c8fde8fbf0041c79b25c",
@@ -1147,6 +2002,25 @@
     "lastCheckedAt": "2026-12-30T01:11:49Z"
   },
   {
+    "id": "aws_f983001796de7dfe1684",
+    "stationId": "awb_3f4004cbf827520d8c42",
+    "name": "Radio La Ke Suena",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radio_la_ke_suena/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "14dcd67c-148c-461f-ac76-eb78bb2d69a4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:25Z"
+  },
+  {
     "id": "aws_6e766e275a06bdf139a1",
     "stationId": "awb_9ea608590d0a25357b09",
     "name": "Radio La Paz FM",
@@ -1165,7 +2039,7 @@
       "SV:radio-la-paz-fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T21:05:21Z"
+    "lastCheckedAt": "2026-12-31T06:13:25Z"
   },
   {
     "id": "aws_2ae98d62d444ac2ee527",
@@ -1186,7 +2060,7 @@
       "cb7de307-7e53-40de-9ade-f264d4ffb518"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:14:30Z"
+    "lastCheckedAt": "2026-12-31T01:01:51Z"
   },
   {
     "id": "aws_06006219ddc4d707d1c6",
@@ -1210,6 +2084,25 @@
     "lastCheckedAt": "2026-12-30T10:04:00Z"
   },
   {
+    "id": "aws_630e1543f2fc60f7f547",
+    "stationId": "awb_c93dbd46b563695a3587",
+    "name": "Radio Lemuel",
+    "country": "SV",
+    "url": "https://sonicpanel.cloudstreaming.eu/9308/stream",
+    "codec": "aac+",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0437ccfc-c29b-46fd-936d-9a19aef0f6fb"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_924235a8be2c6b3a2f9b",
     "stationId": "awb_4f8b559189c2ae5a35fc",
     "name": "Radio Maria",
@@ -1226,7 +2119,7 @@
       "edb6b20b-3786-49ed-8435-750f17097800"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:36:45Z"
+    "lastCheckedAt": "2026-12-31T04:26:07Z"
   },
   {
     "id": "aws_bc1bf289d370517c9444",
@@ -1245,7 +2138,7 @@
       "962e8454-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:19:22Z"
+    "lastCheckedAt": "2026-12-30T21:26:37Z"
   },
   {
     "id": "aws_4423c7cf048c5443e6f9",
@@ -1285,7 +2178,26 @@
       "747352fb-9388-4de5-a3b9-599fcf04274d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:31:43Z"
+    "lastCheckedAt": "2026-12-31T06:59:27Z"
+  },
+  {
+    "id": "aws_3e467ddb7a9dc5cf1bf6",
+    "stationId": "awb_2fb93ef5b6b46c0be0ed",
+    "name": "Radio Mosaiko",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/xdfw8re3czzuv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1cbf8386-3769-42f1-a4df-ebbb64e174fc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_9c56b2a671eeb85c7f9d",
@@ -1325,7 +2237,7 @@
       "60f47dcd-4f23-4959-b645-5ef050559697"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:52:24Z"
+    "lastCheckedAt": "2026-12-31T06:13:25Z"
   },
   {
     "id": "aws_809a45124e72fff0a120",
@@ -1382,7 +2294,26 @@
       "35544c1b-2177-419b-b960-67cd141c1804"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T22:22:02Z"
+    "lastCheckedAt": "2026-12-31T11:10:13Z"
+  },
+  {
+    "id": "aws_2e008edb70b7f263a477",
+    "stationId": "awb_e8faeccb0ec6a3418fa7",
+    "name": "Radio Proactiva",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radioproactiva/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "682ae793-fe0d-4d29-aec2-2a6aebb5d7a4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_17119c76828599d0b978",
@@ -1401,7 +2332,7 @@
       "0e7ff3d3-e9aa-4b93-a0b2-0e7c2efd1cff"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:43:17Z"
+    "lastCheckedAt": "2026-12-31T10:34:17Z"
   },
   {
     "id": "aws_5b51b6399132a8c35f89",
@@ -1422,7 +2353,7 @@
       "e6a995e7-3e77-4fbf-86a2-a8775248094d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:05:00Z"
+    "lastCheckedAt": "2026-12-30T22:44:26Z"
   },
   {
     "id": "aws_3dfbeb9ac04f77e1ad4e",
@@ -1462,7 +2393,26 @@
       "6cd6865a-bcb5-42fd-84a5-23cb7db4655b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:20:06Z"
+    "lastCheckedAt": "2026-12-31T11:05:06Z"
+  },
+  {
+    "id": "aws_ab55b503e0609b3622f0",
+    "stationId": "awb_54b40c894fa9dc5e2430",
+    "name": "Radio Rock SV",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/2f15s8vukm0uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "140feae0-c5ea-43cc-8495-e391ea5d3db7"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_d7ab4e100f8015d0fa93",
@@ -1481,7 +2431,7 @@
       "5c6a90e3-7e39-4a9f-b9b5-f6618695ddd6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:26:31Z"
+    "lastCheckedAt": "2026-12-31T09:58:42Z"
   },
   {
     "id": "aws_811a549f336c90ca1a5a",
@@ -1502,7 +2452,7 @@
       "SV:radio-rumba-latina"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:58:50Z"
+    "lastCheckedAt": "2026-12-31T09:17:41Z"
   },
   {
     "id": "aws_f9627509995835ee9488",
@@ -1521,7 +2471,7 @@
       "b232418e-07b6-4755-a07e-0cf1093e0915"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T19:05:46Z"
+    "lastCheckedAt": "2026-12-30T22:59:45Z"
   },
   {
     "id": "aws_6df413e1ad08a5cbdd0e",
@@ -1581,6 +2531,25 @@
     "lastCheckedAt": "2026-12-30T07:39:14Z"
   },
   {
+    "id": "aws_16ded1f71b6ff1245363",
+    "stationId": "awb_1212978a7dc6a63b6981",
+    "name": "Radio Sol 105.3 FM San Vicente",
+    "country": "SV",
+    "url": "https://server01.heplayer.com:8122/;",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "345fa47c-2471-4b61-afb5-c0f15a43c65c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_f9a587c574f6658cebf9",
     "stationId": "awb_c2b4d3d84497fc5dc499",
     "name": "Radio Sonora 104.5 FM",
@@ -1598,7 +2567,64 @@
       "960dfbb7-930c-4ee1-a461-ffa3e6f556aa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:06:57Z"
+    "lastCheckedAt": "2026-12-31T09:17:45Z"
+  },
+  {
+    "id": "aws_435b22bf05f9177a83c0",
+    "stationId": "awb_7035224aa3c9547262cb",
+    "name": "Radio Sonsomix 92.5 FM",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/xmupt779kzrtv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7364be1c-25fe-4a8b-9aeb-3669a50ebac5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_b9e18d8a1329cc34e68c",
+    "stationId": "awb_c7e84a225cce81bdb5ee",
+    "name": "Radio Stereo Perla",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radiostereoperla/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "777d7e18-868a-4971-b808-b68fbcbd3f1d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_970e27f9d148a2d850fe",
+    "stationId": "awb_53eb54006f7c533b17f8",
+    "name": "Radio Super Stereo El Salvador",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radiosuperstereosv/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "94db3ab0-a8ea-42e5-9ac9-e0d6c8e38511"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:25Z"
   },
   {
     "id": "aws_482801510fa6afb10355",
@@ -1617,7 +2643,26 @@
       "7fdc5f66-a67e-4c92-84a8-394726ee3da3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:54:32Z"
+    "lastCheckedAt": "2026-12-31T01:37:29Z"
+  },
+  {
+    "id": "aws_d17d368461cfc08fb7f2",
+    "stationId": "awb_fdf989fe6afc67fd9995",
+    "name": "Radio UPA 90.9 FM",
+    "country": "SV",
+    "url": "https://streaming.mundoclasicaupa.com/radioupa",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f5583dbd-99bc-40b9-8795-3bdc9130393a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_2ff74d1e8746a8e265e2",
@@ -1677,6 +2722,44 @@
     "lastCheckedAt": "2026-08-23"
   },
   {
+    "id": "aws_140e11560cc7580ef446",
+    "stationId": "awb_f4d2e46982a94d9e2adb",
+    "name": "Radio Vida El Salvador",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radiovidasv/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "179d409d-b736-4c5e-b24e-ac8592df0ea4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_3d11db2d59ed79a35773",
+    "stationId": "awb_9af629bab6d9e04cf384",
+    "name": "Radio Vijaer",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/v5kea3weq8quv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f305d41c-5ac0-45a5-ad2a-815916421a93"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_79f75f02b733b3a41f0a",
     "stationId": "awb_bd0285ec0aa2b9c9e8bd",
     "name": "Radio YSKL 104.1 FM",
@@ -1695,7 +2778,7 @@
       "cdaa321e-590b-4380-9614-73924ad4067e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:33:31Z"
+    "lastCheckedAt": "2026-12-31T01:22:15Z"
   },
   {
     "id": "aws_394f3572fc23f9c47c0f",
@@ -1716,7 +2799,7 @@
       "ec7bc4ac-3a3a-4caf-ab46-c22865f534a9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:33:06Z"
+    "lastCheckedAt": "2026-12-31T01:42:32Z"
   },
   {
     "id": "aws_a4a42f43385a5e5f6850",
@@ -1735,7 +2818,45 @@
       "81aaea11-84be-42ef-a279-9e272e06cfd9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:55:48Z"
+    "lastCheckedAt": "2026-12-31T10:13:56Z"
+  },
+  {
+    "id": "aws_8c901f1b8163de042e37",
+    "stationId": "awb_95d0e47ded75e1e41cfb",
+    "name": "Radio Zoom SV",
+    "country": "SV",
+    "url": "https://azuracast.aguilarsoluciones.com/listen/radiozoomsv/stream",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c34d343a-98cb-4fcb-ac31-60dda6fe8c85"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_131a9988c1032d2ce50d",
+    "stationId": "awb_5940372c5ec889a8914d",
+    "name": "Recuer2 Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/eszwx2tsga0uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "884e495b-beec-4c3a-96a6-3e21b0dfe703"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:25Z"
   },
   {
     "id": "aws_1e9549aab617e8e4eccc",
@@ -1756,7 +2877,7 @@
       "d982090b-b0e6-449b-9973-c8d427727591"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:32:55Z"
+    "lastCheckedAt": "2026-12-31T05:57:58Z"
   },
   {
     "id": "aws_800f93bf0422835a6025",
@@ -1778,6 +2899,82 @@
     "lastCheckedAt": "2026-12-29T21:18:52Z"
   },
   {
+    "id": "aws_91c3e154f20f54b4ab95",
+    "stationId": "awb_66980212c7d7de4518ee",
+    "name": "Shalom Radio",
+    "country": "SV",
+    "url": "https://tecnoservix.stream:4007/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0b7330e3-f3e7-4624-bd40-eb6feaa2b176"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:37Z"
+  },
+  {
+    "id": "aws_730a551b99a4094999b3",
+    "stationId": "awb_91dff27bf73eb4f9d42d",
+    "name": "Shock Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/seyvnxryx1zuv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "660a3092-e49d-4115-8558-6ee2af215d68"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:41:26Z"
+  },
+  {
+    "id": "aws_0e66450a1c85520f583f",
+    "stationId": "awb_56cd0a1b9471b41bc221",
+    "name": "ShuK Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/1empsfh16bhvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dc080679-0776-4561-82df-fb705436574a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_b2febfe40ffea8db1cf0",
+    "stationId": "awb_b211f82d218d94c7670e",
+    "name": "Somos Renacer Radio",
+    "country": "SV",
+    "url": "https://a3.asurahosting.com/listen/somos_renacer_radio/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "832a46f5-2a36-463b-b612-713e1c54c88c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
     "id": "aws_1d502ba3c146e5bc7cd5",
     "stationId": "awb_baff600174a5b7246dd0",
     "name": "Soyacity",
@@ -1794,7 +2991,7 @@
       "5a74b2ef-3f78-45f7-ad3f-062a7e040f25"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:23:13Z"
+    "lastCheckedAt": "2026-12-30T20:50:02Z"
   },
   {
     "id": "aws_ca79ea97047afa57250d",
@@ -1813,7 +3010,26 @@
       "64a62754-9a7f-46d1-b758-bb9a854cb36d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:04:12Z"
+    "lastCheckedAt": "2026-12-31T09:48:31Z"
+  },
+  {
+    "id": "aws_14cfc2debb9d4f7b7cca",
+    "stationId": "awb_3f94be556c9f4fa6779a",
+    "name": "Suspiros de Poetas Radio",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/56k2p4w4rchvv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bddfeb60-3ac4-4b14-9c6e-7d724ae7c12c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_cc998b2c878b3df195f5",
@@ -1851,7 +3067,83 @@
       "e4b61b98-024c-4d35-aea1-70ff41e7d3ef"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T19:05:46Z"
+    "lastCheckedAt": "2026-12-31T11:08:42Z"
+  },
+  {
+    "id": "aws_14000528d2e282810780",
+    "stationId": "awb_c9212d3b92b703744761",
+    "name": "Tu Radio Grupera El Salvador",
+    "country": "SV",
+    "url": "https://streaming.sistemasx.com:8020/radio.mp3",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "5857ae2c-c747-4cff-9de5-a24330ad0a1f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_83ddd58baebb9e40ffb8",
+    "stationId": "awb_974914ddc54da25057be",
+    "name": "Unción y Presencia de Dios AM 1300",
+    "country": "SV",
+    "url": "https://panel.yupistream.com/proxy/ysuncion/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "50713d0f-18cd-41b6-9bf7-d43e4092ed4d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_979eeae7814b409833bd",
+    "stationId": "awb_165fb041a7819dce1e57",
+    "name": "V.I.P. Radio El Salvador",
+    "country": "SV",
+    "url": "https://sonic.miradiohd.pro:8016/stream",
+    "codec": "aac+",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "03767d20-077f-40a2-ae20-77bd19436c0e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
+  },
+  {
+    "id": "aws_4f5ce3b90865a6f0b63b",
+    "stationId": "awb_d64ea8c58306a3904a8e",
+    "name": "VivaRadio 93.3 FM",
+    "country": "SV",
+    "url": "https://servidor38-3.brlogic.com:7196/live",
+    "codec": "mp3",
+    "bitrate": 96,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "a202d3ee-272e-41e6-ad66-62c6b7ee8de5"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:02Z"
   },
   {
     "id": "aws_02933306e1e7505dc21e",
@@ -1872,7 +3164,26 @@
       "bca54cf0-de65-45ec-875a-d53178ffbc0a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:50:18Z"
+    "lastCheckedAt": "2026-12-31T07:55:23Z"
+  },
+  {
+    "id": "aws_f9d31bf926259a11e202",
+    "stationId": "awb_e3e10d6f069880d36c29",
+    "name": "W Radio El Salvador",
+    "country": "SV",
+    "url": "https://streaming.sistemasx.com:8030/radio.mp3",
+    "codec": "aac",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "d525af8c-a33c-43f5-9543-31b9992c9f3b"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:42:03Z"
   },
   {
     "id": "aws_aa4c886094b6a14a786a",
@@ -1893,7 +3204,26 @@
       "SV:xtremevibes"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:49:34Z"
+    "lastCheckedAt": "2026-12-30T22:39:26Z"
+  },
+  {
+    "id": "aws_9df45376c9e79b0d9cd1",
+    "stationId": "awb_2c2be023385856a58f47",
+    "name": "Yeshúa Radio 90.5 FM",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/rxbvu4f5v7zuv",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f215a62f-f69f-41de-a87d-14511ca4d94d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_83782c1db9e291338e96",
@@ -1912,7 +3242,26 @@
       "bed5906c-48d1-42ae-8146-c934c350f10e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:52:24Z"
+    "lastCheckedAt": "2026-12-31T05:12:00Z"
+  },
+  {
+    "id": "aws_d650a603304a71b22161",
+    "stationId": "awb_75e77e42023baa53d3ec",
+    "name": "YSU radiocadena",
+    "country": "SV",
+    "url": "https://stream.zeno.fm/y90eqr9x0f9uv",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c30a590d-0adb-4d4a-9477-cf96b2162a87"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T04:46:12Z"
   },
   {
     "id": "aws_13226ea61075d2ced2c2",
@@ -1931,6 +3280,6 @@
       "9635458f-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:14:06Z"
+    "lastCheckedAt": "2026-12-31T01:42:32Z"
   }
 ]

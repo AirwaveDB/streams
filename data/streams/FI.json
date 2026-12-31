@@ -38,6 +38,44 @@
     "lastCheckedAt": "2026-12-30T09:05:08Z"
   },
   {
+    "id": "aws_4647c719f836f55a94cd",
+    "stationId": "awb_65b65ab0cad2340b453d",
+    "name": "Aito Iskelmä Finnhits",
+    "country": "FI",
+    "url": "https://ext-stream-pl06.nm-elemental.nelonenmedia.fi/HEF/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "bd822fb8-eb9e-48bc-bc9b-781b8c82ab1c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_977d4ff7563b1f29b6b3",
+    "stationId": "awb_55db5bf83089ecfeece2",
+    "name": "Aito Iskelmä Ulkomaiset Klassikot",
+    "country": "FI",
+    "url": "https://ext-stream-pl07.nm-elemental.nelonenmedia.fi/HEU/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7b77be6f-0258-4f1a-b5a9-f44af81625ed"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_d2bbf9815d844377bff9",
     "stationId": "awb_6a360b62a124a2e2c0a3",
     "name": "Ålands Radio",
@@ -56,7 +94,64 @@
       "FI:alands-radio"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:26:30Z"
+    "lastCheckedAt": "2026-12-30T22:12:46Z"
+  },
+  {
+    "id": "aws_dc9234888e6df62c44bb",
+    "stationId": "awb_77c0ff7063b9c2f40e43",
+    "name": "Ålands Radio (MP3)",
+    "country": "FI",
+    "url": "https://stream.alandsradio.ax/stream.mp3",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4e24339b-cfce-43d5-8ec3-26ac804c35aa"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_05bc8ff5da799db28950",
+    "stationId": "awb_e7c0604e15a59ad4208b",
+    "name": "AlfaFM",
+    "country": "FI",
+    "url": "https://alfafm.radiotaajuus.fi:9052/alfafm",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ef5cdbd9-6b30-4d50-99f7-c265900d8f29"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_c936c4d448aeda1a29d9",
+    "stationId": "awb_ab257a2cddb9a3c1bd88",
+    "name": "Auran Aallot",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_auranaallot_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f1805565-615e-4a2f-ab22-be0c9155d277"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_c65b480e290cf5948a74",
@@ -77,7 +172,7 @@
       "FI:basso"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:56:52Z"
+    "lastCheckedAt": "2026-12-31T06:44:06Z"
   },
   {
     "id": "aws_54913a271866799914b0",
@@ -96,7 +191,7 @@
       "fecf742f-02cf-42ea-b664-a5ec977d8455"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T14:46:24Z"
+    "lastCheckedAt": "2026-12-30T16:51:24Z"
   },
   {
     "id": "aws_ea71d4f20fa98c89423a",
@@ -115,7 +210,7 @@
       "3082ec5e-fa44-47a8-94a8-e89da4cab453"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T18:10:45Z"
+    "lastCheckedAt": "2026-12-31T00:10:47Z"
   },
   {
     "id": "aws_a05eced79deab1ffa596",
@@ -155,7 +250,7 @@
       "495de093-2d90-4a51-ae8c-743086872fcd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:13:40Z"
+    "lastCheckedAt": "2026-12-31T06:49:14Z"
   },
   {
     "id": "aws_a00a42fa882e61c8e812",
@@ -193,7 +288,7 @@
       "406ae171-f116-455c-b7f2-d3795a660bce"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:23:36Z"
+    "lastCheckedAt": "2026-12-31T05:11:55Z"
   },
   {
     "id": "aws_0b5fa61ed40880c8d63c",
@@ -236,6 +331,44 @@
     "lastCheckedAt": "2026-12-30T01:06:42Z"
   },
   {
+    "id": "aws_8ddd70ab73010b5ac08a",
+    "stationId": "awb_e494a6cd043b79a6ad2b",
+    "name": "Finnweh",
+    "country": "FI",
+    "url": "https://finnweh.stream.laut.fm/finnweh",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "058e0fd0-e1a1-4e98-be9b-3008f5d09079"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T09:27:57Z"
+  },
+  {
+    "id": "aws_8cdc0d3f17827500a5c8",
+    "stationId": "awb_41b0e6d4c14bb44cd9a8",
+    "name": "Fresh",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_fresh_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "32ebd78f-7a12-4408-893b-abd58976aa6f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_b8e55b4b4a2f9133a824",
     "stationId": "awb_d3967b1af5b432610d72",
     "name": "FugeFM",
@@ -273,7 +406,7 @@
       "77aa2038-a575-4517-955a-15ae8c35014b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:38:04Z"
+    "lastCheckedAt": "2026-12-31T06:59:27Z"
   },
   {
     "id": "aws_84462a935ed3d4b10b60",
@@ -292,7 +425,26 @@
       "d0f198e1-e71c-4aef-82e5-03058d00b790"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:17:49Z"
+    "lastCheckedAt": "2026-12-31T03:30:27Z"
+  },
+  {
+    "id": "aws_af6ae010598b5dee30da",
+    "stationId": "awb_978f85bc45fe2f14531b",
+    "name": "Groove FM Lounge",
+    "country": "FI",
+    "url": "https://ext-stream-pl08.nm-elemental.nelonenmedia.fi/HEG/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e61aa4aa-96f2-4676-86e0-ca2dc925fa1c"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_f0af5d46ec43e810d502",
@@ -311,7 +463,7 @@
       "b5634760-8ea1-4693-91e4-d6d5acc56629"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:42:23Z"
+    "lastCheckedAt": "2026-12-31T08:57:01Z"
   },
   {
     "id": "aws_475caea1fbbdcb4bb1d8",
@@ -330,7 +482,7 @@
       "f8c7e3df-bc41-467f-9bf1-068adc390452"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T19:38:06Z"
+    "lastCheckedAt": "2026-12-31T04:31:06Z"
   },
   {
     "id": "aws_de28c9d850b27db8f5d2",
@@ -349,7 +501,7 @@
       "824aae39-9fe7-487f-afe0-7d7e04eaa407"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T23:28:56Z"
+    "lastCheckedAt": "2026-12-31T09:17:41Z"
   },
   {
     "id": "aws_9b85af30aa7d9bc1fca8",
@@ -369,6 +521,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-29T22:14:40Z"
+  },
+  {
+    "id": "aws_ec55c55f1c0026e13549",
+    "stationId": "awb_a9724882a9ca4e6e2689",
+    "name": "HitMix 80s",
+    "country": "FI",
+    "url": "https://ext-stream-pl09.nm-elemental.nelonenmedia.fi/HEH/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b21a5461-dc25-4ee4-ab7f-d6122cff2afe"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_66ead69bfc9a9e4a2ec2",
@@ -407,6 +578,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-24"
+  },
+  {
+    "id": "aws_1d5961f4b13cf5fbf610",
+    "stationId": "awb_612870e9c0c4af065206",
+    "name": "Iskelmä",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_iskelma_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "afaf5633-e308-453e-b0fa-7e13fa3b39ed"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_2076987966bafee29411",
@@ -448,7 +638,7 @@
       "d6684d02-578f-43f9-95c8-61b837bb2caf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:19:22Z"
+    "lastCheckedAt": "2026-12-30T23:50:26Z"
   },
   {
     "id": "aws_54ad704068ae2eca4937",
@@ -467,7 +657,7 @@
       "a16a7f83-054c-43b0-82e9-d82c0511f275"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T23:10:05Z"
+    "lastCheckedAt": "2026-12-30T22:49:36Z"
   },
   {
     "id": "aws_d8e3613c74da293c96b1",
@@ -486,7 +676,7 @@
       "f2ec8254-7063-4ead-bb82-899da5f7e5e6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T14:51:17Z"
+    "lastCheckedAt": "2026-12-31T02:52:05Z"
   },
   {
     "id": "aws_c794139a054e4e50a201",
@@ -505,7 +695,7 @@
       "07a8b5e3-3cb9-47dc-8bcf-4c96b7b199f6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T22:58:36Z"
+    "lastCheckedAt": "2026-12-31T01:37:33Z"
   },
   {
     "id": "aws_2c519c61bd8006d9f805",
@@ -600,7 +790,7 @@
       "5274bf2b-c02b-4649-860b-cbc891c5d8b4"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T22:52:14Z"
+    "lastCheckedAt": "2026-12-31T01:07:03Z"
   },
   {
     "id": "aws_1630c868c349556e3e10",
@@ -642,7 +832,7 @@
       "b302c01c-2a1b-4c8c-9440-ac3d6226c668"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:35:17Z"
+    "lastCheckedAt": "2026-12-30T22:44:26Z"
   },
   {
     "id": "aws_6c111762aa01550a9b3d",
@@ -743,7 +933,7 @@
       "FI:kiss"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:22:03Z"
+    "lastCheckedAt": "2026-12-31T03:25:16Z"
   },
   {
     "id": "aws_bed22f79bc8bf5bbbfb1",
@@ -762,7 +952,7 @@
       "31935169-7aa4-4d16-9464-c6efa1a49671"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T14:51:17Z"
+    "lastCheckedAt": "2026-12-31T02:23:23Z"
   },
   {
     "id": "aws_1bb100650394c4830afb",
@@ -800,7 +990,7 @@
       "933eb230-b465-4c08-9c2c-415596d75479"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T14:51:17Z"
+    "lastCheckedAt": "2026-12-31T02:13:46Z"
   },
   {
     "id": "aws_8a2cd1fe85e62be34cce",
@@ -841,6 +1031,25 @@
     "lastCheckedAt": "2026-12-30T06:31:02Z"
   },
   {
+    "id": "aws_a646f2063efa6d3f6068",
+    "stationId": "awb_1ed4e011436bc6676a27",
+    "name": "Loop EDM",
+    "country": "FI",
+    "url": "https://ext-stream-pl10.nm-elemental.nelonenmedia.fi/HEE/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "ded26fa3-10b7-43b2-8162-eb23b160f599"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_2ca498e68bba80430d14",
     "stationId": "awb_9fc324433e1ed2627ce7",
     "name": "MOI Web Radio",
@@ -877,6 +1086,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-08-24"
+  },
+  {
+    "id": "aws_782c42e88bb1e43c9554",
+    "stationId": "awb_cf2231c9894f260ed166",
+    "name": "Mr Monsteri",
+    "country": "FI",
+    "url": "https://mrmonsteri.stream.laut.fm/mrmonsteri",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "95d90ce9-7cc4-4978-9e89-18f01fdad792"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-30T21:57:25Z"
   },
   {
     "id": "aws_1607500579d51c312031",
@@ -933,7 +1161,7 @@
       "a19530b7-3549-4a93-bc7b-022a1e1cb2ff"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:43:54Z"
+    "lastCheckedAt": "2026-12-31T06:38:55Z"
   },
   {
     "id": "aws_eb8d817d6608925c8f6f",
@@ -954,7 +1182,7 @@
       "dfecd929-2688-4107-90b4-766a0e0cb663"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:26:30Z"
+    "lastCheckedAt": "2026-12-30T22:27:56Z"
   },
   {
     "id": "aws_889db85792f81a484caa",
@@ -994,7 +1222,7 @@
       "5d061a47-8df5-4e95-9019-ee5aefdb372c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:13:52Z"
+    "lastCheckedAt": "2026-12-31T01:22:15Z"
   },
   {
     "id": "aws_6b390ca5761e5f18b3aa",
@@ -1016,6 +1244,25 @@
     "lastCheckedAt": "2026-08-24"
   },
   {
+    "id": "aws_a7720422afa12fa0e108",
+    "stationId": "awb_3eb45acd20f26d887ae8",
+    "name": "POPfm",
+    "country": "FI",
+    "url": "https://stream.rcs.revma.com/hr92cvyzz2nwv",
+    "codec": "mp3",
+    "bitrate": 0,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f10a2470-3b9f-4591-a5ea-7d32bd9e1d77"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_1232f3508bf5fabd97c5",
     "stationId": "awb_3643e7b8f49d68c235ad",
     "name": "PopJoulu (Jouluradio)",
@@ -1032,7 +1279,7 @@
       "d8ef084b-2fc7-4abc-808e-77eac44c119d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T17:43:34Z"
+    "lastCheckedAt": "2026-12-30T18:56:39Z"
   },
   {
     "id": "aws_67d048b75767a8ef1d87",
@@ -1072,7 +1319,7 @@
       "334dae31-4807-4ade-bf0f-8083dfd673f9"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T23:47:29Z"
+    "lastCheckedAt": "2026-12-30T12:09:08Z"
   },
   {
     "id": "aws_77fd8e0098bf07e900b6",
@@ -1114,7 +1361,7 @@
       "ff752290-8b6d-48bf-a0de-608287c7d30b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:52:24Z"
+    "lastCheckedAt": "2026-12-30T23:19:54Z"
   },
   {
     "id": "aws_dea10e7fc438ed8292c5",
@@ -1135,7 +1382,7 @@
       "ba8ca8d2-32f0-4f31-aea4-4e57773e6357"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:42:37Z"
+    "lastCheckedAt": "2026-12-30T22:22:56Z"
   },
   {
     "id": "aws_d7f65edd539b8ceb5d66",
@@ -1194,7 +1441,26 @@
       "45535d17-5ff5-488b-a5b8-f20861074f1f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T17:33:38Z"
+    "lastCheckedAt": "2026-12-31T01:07:03Z"
+  },
+  {
+    "id": "aws_8dd870c77698de35cec7",
+    "stationId": "awb_aa7584d3df97159d2d0d",
+    "name": "Radio Classic",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_classic_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "950a3650-e9ec-42a4-91bf-a35d54599c7d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_479ab16ebe3f444262a2",
@@ -1237,6 +1503,25 @@
     "lastCheckedAt": "2026-12-29T21:43:50Z"
   },
   {
+    "id": "aws_b72bdc68509d2d9fcff7",
+    "stationId": "awb_271530414b9ea451fd00",
+    "name": "Radio Dei",
+    "country": "FI",
+    "url": "https://stream.dei.fi:8443/deiplus/yleisohjelma",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fa074e9c-0469-44ec-96b9-fac646689ecd"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_498c8f47a266e81c25e3",
     "stationId": "awb_a294e7f5bd26a533bbd8",
     "name": "Radio Dei Helsinki",
@@ -1253,7 +1538,26 @@
       "961ba952-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:36:05Z"
+    "lastCheckedAt": "2026-12-31T08:21:09Z"
+  },
+  {
+    "id": "aws_d3739686113e5024b28e",
+    "stationId": "awb_40d5e84c62d02bc3e383",
+    "name": "Radio Dei Helsinki",
+    "country": "FI",
+    "url": "https://stream.dei.fi:8443/deiplus/helsinki",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "eb002a15-e1f5-4ce3-811c-a7443bba2f9d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_83c80f56fb558df082a2",
@@ -1312,7 +1616,7 @@
       "961baae8-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T21:00:16Z"
+    "lastCheckedAt": "2026-12-31T03:30:23Z"
   },
   {
     "id": "aws_5a0efb723a808f7c68ff",
@@ -1331,7 +1635,7 @@
       "961baa19-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T23:20:41Z"
+    "lastCheckedAt": "2026-12-31T00:15:52Z"
   },
   {
     "id": "aws_3127db08613fff1f7551",
@@ -1371,7 +1675,26 @@
       "961bac8b-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T21:18:52Z"
+    "lastCheckedAt": "2026-12-31T01:27:26Z"
+  },
+  {
+    "id": "aws_95c38b8a6118a0a2f6b9",
+    "stationId": "awb_88510f12e6777f8122a3",
+    "name": "Radio Dei Oulu",
+    "country": "FI",
+    "url": "https://stream.dei.fi:8443/deiplus/oulu",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b3de8675-c808-4ce5-83c9-5039ce26adb4"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_19e1ed8fdd18c3349c8a",
@@ -1390,7 +1713,26 @@
       "961babbe-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:43:25Z"
+    "lastCheckedAt": "2026-12-31T10:44:38Z"
+  },
+  {
+    "id": "aws_7921362f49be1161cea8",
+    "stationId": "awb_1170f15a2a2330f37fc3",
+    "name": "Radio Dei Pohjanmaa",
+    "country": "FI",
+    "url": "https://stream.dei.fi:8443/deiplus/lapua",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c1a0ecaa-b332-4520-8a1a-eb7ee2dced11"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_b9c2ebc271b3dce7c76b",
@@ -1412,6 +1754,25 @@
     "lastCheckedAt": "2026-12-30T00:09:48Z"
   },
   {
+    "id": "aws_f00277332e9a3c7459bc",
+    "stationId": "awb_514ff93c13afe2599a99",
+    "name": "Radio Dei Rovaniemi",
+    "country": "FI",
+    "url": "https://stream.dei.fi:8443/deiplus/rovaniemi",
+    "codec": "mp3",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "fc0d1484-ced7-408d-a95a-453f82642f83"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_3c23ebef57c3ef4fd340",
     "stationId": "awb_de75cfb57f6910456118",
     "name": "Radio Dei Turku ja Eurajoki",
@@ -1429,6 +1790,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-29T23:56:33Z"
+  },
+  {
+    "id": "aws_fdeeb34a7dd2edcf45b9",
+    "stationId": "awb_eebc2bb3f38165129c84",
+    "name": "Radio Gramofoni",
+    "country": "FI",
+    "url": "https://solid9.streamupsolutions.com/proxy/kookmuod?mp=/stream",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6ab7c229-e7d4-4a7e-934d-ffe4893c50a8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-30T19:59:19Z"
   },
   {
     "id": "aws_3464b85612d308cd6e60",
@@ -1492,7 +1872,7 @@
     "stationId": "awb_77ec40fb04396e91571c",
     "name": "Radio Helsinki 98,5 Mhz",
     "country": "FI",
-    "url": "https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798621492&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1",
+    "url": "https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798707793&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1",
     "codec": "mp3",
     "bitrate": 0,
     "protocol": "https",
@@ -1504,7 +1884,7 @@
       "cfb85c6c-76b4-11ea-b1cf-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:10:40Z"
+    "lastCheckedAt": "2026-12-31T09:07:17Z"
   },
   {
     "id": "aws_869a2df5cf479f839200",
@@ -1542,7 +1922,7 @@
       "9f1bd339-5e61-11e8-b715-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:06:36Z"
+    "lastCheckedAt": "2026-12-31T05:12:00Z"
   },
   {
     "id": "aws_439a846b782b8b35c338",
@@ -1601,7 +1981,7 @@
       "e845f9f0-b1ca-4104-8cc8-94eb3f6b52f0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:40:48Z"
+    "lastCheckedAt": "2026-12-31T06:13:20Z"
   },
   {
     "id": "aws_baaf513525c5df5b046b",
@@ -1622,7 +2002,7 @@
       "bfe4ba5c-8049-4095-9242-c55715f454a3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T07:11:04Z"
+    "lastCheckedAt": "2026-12-31T02:43:41Z"
   },
   {
     "id": "aws_eb31203723a58f904fa3",
@@ -1641,7 +2021,26 @@
       "f68d81d1-4a0e-40e4-954f-d2e9dd0e314f"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:42:34Z"
+    "lastCheckedAt": "2026-12-30T17:18:08Z"
+  },
+  {
+    "id": "aws_62fd78040d81473871f8",
+    "stationId": "awb_065139681e3469010832",
+    "name": "Radio Mega",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_radiomega_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6f381cd9-d547-4607-b333-762ee2a38ef3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_de43e5a880287f868656",
@@ -1662,7 +2061,7 @@
       "FI:radio-mega"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:22:16Z"
+    "lastCheckedAt": "2026-12-31T09:33:00Z"
   },
   {
     "id": "aws_3662e4791e829f3daf74",
@@ -1738,7 +2137,7 @@
       "3ca1561c-75eb-4afd-b297-81162c88ddb3"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:10:37Z"
+    "lastCheckedAt": "2026-12-31T11:08:42Z"
   },
   {
     "id": "aws_87325cf99ea20b02c13f",
@@ -1802,6 +2201,25 @@
     "lastCheckedAt": "2026-12-30T05:20:21Z"
   },
   {
+    "id": "aws_8545261b1949f6317f9e",
+    "stationId": "awb_699df5fa92cc6ea24e37",
+    "name": "Radio Pooki",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_radiopooki_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "8a1dfebb-c3f3-4138-afeb-57654f6ed1b0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_f8fea91a44f1e6d566bc",
     "stationId": "awb_b8f9e0e143b5dee8d27f",
     "name": "Radio Pori",
@@ -1839,7 +2257,7 @@
       "d6459d7c-1cdf-4aa3-b5db-85a67ce4c4b0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:16:47Z"
+    "lastCheckedAt": "2026-12-31T07:29:48Z"
   },
   {
     "id": "aws_7d891c62f37fda28d2e8",
@@ -1858,7 +2276,7 @@
       "78b84693-1439-45a1-99ca-2d505ebaf7a6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T17:11:22Z"
+    "lastCheckedAt": "2026-12-31T04:31:06Z"
   },
   {
     "id": "aws_988cae7c5fcfa79b9041",
@@ -1877,7 +2295,7 @@
       "d8c5cf11-6e93-4537-9ae3-ee2246808002"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:15:07Z"
+    "lastCheckedAt": "2026-12-31T08:16:02Z"
   },
   {
     "id": "aws_c21452cffcf29e23a241",
@@ -1896,7 +2314,7 @@
       "7b5cbfa4-5059-4a6d-80d5-11574979c0c6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T20:27:27Z"
+    "lastCheckedAt": "2026-12-31T09:17:41Z"
   },
   {
     "id": "aws_365227a0ad1b15546dad",
@@ -1904,7 +2322,7 @@
     "name": "Radio Rock Lite",
     "country": "FI",
     "url": "https://ext-stream-pl02.nm-elemental.nelonenmedia.fi/HEI/index.m3u8",
-    "codec": "aac",
+    "codec": "unknown",
     "bitrate": 0,
     "protocol": "https",
     "hls": true,
@@ -1915,7 +2333,7 @@
       "7d65282c-5fba-43a7-8350-f153cab2d914"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:44:12Z"
+    "lastCheckedAt": "2026-12-31T10:34:22Z"
   },
   {
     "id": "aws_010c0d14a9ee1418ccfc",
@@ -1934,7 +2352,45 @@
       "a1c29bbb-f3e0-446a-90b0-1d9a8445195e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:40:48Z"
+    "lastCheckedAt": "2026-12-31T11:08:42Z"
+  },
+  {
+    "id": "aws_977be67e320130984d04",
+    "stationId": "awb_79238ea7d66d1dd86335",
+    "name": "Radio Rock Metal",
+    "country": "FI",
+    "url": "https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/HEM/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c4b2f6b7-fe49-48c8-8ea8-160146bba4fb"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_26a5c8d219b19a7a1125",
+    "stationId": "awb_e8a04976bf472251ae62",
+    "name": "Radio Rodeo",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_rodeo_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "07f9d020-5b5e-460b-a2f9-53ee3c18c706"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_7dbb08c87fecf7be0a73",
@@ -1955,7 +2411,7 @@
       "df8a5795-f3bb-4e72-ae0a-87c8455625bf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:47:37Z"
+    "lastCheckedAt": "2026-12-30T20:56:14Z"
   },
   {
     "id": "aws_0434b2cd79fbe7edabef",
@@ -1976,7 +2432,7 @@
       "FI:radio-santa-claus"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:33:14Z"
+    "lastCheckedAt": "2026-12-30T20:19:39Z"
   },
   {
     "id": "aws_d4661e892ee3f3d93ac6",
@@ -1995,7 +2451,7 @@
       "f4772377-2450-43ed-8c2b-84e5223637fa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:37:32Z"
+    "lastCheckedAt": "2026-12-30T23:29:59Z"
   },
   {
     "id": "aws_32dd5931b02d045dcdac",
@@ -2054,7 +2510,7 @@
       "f46a7f78-6fbd-4251-a44f-33024264fab6"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T06:07:07Z"
+    "lastCheckedAt": "2026-12-31T09:02:09Z"
   },
   {
     "id": "aws_41a3432ec8796cb47179",
@@ -2093,6 +2549,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T09:35:20Z"
+  },
+  {
+    "id": "aws_555ecb431e4287cee86b",
+    "stationId": "awb_b802641b7e184d7fb0fc",
+    "name": "Radio Suomipop Klassikot",
+    "country": "FI",
+    "url": "https://ext-stream-pl04.nm-elemental.nelonenmedia.fi/HEK/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b54bc1e6-688b-4d83-bbc2-a689f8647ee6"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_1e7452a294345a102524",
+    "stationId": "awb_6a2e8d33e9dd9a092d10",
+    "name": "Radio Suomipop Top 40",
+    "country": "FI",
+    "url": "https://ext-stream-pl05.nm-elemental.nelonenmedia.fi/HET/master.m3u8",
+    "codec": "aac+",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b92c6278-738f-4b89-b4b6-93c9b478a89e"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_7d97308f41cd221b3b9d",
@@ -2153,7 +2647,7 @@
       "FI:radio-tuottaja1"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:24:38Z"
+    "lastCheckedAt": "2026-12-31T06:13:25Z"
   },
   {
     "id": "aws_2e8c741e90cb8b0675f7",
@@ -2174,7 +2668,7 @@
       "FI:radio-vaasa"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T23:53:24Z"
+    "lastCheckedAt": "2026-12-31T08:26:12Z"
   },
   {
     "id": "aws_339f8059740bd1fc2284",
@@ -2195,7 +2689,7 @@
       "fecf5025-96de-11e8-a767-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:59:58Z"
+    "lastCheckedAt": "2026-12-31T10:39:29Z"
   },
   {
     "id": "aws_609b65f8ffaca450f4b9",
@@ -2254,7 +2748,7 @@
       "96270e6c-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T17:17:44Z"
+    "lastCheckedAt": "2026-12-31T02:54:41Z"
   },
   {
     "id": "aws_31fb150e8fefc5f58585",
@@ -2313,7 +2807,7 @@
       "09e92885-f0f0-4e8d-89d5-c66f5606bb6b"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:33:14Z"
+    "lastCheckedAt": "2026-12-30T22:02:36Z"
   },
   {
     "id": "aws_1afd0ce66a62d6e78916",
@@ -2394,6 +2888,25 @@
     "lastCheckedAt": "2026-12-30T06:25:13Z"
   },
   {
+    "id": "aws_afc7b99a88bb22f443f2",
+    "stationId": "awb_dd99438c192b50f4f948",
+    "name": "Rondo Classic Klasu (MP3 320)",
+    "country": "FI",
+    "url": "https://iradio.fi/klasu-hi.mp3",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0cf703ce-49da-4bfa-8741-d26ef515ea66"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_ec0fb8986d3c3c72104b",
     "stationId": "awb_562364acf0e6c8e252c9",
     "name": "Rondo Classic Klasu Pro",
@@ -2412,7 +2925,26 @@
       "FI:rondo-classic-klasu-pro"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:45:59Z"
+    "lastCheckedAt": "2026-12-31T10:49:48Z"
+  },
+  {
+    "id": "aws_89650340772885887ac1",
+    "stationId": "awb_8695bc0dfa50ab67b9e8",
+    "name": "Rondo Classic Klasu Pro (MP3 320)",
+    "country": "FI",
+    "url": "https://iradio.fi/klasupro-hi.mp3",
+    "codec": "mp3",
+    "bitrate": 320,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3fdec162-85c9-48e6-9b3e-1dcea3f5ddae"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_c9dd848d648697013047",
@@ -2450,7 +2982,7 @@
       "5f4fd545-306a-4cfe-af50-3511baa7e091"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T18:34:13Z"
+    "lastCheckedAt": "2026-12-31T02:48:44Z"
   },
   {
     "id": "aws_053c2239ec4bafea1145",
@@ -2490,7 +3022,7 @@
       "962c6927-0601-11e8-ae97-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T17:43:34Z"
+    "lastCheckedAt": "2026-12-31T02:18:16Z"
   },
   {
     "id": "aws_71d1edd18fd9b76aa341",
@@ -2511,7 +3043,7 @@
       "d52c33e2-fb2d-46e6-ad38-8eee3c7b6bd0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T22:03:04Z"
+    "lastCheckedAt": "2026-12-31T02:59:45Z"
   },
   {
     "id": "aws_7004f2b80a6ef4531968",
@@ -2530,7 +3062,26 @@
       "25ef1f3b-6399-4ad4-ab68-8a61a8cc1fb2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:00:08Z"
+    "lastCheckedAt": "2026-12-30T22:12:46Z"
+  },
+  {
+    "id": "aws_5d7b560b76fc422b9d59",
+    "stationId": "awb_613a0bf6bc60776b2971",
+    "name": "Steel FM (Åland)",
+    "country": "FI",
+    "url": "https://ice31.securenetsystems.net/STEELFM",
+    "codec": "aac",
+    "bitrate": 64,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "47d89e05-fe11-4757-b361-99e2480fb99f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_31c4c964efad87dd37ba",
@@ -2558,7 +3109,7 @@
     "country": "FI",
     "url": "https://suomirap-redirect.vercel.app/api/suomirap",
     "codec": "aac",
-    "bitrate": 64,
+    "bitrate": 63,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -2568,7 +3119,26 @@
       "4ab82b0e-cef6-4d86-9235-2591c37813bf"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T03:45:42Z"
+    "lastCheckedAt": "2026-12-31T06:33:51Z"
+  },
+  {
+    "id": "aws_d0e5180b1c0fd34789b2",
+    "stationId": "awb_4219ef4bc18298b82b6e",
+    "name": "SuomiRock",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "1651ce5d-cb67-4271-ae42-8b81fe7811b8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_2a4cf0cc772df184ea89",
@@ -2610,7 +3180,26 @@
       "FI:tampereen-kiakkoradio-tappara"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:52:40Z"
+    "lastCheckedAt": "2026-12-31T06:49:14Z"
+  },
+  {
+    "id": "aws_35b2881a09fac47027f7",
+    "stationId": "awb_ba23f44611c09eb34fa4",
+    "name": "Tekoälyradio",
+    "country": "FI",
+    "url": "https://live-bauerfi.sharp-stream.com/fi_tekoalyradio_128.mp3?direct=true&aw_0_1st.skey=1602676850",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "93a550b9-9bfa-466f-9aa4-ad4cf56fd568"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_8c7b924060c870aa27b0",
@@ -2659,7 +3248,7 @@
     "country": "FI",
     "url": "https://stream-redirect.bauermedia.fi/top51/top51_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein",
     "codec": "aac",
-    "bitrate": 64,
+    "bitrate": 63,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -2671,7 +3260,7 @@
       "a580840c-0e32-46f7-ba93-18343baef202"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T17:03:46Z"
+    "lastCheckedAt": "2026-12-31T09:17:45Z"
   },
   {
     "id": "aws_e52e93cf59854e1fac4a",
@@ -2711,7 +3300,7 @@
       "FI:vomba-fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:19:22Z"
+    "lastCheckedAt": "2026-12-31T05:57:58Z"
   },
   {
     "id": "aws_ccf8ddca9f864b553dd4",
@@ -2732,7 +3321,7 @@
       "FI:yle-klassinen"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T21:13:31Z"
+    "lastCheckedAt": "2026-12-31T05:12:00Z"
   },
   {
     "id": "aws_69d99c5785a84b160c5d",
@@ -2751,7 +3340,26 @@
       "244386d1-994a-4f9d-b34c-ea3acb7fe9bd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:35:30Z"
+    "lastCheckedAt": "2026-12-31T08:16:02Z"
+  },
+  {
+    "id": "aws_df21fc5644316f636633",
+    "stationId": "awb_3bd416a246e1fb405a2d",
+    "name": "Yle Radio 1",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "e7f08055-b453-4bd8-ba82-24633d01b0cb"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_3b8bce3318f617425616",
@@ -2836,6 +3444,44 @@
     "lastCheckedAt": "2026-12-30T04:08:43Z"
   },
   {
+    "id": "aws_38541355574e3dc94a34",
+    "stationId": "awb_a61abde4bca92edf8fc1",
+    "name": "Yle Radio Suomi Hämeenlinna (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000879/ylers-hml/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b3923e6c-3e05-4eb2-a9d6-015de80f8bf1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_571a1773025944c2aa07",
+    "stationId": "awb_d240d0bf707c64248a8b",
+    "name": "Yle Radio Suomi Helsinki (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000871/ylers/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "17f1e864-5805-4c7f-a651-6ec4559c079f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_3338bd079cc1bc508e84",
     "stationId": "awb_06eb1cfa30eb52b20945",
     "name": "Yle radio suomi helsinki 2026-12",
@@ -2855,6 +3501,44 @@
     "lastCheckedAt": "2026-12-30T10:26:30Z"
   },
   {
+    "id": "aws_1536549a475029eb46dc",
+    "stationId": "awb_dffb76a2d0519a0edbf5",
+    "name": "Yle Radio Suomi Joensuu (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000880/ylers-joensuu/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6b85e070-d4b3-46ef-b9b6-f69295f4b1d8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_7e5b941ef435b641057d",
+    "stationId": "awb_fa2a057ccb68023f22a6",
+    "name": "Yle Radio Suomi Jyväskylä (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000881/ylers-jkl/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "3ff20f7a-5f1a-4a52-9447-1cd5cceef0bc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_963684a7e0c021db0f99",
     "stationId": "awb_21df908cc996e1adf9ca",
     "name": "Yle Radio Suomi Kajaani",
@@ -2871,7 +3555,140 @@
       "94ae6956-266c-457e-aad1-43c56f4cea8a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:33:14Z"
+    "lastCheckedAt": "2026-12-30T23:30:03Z"
+  },
+  {
+    "id": "aws_cad751c3d3231d62f2bd",
+    "stationId": "awb_046a2519ff9eb428db5d",
+    "name": "Yle Radio Suomi Kokkola",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000884/ylers-kokkola/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "2541da29-ca11-4d0f-be99-4c2eb83680a1"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_f042f044553538b8fd1a",
+    "stationId": "awb_a856e0b5adcf872cbaba",
+    "name": "Yle Radio Suomi Kotka (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000885/ylers-kotka/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "614096bd-375c-4a2e-b753-f82f91508043"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_b6aaa145603c4aa1369c",
+    "stationId": "awb_687bc7a7f33c06d89850",
+    "name": "Yle Radio Suomi Kuopio (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000886/ylers-kuopio/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "00265c1c-3a7e-43b2-ac81-6fca3bdfa723"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_472b33889b06d7f8aaff",
+    "stationId": "awb_1e147b6fae228d9758f4",
+    "name": "Yle Radio Suomi Lahti (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000887/ylers-lahti/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "6ba90d3b-f5b7-4cea-9a45-5326c66b0de8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_046946257ebe0ae0dec3",
+    "stationId": "awb_c91d78212aeed75263a3",
+    "name": "Yle Radio Suomi Lappeenranta",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000888/ylers-lpr/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "9b8ba650-dfc5-417f-bad0-deb87859043a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_e44272e76090ac88d4eb",
+    "stationId": "awb_c3555ccbd0b5591e0327",
+    "name": "Yle Radio Suomi Mikkeli (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000889/ylers-mikkeli/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "4fa2706d-2ff5-47fc-8b2d-d34420f35660"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_a643b0b51b4aaf4787fd",
+    "stationId": "awb_bc0fb3c8077666e9572b",
+    "name": "Yle Radio Suomi Oulu (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000890/ylers-oulu/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "14cdd56b-8cb3-4073-8d22-c3ce3c903322"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_be64a56351d718edf970",
@@ -2893,6 +3710,120 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T00:42:34Z"
+  },
+  {
+    "id": "aws_4371ca356fc5da5cd210",
+    "stationId": "awb_b512501e818d708605b1",
+    "name": "Yle Radio Suomi Pori (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000891/ylers-pori/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "93d4752a-635e-42b9-9b1f-152ba1413178"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_70ce6fef50f3e6f153d1",
+    "stationId": "awb_bfb09e5b157758b71fa0",
+    "name": "Yle Radio Suomi Rovaniemi (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000892/ylers-rovaniemi/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "804838c3-ab21-4115-8b63-67d1db1906e8"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_8de5357a373b127279fa",
+    "stationId": "awb_a030e10624b47a8bf87a",
+    "name": "Yle Radio Suomi Seinäjoki (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000900/ylers-sjk/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "17573342-f059-4f39-ae64-8b58e1d2e270"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_a69c801b76af23e3d29c",
+    "stationId": "awb_a12b40fe08d3326f20af",
+    "name": "Yle Radio Suomi Tampere (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000893/ylers-tampere/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c3990eff-b200-4b62-9423-96903d5b99cd"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_81674566bac055e137d8",
+    "stationId": "awb_444939d663e0c4be107a",
+    "name": "Yle Radio Suomi Turku (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000894/ylers-turku/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f3304dc8-fed6-4c28-bc59-5f46fa54437a"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_7bb450e1184cdd580350",
+    "stationId": "awb_90c7f30eb9518caade3d",
+    "name": "Yle Radio Suomi Vaasa (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000901/ylers-vaasa/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "acab35c1-915a-4fd9-850d-0020436e7773"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_684697fb2e0146a865be",
@@ -2930,7 +3861,7 @@
       "ee50d1e9-9168-4798-a68f-d7416d0791b5"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T08:13:57Z"
+    "lastCheckedAt": "2026-12-31T02:48:44Z"
   },
   {
     "id": "aws_e213461c5843d075dd00",
@@ -3073,7 +4004,7 @@
       "fc77ef15-f147-4652-9596-307866fbc012"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:23:58Z"
+    "lastCheckedAt": "2026-12-31T01:01:51Z"
   },
   {
     "id": "aws_9e87e361677355c59b4c",
@@ -3094,7 +4025,7 @@
       "FI:yle-radio-vega-ostnyland"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T23:41:49Z"
+    "lastCheckedAt": "2026-12-31T05:06:50Z"
   },
   {
     "id": "aws_6e7f8f283372489b65cb",
@@ -3114,6 +4045,25 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-29T21:32:37Z"
+  },
+  {
+    "id": "aws_6cb9f1685dda16c47593",
+    "stationId": "awb_b0f61e444f81230737e8",
+    "name": "Yle Sámi Radio (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000899/ylesami/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f51891d5-665a-43cb-ba39-b127f0ea85ff"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_fed5a75839d49ca2fc5c",
@@ -3154,6 +4104,44 @@
     "lastCheckedAt": "2026-08-24"
   },
   {
+    "id": "aws_3c527c69342bb052dfb5",
+    "stationId": "awb_30321e85e1768e957b81",
+    "name": "Yle Vega Åboland (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000898/ylevega-aboland/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0a554268-f842-44d6-a4b0-1780aaafb09f"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_2be8b4d753dc55d6decf",
+    "stationId": "awb_ab141ba5574d0e025cd8",
+    "name": "Yle Vega Huvudstadsregionen",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000878/ylevega/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "154554e8-708c-4656-816d-4cd79e8572fc"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_ddb37e260f9db7cc1ecf",
     "stationId": "awb_e6701288fb3edb548617",
     "name": "Yle Vega Österbotten",
@@ -3173,6 +4161,44 @@
     ],
     "lastCheckOk": true,
     "lastCheckedAt": "2026-12-30T10:09:48Z"
+  },
+  {
+    "id": "aws_4f65f6dad6de7ec66f89",
+    "stationId": "awb_190ac81e7fc1576ce101",
+    "name": "Yle Vega Österbotten (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000897/ylevega-osterbotten/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "b8a678f7-4640-4bc2-806e-83948bfd0636"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
+    "id": "aws_a6acbec24d1977f21011",
+    "stationId": "awb_b0642360348e6e05bb49",
+    "name": "Yle Vega Östnyland (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000895/ylevega-ostnyland/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "dc73935d-2eaf-4b57-8ba4-f190f9a0c863"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_6491c0c54b8aedb006a7",
@@ -3196,6 +4222,25 @@
     "lastCheckedAt": "2026-12-30T02:33:06Z"
   },
   {
+    "id": "aws_07dcd7682fa032d058d9",
+    "stationId": "awb_d65b07086bebd9515c62",
+    "name": "Yle Vega Västnyland (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000896/ylevega-vastnyland/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "c76efe7f-9538-4931-8874-3345a1c393b3"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
+  },
+  {
     "id": "aws_8b0a3eab387f8f41a333",
     "stationId": "awb_424cb43b15e956f43dad",
     "name": "YLE X3M",
@@ -3212,7 +4257,26 @@
       "f8682eca-5a74-4385-ba72-5cde13e8ce98"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T21:29:53Z"
+    "lastCheckedAt": "2026-12-31T05:12:00Z"
+  },
+  {
+    "id": "aws_57ca16c6784a0a1b63d7",
+    "stationId": "awb_d56796b9b361c49a1060",
+    "name": "Yle X3M (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000877/ylex3m/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "caa1dc56-17b1-413c-9ad1-48485c552e94"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_f0919f4873f044d7f8a4",
@@ -3233,7 +4297,7 @@
       "FI:yleradiosuomilahti"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:14:05Z"
+    "lastCheckedAt": "2026-12-31T07:50:20Z"
   },
   {
     "id": "aws_6d3afd7c360eae153bda",
@@ -3254,7 +4318,7 @@
       "e5d11894-7c55-4fbc-94c4-fa78596013c0"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T01:24:39Z"
+    "lastCheckedAt": "2026-12-31T11:05:06Z"
   },
   {
     "id": "aws_ef0d1d940e09590adf1d",
@@ -3273,7 +4337,7 @@
       "3381aa18-02de-4c75-9e67-9298ba82ff7d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:40:07Z"
+    "lastCheckedAt": "2026-12-30T21:52:15Z"
   },
   {
     "id": "aws_542bd89f3bc7cb91aeea",
@@ -3294,7 +4358,26 @@
       "FI:ylex"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T16:54:41Z"
+    "lastCheckedAt": "2026-12-30T22:49:36Z"
+  },
+  {
+    "id": "aws_122b8a8cda4e906191ef",
+    "stationId": "awb_6da4aa2fcc76432ab266",
+    "name": "YleX (HLS)",
+    "country": "FI",
+    "url": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
+    "codec": "aac",
+    "bitrate": 256,
+    "protocol": "https",
+    "hls": true,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f934608b-343a-419c-a928-1d579545be52"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T02:13:14Z"
   },
   {
     "id": "aws_082fd19388d7289e542c",
@@ -3322,7 +4405,7 @@
     "country": "FI",
     "url": "https://stream-redirect.bauermedia.fi/ysari/ysari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein",
     "codec": "aac",
-    "bitrate": 63,
+    "bitrate": 64,
     "protocol": "https",
     "hls": false,
     "sources": [
@@ -3334,6 +4417,6 @@
       "FI:ysari"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T10:04:12Z"
+    "lastCheckedAt": "2026-12-31T00:51:44Z"
   }
 ]

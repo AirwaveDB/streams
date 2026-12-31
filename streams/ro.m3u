@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 station-id="awb_38d6243e8f9403f04b21" stream-id="aws_4766caed9ebf0324165a" codec="mp3" bitrate="128",077 Radio
+https://077radio.stream.laut.fm/077radio
 #EXTINF:-1 station-id="awb_a43231b5614c6a9b50c2" stream-id="aws_26c15051246d4c218b7e" codec="mp3" bitrate="0",149FM
 https://azura149fm.duckdns.org/listen/149fm/radio.mp3
 #EXTINF:-1 station-id="awb_a43231b5614c6a9b50c2" stream-id="aws_ddc18ba756c48358e51e" codec="mp3" bitrate="192",149FM
@@ -131,6 +133,8 @@ http://stream2.radiocfm.ro:9090/CFM
 https://edge126.rcs-rds.ro/profm/chillfm.mp3?1712405207687
 #EXTINF:-1 station-id="awb_a403d0cce3dbbe1f7a06" stream-id="aws_ff1e06ef0ed3cda157ff" codec="mp3" bitrate="0",Chill FM Romania
 http://edge126.rdsnet.ro:84/profm/chillfm.mp3
+#EXTINF:-1 station-id="awb_e541d18659053921118d" stream-id="aws_70ff7c9b2f452c4838ef" codec="mp3" bitrate="192",City FM Sibiu
+http://mediasfm.eushells.ro:8082/;stream.nsv
 #EXTINF:-1 station-id="awb_23622a898468e200c203" stream-id="aws_407c06b6716758d85391" codec="mp3" bitrate="128",City Rádió
 http://live.city-radio.ro:8800/stream
 #EXTINF:-1 station-id="awb_dd190adac4645ef64320" stream-id="aws_86aaff1f86ad35ed8e6c" codec="mp3" bitrate="128",City Radio Romania
@@ -335,6 +339,8 @@ https://astreaming.edi.ro:8443/europafm_aacp48k
 http://astreaming.virginradio.ro:8000/EuropaFM_aac
 #EXTINF:-1 station-id="awb_b2673f2381829676c9de" stream-id="aws_c072a773ec1706229003" codec="aac" bitrate="64",EuropaFM
 http://astreaming.edi.ro:8000/EuropaFM_aac
+#EXTINF:-1 station-id="awb_5ae64d7db6d83fd2f9d4" stream-id="aws_859964f779009f75dad1" codec="aac" bitrate="128",EV Smart Radio
+https://sonic2-rbx.cloud-center.ro:8022/stream
 #EXTINF:-1 station-id="awb_e2152bf0d49e5104f200" stream-id="aws_a74c6e2a8edcf1d49aa7" codec="mp3" bitrate="128",Eveniment FM Sibiu 103.2
 https://live.gofm.ro:2000/stream/eveniment
 #EXTINF:-1 station-id="awb_2d77bb96f5b57fd33340" stream-id="aws_87c52eee2be2d2787384" codec="mp3" bitrate="320",Extravaganza Radio
@@ -567,6 +573,8 @@ http://streaming.radiomures.ro:8312/;stream.nsv&type=mp3
 http://s33.myradiostream.com:16150/
 #EXTINF:-1 station-id="awb_583ad6dbdb602dcc4fa5" stream-id="aws_43124a2e533665cf9451" codec="mp3" bitrate="128",MB MUSIC RADIO
 https://s33.myradiostream.com/16150/listen.mp3
+#EXTINF:-1 station-id="awb_883841aef73ea31c83ff" stream-id="aws_6500cf937f6a0d315030" codec="aac+" bitrate="192",MDI FM
+http://82.208.164.88:8000/
 #EXTINF:-1 station-id="awb_8ad2b9ab67b27b48fea8" stream-id="aws_761ef573b649c7b2d043" codec="aac+" bitrate="72",Mega-HIT Romania
 https://sonicpanel.streaming10.net:10974/
 #EXTINF:-1 station-id="awb_88671e2f6fcd5ef4ea24" stream-id="aws_f8cad5a28a61f3f9ff9a" codec="aac" bitrate="128",MegaHit
@@ -591,6 +599,8 @@ https://listen.moinestifm.ro/radio.mp3
 https://listen.moinestifm.ro/radio.mp3
 #EXTINF:-1 station-id="awb_e0396bc5bf3a8c5d64ae" stream-id="aws_2b5f52d589de42fb834a" codec="mp3" bitrate="192",Moonrise Radio - Relaxing Music & Chillout
 https://radio.sunrise85fm.ro/listen/moonrise_radio/radio.mp3
+#EXTINF:-1 station-id="awb_9fd1a09c0c7415300397" stream-id="aws_bb697e5c5f762b9cbb8a" codec="mp3" bitrate="128",Multimedia Pui
+https://multimedia-pui.stream.laut.fm/multimedia-pui
 #EXTINF:-1 station-id="awb_df6e9c670b9346043c74" stream-id="aws_3f4ae96f210cb6a28fc9" codec="aac" bitrate="64",Muscel FM - Câmpulung Muscel 94,1 FM
 http://188.27.135.199:8000/muscelfm
 #EXTINF:-1 station-id="awb_70e85b285aecd2be5dc7" stream-id="aws_7289c3ebd71043c10dd4" codec="mp3" bitrate="0",MusicFM
@@ -1307,6 +1317,8 @@ http://stream2.srr.ro:8016/
 http://89.238.227.6:8202/
 #EXTINF:-1 station-id="awb_2a1a86346819464b3a1b" stream-id="aws_a4b9c139ca700adb5497" codec="mp3" bitrate="128",Radio Romania International
 http://stream2.srr.ro:8052/;
+#EXTINF:-1 station-id="awb_70e8a5f75e5a8a4a6da4" stream-id="aws_2b42b818c6d5b8b0ab7d" codec="mp3" bitrate="256",Radio Romania International 2
+http://stream2.srr.ro:8062/
 #EXTINF:-1 station-id="awb_a4b2227c8523172113fb" stream-id="aws_dc5c973bf8327ad9f96a" codec="aac+" bitrate="96",Radio Romania International 3
 https://stream4.srr.ro:8443/romania-rri3
 #EXTINF:-1 station-id="awb_947d2a8976bda17f1176" stream-id="aws_8611d7e04a94ef620ed9" codec="mp3" bitrate="128",Radio Romania Muzical
@@ -1571,6 +1583,8 @@ http://stream2.srr.ro:8052/
 http://stream2.srr.ro:8370/;stream.mp3
 #EXTINF:-1 station-id="awb_fcb67c974ee0023f4d29" stream-id="aws_ad9b64de32bed65c77e4" codec="mp3" bitrate="128",Romanii Transmit Romanilor
 http://157.90.35.96:8211/stream
+#EXTINF:-1 station-id="awb_22d1c44ec17b32fb274f" stream-id="aws_bf72ad3976505dc309b9" codec="aac+" bitrate="56",Romantic FM
+http://zuicast.digitalag.ro:9420/romanticfm
 #EXTINF:-1 station-id="awb_65fa5cae981c82b229ef" stream-id="aws_7cfb9b96eae7c8555ba5" codec="mp3" bitrate="320",Romantic Radio
 https://radio-romantic.ro/stream
 #EXTINF:-1 station-id="awb_282859f6b5e110717545" stream-id="aws_329c61f3d59d4f3d48be" codec="mp3" bitrate="192",RVE Brașov -94,6 FM (Radio Vocea Evangheliei)

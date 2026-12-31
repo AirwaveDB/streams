@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1 station-id="awb_b7db5b4a1d6ce93c7385" stream-id="aws_cea68a4f4aa94b098d95" codec="mp3" bitrate="128",Aquarelle FM
 http://93.115.137.75:8000/aquarellefm.mp3
+#EXTINF:-1 station-id="awb_7a97e43a3692c49291a6" stream-id="aws_46f8a393418421e0de0c" codec="mp3" bitrate="128",Aquarelle FM 90.7
+https://www.radio.md/stream/aquarellefm
+#EXTINF:-1 station-id="awb_39afe3491ce0368a9521" stream-id="aws_df02d41dc51280a00194" codec="mp3" bitrate="128",Beat FM 96.2 (Rîbnița)
+https://drh-node-02.dline-media.com/beatfm
 #EXTINF:-1 station-id="awb_872128cddf4d46b5cf46" stream-id="aws_34e539fc43020ecd8178" codec="aac+" bitrate="128",CITY FM
 https://live.cityfm.md:8001/cityfm
 #EXTINF:-1 station-id="awb_37b5f8c2c8e1eafed15b" stream-id="aws_35824b73c07531f96718" codec="mp3" bitrate="192",Crucial Velocity Radio
@@ -9,46 +13,98 @@ http://ais-sa2.cdnstream1.com/1369_128
 https://stream.mmgmoldova.md:8443/dancefm
 #EXTINF:-1 station-id="awb_83f4a4830208e0d8a85a" stream-id="aws_4ab046b463a814dfca47" codec="aac" bitrate="128",Dance Fm Moldova
 http://37.233.41.76:8000/dancefm
+#EXTINF:-1 station-id="awb_b391cf93339bf1ff77ca" stream-id="aws_d377cda1d76cd248d6d9" codec="aac" bitrate="256",Dance FM Moldova (256 kbps)
+https://stream.mmgmoldova.md:8443/dfm
+#EXTINF:-1 station-id="awb_16a1a3e9101c475ee062" stream-id="aws_cdca2cc384bd186cdf1b" codec="mp3" bitrate="320",DANCE FOR LIFE RADIO
+https://radio.dflradio.com/listen/dflradio/radio.mp3
 #EXTINF:-1 station-id="awb_33ec6f162d8938edc1dd" stream-id="aws_2749789ba9583371c72e" codec="mp3" bitrate="128",DeepNova Radio
 https://a8.asurahosting.com:8820/radio.mp3
+#EXTINF:-1 station-id="awb_6e0ad2538aa0a73d13f9" stream-id="aws_ad2f493c66fd3fb25daf" codec="mp3" bitrate="192",DeepNova Radio - AfroNova
+https://a12.asurahosting.com/listen/afronova/radio.mp3
 #EXTINF:-1 station-id="awb_9530767ad09e451e94bb" stream-id="aws_34b3e57ab067bb717ab6" codec="mp3" bitrate="192",DeepNova Radio - DanceNova
 https://a3.asurahosting.com/listen/dance_house_hits/radio-192.mp3%20(320kbps%20MP3)
+#EXTINF:-1 station-id="awb_e5a3a4f5655939fcb795" stream-id="aws_be58f2113393cb343fc3" codec="mp3" bitrate="320",DeepNova Radio - DanceNova (320 kbps)
+https://a3.asurahosting.com/listen/dance_house_hits/radio.mp3
+#EXTINF:-1 station-id="awb_cab9387e83ddfc9a74d8" stream-id="aws_e7a3de18afff78d90287" codec="mp3" bitrate="320",DeepNova Radio (320 kbps)
+https://a8.asurahosting.com:8820/radio-320.mp3
 #EXTINF:-1 station-id="awb_19711967390d3abd9b1f" stream-id="aws_c1d1d4ae305677a1580a" codec="mp3" bitrate="128",Eco FM
 http://188.138.204.98:8080/ecoFM
-#EXTINF:-1 station-id="awb_b0cf8f6a7d556c277ee4" stream-id="aws_91f5072ed9bebebbe795" codec="mp3" bitrate="0",Europa Plus Moldova
-http://217.26.167.180:8081/broadwave.mp3
 #EXTINF:-1 station-id="awb_daf32d637241248a94d3" stream-id="aws_ea92a941570dbc11bfb4" codec="mp3" bitrate="192",Focul din Vatră
 https://aiciascult.eu/radio
 #EXTINF:-1 station-id="awb_16f901f737d1dedb417d" stream-id="aws_f552b086fb69d62ae85a" codec="mp3" bitrate="320",Glowwave-FM
 https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1
+#EXTINF:-1 station-id="awb_b5b75aa870fe4c52ec55" stream-id="aws_9ae168bdad1d7f8d87f7" codec="mp3" bitrate="128",GRT FM (Gagauz Radiosu)
+https://radio.nfthost.net/live
 #EXTINF:-1 station-id="awb_797328ca080b8474f5b3" stream-id="aws_9f5fba14c0a5671e7a67" codec="mp3" bitrate="96",Haliz Gagauz Radiosu - GRT
 http://s02.radio-tochka.com:8020/radio?type=.mp3
 #EXTINF:-1 station-id="awb_89ebb3e591309b7cdd31" stream-id="aws_b3b3ecebc74b2dd80fe1" codec="aac" bitrate="128",Hit FM 2000s HITS
 https://radio3.dixi.md/listen/hit_fm_2000s_hits/hitfm2000hit128.aac
+#EXTINF:-1 station-id="awb_0789b5ef80b37163ccb9" stream-id="aws_663fc9adb4b1cd6f529c" codec="aac" bitrate="128",HIT FM 2010's Hits
+https://radio7.dixi.md/listen/2010s_hits/2010hits.aac
+#EXTINF:-1 station-id="awb_46f2df44aae491636032" stream-id="aws_39e572886b82f7e328ab" codec="aac" bitrate="128",HIT FM 70-80's Hits
+https://radio7.dixi.md/listen/retro_hits_70-80s/hitfm_retrohits7080.aac
+#EXTINF:-1 station-id="awb_d8ac05e5297e81843770" stream-id="aws_68db63dea78a035f6e56" codec="aac" bitrate="128",HIT FM 90's Hits
+https://radio4.dixi.md/listen/hit_fm_90s_hits/90s_hits128.aac
+#EXTINF:-1 station-id="awb_3dd2452eedd208d28f4b" stream-id="aws_266a4f689708070efb25" codec="aac" bitrate="128",HIT FM Acoustic Hits
+https://radio7.dixi.md/listen/hit_fm_acoustic_hits/hitfm_acoustichits128.aac
+#EXTINF:-1 station-id="awb_6b56dbf5fac833ff26dc" stream-id="aws_5cd881b63eea5942b772" codec="aac" bitrate="128",HIT FM Afro House Hits
+https://radio7.dixi.md/listen/afrohouse_hits/afrohousehits.aac
 #EXTINF:-1 station-id="awb_322668851dc7fa534409" stream-id="aws_cd85189ac99929ac9c6c" codec="aac" bitrate="128",Hit FM Best Hits
 https://radio3.dixi.md/listen/hit_fm_best_hits/hitfm_besthits128.aac
+#EXTINF:-1 station-id="awb_075364ac52e4dd47cc81" stream-id="aws_97d36ce4156bd45e1dae" codec="aac" bitrate="128",HIT FM Carla's Dreams
+https://radio3.dixi.md/listen/carlas_dreams/carlas_dreams.aac
 #EXTINF:-1 station-id="awb_00c6188b506e8da5d0b8" stream-id="aws_6676af08c084ae845af3" codec="aac" bitrate="128",Hit FM Chișinău 101.7 fm
 https://stream.dixi.md:9443/HitFM
+#EXTINF:-1 station-id="awb_4385b3d6d32464b0d1e3" stream-id="aws_65a7e1cfbcb8c90ff2be" codec="aac" bitrate="128",HIT FM Christmas Hits
+https://radio4.dixi.md/listen/hit_fm_christmas_hits/hitfmchristmashits128.aac
 #EXTINF:-1 station-id="awb_0125d3fd177537a8a84f" stream-id="aws_a4d80c3b2613c4c9d3cb" codec="aac" bitrate="128",Hit FM Dance
 https://radio4.dixi.md/listen/hit_fm_dance_hits/hitfmdancehits128.aac
+#EXTINF:-1 station-id="awb_eec5407e205bb3907186" stream-id="aws_1f991788691e3bd54a52" codec="aac" bitrate="128",HIT FM David Guetta
+https://radio7.dixi.md/listen/david_guetta/david_guetta.aac
+#EXTINF:-1 station-id="awb_8bf86f73802f33c11745" stream-id="aws_b23295e31702904b9bf7" codec="aac" bitrate="128",HIT FM Dopamine
+https://radio3.dixi.md/listen/dopamine/dopamine.aac
 #EXTINF:-1 station-id="awb_02b6b7ca7b76981ca785" stream-id="aws_3c58fc5157edf4525850" codec="aac" bitrate="128",Hit Fm Drive Mode
 https://radio7.dixi.md/listen/hit_fm_drive_mode/hitfmdrivemode128.aac
+#EXTINF:-1 station-id="awb_58e9974fe5b16f4c0f86" stream-id="aws_d284a45e586b1428798a" codec="aac" bitrate="128",HIT FM EDM Hits
+https://radio7.dixi.md/listen/edm-hits/EDMhits.aac
 #EXTINF:-1 station-id="awb_99ca3d130f4faf7cc6c7" stream-id="aws_26d8d927fc0156c1150a" codec="aac" bitrate="128",HIT FM Eurovision Hits
 https://radio7.dixi.md/listen/hit_fm_eurovision_hits/eurovisionhits.aac
+#EXTINF:-1 station-id="awb_1cf6631474a7f172bc6d" stream-id="aws_ba8afdee5e3891b8dbb0" codec="aac" bitrate="128",HIT FM Gym Hits
+https://radio3.dixi.md/listen/hit_fm_gym_hits/gymhits.aac
+#EXTINF:-1 station-id="awb_5155a13ca120391228a6" stream-id="aws_476ad4398747e1272ae7" codec="aac" bitrate="128",HIT FM HammAli & Navai
+https://radio7.dixi.md/listen/hammali_navai/hammali_navai.aac
 #EXTINF:-1 station-id="awb_26070282213159d256ca" stream-id="aws_21fc80f45ab56b86074e" codec="aac" bitrate="128",Hit FM Hot Hits
 https://radio3.dixi.md/listen/hit_fm_hot_hits/hitfm_hothits128.aac
+#EXTINF:-1 station-id="awb_cf9d62f9a658b7cbfb72" stream-id="aws_88a155ef2c95630863e5" codec="aac" bitrate="128",HIT FM Inna
+https://radio3.dixi.md/listen/hit_fm_inna_playlists/Inna_playlsit.aac
+#EXTINF:-1 station-id="awb_db472313f6cd9111647d" stream-id="aws_a4d2511d187a1e7958c5" codec="aac" bitrate="128",HIT FM Irina Rimes
+https://radio4.dixi.md/listen/hit_fm_irina/irina_rimes.acc
+#EXTINF:-1 station-id="awb_99397880bfbb66f3e9bc" stream-id="aws_77911118e2c7a0d77533" codec="aac" bitrate="128",HIT FM Jony
+https://radio4.dixi.md/listen/hit_fm_jony/jony.aac
 #EXTINF:-1 station-id="awb_644f08268593ea5d9cd5" stream-id="aws_6991133cdfe33c1204d0" codec="aac" bitrate="128",HIT FM K-Pop Hits
 https://radio3.dixi.md/listen/kpop_hits/kpop_hits.aac
 #EXTINF:-1 station-id="awb_39ddd838a167078ef6de" stream-id="aws_89e936bdff8ca38545f9" codec="mp3" bitrate="128",HIT FM Latino Hits
 https://radio4.dixi.md/listen/hit_fm_latino_hits/radio.mp3
+#EXTINF:-1 station-id="awb_28b310b069d34da0fce5" stream-id="aws_f0e62cfd134fdee60a9e" codec="aac" bitrate="128",HIT FM Lo-Fi Mode
+https://radio3.dixi.md/listen/hit_fm_lo-fi_mode/LO_FI_HITS.aac
+#EXTINF:-1 station-id="awb_e3946b4dc40792b5c68e" stream-id="aws_9511da5da3655aa0590f" codec="aac" bitrate="128",HIT FM Movie Hits
+https://radio4.dixi.md/listen/movie-hits/moviehits.aac
 #EXTINF:-1 station-id="awb_b2b14ae45dee5a423c3d" stream-id="aws_1afaf00acb344a333b94" codec="aac" bitrate="128",HIT FM Orchestral Classics
 https://radio7.dixi.md/listen/orchestral-classics/orchestral-classics.aac
+#EXTINF:-1 station-id="awb_7354c7169bec33c9ce16" stream-id="aws_6d1bd7dbab3134e6ca54" codec="aac" bitrate="128",HIT FM Rap Hits
+https://radio4.dixi.md/listen/hit_fm_rap_hits/rap_hits128.aac
+#EXTINF:-1 station-id="awb_7f3c9f9708a477841bd9" stream-id="aws_9fee8514107dc1584350" codec="aac" bitrate="128",HIT FM Rock Hits
+https://radio4.dixi.md/listen/hit_fm_rock_hits/rock_hits128.aac
+#EXTINF:-1 station-id="awb_c120006fdf093e3930b7" stream-id="aws_fae76b471d349a021122" codec="aac" bitrate="128",HIT FM Romantic Hits
+https://radio7.dixi.md/listen/romantic_hits/hitfm_romantichits128.aac
 #EXTINF:-1 station-id="awb_d4980c5bcc67dfa8d8b5" stream-id="aws_c987f9248a054d087793" codec="aac" bitrate="128",Hit FM Summer Hits
 https://radio4.dixi.md/listen/hit_fm_summer_hits/hitfmsummerhits128.aac
 #EXTINF:-1 station-id="awb_59d77bd6ca2035fba998" stream-id="aws_4c8289957112beafc943" codec="aac" bitrate="128",HIT FM Trance Hits
 https://radio3.dixi.md/listen/hit_fm_trance/trance128.aac
 #EXTINF:-1 station-id="awb_8916fb8980eadc8aaa04" stream-id="aws_deb99f07ce602e9aa25d" codec="aac" bitrate="128",HIT FM Tricolor de Hituri
 https://radio3.dixi.md/listen/hit_fm_tricolour/hitfmtricolor128.aac
+#EXTINF:-1 station-id="awb_34ceab69fe03c80a6211" stream-id="aws_eaa7136137e4cf718c54" codec="aac" bitrate="128",HIT FM Zivert
+https://radio7.dixi.md/listen/zivert/zivert.aac
 #EXTINF:-1 station-id="awb_670bd0b12c1862817976" stream-id="aws_264e60d57c0a1990baf7" codec="aac" bitrate="128",HIT FM Русский Хит
 https://radio3.dixi.md/listen/hit_fm_russkoe_hitovoe/hitfm_ruhit128.aac
 #EXTINF:-1 station-id="awb_132002fa57a269d2b82e" stream-id="aws_1ec9b6b0cbd645170c3a" codec="mp3" bitrate="256",IMAGO.FM
@@ -67,6 +123,14 @@ http://live.prodjradio.net:8000/;
 https://stream.mmgmoldova.md:8443/lovefm
 #EXTINF:-1 station-id="awb_e38ee9e28f15697dd420" stream-id="aws_1e7c05e656e055cb2953" codec="aac" bitrate="128",Love Radio Moldova
 http://37.233.41.76:8000/lovefm
+#EXTINF:-1 station-id="awb_dc841a833841a8bb90f4" stream-id="aws_7a824276d86f78f05d9c" codec="mp3" bitrate="128",Loznik FM
+https://radio.sonicpanel.ro/8060/loznikfm
+#EXTINF:-1 station-id="awb_2afe8ccff9fb7c30d0a3" stream-id="aws_b08dd547425ce591fedf" codec="mp3" bitrate="192",Loznik Mix
+https://sdn-1.loznik.club:8000/radio.mp3
+#EXTINF:-1 station-id="awb_513f44089cd731dfc3bd" stream-id="aws_3198b946485cb4c6f9e0" codec="mp3" bitrate="192",Loznik Muzică Populară
+https://sdn-1.loznik.club:8010/radio.mp3
+#EXTINF:-1 station-id="awb_9d9a5f8293931f70da17" stream-id="aws_937c68d69e5415ea3c92" codec="mp3" bitrate="192",Loznik Shanson
+https://sdn-1.loznik.club:8030/radio.mp3
 #EXTINF:-1 station-id="awb_f8f147aa9d8f655cd8b1" stream-id="aws_9f6426bbb9eebb8b7d3e" codec="mp3" bitrate="128",Master Class FM
 https://myradio24.org/master1
 #EXTINF:-1 station-id="awb_00db19cdde7dc907c61a" stream-id="aws_b4eb2d1965bf36fef5d8" codec="mp3" bitrate="320",Master Class FM (MD)
@@ -79,8 +143,16 @@ http://live.muzfm.md:8000/muzfm
 https://live.muzfm.md/muzfm
 #EXTINF:-1 station-id="awb_59b69865912a909de9a8" stream-id="aws_d0c9f025eea722ae8e1d" codec="mp3" bitrate="128",Nebula-Radio
 http://myradio24.org/donsergio
+#EXTINF:-1 station-id="awb_2be87341e7b92a6abd0f" stream-id="aws_9c6f0072db15b639f988" codec="mp3" bitrate="320",PRO DJ Radio (Moldova)
+https://live.prodjradio.net/320
+#EXTINF:-1 station-id="awb_82915402c5387b791cc0" stream-id="aws_068cab0a0da03f02459d" codec="ogg" bitrate="0",PRO DJ Radio (Moldova) FLAC
+https://live.prodjradio.net/flac
+#EXTINF:-1 station-id="awb_a9f86654ae3e285b21cb" stream-id="aws_3f485d503bd7afc1e727" codec="mp3" bitrate="192",Radio 7 Moldova
+https://stream-radio7.stagegridsystems.com/stream/mountr7.mp3
 #EXTINF:-1 station-id="awb_4c56128c6bd60231486f" stream-id="aws_1dcd6b32fe925ce870ba" codec="aac" bitrate="192",Radio Ai Noștri
 https://s5.radio.co/sfd9f42d1d/listen
+#EXTINF:-1 station-id="awb_c1f01ca38e53498140d0" stream-id="aws_deb099261154e4adc739" codec="mp3" bitrate="128",Radio Bomba (Moldova)
+https://c42.radioboss.fm:8062/stream
 #EXTINF:-1 station-id="awb_b12c98612161a2ae3385" stream-id="aws_964925f6be884f22d785" codec="mp3" bitrate="192",Radio Cafe Moldova
 https://play.radiocafe.md:7000/radio.mp3
 #EXTINF:-1 station-id="awb_e52917abab2f81c1e036" stream-id="aws_0d7bbdb87494ae2a532c" codec="aac,h.264" bitrate="0",Radio Chișinău
@@ -91,6 +163,8 @@ https://radiodar.md/stream.php
 https://stream-151.zeno.fm/ttofovumhg1vv?zs=3vmFlLhiROOIFik2GUoxgw
 #EXTINF:-1 station-id="awb_b1601859359531e1b6c4" stream-id="aws_6c907b91fc519fd36770" codec="mp3" bitrate="96",Radio Logos
 http://asculta.logos.md:10000/live
+#EXTINF:-1 station-id="awb_6aebdf875fb0fb2cb3e8" stream-id="aws_3ed97306621267abbaa7" codec="mp3" bitrate="192",Radio Micul Samaritean
+https://online.miculsamaritean.com:8000/radio.mp3
 #EXTINF:-1 station-id="awb_674a99d2e0a40871bd6d" stream-id="aws_a5500e2e39f31740415b" codec="mp3" bitrate="320",Radio Moldova
 http://radiolive.trm.md:8000/RC-Actualitati
 #EXTINF:-1 station-id="awb_674a99d2e0a40871bd6d" stream-id="aws_b27730f16672a3fc1e64" codec="mp3" bitrate="256",Radio Moldova
@@ -101,6 +175,8 @@ https://radiolive.trm.md/hls_comrat/comrat.m3u8
 http://radiolive.trm.md:8000/RM-muzical-256
 #EXTINF:-1 station-id="awb_4bec61315ad7185deda0" stream-id="aws_3beb6555d98b77f374cb" codec="aac,h.264" bitrate="0",Radio Moldova Tineret
 https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8
+#EXTINF:-1 station-id="awb_6bfadc2d780ba4e234f6" stream-id="aws_86984dd24ede09f1aca1" codec="mp3" bitrate="320",Radio Moldova Tineret (320 kbps)
+http://radiolive.trm.md:8000/RC-Tineret
 #EXTINF:-1 station-id="awb_1f57e26c21a0ed12c660" stream-id="aws_f7eeb356e7ff97e29cd5" codec="aac+" bitrate="192",RADIO MUZFM
 https://live.muzfm.md//muzfmhd
 #EXTINF:-1 station-id="awb_8890efb1d6d0caeb227f" stream-id="aws_16742b466e4d106b942a" codec="mp3" bitrate="128",Radio Noroc
@@ -113,18 +189,44 @@ https://radio1.md/r1
 https://stream.radioplai.md/live
 #EXTINF:-1 station-id="awb_8e05f1d13405ff89bea3" stream-id="aws_289a6bc3adf85bebff3d" codec="aac" bitrate="128",Radio Record Moldova
 http://212.56.220.74:8000/RecordMD
+#EXTINF:-1 station-id="awb_ab800fb4b386bb216558" stream-id="aws_603b66e24475934ebead" codec="aac" bitrate="192",Radio Record Moldova (192 kbps)
+https://air.radiorecord.md/recordmdhd
 #EXTINF:-1 station-id="awb_78641f7e8e56c3d6bd94" stream-id="aws_73c62fcfd4c3be3a033e" codec="aac" bitrate="128",Radio Relax - à la Paris
 https://radio2.dixi.md/listen/a_la_paris/stream.aac
+#EXTINF:-1 station-id="awb_9ff33bc444e7525d2c57" stream-id="aws_fb57b8c712d819bbe625" codec="aac" bitrate="128",Radio Relax - Balade de Dragoste
+https://radio2.dixi.md/listen/relax_oasis/relaxoasis128.aac
+#EXTINF:-1 station-id="awb_195587265ff090e879fb" stream-id="aws_9e5d158db7b73f39c43b" codec="aac" bitrate="128",Radio Relax - Best 2000
+https://radio1.dixi.md/listen/relax_best_of_00s/best_00s.aac
+#EXTINF:-1 station-id="awb_50d4edbf28fce3367691" stream-id="aws_bf1c3d07bf36d2c3890e" codec="aac" bitrate="128",Radio Relax - Chill & Lounge
+https://radio8.dixi.md/listen/relax_chill__lounge_2/relax_candl.aac
 #EXTINF:-1 station-id="awb_119b8b77051aea3193a9" stream-id="aws_67be4b2007661ee024ec" codec="aac" bitrate="128",Radio Relax - Christmas
 https://radio2.dixi.md/listen/relax_christmas/relaxchristmas128.aac
+#EXTINF:-1 station-id="awb_0a513df2dc2277c274fc" stream-id="aws_0a63bc7157ccb1519ac5" codec="aac" bitrate="128",Radio Relax - Classica
+https://radio1.dixi.md/listen/classica/classica.aac
+#EXTINF:-1 station-id="awb_2045a179c60154e15115" stream-id="aws_8ad854b648aa5569d857" codec="aac" bitrate="128",Radio Relax - Contemporan
+https://radio1.dixi.md/listen/relax_contemporan/relaxcontemporan128.aac
 #EXTINF:-1 station-id="awb_a8c2745621fecc9994f8" stream-id="aws_74aeeeb62ba03286a745" codec="aac" bitrate="128",Radio Relax - Funk & Soul
 https://radio1.dixi.md/listen/relax_funk_soul/relaxfunkandsoul128.aac
+#EXTINF:-1 station-id="awb_c3fbd0b6b6b9f47151b7" stream-id="aws_75604f379454322bb88a" codec="aac" bitrate="128",Radio Relax - Golden 90's
+https://radio1.dixi.md/listen/relax_international/relaxinternational128.aac
+#EXTINF:-1 station-id="awb_e70239aa929909c0232b" stream-id="aws_e4290ca8fc3cb4ee6991" codec="aac" bitrate="128",Radio Relax - Instrumental
+https://radio1.dixi.md/listen/relax_instrumental/relaxinstrumental128.aac
+#EXTINF:-1 station-id="awb_55ef4a84deba4049d868" stream-id="aws_e2397482aad3858e03f2" codec="aac" bitrate="128",Radio Relax - Invitro Diagnostics
+https://radio8.dixi.md/listen/relax_ice_story/relax_icestory128.aac
 #EXTINF:-1 station-id="awb_c8191675f361f916a1da" stream-id="aws_026fce0d2a5c25cf2c1b" codec="aac" bitrate="128",Radio Relax - Jazz & Blues
 https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
+#EXTINF:-1 station-id="awb_e40d28e9e88f7eaa164f" stream-id="aws_d6087100173a820f98f7" codec="aac" bitrate="128",Radio Relax - Librarius
+https://radio2.dixi.md/listen/relax_librarius/relaxlibrarius128.aac
 #EXTINF:-1 station-id="awb_ed8a5375127bbd238717" stream-id="aws_2ad968c8d3cd97009182" codec="aac" bitrate="128",Radio Relax - lo-fi
 https://radio8.dixi.md/listen/relax_lofi/relax_lofi128.aac
+#EXTINF:-1 station-id="awb_981ef28cca75a8c0b952" stream-id="aws_5499484c6c0a1e294d93" codec="aac" bitrate="128",Radio Relax - Miami 80's
+https://radio1.dixi.md/listen/relax_miami_80s/miami.aac
 #EXTINF:-1 station-id="awb_0d2f9d87eb8706ead3ec" stream-id="aws_b74e39cd865e00ba54ba" codec="aac" bitrate="128",Radio Relax - Nature
 https://radio8.dixi.md/listen/relax_ice_arena/relaxicearena128.aac
+#EXTINF:-1 station-id="awb_678a9972f72dc6651627" stream-id="aws_9a211da55cec3115a248" codec="aac" bitrate="128",Radio Relax - Office & Work
+https://radio8.dixi.md/listen/weekend/weekend128.mp3
+#EXTINF:-1 station-id="awb_37632dd9797db952baf3" stream-id="aws_c3a6ae8079840fc8724b" codec="aac" bitrate="128",Radio Relax - R&B
+https://radio1.dixi.md/listen/relax_rnb/relaxrnb128.aac
 #EXTINF:-1 station-id="awb_70893dd708a047e34887" stream-id="aws_6e33979057d46ef5ea40" codec="aac" bitrate="128",Radio Relax - SanRemo
 https://radio8.dixi.md/listen/relax_sanromero/relax_sanromero128.aac
 #EXTINF:-1 station-id="awb_dc31441fd7aee2b7b09e" stream-id="aws_7ebdf7406f69761c0214" codec="aac" bitrate="128",Radio Relax - Sweet Dreams
@@ -135,8 +237,12 @@ https://radio1.dixi.md/listen/relax_tricolor/relaxtricolor128.aac
 https://radio8.dixi.md/listen/relax_acoustic_version/relax_acousticversion128.aac
 #EXTINF:-1 station-id="awb_31a0fd35bf3b81a38741" stream-id="aws_3d171c3dd43fee051b47" codec="aac" bitrate="128",Radio Relax - VinoPizza
 https://radio2.dixi.md/listen/relax_vinopizza/vinopizza.aac
+#EXTINF:-1 station-id="awb_6a07feca78855ba4af35" stream-id="aws_908cc001aa58bb6be6be" codec="aac" bitrate="128",Radio Relax - Vinyl Collection
+https://radio2.dixi.md/listen/relax_vintage/relaxvintage128.aac
 #EXTINF:-1 station-id="awb_43b4cd04ee345ceec717" stream-id="aws_448c7cd99b8558e18d87" codec="aac" bitrate="128",Radio Relax - Weekend fără griji
 https://radio8.dixi.md/listen/relax_weekend/relax_weekend.aac
+#EXTINF:-1 station-id="awb_56d14ced75c12d494679" stream-id="aws_c3aafdac058425d6d34f" codec="aac" bitrate="128",Radio Relax - Wine Park
+https://radio8.dixi.md/listen/relax_wine_park/wine_park.aac
 #EXTINF:-1 station-id="awb_a090d9db0cf259579856" stream-id="aws_4996e3b7021e813f7b9b" codec="aac" bitrate="128",RADIO RELAX MOLDOVA
 https://stream.dixi.md:9443/RadioRelax
 #EXTINF:-1 station-id="awb_cd572d31dc233f32c793" stream-id="aws_20619862fd4e4a160824" codec="aac" bitrate="128",Radio Retro FM
@@ -145,8 +251,14 @@ https://radio5.dixi.md/listen/station3/radio_retro128.aac
 https://asculta.radiorfi.ro/live.mp3
 #EXTINF:-1 station-id="awb_bd814b1df5346c923b3f" stream-id="aws_fa218930ff85113a5880" codec="aac" bitrate="128",Radio ROKS - Acoustic Rock
 https://radio6.dixi.md/listen/acoustic/radio.aac
+#EXTINF:-1 station-id="awb_567de9196723a782512f" stream-id="aws_6a811485431d297ada54" codec="aac" bitrate="128",Radio ROKS (Moldova) - After Hours
+https://radio6.dixi.md/listen/after_hours/after_hours128.aac
+#EXTINF:-1 station-id="awb_e6e8f7e28648d981c0c2" stream-id="aws_fb48717b790e12468b5e" codec="aac" bitrate="128",Radio ROKS (Moldova) - Blues Rock
+https://radio5.dixi.md/listen/blues_rock/blues.aac
 #EXTINF:-1 station-id="awb_de7fb82977dc53c3ffb2" stream-id="aws_438a3c8685a6135366f1" codec="aac" bitrate="128",Radio ROKS (Moldova) - Classic Rock
 https://radio5.dixi.md/listen/classic_rock/roks_classic_rock128.aac
+#EXTINF:-1 station-id="awb_809b5a544573aa6094be" stream-id="aws_728501e68e2e90b263d5" codec="aac" bitrate="128",Radio ROKS (Moldova) - Glintwine Rock (Christmas)
+https://radio5.dixi.md/listen/glintwine/stream.aac
 #EXTINF:-1 station-id="awb_df2db31a4dc74b02adf2" stream-id="aws_c729286cf01393e8b367" codec="aac" bitrate="128",Radio ROKS (Moldova) - Hard'n'Heavy
 https://radio5.dixi.md/listen/roks_hardnheavy/roks_hardnheavy.aac
 #EXTINF:-1 station-id="awb_477a90dbacdded06dfd6" stream-id="aws_18e897d6ea15439efe34" codec="aac" bitrate="128",Radio ROKS (Moldova) - Indie Rock
@@ -157,6 +269,8 @@ https://radio6.dixi.md/listen/new_rock/new_rock128.aac
 https://radio6.dixi.md/listen/pop_rock/pop_rock.acc
 #EXTINF:-1 station-id="awb_9dbbdbc82880c7e59a06" stream-id="aws_917e95612349172be051" codec="aac" bitrate="128",Radio ROKS (Moldova) - Rock Ballads
 https://radio6.dixi.md/listen/rock_ballads/rockballads128.aac
+#EXTINF:-1 station-id="awb_23257165b65a78744fcb" stream-id="aws_16bc3f0f822d570953b8" codec="aac" bitrate="128",Radio ROKS (Moldova) - Rock Concert
+https://radio6.dixi.md/listen/roks_concert/roks_concert128.aac
 #EXTINF:-1 station-id="awb_653f504df1a83d4ab611" stream-id="aws_7a6b020532f0f56b3398" codec="aac" bitrate="128",Radio ROKS (Moldova) - Rock Tricolor
 https://radio5.dixi.md/listen/roks_tricolor/roks_tricolor128.aac
 #EXTINF:-1 station-id="awb_ccd90abb01eb9672e466" stream-id="aws_00137c8a0801f95f22f6" codec="aac" bitrate="128",Radio ROKS (Moldova) - Workout
@@ -165,8 +279,14 @@ https://radio6.dixi.md/listen/workout_rock/workout.aac
 https://stream.dixi.md:9443/Roks
 #EXTINF:-1 station-id="awb_7282934f9a10db61da63" stream-id="aws_ffb137a7022744834914" codec="mp3" bitrate="128",Radio Studentus
 http://radiolive.studentus.md:8000/live
+#EXTINF:-1 station-id="awb_9241fa43d1bc377ded9f" stream-id="aws_9b3df4e62bbcf6393a0d" codec="mp3" bitrate="128",Radio Studentus 99.0 FM
+https://rlive.studentus.md/live
 #EXTINF:-1 station-id="awb_2cad8287b17bf66047de" stream-id="aws_7ae7db71d7377d569bef" codec="aac" bitrate="128",Radio Vintage
 https://live.radiovintage.md/vintage_main
+#EXTINF:-1 station-id="awb_91fc5116de8c107802fc" stream-id="aws_1892fa9915237dd9a58b" codec="aac+" bitrate="128",Radio Vocea Speranței (Moldova)
+https://air.rvs.md:8443/rvsmoldova
+#EXTINF:-1 station-id="awb_98534d875e35f9e5ae2c" stream-id="aws_b4ba83eb10b3e980575a" codec="mp3" bitrate="320",Radio Vocea Speranței (Moldova) (320 kbps)
+https://air.rvs.md:8443/rvs_mp3
 #EXTINF:-1 station-id="awb_89d13d64ec6924dddbb2" stream-id="aws_7f710aabf16d9e1b041d" codec="aac" bitrate="192",Radio ZUM 1
 https://streams.radiozum.md/listen/zum1/ZUM1
 #EXTINF:-1 station-id="awb_fddbaaf8c91b408272d5" stream-id="aws_5561ae7c0e6a0d2cf927" codec="aac" bitrate="128",Radio ZUM 2
@@ -179,6 +299,8 @@ https://ssl.omegahost.ro/9998/stream
 https://radio.realitatea.group/realitatea
 #EXTINF:-1 station-id="awb_d3ac90fcb7447c047dbf" stream-id="aws_c2b6fbb2bd35d28d2f42" codec="aac" bitrate="128",RECORD
 https://air.radiorecord.md/RecordMD
+#EXTINF:-1 station-id="awb_8ea63e4db3a28a4a16f2" stream-id="aws_ae928273600cdbeff806" codec="aac" bitrate="0",RECORD 00'S
+https://air.radiorecord.md/2000.aacp
 #EXTINF:-1 station-id="awb_f3e55b7553638a453e10" stream-id="aws_c530c9b4e998ba3f4060" codec="aac" bitrate="0",RECORD 80'S
 https://air.radiorecord.md/record80.aacp
 #EXTINF:-1 station-id="awb_510a8d9d85abb7acf1ae" stream-id="aws_92acf7a91303606d2a59" codec="aac" bitrate="0",RECORD Big Hits
@@ -205,6 +327,8 @@ https://stream.zeno.fm/z35nzzcnuqruv
 https://stream02.pcradio.biz/Zdob_si_Zdub-med
 #EXTINF:-1 station-id="awb_5b2d8d4d8ab5a23515df" stream-id="aws_892342fa8bd29b0eab27" codec="aac" bitrate="128",Авторадио Молдова
 https://streams.radiozum.md/listen/autoradio/autoradio
+#EXTINF:-1 station-id="awb_7f3c026fa8617b26c18a" stream-id="aws_6ceb857ce566b79b32d4" codec="mp3" bitrate="128",Любимое Радио (RuRadio)
+https://ruradio.md/ruradio
 #EXTINF:-1 station-id="awb_2797b417b88566462e98" stream-id="aws_723564f5da22ceac0f7c" codec="mp3" bitrate="192",Новое Радио
 https://stream.newradio.md/stream
 #EXTINF:-1 station-id="awb_85a87764cc82d9e0cd03" stream-id="aws_1713cf0158398b5f439c" codec="mp3" bitrate="0",Первое радио в вашем мобильном
