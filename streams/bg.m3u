@@ -35,7 +35,9 @@ https://streams.badrockradio.net/national?station=badrock
 https://radiocp.jump.bg/proxy/stan1?mp=/live
 #EXTINF:-1 station-id="awb_6214ca15dc8c8c2a0c7e" stream-id="aws_3b0b1696fe02565e3ec4" codec="mp3" bitrate="320",BadRock Radio National
 https://streams.badrockradio.net/national?station=badrock-national
-#EXTINF:-1 station-id="awb_910c621e0dea0c87c654" stream-id="aws_7cd23418d928b2a54e74" codec="aac" bitrate="128",Balkan Radio
+#EXTINF:-1 station-id="awb_86302a26fc40f694fdc2" stream-id="aws_6b4d6f496b6c74d398f2" codec="mp3" bitrate="192",Balkan Party Radio
+https://a13.my-control-panel.com/listen/balkan_party_radio_/radio.mp3
+#EXTINF:-1 station-id="awb_910c621e0dea0c87c654" stream-id="aws_7cd23418d928b2a54e74" codec="aac" bitrate="0",Balkan Radio
 https://home.radionrg.com/listen/balkanradio/radio.mp3
 #EXTINF:-1 station-id="awb_910c621e0dea0c87c654" stream-id="aws_c37f250d564998b81b1a" codec="aac" bitrate="128",Balkan Radio
 https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl
@@ -147,6 +149,8 @@ https://eilo.org/streamer.php?ch=hard
 https://eilo.org/streamer.php?ch=house
 #EXTINF:-1 station-id="awb_85803d9ad3d8467a9ff0" stream-id="aws_ef1a9c46070b045c63ba" codec="mp3" bitrate="128",EILO Jazz, Funk & Soul Radio
 https://eilo.org/streamer.php?ch=jazzfunksoul
+#EXTINF:-1 station-id="awb_b5e923f9c120ae7dd229" stream-id="aws_4a25449f27bc164ca838" codec="mp3" bitrate="128",EILO Mixotic Radio
+https://eilo.org/streamer.php?ch=mixotic
 #EXTINF:-1 station-id="awb_70fc963c5abd9fa7ba1d" stream-id="aws_1eb13158de7adb0f7cbf" codec="mp3" bitrate="128",EILO Psychedelic Radio
 https://eilo.org/streamer.php?ch=psychedelic
 #EXTINF:-1 station-id="awb_33c34455ae0c2dc32edd" stream-id="aws_9b6ea9c886e8f2e19cb6" codec="mp3" bitrate="128",Eilo Radio - Progressive Radio
@@ -219,6 +223,8 @@ http://77.76.184.254:8000/tx320
 https://live.hothitsfm.com/stream
 #EXTINF:-1 station-id="awb_6b60633701ddc0078106" stream-id="aws_f4c1fef3a61bf688483e" codec="aac" bitrate="140",House Music Radio
 https://home.radionrg.com/hls/housemusic/live.m3u8
+#EXTINF:-1 station-id="awb_578c68658320bb3242f5" stream-id="aws_bc019c655d33ebdc3433" codec="mp3" bitrate="128",House Radio Wave
+https://stream.zeno.fm/t6sudsu00f8uv
 #EXTINF:-1 station-id="awb_f702fac3b24ed942cc29" stream-id="aws_e61f0687db5eb26e6c4d" codec="aac" bitrate="128",House Venture Radio
 https://imperia.dedyn.io/stream2.aac
 #EXTINF:-1 station-id="awb_340f5a8f586d45fa86d9" stream-id="aws_6de8f9620dfd4cd548e0" codec="mp3" bitrate="128",Interhit
@@ -323,10 +329,14 @@ https://offbeat.out.airtime.pro/offbeat_a
 http://play-radio11.jump.bg:8000/stream64_autodj
 #EXTINF:-1 station-id="awb_a735b03d1afb4606b2d6" stream-id="aws_5b6dbb516856d5690adb" codec="mp3" bitrate="192",onlineDJradio
 https://play.onlinedjradio.com:7000/live
+#EXTINF:-1 station-id="awb_96e964d1087fd444ebb0" stream-id="aws_880514a5684106f1b5de" codec="aac" bitrate="0",Party FM
+https://solid48.streamupsolutions.com:2199/proxy/mwyoslyl?mp=/partyfm.aac
 #EXTINF:-1 station-id="awb_d2869b066f426591c732" stream-id="aws_bcb2c4220534710986ed" codec="mp3" bitrate="192",PetiPolk Radio
 https://cast4.my-control-panel.com/proxy/anatoli1/stream
 #EXTINF:-1 station-id="awb_916a1ec6580814a08aee" stream-id="aws_80d2ca35cd8739b2f847" codec="mp3" bitrate="128",Power FM 91.1
 http://a1.virtualradio.eu:8000/powerfm.mp3
+#EXTINF:-1 station-id="awb_95b540f459d96016781f" stream-id="aws_d4fb4179ddbfd553fc34" codec="aac+" bitrate="320",R.NOSTALGIA BKP
+https://icy1.mpbnl.nl/radionostalgia.mp3
 #EXTINF:-1 station-id="awb_a299ce1dfd22e379fe85" stream-id="aws_d34a7816742c65015e3e" codec="mp3" bitrate="128",R1 Melodic Dubstep
 https://stream.zeno.fm/xcaubmtj5dquv
 #EXTINF:-1 station-id="awb_0df77ae2d74be72bdb42" stream-id="aws_0a4643d71f7f145bb650" codec="mp3" bitrate="128",Radio 1
@@ -353,7 +363,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAA
 http://stream.radioreklama.bg/radio164
 #EXTINF:-1 station-id="awb_31694de89c072c473497" stream-id="aws_c6892137ad90024c8622" codec="mp3" bitrate="128",Radio 3:16
 https://stream.3-16.bg:8010/radio.mp3
-#EXTINF:-1 station-id="awb_e3f06a8ea9d3ccda530f" stream-id="aws_d4614fda2980c3f4dd60" codec="mp3" bitrate="128",Radio 865
+#EXTINF:-1 station-id="awb_e3f06a8ea9d3ccda530f" stream-id="aws_d4614fda2980c3f4dd60" codec="mp3" bitrate="0",Radio 865
 http://94.26.60.47:3690/live
 #EXTINF:-1 station-id="awb_4878956d375e56099a00" stream-id="aws_f0f27882f0b1a576bf62" codec="mp3" bitrate="320",Radio 999
 http://62.204.158.5:8081/live
@@ -361,6 +371,8 @@ http://62.204.158.5:8081/live
 https://c32.radioboss.fm:8853/stream
 #EXTINF:-1 station-id="awb_386acaa3eb08d02fe7bb" stream-id="aws_39870ff69ffaf95ea5fb" codec="mp3" bitrate="128",Radio AXE Project
 http://79.98.108.170:8004/autodj
+#EXTINF:-1 station-id="awb_a7f1bb2cf03c501bdbf9" stream-id="aws_f0dbfcc655394e2c424b" codec="mp3" bitrate="192",Radio Bansko
+https://stream.radiobansko.bg/listen/radio_bansko/radio.mp3
 #EXTINF:-1 station-id="awb_76a1b86b2f3c005505bb" stream-id="aws_4891cc73d29160fdeb26" codec="mp3" bitrate="192",Radio Beatport
 http://79.98.108.170:8014/autodj
 #EXTINF:-1 station-id="awb_010bef760c7bf2f6db54" stream-id="aws_2de1d18ecb1c072a9f7e" codec="mp3" bitrate="48",Radio Beinsa Duno
@@ -369,8 +381,10 @@ http://87.252.182.193:8000/;
 https://online.radiobella.com/listen/radio.bella/radio.mp3
 #EXTINF:-1 station-id="awb_ea974d7232889cdf5450" stream-id="aws_eab75b60c5a88d340227" codec="mp3" bitrate="128",RADIO BGRADIO
 https://play.global.audio/bgradio128
-#EXTINF:-1 station-id="awb_74357cc8cb44ab69422d" stream-id="aws_c66732bb0fb34820caac" codec="aac" bitrate="0",Radio Big Boss
+#EXTINF:-1 station-id="awb_74357cc8cb44ab69422d" stream-id="aws_c66732bb0fb34820caac" codec="aac" bitrate="64",Radio Big Boss
 https://141.147.25.113:8000/radio.mp3
+#EXTINF:-1 station-id="awb_777fb42c28765d22a0bf" stream-id="aws_d27c5b5d1d5e3b05bfe2" codec="mp3" bitrate="192",Radio Bizonio
+https://azura.radiobizonio.com/listen/radio_bizonio/radio.mp3
 #EXTINF:-1 station-id="awb_1262ca9199335dfdb701" stream-id="aws_cba7c9c3a6e91e3c9a14" codec="mp3" bitrate="128",Radio Chanove
 http://radio.chanove.com:8000/stream
 #EXTINF:-1 station-id="awb_c4bf5957a4728a2e953a" stream-id="aws_ee7721028894fbb38434" codec="mp3" bitrate="128",Radio City
@@ -435,6 +449,8 @@ http://79.98.108.173:8006/radioxashove
 http://87.121.90.229:9000/live_128
 #EXTINF:-1 station-id="awb_42180e86fb7ac93cd53f" stream-id="aws_f32705f6cf5c695765a0" codec="mp3" bitrate="128",Radio Helikon
 http://radio.helikon.bg:9000/live_128
+#EXTINF:-1 station-id="awb_42180e86fb7ac93cd53f" stream-id="aws_8b7ceabe786aedd262d0" codec="mp3" bitrate="256",Radio Helikon
+http://radio.helikon.bg:9000/live_256
 #EXTINF:-1 station-id="awb_f61821c72258bb9d1c2c" stream-id="aws_4955fa4e544356af1ce1" codec="mp3" bitrate="128",Radio Horo
 http://g5.turbohost.eu:8020/stream256
 #EXTINF:-1 station-id="awb_1a067e31d4d100be4fac" stream-id="aws_af4edbe9fba191856a2f" codec="mp3" bitrate="128",Radio Hushove
@@ -547,6 +563,8 @@ https://bss1.neterra.tv/veselina/veselina.m3u8
 http://play.radiomaxxfm.com:8000/victoriafm
 #EXTINF:-1 station-id="awb_bc4288de0642ed4ef08a" stream-id="aws_c9afe1107de7ff22dbef" codec="mp3" bitrate="128",Radio Vidin
 http://89.106.110.85:8000/
+#EXTINF:-1 station-id="awb_ed717407b979a0bae530" stream-id="aws_ee869cd23c99d71e0576" codec="mp3" bitrate="128",Radio Vis Vitalis
+http://185.228.27.130:8000/stream
 #EXTINF:-1 station-id="awb_62b8efbc94173b0d4ecb" stream-id="aws_204f7761d65912a09daa" codec="aac" bitrate="105",Radio Vitosha
 https://bss1.neterra.tv/vitosha/vitosha.m3u8
 #EXTINF:-1 station-id="awb_c98c283c9b41d276f864" stream-id="aws_e521c633ba6795e9d82d" codec="mp3" bitrate="192",Radio Viva - Ruse (MP3 192)
@@ -583,6 +601,8 @@ https://play-radio6.jump.bg:7016/play;
 https://stream.sweetradio.online:8001/HD
 #EXTINF:-1 station-id="awb_ae3b4299b34afe6174f0" stream-id="aws_891284b9ceefd9c4b8fb" codec="mp3" bitrate="320",Shine
 http://caster05.streampakket.com:9320/stream
+#EXTINF:-1 station-id="awb_03c9a1a7b36626cfb0f5" stream-id="aws_30501dee7d1a4b564c95" codec="mp3" bitrate="192",Shtastika
+http://listen.shtastika.com:8000/listen
 #EXTINF:-1 station-id="awb_45ed70c48c394ebf572a" stream-id="aws_5b7e2274b2664dc5612c" codec="mp3" bitrate="128",Smooth One Radio
 https://radio.jump.bg/proxy/servicech1?mp=/SMOOTHONE
 #EXTINF:-1 station-id="awb_e3e482ac8b16d7de9f48" stream-id="aws_c3e3859ba83281764bb4" codec="mp3" bitrate="128",SoulFreak - Soulful House Radio
@@ -591,6 +611,8 @@ https://soulfreak.djzone.mobi/soulfreak
 http://79.98.108.170:8018/autodj
 #EXTINF:-1 station-id="awb_beae0542c0e0ffa705c2" stream-id="aws_c6647a58be282795afc7" codec="mp3" bitrate="128",Sunny Beach Radio
 https://sunny-beachradio.stream.laut.fm/sunny-beachradio
+#EXTINF:-1 station-id="awb_8a901410cd3d30f3d958" stream-id="aws_413df6bad53e1d04a91d" codec="mp3" bitrate="128",sunnybeach
+https://sunnybeach.stream.laut.fm/sunnybeach
 #EXTINF:-1 station-id="awb_80f9995373aa0628ac8a" stream-id="aws_62b0bc33d25711490d17" codec="aac" bitrate="256",Sweet Radio
 https://stream.sweetradio.online:8001/live
 #EXTINF:-1 station-id="awb_61cdb71f1791f0c1c31a" stream-id="aws_6f7d644e291ecca61398" codec="mp3" bitrate="320",SWEET RADIO - BULGARIA
@@ -613,6 +635,8 @@ https://nova-radio.neterra.tv/thevoice
 https://nova-radio.neterra.tv/voiceofbg
 #EXTINF:-1 station-id="awb_633ca09f7f941278a21c" stream-id="aws_1f45fa2a82110d20f0d3" codec="mp3" bitrate="192",Turbo Lounge
 http://79.98.108.170:8115/autodj
+#EXTINF:-1 station-id="awb_7ca4ad3e1fadc9d0e5bf" stream-id="aws_3a646638a843de206efa" codec="mp3" bitrate="192",Tvoeto Radio
+https://co.tvoetoradio.net:8001/tvoetoradio
 #EXTINF:-1 station-id="awb_a6748b129fd7d94f736a" stream-id="aws_a185aef10e4ce059b22d" codec="mp3" bitrate="128",Ultra Blagoevgrad
 http://88.80.96.25:3060/
 #EXTINF:-1 station-id="awb_99594c932a5ae08e07c4" stream-id="aws_875a8e67d234e726f55b" codec="mp3" bitrate="128",Ultra Pernik
@@ -751,10 +775,14 @@ http://79.98.108.170:8059/stream
 http://mpc1.mediacp.eu:8024/;
 #EXTINF:-1 station-id="awb_54f2da6f5d194024e042" stream-id="aws_2d412f0d40d9542881de" codec="ogg" bitrate="0",Радио Плевен
 http://stream.metacast.eu/radio1.opus
+#EXTINF:-1 station-id="awb_94fffbaf2441ca255e63" stream-id="aws_2454ffd15956e02ff496" codec="mp3" bitrate="128",Радио Поздрави
+https://pozdrav.eu:7004/;
 #EXTINF:-1 station-id="awb_d87209ba957558d16a55" stream-id="aws_96d128644a837a0c6e45" codec="mp3" bitrate="0",Радио Рибка.бг
 https://xn--80abuj1a.xn--90ae/live-radio
 #EXTINF:-1 station-id="awb_b0344c59f6cf8f9c9d57" stream-id="aws_4355bc3b694c8a65c461" codec="mp3" bitrate="128",Радио Севтополис
 https://radio.jump.bg/proxy/radio123/
+#EXTINF:-1 station-id="awb_4650011814d79036195d" stream-id="aws_bb267a68ab1d783f6dfc" codec="mp3" bitrate="0",Радио Татковина
+http://www.tatkovina.eu:8000/stream
 #EXTINF:-1 station-id="awb_4bbfac9dc37017676440" stream-id="aws_77e1a80976504b8c7a09" codec="mp3" bitrate="320",Радио Фокус (Radio Focus)
 https://focusradio.dataserv.cc/1?station=focus
 #EXTINF:-1 station-id="awb_a135314adb4161dd7cd5" stream-id="aws_b092da25227952a98311" codec="mp3" bitrate="320",Радио Фокус Русе 99.7 FM
@@ -763,6 +791,8 @@ https://focusradio.dataserv.cc/1
 https://radio.comnet.bg:12301/radio-folk.mp3
 #EXTINF:-1 station-id="awb_db99921f4bdebc6ff5ea" stream-id="aws_3553dca55ec6151130bc" codec="mp3" bitrate="128",Радио Хоро
 http://g5.turbohost.eu:8020/stream256
+#EXTINF:-1 station-id="awb_843fd6052093c98755d1" stream-id="aws_9b123ff1f60feb424c2c" codec="mp3" bitrate="320",Радио Шлагер
+http://185.134.228.80:8888/shlager
 #EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_21294edd7d8fc640b672" codec="aac" bitrate="70",��� � ����� �����
 https://lb-hls.cdn.bg/2032/fls/Shumen.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_ceac03347026f81dacb7" stream-id="aws_1c477b34fa1e5979f2de" codec="aac" bitrate="140",��� � ����� �����

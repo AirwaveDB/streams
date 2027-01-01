@@ -39,8 +39,6 @@ https://stream.goldfm.lt/gerasfm.mp3
 https://stream.goldfm.lt/goldfm.mp3
 #EXTINF:-1 station-id="awb_367002e184912a6a34e0" stream-id="aws_36b38e08a9aafcfced0f" codec="mp3" bitrate="128",Grand Boudoir Radio
 https://a9.asurahosting.com/listen/grand_boudoir_radio/radio.mp3
-#EXTINF:-1 station-id="awb_cf872ae3f29be2745d96" stream-id="aws_515e057c4d7a3bf38395" codec="ogg" bitrate="128",Haze Pub Radio
-https://live.leproradio.com/rocks.ogg
 #EXTINF:-1 station-id="awb_2ac0bb7aeedb1471d9d1" stream-id="aws_0a09f6695af29136a11a" codec="aac" bitrate="89",Jazz FM
 https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8
 #EXTINF:-1 station-id="awb_cefe5d69dc8309e02b0e" stream-id="aws_d60cf17e0a9ffdd31930" codec="mp3" bitrate="320",Kapsai
@@ -73,7 +71,7 @@ https://stream-live.lrt.lt/radio_klasika/lrt_klasika.m3u8
 https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1 station-id="awb_efca46ad37c9d4b22ed0" stream-id="aws_0d4d0a4eaa661221d1d6" codec="aac" bitrate="326",LRT Opus
 https://stream-live.lrt.lt/radio_opus/lrt_opus.m3u8
-#EXTINF:-1 station-id="awb_0bc41bb8c33fee6ce463" stream-id="aws_0dbe9153e5a601a80c65" codec="unknown" bitrate="3667",LRT Radijas
+#EXTINF:-1 station-id="awb_0bc41bb8c33fee6ce463" stream-id="aws_0dbe9153e5a601a80c65" codec="aac,h.264" bitrate="3667",LRT Radijas
 https://stream-live.lrt.lt/radijas/master.m3u8
 #EXTINF:-1 station-id="awb_0bc41bb8c33fee6ce463" stream-id="aws_184b22263b27b8f091e3" codec="aac" bitrate="326",LRT Radijas
 https://stream-live.lrt.lt/radio_radijas/lrt_radijas.m3u8
@@ -185,6 +183,8 @@ https://stream.rcs.revma.com/8cwskd80zxcwv
 https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg
 #EXTINF:-1 station-id="awb_621667ca780d7dc49ab8" stream-id="aws_3e5ab3be957fadb8f3ca" codec="mp3" bitrate="128",Radio Fiesta
 https://stream2.radiofiesta.lt/rfs128.mp3
+#EXTINF:-1 station-id="awb_030562cb7e7e8d7238d3" stream-id="aws_f3b0c748e72e12855f4c" codec="mp3" bitrate="160",Radio Fiesta (Lithuania)
+https://stream4.radijas.lt/fiesta
 #EXTINF:-1 station-id="awb_7dfb027b327218abc52f" stream-id="aws_577d79b85e8300a73b22" codec="aac+" bitrate="192",Radio LaLuna
 http://radio.m-1.fm/laluna/high
 #EXTINF:-1 station-id="awb_9f1d2066f90bb21b19fa" stream-id="aws_9c4752d071941466966c" codec="mp3" bitrate="192",Radio Lietus
@@ -193,6 +193,8 @@ https://stream.m-1.fm/lietus/mp3
 http://streamer.marijosradijas.lt:8001/marijosradijas.mp3
 #EXTINF:-1 station-id="awb_515cb800544130bc8049" stream-id="aws_8b44260206faee3278e8" codec="mp3" bitrate="128",Radio R
 https://stream1.relaxfm.lt/rrb128.mp3
+#EXTINF:-1 station-id="awb_515cb800544130bc8049" stream-id="aws_03b2b2cb11e58231216c" codec="mp3" bitrate="160",Radio R
+https://stream4.radijas.lt/radior
 #EXTINF:-1 station-id="awb_dfe5d35dece4f3e9a1f2" stream-id="aws_370d6be6eb740c2e00c7" codec="mp3" bitrate="160",Radio stotis Laluna
 https://radio.m-1.fm/laluna/mp3
 #EXTINF:-1 station-id="awb_8765e70165f0efb7e5b1" stream-id="aws_a47871faaf50a445112c" codec="mp3" bitrate="0",Radio Vilnius
@@ -211,6 +213,8 @@ https://stream2.rockfm.lt/crf128.mp3
 https://klausyk.radijas.lt/listen/energy/live
 #EXTINF:-1 station-id="awb_899204204ae844997da0" stream-id="aws_5534945e0398d2a4a4d8" codec="mp3" bitrate="128",RadioUA.LT
 https://listen.radioking.com/radio/623869/stream/685978
+#EXTINF:-1 station-id="awb_db26acd90166d447ac19" stream-id="aws_cee264ec1bff0d28bde4" codec="mp3" bitrate="0",raiono radio
+https://transliacija.audiomastering.lt/raion
 #EXTINF:-1 station-id="awb_3f912881f09ee18fcbe8" stream-id="aws_12395e046d78c27bd8b5" codec="mp3" bitrate="128",Relax FM
 https://stream4.radijas.lt/relaxfm
 #EXTINF:-1 station-id="awb_912d39b6db8b68da8275" stream-id="aws_e5c6614c3d0cb8218d07" codec="mp3" bitrate="192",Relax FM 100 Hitu
@@ -241,6 +245,8 @@ http://82.140.131.217:8000/superfm.mp3
 https://stream.ehr.lt:8443/superfm
 #EXTINF:-1 station-id="awb_04082abdc1ffae05583d" stream-id="aws_e4ea4f4329d9cb61d958" codec="mp3" bitrate="192",Sviesa.online - šviesos radijas
 https://streams.sviesa.online/listen/sviesa.online/radio.mp3?from=radio-browser.info
+#EXTINF:-1 station-id="awb_df8fe81f15fee4689df8" stream-id="aws_b73e3eb575f395e2aeba" codec="mp3" bitrate="0",Šviežios sultys
+https://transliacija.audiomastering.lt/svieziosultys
 #EXTINF:-1 station-id="awb_2e5b533cdc1a84715d4f" stream-id="aws_387ac1fd715f2216f2f0" codec="mp3" bitrate="128",Taktas FM
 https://c20.radioboss.fm:8752/stream
 #EXTINF:-1 station-id="awb_d286582421f970644c88" stream-id="aws_ee30b4db74d0ef53cc95" codec="mp3" bitrate="128",Tau

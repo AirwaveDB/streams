@@ -35,7 +35,7 @@
       "db9dd48b-9fe8-4d2c-82ca-4132a41c0b11"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T05:49:34Z"
+    "lastCheckedAt": "2027-01-01T05:57:00Z"
   },
   {
     "id": "aws_2a97907ee58ac2b1c619",
@@ -54,7 +54,7 @@
       "9b44a777-d168-4600-9073-303053b363e2"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T23:24:57Z"
+    "lastCheckedAt": "2026-12-31T21:40:28Z"
   },
   {
     "id": "aws_3c65cd968797b7d51eae",
@@ -73,7 +73,7 @@
       "3ff7e342-a22b-4d64-a83a-655b1e513efc"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-31T05:32:22Z"
+    "lastCheckedAt": "2027-01-01T06:28:51Z"
   },
   {
     "id": "aws_0b36b59d073e54cd450b",
@@ -94,7 +94,7 @@
       "TG:light-radio-togo-93-9fm"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:56:23Z"
+    "lastCheckedAt": "2027-01-01T03:06:39Z"
   },
   {
     "id": "aws_89a6631cef31f4ddff66",
@@ -115,7 +115,7 @@
       "TG:nana-fm-togo"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:40:07Z"
+    "lastCheckedAt": "2027-01-01T02:52:38Z"
   },
   {
     "id": "aws_8bca76f7005a30c709fb",
@@ -134,7 +134,7 @@
       "358a87bb-8117-4aa7-8eb8-48929f737866"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T04:19:07Z"
+    "lastCheckedAt": "2027-01-01T04:21:27Z"
   },
   {
     "id": "aws_f1286ed7f00de8a5f5b6",
@@ -156,6 +156,25 @@
     "lastCheckedAt": "2026-12-30T17:26:49Z"
   },
   {
+    "id": "aws_95f08e5dc66ebcdf9442",
+    "stationId": "awb_98c04180c4fe910c400d",
+    "name": "Radio Lébénè Gospel",
+    "country": "TG",
+    "url": "https://usa6.fastcast4u.com/proxy/mgomas00/stream",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "f957031c-530b-4b62-ae87-c75f51513e4d"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T16:40:29Z"
+  },
+  {
     "id": "aws_336658f65a3e8a46e191",
     "stationId": "awb_3f0838a2f29bf3a97f48",
     "name": "Radio Lomé",
@@ -172,7 +191,7 @@
       "6944bdb9-d220-4ea3-9a73-d4ff5231e61e"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T23:45:20Z"
+    "lastCheckedAt": "2027-01-01T04:02:21Z"
   },
   {
     "id": "aws_aa59417ccab96050b251",
@@ -191,7 +210,7 @@
       "36deee8a-56ec-451f-8fa4-616eb737a57d"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T22:39:26Z"
+    "lastCheckedAt": "2027-01-01T07:36:03Z"
   },
   {
     "id": "aws_f6da832ad295fbc830b3",
@@ -210,7 +229,7 @@
       "6761a296-5f91-11e9-a622-52543be04c81"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-29T20:50:35Z"
+    "lastCheckedAt": "2027-01-01T06:12:56Z"
   },
   {
     "id": "aws_890076f6649031f071eb",
@@ -229,7 +248,45 @@
       "257d9018-727c-4253-af99-639879e4d99c"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T00:18:51Z"
+    "lastCheckedAt": "2027-01-01T03:10:47Z"
+  },
+  {
+    "id": "aws_e5e3d76d3a7256c55c45",
+    "stationId": "awb_e975cd88178bb59bd49d",
+    "name": "RCJ FM",
+    "country": "TG",
+    "url": "https://centova92.instainternet.com/proxy/rcjfm?mp=/1",
+    "codec": "mp3",
+    "bitrate": 128,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "7d3bd3b2-97f9-42b3-a1f4-12a3f24cb8e0"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T16:32:33Z"
+  },
+  {
+    "id": "aws_68f30be2d937feeda3d2",
+    "stationId": "awb_cc36873035463e26463a",
+    "name": "Sprint Radio",
+    "country": "TG",
+    "url": "https://radio.sprintradio.tg/listen/sprint_radio/radio.mp3",
+    "codec": "mp3",
+    "bitrate": 192,
+    "protocol": "https",
+    "hls": false,
+    "sources": [
+      "radio-browser"
+    ],
+    "sourceIds": [
+      "0f048216-af79-4903-b1e4-8d5c7fca2556"
+    ],
+    "lastCheckOk": true,
+    "lastCheckedAt": "2026-12-31T16:43:32Z"
   },
   {
     "id": "aws_30d1a4e4263034de9ce6",
@@ -248,7 +305,7 @@
       "e7c1f8b2-44ca-44d4-a6f6-00d49087fbbd"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T02:42:59Z"
+    "lastCheckedAt": "2027-01-01T02:58:54Z"
   },
   {
     "id": "aws_7813ef320ecd85ab00a7",
@@ -267,7 +324,7 @@
       "6a208c9d-3024-4032-a166-cd0fbd676d72"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-30T09:05:08Z"
+    "lastCheckedAt": "2027-01-01T09:11:05Z"
   },
   {
     "id": "aws_6768c6442ca54125740b",
@@ -286,6 +343,6 @@
       "d7f273d5-2fbd-4bbc-a65d-ff753c842a1a"
     ],
     "lastCheckOk": true,
-    "lastCheckedAt": "2026-12-31T01:01:55Z"
+    "lastCheckedAt": "2026-12-31T17:39:46Z"
   }
 ]

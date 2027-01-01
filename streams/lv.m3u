@@ -153,6 +153,8 @@ http://31.170.16.6:8000/
 https://kurzemesradio.lv:8443/
 #EXTINF:-1 station-id="awb_4c0cfe57c725eac61583" stream-id="aws_bbc11c43188f613ce05e" codec="aac+" bitrate="128",Latgales Radio
 http://www.radiolg.lv:8000/128_aac
+#EXTINF:-1 station-id="awb_088703c3d016baa60c32" stream-id="aws_9e743d56c59869c32cef" codec="mp3" bitrate="128",Latvia Rock Radio
+https://latvia-rock-radio.stream.laut.fm/latvia-rock-radio
 #EXTINF:-1 station-id="awb_b9110dcf14c69538134d" stream-id="aws_6f019b122a06d9ffeee4" codec="aac+" bitrate="96",Latviešu hiti
 https://stream.ehrhiti.lv:8000/Stream_22.aac
 #EXTINF:-1 station-id="awb_2e0923e09f4aca0878e6" stream-id="aws_fcaec2a8bec17390a7b2" codec="aac+" bitrate="96",Latviešu Hiti - LIDO Garšu Hiti
@@ -341,6 +343,8 @@ https://stream.radioskonto.lv:8443/stereo
 https://streams.radioskonto.lv:8443/skonto-hiti
 #EXTINF:-1 station-id="awb_04438fbc3dbe4ebf7f0c" stream-id="aws_41f1352b8165400f7620" codec="aac" bitrate="128",Skonto Plus
 https://stream.radioskontoplus.lv:8443/st128
+#EXTINF:-1 station-id="awb_99e1e22ec419a2ffa94f" stream-id="aws_744113c76699a8dc16e9" codec="aac+" bitrate="128",Skontons
+https://streams.radioskonto.lv:8443/skontons
 #EXTINF:-1 station-id="awb_40916dc35d6d82e50726" stream-id="aws_92c69dba7de6eb52393f" codec="mp3" bitrate="128",Star Fm
 http://starfm.live.advailo.com/audio/mp3/icecast.audio
 #EXTINF:-1 station-id="awb_b272cdb9ddf6d4bea3f4" stream-id="aws_c1874678419aca8334f4" codec="aac" bitrate="128",Star FM Latvia
@@ -369,7 +373,7 @@ https://live.advailo.com/topradio/live/playlist.m3u8
 https://live.xo.fm/xofm128
 #EXTINF:-1 station-id="awb_f83158ad763761f62276" stream-id="aws_d64ff95c25865cdda5f0" codec="aac" bitrate="256",XO.FM
 https://live.xo.fm/xofm256
-#EXTINF:-1 station-id="awb_98474a40d552e5bbc697" stream-id="aws_c0e9c66671950617ceeb" codec="mp3" bitrate="128",Xradio
+#EXTINF:-1 station-id="awb_98474a40d552e5bbc697" stream-id="aws_c0e9c66671950617ceeb" codec="mp3" bitrate="0",Xradio
 https://radio.xradio.vip/stream
 #EXTINF:-1 station-id="awb_2f2d2d1082d3d0e985ee" stream-id="aws_b4d0dbd569250356d257" codec="mp3" bitrate="192",Your City Padio
 https://c28.radioboss.fm:18234/stream
