@@ -237,7 +237,7 @@ http://radio-d.hu:8000/swing
 http://radio-d.hu:8000/tancdalok
 #EXTINF:-1 station-id="awb_ba7c7f4780b7f85d6e3d" stream-id="aws_08b101002ad6910dbe63" codec="mp3" bitrate="192",DjFirstFm
 https://radio.djfirst.hu/listen/djfirstfm_/radio.mp3
-#EXTINF:-1 station-id="awb_5be74e2aeebf897850a5" stream-id="aws_b5e8582cad44b09a9b60" codec="mp3" bitrate="128",DomBRádiÓ-Online-Dombrád
+#EXTINF:-1 station-id="awb_5be74e2aeebf897850a5" stream-id="aws_b5e8582cad44b09a9b60" codec="mp3" bitrate="0",DomBRádiÓ-Online-Dombrád
 http://dombradio.dyndns.tv:8000/live.mp3
 #EXTINF:-1 station-id="awb_5be74e2aeebf897850a5" stream-id="aws_e2129b243a107c2c7700" codec="mp3" bitrate="128",DomBRádiÓ-Online-Dombrád
 http://dombradio.mooo.com:8000/live.mp3
@@ -343,7 +343,7 @@ http://stream.infostart.hu/lejatszo/index.html?sid=1
 http://radio.newinsane.info/
 #EXTINF:-1 station-id="awb_f0f83e7d0f36cbd1d970" stream-id="aws_9a5d210d45ffe419cd7b" codec="mp3" bitrate="192",Irénke Mulatós Rádiója
 https://s03.diazol.hu:10092/stream
-#EXTINF:-1 station-id="awb_1c2978b33eff78c0db8d" stream-id="aws_639baa0f11a3f7062f87" codec="mp3" bitrate="128",Irénke Mulatós Rádiója
+#EXTINF:-1 station-id="awb_1c2978b33eff78c0db8d" stream-id="aws_639baa0f11a3f7062f87" codec="mp3" bitrate="192",Irénke Mulatós Rádiója
 https://stream.diazol.hu:10092/stream
 #EXTINF:-1 station-id="awb_ab54ee2a630fd11831af" stream-id="aws_3079b420d17f37e7a0c2" codec="ogg" bitrate="0",Jazzradio.hu
 https://www.jazzradio.hu:8000/jazzradio_192.ogg
@@ -713,16 +713,6 @@ https://radio.radiocafe98.hu/radiocafe98_192k
 https://music.radiocafe98.hu/music_radiocafe98_192k.mp3
 #EXTINF:-1 station-id="awb_351a288b24e85b51a0f5" stream-id="aws_0aca0069ea291d88891a" codec="mp3" bitrate="192",radiocafé 98.0
 https://radio.radiocafe98.hu/radiocafe98_192k.mp3
-#EXTINF:-1 station-id="awb_99239d916629a20f5e35" stream-id="aws_5edb37ce8978d17c0fa4" codec="mp3" bitrate="128",RadioOne - Arabesk
-https://stream.radioone.hu/ch3
-#EXTINF:-1 station-id="awb_5bba0fc2333fada7a811" stream-id="aws_f0b5085c6c8bb6fa28ab" codec="mp3" bitrate="128",RadioOne - Chillout
-https://stream.radioone.hu/ch4
-#EXTINF:-1 station-id="awb_fd0a0c166045a7bffb27" stream-id="aws_2e4771edab1dfcbdfa04" codec="mp3" bitrate="128",RadioOne - Italo Disco
-https://stream.radioone.hu/ch2
-#EXTINF:-1 station-id="awb_412fc38babe0d7e25b1e" stream-id="aws_30e0cf64493ce30e03db" codec="mp3" bitrate="128",RadioOne - Lo-Fi Nyelvtanuló
-https://stream.radioone.hu/ch5
-#EXTINF:-1 station-id="awb_3c90b319ead7a681e1b8" stream-id="aws_7d085b922e88d6eb134d" codec="mp3" bitrate="128",RadioOne - Trance
-https://stream.radioone.hu/ch1
 #EXTINF:-1 station-id="awb_d81b2575628f288229bd" stream-id="aws_2438d56a90be6fc8d8e8" codec="mp3" bitrate="0",Radiopod Fediverse
 https://radiopod.top/radio.mp3
 #EXTINF:-1 station-id="awb_4b704d98e705028e6d16" stream-id="aws_9badb3f61fcbb7557c3a" codec="mp3" bitrate="192",RadiOzora
@@ -793,7 +783,7 @@ https://sunshine3.stream.composeit.hu/sunshine
 https://sundeb.stream.composeit.hu/SunshineDebrecen
 #EXTINF:-1 station-id="awb_11e80c90f11baa8058f3" stream-id="aws_bf63577333529a0f2a6c" codec="aac+" bitrate="128",SunshineFM Nyíregyháza
 https://sunshine1.stream.composeit.hu/sunshine
-#EXTINF:-1 station-id="awb_a2716933d8b556bb08f4" stream-id="aws_f3a587ef3a52c0ea17b5" codec="mp3" bitrate="320",Super DJ Radio
+#EXTINF:-1 station-id="awb_a2716933d8b556bb08f4" stream-id="aws_f3a587ef3a52c0ea17b5" codec="mp3" bitrate="256",Super DJ Radio
 http://s03.diazol.hu:35150/live
 #EXTINF:-1 station-id="awb_a87a81e70484e7809881" stream-id="aws_cf1ac156216848600f02" codec="mp3" bitrate="256",SuperDj Radio
 http://stream.diazol.hu:35150/autodj
@@ -829,6 +819,8 @@ http://live.taskaradio.com:7070/;stream.nsv#.mp3
 http://79.139.60.24:8000/telstar
 #EXTINF:-1 station-id="awb_f21a5c419f45503057f6" stream-id="aws_8b91452a2bc7de86c6c0" codec="mp3" bitrate="320",Tempomax Rádió
 http://94.23.169.250:2060/live.mp3
+#EXTINF:-1 station-id="awb_ff10699da96986257865" stream-id="aws_9a151c1936588058bd1f" codec="mp3" bitrate="256",Tilos DJ Palotai
+https://stream.tilos.hu/djpalotai
 #EXTINF:-1 station-id="awb_849c8fc84fc22c3f91d6" stream-id="aws_1cdc4f377b9aaff1e17f" codec="mp3" bitrate="256",Tilos Rádió
 http://stream.tilos.hu/tilos
 #EXTINF:-1 station-id="awb_3d370e77e32d3b50b9f2" stream-id="aws_8e844e9a212fc53c2bb5" codec="mp3" bitrate="128",Tilos Radio

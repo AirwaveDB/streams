@@ -741,7 +741,7 @@ https://stream01.my105.ch/my105xmas.mp3
 https://stream01.my105.ch/my105xmas-aac.mp3
 #EXTINF:-1 station-id="awb_e19548388015bd68b106" stream-id="aws_61a6fae2818f977242db" codec="mp3" bitrate="320",N-Joy Radio
 https://n-joy.spcast.eu/stream_live
-#EXTINF:-1 station-id="awb_a31cee92e8e27f7ccc1b" stream-id="aws_1c9caeea8740c1dc8b07" codec="mp3" bitrate="128",NanbanFM Swiss
+#EXTINF:-1 station-id="awb_a31cee92e8e27f7ccc1b" stream-id="aws_1c9caeea8740c1dc8b07" codec="mp3" bitrate="112",NanbanFM Swiss
 http://162.244.80.106:11402/stream
 #EXTINF:-1 station-id="awb_0d1ae5103d3bcb16372d" stream-id="aws_948fd1fae827c86465a9" codec="mp3" bitrate="128",Neno Radio
 https://neno-radio.stream.laut.fm/neno-radio
@@ -1211,7 +1211,7 @@ https://i9.streams.ovh/sc/radioroc/stream
 http://stream.laut.fm/radio-rotation
 #EXTINF:-1 station-id="awb_910171cdb5fd96a6e4eb" stream-id="aws_5a64a956db1abc7d4d22" codec="mp3" bitrate="96",Radio Rotblau
 https://rotblaustream.ch/live
-#EXTINF:-1 station-id="awb_18e0c7121ec53aa19af3" stream-id="aws_29b0743ea712ee67d627" codec="aac" bitrate="88",Radio RTR
+#EXTINF:-1 station-id="awb_18e0c7121ec53aa19af3" stream-id="aws_29b0743ea712ee67d627" codec="aac" bitrate="96",Radio RTR
 http://stream.srg-ssr.ch/srgssr/rr/aac/96
 #EXTINF:-1 station-id="awb_7bb2cf76dea795fc0470" stream-id="aws_5bda61caf5afac74a6aa" codec="mp3" bitrate="128",Radio Rumantsch
 http://stream.srg-ssr.ch/m/rr/mp3_128
@@ -1251,9 +1251,9 @@ http://stream.srg-ssr.ch/srgssr/regi_bs_bl/aac/96
 http://stream.srg-ssr.ch/srgssr/regi_be_fr_vs/aac/96
 #EXTINF:-1 station-id="awb_befe5cb887091830d42a" stream-id="aws_b4a767cff6953d8464d8" codec="aac" bitrate="96",Radio SRF 1 Bern Freiburg Wallis | 96k AAC+
 https://stream.srg-ssr.ch/m/regi_be_fr_vs/aacp_96
-#EXTINF:-1 station-id="awb_67f2ba9a96e5aac6e9c8" stream-id="aws_7d7788d8d3aa1d793d01" codec="aac" bitrate="96",Radio SRF 1 Graubünden | 32k AAC+
+#EXTINF:-1 station-id="awb_67f2ba9a96e5aac6e9c8" stream-id="aws_7d7788d8d3aa1d793d01" codec="aac" bitrate="104",Radio SRF 1 Graubünden | 32k AAC+
 https://stream.srg-ssr.ch/m/regi_gr/aacp_32
-#EXTINF:-1 station-id="awb_63aa0b8e38460d244ae8" stream-id="aws_6027d693dba4a6da2446" codec="aac" bitrate="104",Radio SRF 1 Graubünden | 96k AAC+
+#EXTINF:-1 station-id="awb_63aa0b8e38460d244ae8" stream-id="aws_6027d693dba4a6da2446" codec="aac" bitrate="96",Radio SRF 1 Graubünden | 96k AAC+
 https://stream.srg-ssr.ch/m/regi_gr/aacp_96
 #EXTINF:-1 station-id="awb_a12754ffe8f084bdd6ea" stream-id="aws_ff7d6a1aa1006b875ac6" codec="aac" bitrate="88",Radio SRF 1 Ostschweiz
 http://stream.srg-ssr.ch/srgssr/regi_ost/aac/96
@@ -1285,7 +1285,7 @@ http://stream.srg-ssr.ch/srgssr/srf2/aac/96
 http://stream.srg-ssr.ch/srgssr/srf2/mp3/128
 #EXTINF:-1 station-id="awb_65945ee5ecd28c670c41" stream-id="aws_ab2f94454505fdfab8d1" codec="aac" bitrate="96",Radio SRF 2 Kultur
 https://stream.srg-ssr.ch/m/drs2/aacp_32
-#EXTINF:-1 station-id="awb_65945ee5ecd28c670c41" stream-id="aws_7826ee9b4b5a5e5b945f" codec="aac" bitrate="104",Radio SRF 2 Kultur
+#EXTINF:-1 station-id="awb_65945ee5ecd28c670c41" stream-id="aws_7826ee9b4b5a5e5b945f" codec="aac" bitrate="96",Radio SRF 2 Kultur
 https://stream.srg-ssr.ch/m/drs2/aacp_96
 #EXTINF:-1 station-id="awb_a446c304725a70ae8505" stream-id="aws_89536662c355da7750b3" codec="aac" bitrate="176",Radio SRF 2 Kultur (AAC 192)
 https://stream.srg-ssr.ch/srgssr/srf2/aac/192
@@ -1309,7 +1309,7 @@ https://stream.srg-ssr.ch/m/drs4news/aacp_96
 https://stream.srg-ssr.ch/srgssr/srf4news/aac/192
 #EXTINF:-1 station-id="awb_5238f088411ddef9afd0" stream-id="aws_5aee3b6c2cac1fead34d" codec="aac" bitrate="104",Radio SRF Musikwelle
 http://stream.srg-ssr.ch/m/drsmw/aacp_96
-#EXTINF:-1 station-id="awb_5238f088411ddef9afd0" stream-id="aws_6e23f1d20fe2f5f05cd8" codec="aac" bitrate="104",Radio SRF Musikwelle
+#EXTINF:-1 station-id="awb_5238f088411ddef9afd0" stream-id="aws_6e23f1d20fe2f5f05cd8" codec="aac" bitrate="96",Radio SRF Musikwelle
 http://stream.srg-ssr.ch/srgssr/srfmw/aac/96
 #EXTINF:-1 station-id="awb_668cb09f6bcbfe7ed6a3" stream-id="aws_684112053f8d7f39d12b" codec="aac" bitrate="120",Radio SRF Virus
 http://stream.srg-ssr.ch/srgssr/srfvirus/aac/96
@@ -1339,13 +1339,13 @@ https://stream.laut.fm/radiosummernight
 https://radio.sunriseradio.ch/listen/radio_sunrise_swiss/radio.mp3
 #EXTINF:-1 station-id="awb_5eb3c6033c2b7e696b91" stream-id="aws_56e2162430fab95ec5dc" codec="mp3" bitrate="128",Radio Svizzera Classica
 http://stream.srg-ssr.ch/m/rsc_it/mp3_128
-#EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_ae9ab0526f47430a7a19" codec="aac" bitrate="96",Radio Swiss Classic
+#EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_ae9ab0526f47430a7a19" codec="aac" bitrate="88",Radio Swiss Classic
 http://stream.srg-ssr.ch/m/rsc_de/aacp_32
 #EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_310e33035952f8d5f8b9" codec="aac" bitrate="88",Radio Swiss Classic
 http://stream.srg-ssr.ch/m/rsc_de/aacp_96
 #EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_1a0004ce58374947d0cf" codec="mp3" bitrate="128",Radio Swiss Classic
 http://stream.srg-ssr.ch/m/rsc_de/mp3_128
-#EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_1f628a679d1f791d3353" codec="aac" bitrate="184",Radio Swiss Classic
+#EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_1f628a679d1f791d3353" codec="aac" bitrate="176",Radio Swiss Classic
 http://stream.srg-ssr.ch/srgssr/rsc_de/aac/192
 #EXTINF:-1 station-id="awb_d8611541f1c3e1c8fa90" stream-id="aws_607ac47b015a1a723a4b" codec="aac" bitrate="96",Radio Swiss Classic
 http://stream.srg-ssr.ch/srgssr/rsc_de/aac/96
@@ -1355,7 +1355,7 @@ https://stream.srg-ssr.ch/m/rsc_de/aacp_96
 https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192
 #EXTINF:-1 station-id="awb_420d1a6d8815b429da46" stream-id="aws_f42b06efa9dc6f716c5b" codec="aac" bitrate="192",Radio Swiss Classic FR
 https://stream.srg-ssr.ch/srgssr/rsc_fr/aac/192
-#EXTINF:-1 station-id="awb_64aaa2d3a480d959f9bf" stream-id="aws_0d707a9c6ac4110294d0" codec="aac" bitrate="88",Radio Swiss Classic French
+#EXTINF:-1 station-id="awb_64aaa2d3a480d959f9bf" stream-id="aws_0d707a9c6ac4110294d0" codec="aac" bitrate="104",Radio Swiss Classic French
 http://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
 #EXTINF:-1 station-id="awb_402d864030fd5433c74d" stream-id="aws_b7b9c8cc563ece05885f" codec="aac" bitrate="96",Radio Swiss Classic German
 http://stream.srg-ssr.ch/srgssr/rsc_de/aac/96
@@ -1369,7 +1369,7 @@ https://stream.srg-ssr.ch/m/rsc_de/mp3_128
 https://stream.srg-ssr.ch/m/rsc_it/mp3_128
 #EXTINF:-1 station-id="awb_8e125e551d8c25153e5a" stream-id="aws_f36e0eb1875770fee8e7" codec="aac" bitrate="88",Radio Swiss Jazz
 http://stream.srg-ssr.ch/m/rsj/aacp_32
-#EXTINF:-1 station-id="awb_8e125e551d8c25153e5a" stream-id="aws_04dbd30f3a867c511839" codec="aac" bitrate="96",Radio Swiss Jazz
+#EXTINF:-1 station-id="awb_8e125e551d8c25153e5a" stream-id="aws_04dbd30f3a867c511839" codec="aac" bitrate="88",Radio Swiss Jazz
 http://stream.srg-ssr.ch/m/rsj/aacp_96
 #EXTINF:-1 station-id="awb_8e125e551d8c25153e5a" stream-id="aws_abd8c178130b0cf07801" codec="mp3" bitrate="128",Radio Swiss Jazz
 http://stream.srg-ssr.ch/m/rsj/mp3_128
@@ -1585,7 +1585,7 @@ http://stream.srg-ssr.ch/srgssr/couleur3/aac/96
 http://stream.srg-ssr.ch/srgssr/espace-2/aac/96
 #EXTINF:-1 station-id="awb_afa0f2f2b530383d4bec" stream-id="aws_c731137f9d73efa10538" codec="aac" bitrate="88",RSR La Premiere
 http://stream.srg-ssr.ch/srgssr/la-1ere/aac/96
-#EXTINF:-1 station-id="awb_4584259160866b773216" stream-id="aws_f2bba1af9d17dc9d6325" codec="aac" bitrate="96",RSR Option Musique
+#EXTINF:-1 station-id="awb_4584259160866b773216" stream-id="aws_f2bba1af9d17dc9d6325" codec="aac" bitrate="112",RSR Option Musique
 http://stream.srg-ssr.ch/srgssr/option-musique/aac/96
 #EXTINF:-1 station-id="awb_63d82fc9d35e8c03ce65" stream-id="aws_a7425250cee393f32003" codec="mp3" bitrate="128",RTN
 https://rtn.ice.infomaniak.ch/rtn-high.mp3
@@ -1597,7 +1597,7 @@ http://stream.srg-ssr.ch/m/couleur3/mp3_128
 http://stream.srg-ssr.ch/m/espace-2/aacp_96
 #EXTINF:-1 station-id="awb_3cbb804c802bee647bb0" stream-id="aws_43e2aefb79c9adceaa2e" codec="mp3" bitrate="128",RTS Espace 2
 http://stream.srg-ssr.ch/srgssr/espace-2/mp3/128
-#EXTINF:-1 station-id="awb_b1282c161069500b5f1a" stream-id="aws_b6b5740180d7cc049bd5" codec="aac" bitrate="112",RTS La Première
+#EXTINF:-1 station-id="awb_b1282c161069500b5f1a" stream-id="aws_b6b5740180d7cc049bd5" codec="aac" bitrate="88",RTS La Première
 https://stream.srg-ssr.ch/m/la-1ere/aacp_96
 #EXTINF:-1 station-id="awb_db3edbba4c2ff344c0c9" stream-id="aws_1417162e41d02c129456" codec="mp3" bitrate="128",RTS Option Musique
 http://stream.srg-ssr.ch/srgssr/option-musique/mp3/128
@@ -1687,7 +1687,7 @@ http://stream.srg-ssr.ch/m/drs3/mp3_128
 http://stream.srg-ssr.ch/m/drs4news/mp3_128
 #EXTINF:-1 station-id="awb_08d7890d34d6e46d8b19" stream-id="aws_eb3f4a69cdf167cd167f" codec="mp3" bitrate="128",SRF Musikwelle
 http://stream.srg-ssr.ch/srgssr/srfmw/mp3/128
-#EXTINF:-1 station-id="awb_ec19ea28167134dcc37f" stream-id="aws_f10f51285f834f57b9eb" codec="aac" bitrate="216",SRF Virus
+#EXTINF:-1 station-id="awb_ec19ea28167134dcc37f" stream-id="aws_f10f51285f834f57b9eb" codec="aac" bitrate="192",SRF Virus
 http://stream.srg-ssr.ch/srgssr/srfvirus/aac/192
 #EXTINF:-1 station-id="awb_2900ac055136b0fa016d" stream-id="aws_b9424bc63260cdcba49e" codec="mp3" bitrate="128",SRF Virus
 http://stream.srg-ssr.ch/srgssr/srfvirus/mp3/128
@@ -1835,7 +1835,7 @@ https://stream.truehouse.net:8443/chill
 https://stream.truehouse.net:8443/house
 #EXTINF:-1 station-id="awb_681a042e8cb4dd14c54b" stream-id="aws_c025eba819d20fec8c87" codec="mp3" bitrate="128",True Life in God Radio French
 https://stream.tligradio.org/listen/french/radio.mp3
-#EXTINF:-1 station-id="awb_f48302f7c558b2250f2d" stream-id="aws_db831ff2527c03fff71b" codec="aac" bitrate="3254",TVM 3 TV
+#EXTINF:-1 station-id="awb_f48302f7c558b2250f2d" stream-id="aws_db831ff2527c03fff71b" codec="aac" bitrate="3174",TVM 3 TV
 http://tvm3.vedge.infomaniak.com/livecast/tvm3/playlist.m3u8
 #EXTINF:-1 station-id="awb_2458cf5b777df1c0bbad" stream-id="aws_95bfd55f107d8164d217" codec="aac" bitrate="3164",TVM3.TV
 http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8

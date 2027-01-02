@@ -64,9 +64,9 @@ https://adriatico.stream.laut.fm/adriatico
 #EXTINF:-1 station-id="awb_d00d6c3ae3c378bae376" stream-id="aws_7646f9ffdf8d89469ae3" codec="mp3" bitrate="96",AFN 360 Aviano
 http://27823.live.streamtheworld.com/AFNE_AVN_SC
 #EXTINF:-1 station-id="awb_8a537e218919f1b293c3" stream-id="aws_090e1c3b98cbc78a20a9" codec="mp3" bitrate="96",AFN 360 Naples
-http://23623.live.streamtheworld.com/AFNE_NAP_SC
+http://20043.live.streamtheworld.com/AFNE_NAP_SC
 #EXTINF:-1 station-id="awb_1d5100011f3750722f24" stream-id="aws_771f5f3f4a0069507552" codec="mp3" bitrate="96",AFN 360 Sigonella
-http://25633.live.streamtheworld.com/AFNE_SIG_SC
+http://20103.live.streamtheworld.com/AFNE_SIG_SC
 #EXTINF:-1 station-id="awb_7f4eb0ba4f83e55ef868" stream-id="aws_85444c094f5dd58e82b1" codec="mp3" bitrate="96",AFN 360 Vicenza
 http://22653.live.streamtheworld.com/AFNE_VIC_SC
 #EXTINF:-1 station-id="awb_fb1a235774a73b6c4147" stream-id="aws_7955792d7284fa504540" codec="aac" bitrate="128",AFRO HOUSE NIGHT
@@ -261,7 +261,7 @@ https://stream.laut.fm/deawebradio
 https://stream.deegay.fm/deegay2.mp3
 #EXTINF:-1 station-id="awb_ad7729d91498946c4ad3" stream-id="aws_73246ee974cecec0ce82" codec="mp3" bitrate="128",DeeGay Club
 https://stream.deegay.fm/deegay3.mp3
-#EXTINF:-1 station-id="awb_596973232d696840cea4" stream-id="aws_28e7c968789b68659394" codec="mp3" bitrate="128",DeeGay Pop & Dance
+#EXTINF:-1 station-id="awb_596973232d696840cea4" stream-id="aws_28e7c968789b68659394" codec="mp3" bitrate="0",DeeGay Pop & Dance
 https://stream.deegay.fm/deegay1.mp3
 #EXTINF:-1 station-id="awb_5fb03246a60f8c6f2492" stream-id="aws_08768bccc2500b43b8b8" codec="aac" bitrate="0",Deejay 4 Christmas
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejay80/live.m3u8
@@ -301,7 +301,7 @@ http://usa1-vn.mixstream.net:9278/;stream.mp3
 http://dimensioneradio.ice.infomaniak.ch/dimensioneradio-128.mp3
 #EXTINF:-1 station-id="awb_a5ad9f208bab91e8de76" stream-id="aws_e6771c09dcbd84816b24" codec="aac" bitrate="65",Dimensione Suono Roma
 https://stream.dimensionesuonoroma.radio/audio/dsr.stream_aac64/playlist.m3u8
-#EXTINF:-1 station-id="awb_8589ba9687e47bbeacd5" stream-id="aws_e56db8b0e86778fba7eb" codec="aac" bitrate="65",Dimensione Suono Soft
+#EXTINF:-1 station-id="awb_8589ba9687e47bbeacd5" stream-id="aws_e56db8b0e86778fba7eb" codec="aac" bitrate="66",Dimensione Suono Soft
 https://stream.dimensionesuonosoft.radio/audio/dssc.stream_aac64/playlist.m3u8
 #EXTINF:-1 station-id="awb_384681c0d2fa32336645" stream-id="aws_70320c2ab50fa4662abd" codec="mp3" bitrate="256",Dimensione Suono Soft Nord
 https://icstream.rds.radio/dssn
@@ -973,6 +973,8 @@ https://stream.buraglio.it/oneshot
 http://listen.mrg.fm:8110/;
 #EXTINF:-1 station-id="awb_4ea10e8371f4aa0bcc57" stream-id="aws_7ff2ee30e559911cb735" codec="mp3" bitrate="256",ORBITA24
 https://radio.orbita24.it/listen/orbita24/radio.mp3
+#EXTINF:-1 station-id="awb_d7904e7703f39f01aa2a" stream-id="aws_37911ba83eca184743af" codec="mp3" bitrate="256",ORBITA24 Live
+https://radio.orbita24live.com/listen/orbita24live/radio.mp3
 #EXTINF:-1 station-id="awb_965aef759318a0956463" stream-id="aws_686dbaac4b5b43a66843" codec="mp3" bitrate="128",Ossido
 https://radio.celodex.com/stream/ossido.mp3
 #EXTINF:-1 station-id="awb_bfdc9b87091df0934a95" stream-id="aws_1d6a9bb571361e78f42a" codec="mp3" bitrate="128",Otto FM
@@ -1043,10 +1045,6 @@ https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/chunklist_w1626804143.m3u8
 http://sr10.inmystream.info:8011/stream
 #EXTINF:-1 station-id="awb_8b0d2d0283f31c06778f" stream-id="aws_33bade632f0d44f5b49f" codec="mp3" bitrate="128",Puntoradioveneto
 https://puntoradioveneto.stream.laut.fm/puntoradioveneto
-#EXTINF:-1 station-id="awb_70c8e60b245683caa84c" stream-id="aws_d9a11711ac5931874e92" codec="mp3" bitrate="96",Purple Piper - Progressive Rock
-http://s2.shoutitaly.com:8030/;
-#EXTINF:-1 station-id="awb_70c8e60b245683caa84c" stream-id="aws_736e03c79513cc5555d3" codec="mp3" bitrate="96",Purple Piper - Progressive Rock
-http://s2.shoutitaly.com:8030/radio.mp3
 #EXTINF:-1 station-id="awb_b1781e6161cfab25ed78" stream-id="aws_1b59222f3a42ef9ee0db" codec="aac" bitrate="128",PyRadio
 http://buraglio.it:8000/pyradio
 #EXTINF:-1 station-id="awb_833216f59dab3535865c" stream-id="aws_801e16c1f3671047e96a" codec="mp3" bitrate="192",Q8 Radio
@@ -1057,7 +1055,7 @@ http://stream.srg-ssr.ch/srgssr/rsj/aac/96
 http://icy.unitedradio.it/R101_558.aac
 #EXTINF:-1 station-id="awb_ca5928d2a16e7fbbc819" stream-id="aws_414c6149495a01dfdf0d" codec="aac" bitrate="96",R101 '00
 http://icy.unitedradio.it/R1012000.aac
-#EXTINF:-1 station-id="awb_09c41a5aea980d2a6396" stream-id="aws_f0dcda1f9b4bd7992a81" codec="aac" bitrate="96",R101 '70
+#EXTINF:-1 station-id="awb_09c41a5aea980d2a6396" stream-id="aws_f0dcda1f9b4bd7992a81" codec="aac" bitrate="95",R101 '70
 http://icy.unitedradio.it/R10170.aac
 #EXTINF:-1 station-id="awb_1f495865fa1b2023ff25" stream-id="aws_752264225579bd79cc27" codec="aac" bitrate="95",R101 '80
 http://icy.unitedradio.it/R10180.aac
@@ -1163,8 +1161,6 @@ http://ice04.fluidstream.net/fluid0406.aac
 http://nr5.newradio.it:8819/stream
 #EXTINF:-1 station-id="awb_9759cabfe970ac32e603" stream-id="aws_a18f01912cb0be12054a" codec="aac" bitrate="48",Radio 60 70 80
 https://ice.studiopiu.net/607080.aac
-#EXTINF:-1 station-id="awb_cd9e806b5d0eb70c5d5c" stream-id="aws_6c6238805c9709d328da" codec="mp3" bitrate="320",Radio 6023
-http://stream12.top-ix.org/radio6023
 #EXTINF:-1 station-id="awb_086db92acd123a3df259" stream-id="aws_5389ac41676e66eff353" codec="mp3" bitrate="128",Radio 7 Asiago
 http://5.135.39.189:8094/;
 #EXTINF:-1 station-id="awb_ba5767559931e27c0398" stream-id="aws_08fa3412a89591b60ef5" codec="mp3" bitrate="128",Radio 7 Asiago
@@ -1213,7 +1209,7 @@ https://arclibrary.grausof.it/stream
 https://hap10.ipstream.it/rabano
 #EXTINF:-1 station-id="awb_d73cf50c127bd44102b8" stream-id="aws_4eb14a85bc8a5dd02a01" codec="aac+" bitrate="128",Radio Abruzzo Marche
 https://s1.forstream.it:8040/stream
-#EXTINF:-1 station-id="awb_084cd535bad0de5445b7" stream-id="aws_b9c16491e7b9911d811a" codec="mp3" bitrate="320",Radio Action Italia
+#EXTINF:-1 station-id="awb_084cd535bad0de5445b7" stream-id="aws_b9c16491e7b9911d811a" codec="aac" bitrate="320",Radio Action Italia
 https://sr7.inmystream.it/proxy/action?mp=/stream
 #EXTINF:-1 station-id="awb_7db90a3e36c9556e70d3" stream-id="aws_ffd92602051f21a08704" codec="mp3" bitrate="320",Radio Active 20068
 https://sr7.inmystream.it/proxy/raffaele?mp=/stream
@@ -1294,7 +1290,7 @@ http://onair15.xdevel.com:8838/;stream.mp3
 #EXTINF:-1 station-id="awb_f30dd71c769b0dc542b2" stream-id="aws_c7e3f4cd2ca048e334a1" codec="mp3" bitrate="0",Radio Amore One Dance Catania
 http://onair22.streaming.xdevel.com:10010/;stream.mp3
 #EXTINF:-1 station-id="awb_390cb8e2027f8f8645e5" stream-id="aws_e1076b1a72eb5f2902d7" codec="mp3" bitrate="128",Radio Ananas
-http://ice43.fluidstream.net/fluid04.mp3?FLID=6
+http://ice05.fluidstream.net/fluid0501.aac?FLID=6
 #EXTINF:-1 station-id="awb_01645565817226c87d95" stream-id="aws_57428fae4692e5c50028" codec="mp3" bitrate="128",Radio Anaunia
 http://s6.mediastreaming.it:9134/;stream.mp3
 #EXTINF:-1 station-id="awb_671b80d0eae55ce3a002" stream-id="aws_517f2f25e8edda84d6f7" codec="aac" bitrate="64",Radio Animati
@@ -1363,7 +1359,7 @@ http://sr2.inmystream.info:8078/stream
 https://sr10.inmystream.it/proxy/studioaz?mp=/stream
 #EXTINF:-1 station-id="awb_a7ad6af32d919dd92c46" stream-id="aws_29429334b325f47af480" codec="mp3" bitrate="128",Radio Azzurra
 http://s3.mediastreaming.it:7100/;stream.mp3
-#EXTINF:-1 station-id="awb_c8c5b8ffb79918e22b70" stream-id="aws_c90d00ae844502a5c157" codec="mp3" bitrate="192",Radio Azzurra
+#EXTINF:-1 station-id="awb_c8c5b8ffb79918e22b70" stream-id="aws_c90d00ae844502a5c157" codec="mp3" bitrate="128",Radio Azzurra
 http://stream.laut.fm/radioazzurra
 #EXTINF:-1 station-id="awb_93c00302835c3de53016" stream-id="aws_0f4d9c2a3f5022dd45fc" codec="aac" bitrate="0",Radio Azzurra fm
 https://streamsrv2.nets-sr.com/stream/azzurrafm
@@ -1765,7 +1761,7 @@ https://stream-287.surfernetwork.com/bpsrkyx86p8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 http://94.23.67.20:8016/;
 #EXTINF:-1 station-id="awb_33f12cf5d93bf90d766b" stream-id="aws_7582f322c06c36f99b8b" codec="mp3" bitrate="0",Radio Cusano
 https://stream5.xdevel.com/audio1s975363-1686/stream/icecast.audio
-#EXTINF:-1 station-id="awb_92c25de0c38e7d43e8c4" stream-id="aws_205681c6e7d4232f966c" codec="aac+" bitrate="320",RADIO DANCE anni 90
+#EXTINF:-1 station-id="awb_92c25de0c38e7d43e8c4" stream-id="aws_205681c6e7d4232f966c" codec="aac+" bitrate="322",RADIO DANCE anni 90
 https://radiodance.streamingmedia.it/it.aac
 #EXTINF:-1 station-id="awb_06253688bbd7087b69d7" stream-id="aws_8c62bc4f60aa1bcefdfd" codec="mp3" bitrate="192",Radio Dance Music
 http://stream.radiomusic.net:8130/stream
@@ -2005,7 +2001,7 @@ https://nr6.newradio.it/proxy/radiofal?mp=/stream
 http://nr9.newradio.it:9362/stream
 #EXTINF:-1 station-id="awb_ead0c24de101cf529250" stream-id="aws_32e70823cc4d547e58c7" codec="mp3" bitrate="192",Radio FM1 (Fermo)
 https://rincloud01.it:8060/radio.mp3
-#EXTINF:-1 station-id="awb_45df75a8ce32f5c01af0" stream-id="aws_03f17f1e53b4fbf95fa1" codec="mp3" bitrate="192",Radio Forever 80
+#EXTINF:-1 station-id="awb_45df75a8ce32f5c01af0" stream-id="aws_03f17f1e53b4fbf95fa1" codec="mp3" bitrate="128",Radio Forever 80
 https://stream.laut.fm/forever80
 #EXTINF:-1 station-id="awb_1c5492ba7987f68ce620" stream-id="aws_973aeb2f3174d76e04b0" codec="mp3" bitrate="128",Radio Formia
 https://icecast.radioformia.it:8443/radioformia.mp3
@@ -2751,6 +2747,8 @@ https://sphera.fluidstream.eu/rpd_hita.mp3
 http://radiopaestum.no-ip.biz:8150/;
 #EXTINF:-1 station-id="awb_39566ac47e2808983102" stream-id="aws_24a84db6f6a434d498ff" codec="aac+" bitrate="64",Radio Panda
 https://nrf1.newradio.it:8080/10392/stream
+#EXTINF:-1 station-id="awb_3387732a6b3af24b5bd4" stream-id="aws_b89225b5d37042981d05" codec="mp3" bitrate="192",Radio PaneBurroMarmellata
+https://nr15.newradio.it/stream/9140
 #EXTINF:-1 station-id="awb_ff2bf62841b2184b0ac2" stream-id="aws_f2d800e6af7ac69bb3d5" codec="mp3" bitrate="256",Radio Parenti
 https://ice.creacast.com/radioparenti-str1
 #EXTINF:-1 station-id="awb_6aac2689a95cad844470" stream-id="aws_27b5e57f46638846444e" codec="aac" bitrate="64",Radio Parma
@@ -3179,6 +3177,8 @@ https://dreamsiteradiocp3.com/proxy/rstudio97?mp=%2Fstream
 https://stream.studiocentrale.it/radio/8020/radio.mp3
 #EXTINF:-1 station-id="awb_a5ea291f071f7efbd477" stream-id="aws_0e4e656be036626b2744" codec="mp3" bitrate="128",Radio Studio Dance Roma
 http://nr9.newradio.it:9630/stream
+#EXTINF:-1 station-id="awb_b0becc1eac072c303c48" stream-id="aws_efe6114f753ca117191d" codec="aac+" bitrate="56",Radio Studio Delta
+https://rsd.streamingmedia.it/play.aac?_=1798796724083
 #EXTINF:-1 station-id="awb_5a1c6ef5b072d05885ba" stream-id="aws_f5c823b989fac4faa35b" codec="aac+" bitrate="128",Radio Studio Due
 https://studioduecen.radioca.st/;
 #EXTINF:-1 station-id="awb_87f1f28662949e0a6f23" stream-id="aws_ce71ea08b058a0ee478f" codec="mp3" bitrate="128",Radio Studio Elle
@@ -3217,7 +3217,7 @@ https://sp1.server89.com:7059/stream
 http://45.32.238.139:8000/stream?1584656430512
 #EXTINF:-1 station-id="awb_7b46732cdb28ed30a2b0" stream-id="aws_122531c25ceb28d6512a" codec="aac+" bitrate="128",Radio Studiodue
 https://studioduecen.radioca.st/stream
-#EXTINF:-1 station-id="awb_e62efa40ae60dbf134a4" stream-id="aws_6d0a1e2d62c0426ec4f3" codec="mp3" bitrate="96",Radio Studioplay
+#EXTINF:-1 station-id="awb_e62efa40ae60dbf134a4" stream-id="aws_6d0a1e2d62c0426ec4f3" codec="mp3" bitrate="128",Radio Studioplay
 https://studioplay.stream.laut.fm/studioplay
 #EXTINF:-1 station-id="awb_cac2c0f4d36d38829096" stream-id="aws_9daaacd8d7f16eb84e23" codec="mp3" bitrate="128",Radio Subasio
 http://icy.unitedradio.it/Subasio.mp3
@@ -3307,8 +3307,6 @@ http://sr3.inmystream.info:8018/;stream.mp3
 http://onair15.xdevel.com:9070/listen.pls
 #EXTINF:-1 station-id="awb_a986ef639dbea653992b" stream-id="aws_880db9e84bcf4f6c7021" codec="mp3" bitrate="256",Radio Treviso
 http://s3.mediastreaming.it:7240/;
-#EXTINF:-1 station-id="awb_d1bf3bf788664f88176a" stream-id="aws_4ca8c40de9c0788be3f8" codec="aac" bitrate="0",Radio Trst A
-https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8
 #EXTINF:-1 station-id="awb_2046d6907446fbd59f3d" stream-id="aws_b24227ace68194aa8f65" codec="mp3" bitrate="128",Radio Tsunami
 https://station3.webradio-host.net/8004/stream
 #EXTINF:-1 station-id="awb_4e1d84a24891e7ec25ad" stream-id="aws_3170ac425aeb851f1558" codec="mp3" bitrate="128",Radio Tua
@@ -3557,8 +3555,6 @@ https://radiomeano.stream.laut.fm/radiomeano
 https://radiondacalabra.stream.laut.fm/radiondacalabra
 #EXTINF:-1 station-id="awb_d8529bd9f8297df25b73" stream-id="aws_310d7386fe116880b7f5" codec="aac+" bitrate="96",Radionorba Music & Sport
 http://onair7.xdevel.com:8738/;stream.mp3
-#EXTINF:-1 station-id="awb_1ea30a3dd246a4e1162b" stream-id="aws_41478d74d0a9b3b71195" codec="mp3" bitrate="192",Radionova 97
-http://nr8.newradio.it:9099/stream
 #EXTINF:-1 station-id="awb_9339f415bf9c04a17dc4" stream-id="aws_fea0a06cb10a2996c1a7" codec="mp3" bitrate="128",Radioout
 https://radioout.stream.laut.fm/radioout
 #EXTINF:-1 station-id="awb_60edeb6e5669073b5a80" stream-id="aws_2e03e8e4df1010cb8e0c" codec="mp3" bitrate="128",Radiopianastereo
@@ -3627,30 +3623,18 @@ https://icestreaming.rai.it/1.mp3
 https://icestreaming.rai.it/2.mp3
 #EXTINF:-1 station-id="awb_37511373543f56da47bc" stream-id="aws_c4f752c6dfb0559d7577" codec="mp3" bitrate="0",RAI Alto Adige
 http://radiobzlive.rai.it/RAI_AltoAdige
-#EXTINF:-1 station-id="awb_bf6f8f587611f727088b" stream-id="aws_e4345c4c1a79e2a0b60c" codec="mp3" bitrate="256",Rai Gr Parlamento
-http://icestreaming.rai.it/7.mp3
 #EXTINF:-1 station-id="awb_258cdc3be0c87a29a20d" stream-id="aws_616ba42451f678abf072" codec="mp3" bitrate="256",Rai Isoradio
 http://icestreaming.rai.it/6.mp3
 #EXTINF:-1 station-id="awb_0afb50b6085122ba46b4" stream-id="aws_112c4f2ea9a6a9c0582b" codec="mp3" bitrate="256",Rai Isoradio
 https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S3822289/9T4F68Q3TT4m/icecast
-#EXTINF:-1 station-id="awb_a26a2c05f52e5b494ddb" stream-id="aws_0040c4e92c8cbf9ee2bf" codec="unknown" bitrate="0",Rai News 24
-https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8
 #EXTINF:-1 station-id="awb_bf28fc27a5310c5bcba2" stream-id="aws_59a0936af33a5dd64365" codec="mp3" bitrate="256",Rai No Name Radio
 https://icestreaming.rai.it/15.mp3
 #EXTINF:-1 station-id="awb_5344fd779c7345c2a51f" stream-id="aws_10b50065c967de8355ed" codec="mp3" bitrate="256",RAI OM
 http://icestreaming.rai.it/8.mp3
-#EXTINF:-1 station-id="awb_3c2ad83f6a62c68025cf" stream-id="aws_987a604f326929833a18" codec="mp3" bitrate="256",Rai Radio 1
-http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S18493106/rCMKqdMFKPBB/icecast
 #EXTINF:-1 station-id="awb_d208e40f255125819dcd" stream-id="aws_06368e85cca164fd5546" codec="mp3" bitrate="256",Rai Radio 1
 http://icestreaming.rai.it/1.mp3
-#EXTINF:-1 station-id="awb_3c2ad83f6a62c68025cf" stream-id="aws_b1701cfd4edf286c2efe" codec="mp3" bitrate="256",Rai Radio 1
-https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S16355530/Q4zh3NTu28Rx/icecast
-#EXTINF:-1 station-id="awb_f87c08ece781cf0b06ea" stream-id="aws_52da029f40c9320ce7e5" codec="aac" bitrate="374",Rai Radio 1 FVG
-https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/veneziaaudio1/hls/playlist_mo.m3u8?auth=daEbMaiabaSbObsdycNb3b2bDccbjcoboa_-bPQhvY-c0-IjzusEr&aifp=V001
 #EXTINF:-1 station-id="awb_4d5805b981c48b51d06f" stream-id="aws_a8b8add31073d22e54d6" codec="mp3" bitrate="256",Rai Radio 1 Sport
 http://icestreaming.rai.it/13.mp3
-#EXTINF:-1 station-id="awb_46bdce5ba9b217227757" stream-id="aws_7bd2a4bc46ce6602deb6" codec="mp3" bitrate="256",Rai Radio 2
-http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast
 #EXTINF:-1 station-id="awb_46bdce5ba9b217227757" stream-id="aws_12f3d9df416d80538a31" codec="mp3" bitrate="256",RAI Radio 2
 http://icestreaming.rai.it/2.mp3
 #EXTINF:-1 station-id="awb_4129ff936dac28c88f85" stream-id="aws_a6cc5d665a31f00edb80" codec="mp3" bitrate="320",Rai Radio 3
@@ -3675,13 +3659,11 @@ https://radiotechete-live.akamaized.net/hls/live/2032598/radiotechete/radioteche
 https://icestr-9511ff7r45b03c2.rai.it/3.mp3
 #EXTINF:-1 station-id="awb_ba08fe31af4606c78c02" stream-id="aws_28ffdd56cf95d74a9027" codec="mp3" bitrate="256",Rai Radio Tutta Italiana
 http://icestreaming.rai.it/4.mp3
-#EXTINF:-1 station-id="awb_73d69c9dfc930e6c2dc6" stream-id="aws_55a6f32af6ff658c847a" codec="mp3" bitrate="256",Rai Radio Tutta Italiana
-https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S2444220/HM9xhFhA0riM/icecast
 #EXTINF:-1 station-id="awb_94063582b47b8f0548a3" stream-id="aws_40184d575396de88a0d0" codec="mp3" bitrate="256",Rai RadioDue
 https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast
 #EXTINF:-1 station-id="awb_be7573d9c73622852d85" stream-id="aws_827ad9df6e85056be441" codec="mp3" bitrate="0",RAI Südtirol
 http://radiobzlive.rai.it/RAIBZ_Livestream
-#EXTINF:-1 station-id="awb_fd035864471de8d6572c" stream-id="aws_108d675dec104f3e04e0" codec="aac" bitrate="1989",RAITG
+#EXTINF:-1 station-id="awb_fd035864471de8d6572c" stream-id="aws_108d675dec104f3e04e0" codec="aac" bitrate="1991",RAITG
 https://tgrcampania-live.akamaized.net/hls/live/2025562/tgrcampania/tgrcampania/playlist.m3u8
 #EXTINF:-1 station-id="awb_ef94603481e714231ba3" stream-id="aws_5b5e216344283803150e" codec="mp3" bitrate="256",Ram Power
 https://icstream.rds.radio/ram
@@ -3745,7 +3727,7 @@ https://stream.rds.radio/audio/rds.stream_aac/chunklist.m3u8
 https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_a56d5a00a21c4e7ed2b4" stream-id="aws_b883d5353fcca60d2e8f" codec="aac" bitrate="0",RDS 100% Grandi Successi
 https://stream.rds.radio/audio/rds.stream_aac64/chunklist.m3u8
-#EXTINF:-1 station-id="awb_49ab6d2ebe8df0101e48" stream-id="aws_5c939d5d0a915dcfaf78" codec="aac" bitrate="131",RDS Next
+#EXTINF:-1 station-id="awb_49ab6d2ebe8df0101e48" stream-id="aws_5c939d5d0a915dcfaf78" codec="aac" bitrate="129",RDS Next
 https://stream.rds.radio/audio/rdsnext.stream_aac/playlist.m3u8
 #EXTINF:-1 station-id="awb_a802478c3b5d5bb43299" stream-id="aws_aeb0f8607ea0fd7da505" codec="mp3" bitrate="256",RDS relax
 http://icstream.rds.radio/rdsrelax
@@ -3817,8 +3799,6 @@ http://ice02.fluidstream.net/ritmo80.aac
 http://stream.laut.fm/riviera-lounge-radio
 #EXTINF:-1 station-id="awb_b91d4b5dc10bbb8432e8" stream-id="aws_1d13951994159da456f4" codec="mp3" bitrate="128",Riviera Lounge Radio
 https://stream.laut.fm/riviera-lounge-radio
-#EXTINF:-1 station-id="awb_045c16ae7d2e8c900e14" stream-id="aws_b3498dc8d22cbd27fd5b" codec="aac+" bitrate="256",RL1 - Radio L'Aquila 1
-https://stream10.xdevel.com/audio0s977723-2202/stream/icecast.audio
 #EXTINF:-1 station-id="awb_280328cae4d12217dd70" stream-id="aws_53c7f054e6f627e8de9a" codec="mp3" bitrate="192",RLB Radioattiva
 http://nr5.newradio.it:8767/stream.mp3
 #EXTINF:-1 station-id="awb_8f089de40ce5e6e3cc2d" stream-id="aws_0f1134ac8e9445b10bd3" codec="mp3" bitrate="128",RLV Radio Levanto Val di Vara
@@ -3853,7 +3833,7 @@ http://edge.radiomontecarlo.net/rmcweb007
 http://edge.radiomontecarlo.net/rmcweb001
 #EXTINF:-1 station-id="awb_86d6de02e3c71357b137" stream-id="aws_495a1a124490c7331634" codec="mp3" bitrate="128",RMC Italia
 http://edge.radiomontecarlo.net/rmcweb005
-#EXTINF:-1 station-id="awb_a69eb9cecc1fc3f8fab9" stream-id="aws_d9d8a2e5d381eed48182" codec="aac" bitrate="95",RMC Jazz
+#EXTINF:-1 station-id="awb_a69eb9cecc1fc3f8fab9" stream-id="aws_d9d8a2e5d381eed48182" codec="aac" bitrate="96",RMC Jazz
 http://edge.radiomontecarlo.net/rmcweb019
 #EXTINF:-1 station-id="awb_57c2c539387aedca6fd9" stream-id="aws_2fc575c657968005cf0b" codec="mp3" bitrate="128",RMC Love Songs
 http://edge.radiomontecarlo.net/rmcweb006
@@ -3967,7 +3947,7 @@ https://streamingv2.shoutcast.com/rtl-1025-napule
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/aJMOUBAFc2Bc/playlist_audio.m3u8
 #EXTINF:-1 station-id="awb_420b726d94af4812c9cc" stream-id="aws_5ed54c6c8d182b62b23c" codec="mp3" bitrate="128",RTO L'Altra Radio
 https://rn3.fluidstream.eu/rto.mp3
-#EXTINF:-1 station-id="awb_8d2ccb99fa7935b7f9c1" stream-id="aws_24eab078399c3c3d3c02" codec="mp3" bitrate="128",RTR 99 Canale Pooh
+#EXTINF:-1 station-id="awb_8d2ccb99fa7935b7f9c1" stream-id="aws_24eab078399c3c3d3c02" codec="mp3" bitrate="0",RTR 99 Canale Pooh
 https://rtr99.fluidstream.eu/rtr99_pooh.mp3
 #EXTINF:-1 station-id="awb_f979c22a75c8af5323a6" stream-id="aws_d794656113f5b5933b74" codec="mp3" bitrate="128",RTR 99 Canzoni e parole fuori dal coro
 https://rtr99.fluidstream.eu/rtr99.mp3?FLID=3
@@ -4071,9 +4051,9 @@ http://94.23.66.155:9250/srmhigh
 https://stardust.newradio.it/sdr1?ext=.mp3
 #EXTINF:-1 station-id="awb_377f8487065a289ee782" stream-id="aws_723f504645edd1c47867" codec="mp3" bitrate="128",Starsound
 https://starsound.stream.laut.fm/starsound
-#EXTINF:-1 station-id="awb_5607d4a4d366e2a5f207" stream-id="aws_8f133a8d6ad7427958ec" codec="mp3" bitrate="192",Station Italy
+#EXTINF:-1 station-id="awb_5607d4a4d366e2a5f207" stream-id="aws_8f133a8d6ad7427958ec" codec="mp3" bitrate="128",Station Italy
 http://stream.laut.fm/stationitaly
-#EXTINF:-1 station-id="awb_37096410d49417780625" stream-id="aws_13d4d8237f245e0b82d5" codec="mp3" bitrate="192",Station Italy 2
+#EXTINF:-1 station-id="awb_37096410d49417780625" stream-id="aws_13d4d8237f245e0b82d5" codec="mp3" bitrate="128",Station Italy 2
 https://stream.zeno.fm/7um5hqa5qpeuv
 #EXTINF:-1 station-id="awb_65dd578b0ab347db9288" stream-id="aws_ab8cf2f004ca2fc9c1fd" codec="mp3" bitrate="128",Stazione Playlist
 https://stream.zeno.fm/5fnppy0ag0hvv
@@ -4095,6 +4075,8 @@ https://streetbeat.stream.laut.fm/streetbeat
 https://s16.myradiostream.com:5626/;
 #EXTINF:-1 station-id="awb_1aa6d3f92a99ebaf8ce3" stream-id="aws_043b6b81c941278e7398" codec="mp3" bitrate="320",Studio 54 Network
 http://onair22.streaming.xdevel.com:10050/
+#EXTINF:-1 station-id="awb_9170303a27298b1ce5e1" stream-id="aws_752a3f8e7ca0f9cf7e66" codec="aac" bitrate="128",Studio Cassino
+https://s3.citrus3.com:2000/stream/studiocassino
 #EXTINF:-1 station-id="awb_2d2bd485275e865f991e" stream-id="aws_aff2710e3d2300e090ef" codec="mp3" bitrate="128",Studio Dance
 http://stream.laut.fm/studiodance
 #EXTINF:-1 station-id="awb_0f2e42aa7a32fe807686" stream-id="aws_0aedc538314543c8d74a" codec="mp3" bitrate="192",Studio Delta
@@ -4163,7 +4145,7 @@ http://stream.laut.fm/teleradio1
 https://stream.laut.fm/teleradio1
 #EXTINF:-1 station-id="awb_0f75fa7c19358b5d7a0c" stream-id="aws_7f1d94b7d6b52e00b5a5" codec="mp3" bitrate="128",TempoRadio
 https://solid33.streamupsolutions.com/proxy/ecssfrka/stream
-#EXTINF:-1 station-id="awb_c40b9cc828205e5d0a9f" stream-id="aws_e2ec0f744ee4454e12df" codec="aac" bitrate="1990",TG3RAI
+#EXTINF:-1 station-id="awb_c40b9cc828205e5d0a9f" stream-id="aws_e2ec0f744ee4454e12df" codec="aac" bitrate="1991",TG3RAI
 https://tgrcampania-live.akamaized.net/hls/live/2025562/tgrcampania/tgrcampania/playlist.m3u8?auth=daEa4cQd5bWc2dXcZdLdgcKaga2a_c9b5cI-bITV25-c0-GltxyFv&aifp=V001
 #EXTINF:-1 station-id="awb_dd5094a6f3f75988f1cb" stream-id="aws_60a8e360126a65b43286" codec="mp3" bitrate="128",The Bull Radio
 http://sr10.inmystream.it:8227/THEBULL
@@ -4229,7 +4211,7 @@ https://nrf1.newradio.it/stream/9740/
 https://stream4.xdevel.com/audio0s977017-1759/stream/icecast.audio
 #EXTINF:-1 station-id="awb_3d543e5b10edcb6ed2e3" stream-id="aws_09cb966a5afdf5881030" codec="ogg" bitrate="128",Unica Radio
 https://streaming.unicaradio.it/unica128.ogg
-#EXTINF:-1 station-id="awb_4f6d2b314aecf13c196d" stream-id="aws_e3737a334a0f9ac8acb0" codec="aac" bitrate="2712",UNINETTUNO Channel
+#EXTINF:-1 station-id="awb_4f6d2b314aecf13c196d" stream-id="aws_e3737a334a0f9ac8acb0" codec="aac" bitrate="2681",UNINETTUNO Channel
 https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 #EXTINF:-1 station-id="awb_68e20f6aac414633ce95" stream-id="aws_d11e351c09bc8edee326" codec="mp3" bitrate="128",United Hip Hop
 https://icy.unitedradio.it/um049.mp3

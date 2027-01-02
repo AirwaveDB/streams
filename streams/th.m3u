@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 station-id="awb_4e1d54def97748fa50c3" stream-id="aws_49836e0277430223c3c9" codec="mp3" bitrate="64",102
 http://media.login.in.th:1100/
+#EXTINF:-1 station-id="awb_83377eea902083fae85c" stream-id="aws_95a07c3383de9618d138" codec="mp3" bitrate="128",104 Green Fm
+https://radio14.plathong.net/7072/stream.mp3
 #EXTINF:-1 station-id="awb_3fe95d15b537306d4c4d" stream-id="aws_5ed28de30fcdd35adbdf" codec="mp3" bitrate="320",106 Family News Radio
 https://radio11.plathong.net/7138/;stream.mp3
 #EXTINF:-1 station-id="awb_d4a999a6c1fa69d4ec4b" stream-id="aws_0edc55c874904e3c5cc2" codec="aac+" bitrate="128",106 Yes radio
@@ -31,8 +33,6 @@ https://play-fm965.mcot.net/fm965/fm965.m3u8
 https://cdn-th2.livestreaming.in.th/shoutcast/8610
 #EXTINF:-1 station-id="awb_a2e88a96e71bf9838f1b" stream-id="aws_f5dc07d9e26369cfa071" codec="mp3" bitrate="64",AM 1053 KHz มทบ.11 สวนมิสกวัน
 http://media.login.in.th:8180/;
-#EXTINF:-1 station-id="awb_dfaee8977e84de2e853d" stream-id="aws_55d6ab98ec6961bb9212" codec="mp3" bitrate="128",AM 1386 KHz สถานีวิทยุเพื่อการเกษตร
-http://media.login.in.th:8145/;
 #EXTINF:-1 station-id="awb_008f570bb799bbe8ba96" stream-id="aws_5822e33e1205f0d01550" codec="mp3" bitrate="128",AM 1458 kHz. ภูเก็ต สถานีวิทยุเสียงจากทหารเรือ
 http://radio12.plathong.net:7354/;
 #EXTINF:-1 station-id="awb_fc0095511b4daf7ea550" stream-id="aws_3e0b51adefb76967df69" codec="mp3" bitrate="128",AM 675 KHz สทร บางนา
@@ -139,7 +139,7 @@ http://radio.servradio.com:9448/;stream.mp3
 https://radio9.plathong.net/7054/;stream.mp3
 #EXTINF:-1 station-id="awb_c40b1d85a9c62f788e00" stream-id="aws_1c8713a2336d94a0ad63" codec="mp3" bitrate="128",Keangun Radio เขียนกันเรดิโอ ฟังเพลงสบายสไตล์ร้านกาแฟ ร้านเหล้า ร้านนั่งชิล
 https://radio9.plathong.net/7054/;stream.mp3
-#EXTINF:-1 station-id="awb_e17a16151fc8ed6bd3fe" stream-id="aws_848adcf270f0c71c0d08" codec="mp3" bitrate="128",Khonrrakradio
+#EXTINF:-1 station-id="awb_e17a16151fc8ed6bd3fe" stream-id="aws_848adcf270f0c71c0d08" codec="mp3" bitrate="64",Khonrrakradio
 https://radio14.plathong.net/7338
 #EXTINF:-1 station-id="awb_ee39f37002ab353eb2ca" stream-id="aws_dc0bd978d0bfc964aad0" codec="mp3" bitrate="128",Konsurin radio
 https://radio10.plathong.net/7230/stream.mp3
@@ -205,7 +205,7 @@ https://radio10.plathong.net/7084/stream.mp3
 https://media.onair.one:8130/94fmclub
 #EXTINF:-1 station-id="awb_f04df74d6f2deb58e8b9" stream-id="aws_a102839832d8540d8ccd" codec="aac" bitrate="96",onairPLUS - FM 89 Lopburi
 https://media.onair.one:8030/fm89
-#EXTINF:-1 station-id="awb_9bb9210d51f61b5c2897" stream-id="aws_1414e8887e47acfd1809" codec="aac" bitrate="192",onairPLUS - INDY FM Hatyai
+#EXTINF:-1 station-id="awb_9bb9210d51f61b5c2897" stream-id="aws_1414e8887e47acfd1809" codec="mp3" bitrate="128",onairPLUS - INDY FM Hatyai
 https://media.onair.one:8010/STUINDY.mp3
 #EXTINF:-1 station-id="awb_12c8649ad7745c74ce57" stream-id="aws_102e46f8f207a8b1f9d1" codec="mp3" bitrate="320",onairPLUS | City Radio Pattaya
 https://media.onair.one:8200/

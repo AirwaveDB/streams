@@ -59,7 +59,7 @@ https://eu2.fastcast4u.com/proxy/fnffm00?mp=/1
 https://eu6.fastcast4u.com/proxy/arrahm00?mp=%2F1
 #EXTINF:-1 station-id="awb_7e6183525782ffadb537" stream-id="aws_ab8ffa493bb57cd01109" codec="mp3" bitrate="128",Gudbrandsdals Radioen
 https://lyd.radioene.no/gdal.mp3
-#EXTINF:-1 station-id="awb_8eec877e6712dbf8e39c" stream-id="aws_9f9c6841e2e5dd918de6" codec="mp3" bitrate="192",Guovdageainnu Lagasradio
+#EXTINF:-1 station-id="awb_8eec877e6712dbf8e39c" stream-id="aws_9f9c6841e2e5dd918de6" codec="aac" bitrate="192",Guovdageainnu Lagasradio
 https://streaming.radio.co/s5b773f8d3/listen
 #EXTINF:-1 station-id="awb_5e5597a1b4e733919794" stream-id="aws_597c2064037bb9ec0bbf" codec="mp3" bitrate="128",Hamar Radioen
 https://lyd.radioene.no/hamar.mp3
@@ -107,8 +107,6 @@ https://nettvy.no/radio/stream
 https://player.nfradio.fr/listen/nf_radio/radio.mp3
 #EXTINF:-1 station-id="awb_89e4e0b0ca336d52fb18" stream-id="aws_cb9e69e1b72695547caa" codec="mp3" bitrate="192",NKR P1+
 http://lyd.nrk.no/nrk_radio_p1pluss_mp3_h
-#EXTINF:-1 station-id="awb_1d8bc97085c09cfbdaad" stream-id="aws_bbe6f6d1b9d9c7cc81cb" codec="mp3" bitrate="192",no name
-http://5866.cloudrad.io:8018/northernstar.mp3
 #EXTINF:-1 station-id="awb_36a000ec4ebc9930eb8b" stream-id="aws_c1720294ccc8786adf40" codec="mp3" bitrate="0",Nordfjord Nærradio
 https://lyd.nnr1987.no/nnr_hq
 #EXTINF:-1 station-id="awb_486174a92805da37fca9" stream-id="aws_f983c1150ad8ce50b3b4" codec="mp3" bitrate="128",Norea Pluss Radio
@@ -123,7 +121,7 @@ http://stream.laut.fm/north-beyond
 https://live-bauerno.sharp-stream.com/webcast21_no.aac
 #EXTINF:-1 station-id="awb_a15eef2bc4121fb675f0" stream-id="aws_a7ad0736d1eb758efeab" codec="aac+" bitrate="63",NRJ Fresh (Norway)
 https://live-bauerno.sharp-stream.com/webcast11_no.aac
-#EXTINF:-1 station-id="awb_3302cd1c81e6ac5d8543" stream-id="aws_2027f348738491e87ee3" codec="aac+" bitrate="63",NRJ Hitstory (Norway)
+#EXTINF:-1 station-id="awb_3302cd1c81e6ac5d8543" stream-id="aws_2027f348738491e87ee3" codec="aac+" bitrate="64",NRJ Hitstory (Norway)
 https://live-bauerno.sharp-stream.com/webcast25_no.aac
 #EXTINF:-1 station-id="awb_06ecf97707842189c34c" stream-id="aws_070e294eb27a3301eae7" codec="mp3" bitrate="128",NRJ Norge
 https://live-bauerno.sharp-stream.com/kiss_no_mp3
@@ -193,7 +191,7 @@ https://nrk-live-radio-world.akamaized.net/p1pluss/muxed.m3u8?adap=audio&aco=aac
 https://lyd.nrk.no/nrk_radio_p1pluss_mp3_h?_hdr=0
 #EXTINF:-1 station-id="awb_5e71a3be3fe45d284553" stream-id="aws_841f2972216df052274f" codec="mp3" bitrate="192",NRK P2
 https://lyd.nrk.no/nrk_radio_p2_mp3_h
-#EXTINF:-1 station-id="awb_1b7636d56a600c0adc70" stream-id="aws_96e81aa4a79a96d3a2b6" codec="aac+" bitrate="158",NRK P2 aac_h
+#EXTINF:-1 station-id="awb_1b7636d56a600c0adc70" stream-id="aws_96e81aa4a79a96d3a2b6" codec="aac+" bitrate="159",NRK P2 aac_h
 https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p2_aac_h
 #EXTINF:-1 station-id="awb_ca83700cdf06c7654f74" stream-id="aws_f9b6c06070e9461e3595" codec="mp3" bitrate="192",NRK P3
 https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3_mp3_h
@@ -217,13 +215,13 @@ https://lyd.radioene.no/osterdal.mp3
 https://p10.p4groupaudio.com/P10_MM
 #EXTINF:-1 station-id="awb_e76365dcd6c1e537dae6" stream-id="aws_5dbb1265118d9176d03e" codec="aac" bitrate="192",P10 Country (AAC HQ)
 https://p10.p4groupaudio.com/P10_AH
-#EXTINF:-1 station-id="awb_c811992d8c1bde8d02be" stream-id="aws_2a8842b9b413d58bbb89" codec="aac" bitrate="191",P11 Dance (AAC HQ)
+#EXTINF:-1 station-id="awb_c811992d8c1bde8d02be" stream-id="aws_2a8842b9b413d58bbb89" codec="aac" bitrate="192",P11 Dance (AAC HQ)
 https://p11.p4groupaudio.com/P11_AH
 #EXTINF:-1 station-id="awb_2626d6778c94ac7452b4" stream-id="aws_aec19a37fb2a15b662fa" codec="mp3" bitrate="128",P11 Dance (MP3 128k)
 https://p11.p4groupaudio.com/P11_MM
 #EXTINF:-1 station-id="awb_c90fa30ba861cc2c4da4" stream-id="aws_c4e4b1351a92e8804726" codec="mp3" bitrate="192",P11 Dance (MP3 192k)
 https://p11.p4groupaudio.com/P11_MH
-#EXTINF:-1 station-id="awb_7dce580a4cbe2651450b" stream-id="aws_2b922c5480a6fb0c12c0" codec="aac" bitrate="191",P12 Hitmix (AAC HQ)
+#EXTINF:-1 station-id="awb_7dce580a4cbe2651450b" stream-id="aws_2b922c5480a6fb0c12c0" codec="aac" bitrate="192",P12 Hitmix (AAC HQ)
 https://nrj.p4groupaudio.com/NRJ_AH
 #EXTINF:-1 station-id="awb_b4a541c53b07a2316bdb" stream-id="aws_2c0e983fcba9790225d7" codec="aac" bitrate="191",P12 Hitmix (AAC)
 https://p12.p4groupaudio.com/P12_AH
@@ -365,15 +363,15 @@ http://149.202.22.75:8168/
 https://live-bauerno.sharp-stream.com/radionorge_no_mp3
 #EXTINF:-1 station-id="awb_7444c82d6b5efb67b69d" stream-id="aws_311e48afbde0f7c695a8" codec="mp3" bitrate="128",Radio Norge
 https://live-bauerno.sharp-stream.com/radionorge_no_mp3
-#EXTINF:-1 station-id="awb_1c844f9571fc03ce7698" stream-id="aws_7ef8c69954fdcff64819" codec="aac+" bitrate="63",Radio Norge 2000s
+#EXTINF:-1 station-id="awb_1c844f9571fc03ce7698" stream-id="aws_7ef8c69954fdcff64819" codec="aac+" bitrate="64",Radio Norge 2000s
 https://live-bauerno.sharp-stream.com/webcast16_no.aac
-#EXTINF:-1 station-id="awb_21e3e6837a397e4d53d9" stream-id="aws_dab3b01093ccd2f0222a" codec="aac+" bitrate="64",Radio Norge 80s
+#EXTINF:-1 station-id="awb_21e3e6837a397e4d53d9" stream-id="aws_dab3b01093ccd2f0222a" codec="aac+" bitrate="63",Radio Norge 80s
 https://live-bauerno.sharp-stream.com/webcast1_no.aac
-#EXTINF:-1 station-id="awb_04dabdeb428773c2320c" stream-id="aws_eaa43584f79cdacedc09" codec="aac+" bitrate="63",Radio Norge 90s
+#EXTINF:-1 station-id="awb_04dabdeb428773c2320c" stream-id="aws_eaa43584f79cdacedc09" codec="aac+" bitrate="64",Radio Norge 90s
 https://live-bauerno.sharp-stream.com/webcast6_no.aac
-#EXTINF:-1 station-id="awb_0d230ed47c209badeba1" stream-id="aws_f977970e0a65c0fcc0b9" codec="aac+" bitrate="63",Radio Norge Feelgood Classics
+#EXTINF:-1 station-id="awb_0d230ed47c209badeba1" stream-id="aws_f977970e0a65c0fcc0b9" codec="aac+" bitrate="64",Radio Norge Feelgood Classics
 https://live-bauerno.sharp-stream.com/webcast24_no.aac
-#EXTINF:-1 station-id="awb_1b09cace4823b57bb8ac" stream-id="aws_bc9a94569ddc97304ae6" codec="aac+" bitrate="63",Radio Norge Topp 1000
+#EXTINF:-1 station-id="awb_1b09cace4823b57bb8ac" stream-id="aws_bc9a94569ddc97304ae6" codec="aac+" bitrate="64",Radio Norge Topp 1000
 https://live-bauerno.sharp-stream.com/webcast2_no.aac
 #EXTINF:-1 station-id="awb_ff16d2f41d65727e2908" stream-id="aws_8eeb17aa45ea427a3528" codec="mp3" bitrate="192",Radio Notodden
 https://stream.radionotodden.no/radionotodden_hq
@@ -401,7 +399,7 @@ https://direkte.radiorevolt.no/revolt.aac
 https://stream.radiorjukan.no/rjukan_hq
 #EXTINF:-1 station-id="awb_3c3d944c7bbed25977b0" stream-id="aws_eb958173694381a9faba" codec="mp3" bitrate="128",Radio Rock (NO)
 https://live-bauerno.sharp-stream.com/radiorock_no_mp3
-#EXTINF:-1 station-id="awb_eca186e021323acc4199" stream-id="aws_9bdd6031ed495595bd23" codec="aac+" bitrate="63",Radio Rock 2000s (Norway)
+#EXTINF:-1 station-id="awb_eca186e021323acc4199" stream-id="aws_9bdd6031ed495595bd23" codec="aac+" bitrate="64",Radio Rock 2000s (Norway)
 https://live-bauerno.sharp-stream.com/webcast13_no.aac
 #EXTINF:-1 station-id="awb_5153fc0a3ecd802bcacc" stream-id="aws_87e9d0053bb9b578e72e" codec="aac+" bitrate="64",Radio Rock 80s (Norway)
 https://live-bauerno.sharp-stream.com/webcast12_no.aac
@@ -413,9 +411,9 @@ https://live-bauerno.sharp-stream.com/webcast4_no.aac
 https://live-bauerno.sharp-stream.com/webcast7_no.aac
 #EXTINF:-1 station-id="awb_5f2923c16a746cef6145" stream-id="aws_7af4c9db2b5592d9b59c" codec="aac+" bitrate="64",Radio Rock Norway AAC
 https://live-bauerno.sharp-stream.com/radiorock_no_aac
-#EXTINF:-1 station-id="awb_d30e071028fa0d429cad" stream-id="aws_fd50e7776c57692f12bc" codec="aac+" bitrate="63",Radio Rock Nüevo (Norway)
+#EXTINF:-1 station-id="awb_d30e071028fa0d429cad" stream-id="aws_fd50e7776c57692f12bc" codec="aac+" bitrate="64",Radio Rock Nüevo (Norway)
 https://live-bauerno.sharp-stream.com/webcast23_no.aac
-#EXTINF:-1 station-id="awb_37e60a9f677c8c96f0a7" stream-id="aws_3b9fb50bb21a785c4864" codec="aac+" bitrate="64",Radio Rock Topp 666 (Norway)
+#EXTINF:-1 station-id="awb_37e60a9f677c8c96f0a7" stream-id="aws_3b9fb50bb21a785c4864" codec="aac+" bitrate="63",Radio Rock Topp 666 (Norway)
 https://live-bauerno.sharp-stream.com/webcast5_no.aac
 #EXTINF:-1 station-id="awb_bad446beebd8b8c1da33" stream-id="aws_c3a661dfa0f692d92a90" codec="mp3" bitrate="128",Radio Rox
 https://live-nors.sharp-stream.com/nors13.mp3
@@ -491,8 +489,6 @@ https://nettradio.sorlandsradioen.no/sorlandsradioen_hq
 https://radio.srib.no/listen/studentradioen_i_bergen/srib.mp3
 #EXTINF:-1 station-id="awb_b85e1d3e022ec0e78e11" stream-id="aws_b5766f615ad80dbe0852" codec="mp3" bitrate="128",The Beat
 https://live-nors.sharp-stream.com/nors17.mp3
-#EXTINF:-1 station-id="awb_6175c85fd593e96bc439" stream-id="aws_c0d01cd79cd5247124e2" codec="mp3" bitrate="192",The Ferry
-http://6471.cloudrad.io:8178/theferry.mp3
 #EXTINF:-1 station-id="awb_9356048a9015ee1f15bd" stream-id="aws_3e9da48c128f229df40c" codec="aac" bitrate="64",The Quran Radio
 https://s80.radiolize.com:8010/radio.mp3
 #EXTINF:-1 station-id="awb_0a2378b7254aadedcbe0" stream-id="aws_dffce643c0bba2e434ce" codec="mp3" bitrate="192",The Sea

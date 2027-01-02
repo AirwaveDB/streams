@@ -163,7 +163,7 @@ http://icecast.vrtcdn.be/stubru_tijdloze.aac
 https://c2.radioboss.fm:18494/stream
 #EXTINF:-1 station-id="awb_c6944fce188d190965dc" stream-id="aws_3281a0663243cd4ee6f4" codec="mp3" bitrate="128",depechemode.be
 https://c2.radioboss.fm:8494/stream
-#EXTINF:-1 station-id="awb_a253f8c3523f0729975d" stream-id="aws_8bfa40e531e10cf600e7" codec="mp3" bitrate="320",Dmusic
+#EXTINF:-1 station-id="awb_a253f8c3523f0729975d" stream-id="aws_8bfa40e531e10cf600e7" codec="mp3" bitrate="0",Dmusic
 https://stream.dmusic.be/listen/dmusic/radio.mp3
 #EXTINF:-1 station-id="awb_93e9bb4e2193cdf95ba6" stream-id="aws_d111cfc2aaceca8d1318" codec="mp3" bitrate="320",DooBeeSummer
 http://stream.noordzee105.be:8000/zomer
@@ -273,6 +273,8 @@ https://c30.radioboss.fm/stream/1031
 http://quincy.torontocast.com:1920/stream
 #EXTINF:-1 station-id="awb_ba7c39593e14e902bc0e" stream-id="aws_2531b8951b4f13262651" codec="aac" bitrate="64",Instrumentals Forever [AAC 64 kbit]
 https://quincy.torontocast.com:1925/stream
+#EXTINF:-1 station-id="awb_2257a542f05730d82faf" stream-id="aws_808d59884567cd3ae9ff" codec="mp3" bitrate="128",Internetradio-FM.eu
+https://stream.felipemartle.be/radio.mp3
 #EXTINF:-1 station-id="awb_426fe337e83e90bba27f" stream-id="aws_d6236a0feea702a3e2df" codec="mp3" bitrate="320",Islam en français
 http://104.7.66.64:8099/stream/1/
 #EXTINF:-1 station-id="awb_92780275780c63085e2a" stream-id="aws_37e3954928d4c3bac2b5" codec="mp3" bitrate="128",Jess FM - Menen, Be
@@ -545,7 +547,7 @@ https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3
 https://audio-streaming.qmusic.be/qmusic.aac
 #EXTINF:-1 station-id="awb_349285ac43c1a8d7111e" stream-id="aws_9a4d24956d2f46707d1e" codec="mp3" bitrate="128",Qmusic
 https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3
-#EXTINF:-1 station-id="awb_673f2141d85404e2f03c" stream-id="aws_050710bfa0fb4043d7a7" codec="aac+" bitrate="95",Qmusic BE
+#EXTINF:-1 station-id="awb_673f2141d85404e2f03c" stream-id="aws_050710bfa0fb4043d7a7" codec="aac+" bitrate="96",Qmusic BE
 https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac
 #EXTINF:-1 station-id="awb_6d865d0d67bce864abb8" stream-id="aws_b3914399b58b70938cad" codec="aac" bitrate="95",Qmusic Belgium
 https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac
